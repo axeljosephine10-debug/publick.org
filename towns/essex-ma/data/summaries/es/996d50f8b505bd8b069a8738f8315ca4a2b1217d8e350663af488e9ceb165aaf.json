@@ -14,10 +14,17 @@
   "source_sha256": "996d50f8b505bd8b069a8738f8315ca4a2b1217d8e350663af488e9ceb165aaf",
   "source_hash": "9fd02e9a493051a87002ca0045fbd7340ba05b0ee34ff73e9c2a480ebcef2b4a",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: La palabra \"abatements\" se tradujo como \"reducciones de impuestos especiales\", pero la regla exige \"reducción de impuestos (abatement)\" con el término en inglés entre paréntesis la primera vez que aparece. Aquí falta \"(abatement)\". Además, \"excise\" es un impuesto de consumo/sobre vehículos; \"impuestos especiales\" puede confundir, pues el abatement es de un impuesto sobre vehículos de motor (excise), no de impuestos en general.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-28T23:49:34-05:00"
+  "generated_at": "2026-11-28T23:52:13-05:00",
+  "reviewed": [
+    "4025ff47ddd157a3",
+    "47ee7043bd4b6cb9",
+    "7d67b08a15a79be0",
+    "87b5c944efa42128",
+    "a2684d7361377688"
+  ]
 }
