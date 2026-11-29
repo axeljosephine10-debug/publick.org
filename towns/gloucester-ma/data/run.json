@@ -1,34 +1,34 @@
 {
   "town": "gloucester",
   "folder": "gloucester-ma",
-  "started_at": "2026-11-28T09:25:49+00:00",
-  "finished_at": "2026-11-28T09:31:42+00:00",
-  "engine": "v1.115.0",
+  "started_at": "2026-11-29T09:22:17+00:00",
+  "finished_at": "2026-11-29T09:29:41+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 167.7
+      "seconds": 250.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 111.1
+      "seconds": 113.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 43.3
+      "seconds": 62.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.1
+      "seconds": 16.7
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "gloucester",
     "sources": "all",
-    "started_at": "2026-11-28T09:25:49+00:00",
+    "started_at": "2026-11-29T09:22:17+00:00",
     "ok": true,
     "steps": [
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.4,
         "cadence": "continuous"
       },
       {
@@ -64,7 +64,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 20.0,
+        "seconds": 20.1,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.5,
+        "seconds": 14.4,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.1,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -180,15 +180,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -197,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -206,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -253,7 +254,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.5,
+        "seconds": 105.9,
         "cadence": "continuous"
       },
       {
@@ -280,21 +281,21 @@
     {
       "label": "Meetings calendar",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T04:25:50-05:00",
+      "updated_at": "2026-11-29T04:22:17-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-28T04:28:27-05:00",
+      "updated_at": "2026-11-29T04:24:40-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-28T04:28:36-05:00",
+      "updated_at": "2026-11-29T04:26:26-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -308,7 +309,7 @@
     {
       "label": "School Committee documents (Google Drive)",
       "file": "meetings/drive_status.json",
-      "updated_at": "2026-11-28T04:27:34-05:00",
+      "updated_at": "2026-11-29T04:24:02-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -402,10 +403,10 @@
     "Correction for City Council 2026-10-27: its minutes summary was made again after the correction was checked on 2026-11-10, so it isn't shown. Check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-11-28T10:03:13+00:00",
-  "full_fetch_at": "2026-11-28T09:31:42+00:00",
-  "data_bytes": 11711274,
-  "data_bytes_added": 6731207,
+  "last_good_at": "2026-11-29T09:29:41+00:00",
+  "full_fetch_at": "2026-11-29T09:29:41+00:00",
+  "data_bytes": 11712538,
+  "data_bytes_added": 6732263,
   "activity": {
     "boards": 53,
     "meetings_by_date": {
@@ -431,8 +432,8 @@
     "vote_counts_left_out": 84
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -455,18 +456,23 @@
     ]
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 124,
     "boards": 49,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 0,
+      "no_minutes": 1,
       "pairs": 0,
       "beside": 3
     },
     "no_documents": [],
-    "no_minutes": [],
+    "no_minutes": [
+      {
+        "board": "Planning Board Subcommittee",
+        "meetings": 2
+      }
+    ],
     "pairs": [],
     "beside": [
       {
@@ -489,7 +495,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-28T04:23:56-05:00",
+    "at": "2026-11-29T02:24:03-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-20T18:11:01-05:00"
@@ -497,7 +503,5 @@
   "officials": {
     "checked_at": "2026-11-23T04:24:16-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-28T10:03:13+00:00",
-  "published_engine": "v1.115.0"
+  }
 }
