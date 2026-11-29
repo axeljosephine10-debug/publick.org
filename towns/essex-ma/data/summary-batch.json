@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011Z9FEHLGPnRDTEMsyPusaV",
-  "sent_at": "2026-11-29T03:39:36+00:00",
+  "id": "msgbatch_015EE17qCraNhWnP1cU8Ycsb",
+  "sent_at": "2026-11-29T03:46:56+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,169 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "Essex Cultural Council",
-        "date": "2026-11-30",
-        "body": "Essex Cultural Council"
+      "source_hash": "4dbfc43cfd21b9799dfb21da3e89774502b3cd43161687d84165f3427697f35c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "2097",
-        "sha256": "de87b60b36f08f64e18f65bc7e4b18df424e4e0bbb7c63df4ca6e552404cd808",
-        "file": "2097.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_11302026-2097"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-12-01",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "2105",
-        "sha256": "e4304059c0cb1bfe706a8beda1fbf6081f42892f57584ed57782b8cb9f90d2f0",
-        "file": "2105.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12012026-2105"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "6a85c9c4404dc2fa-4f50e64a",
-        "sha256": "4f50e64a6c84a6a7249b8bd593a0b29ed94ead585d90e0db3eb5790ecb3d7df3",
-        "file": "6a85c9c4404dc2fa-4f50e64a.pdf",
-        "source_url": "https://resources.finalsite.net/images/v1795615769/mersdorg/n6crnnddikqxret6fl9g/SCAgenda121261.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "School Committee Finance Subcommittee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee Finance Subcommittee"
-      },
-      "doc": {
-        "id": "11af276969790268-4098d52b",
-        "sha256": "4098d52b1a1ff80a79c76bc075fcbef03aa94e01ba9018b820a679e52e17b297",
-        "file": "11af276969790268-4098d52b.pdf",
-        "source_url": "https://resources.finalsite.net/images/v1795615727/mersdorg/rket0bey6lpihwlzi3l2/12126FinanceSubcommitteeAgenda1.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Board of Fire Engineers Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Fire Engineers"
-      },
-      "doc": {
-        "id": "2094",
-        "sha256": "d77caaf91d2f8eabcddb3b447de5a9365f6320cd0171d2fd775ae272f20434b5",
-        "file": "2094.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2094"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-12-02",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "2101",
-        "sha256": "55c1bf5540b1715e7e24396bd71254435ee682eaab58e144db79e01843f15a64",
-        "file": "2101.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2101"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Preliminary Screening Committee",
-        "date": "2026-12-02",
-        "body": "Fire Chief Preliminary Screening Committee"
-      },
-      "doc": {
-        "id": "2104",
-        "sha256": "ec4be948f3fe00ecda1c549a39537e03292b7133c30e7157aba1c57971d42a33",
-        "file": "2104.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2104"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Board of Fire Engineers Meeting",
-        "date": "2026-12-09",
-        "body": "Board of Fire Engineers"
-      },
-      "doc": {
-        "id": "2095",
-        "sha256": "93b852aa9b8fc3f87e94a03bc5153a459cd0056bb72dfcada20e8c9c82d9a284",
-        "file": "2095.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12092026-2095"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Board of Selectmen",
-        "date": "2026-12-14",
-        "body": "Board of Selectmen"
-      },
-      "doc": {
-        "id": "2103",
-        "sha256": "f0d4a900e8ab96676eb3bbdad9fdaea94fd685c53aebe655bcd5fdd76ad1bd75",
-        "file": "2103.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12142026-2103"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Cape Ann Joint Cable Advisory Committee",
-        "date": "2026-12-14",
-        "body": "Cape Ann Regional Cable Advisory Committee"
-      },
-      "doc": {
-        "id": "2102",
-        "sha256": "ff3db0bd03a5195bebe77e500fe51552aab902f057ae7fcb9dbb8801f91245c3",
-        "file": "2102.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12142026-2102"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
         "date": "2026-12-16",
@@ -181,191 +29,241 @@
       },
       "doc": {
         "id": "2096",
-        "sha256": "e4fc1dd4bae3c75d0bdfea94153f6dbcf5ee2b559d031b7c8444fd70b01e11a0",
-        "file": "2096.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12162026-2096"
+        "sha256": "e4fc1dd4bae3c75d0bdfea94153f6dbcf5ee2b559d031b7c8444fd70b01e11a0"
       }
     },
     {
-      "custom_id": "doc-11",
-      "kind": "minutes",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-03",
-        "body": "School Committee"
+      "source_hash": "9d103a69aa6e4e6c5c6511d485126d6ee11091f5a562221cc461925ecab65ef6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "69936c10bcba8c89-04bb7009",
-        "sha256": "04bb7009ec549978bafb9f93a117df4fc7b1523a206a9a181bf49b9101716787",
-        "file": "69936c10bcba8c89-04bb7009.pdf",
-        "source_url": "https://www.mersd.org/fs/resource-manager/view/4ef81b7e-b44d-4914-90dc-ba102f4be9cf"
-      }
-    },
-    {
-      "custom_id": "doc-12",
-      "kind": "minutes",
-      "older": false,
       "meeting": {
         "title": "Board of Selectmen",
-        "date": "2026-11-02",
+        "date": "2026-12-14",
         "body": "Board of Selectmen"
       },
       "doc": {
-        "id": "agendacenter-2075",
-        "sha256": "48576bc65dd45da9f9956484d6eb1a4412d600560251a14430aca626418c96fb",
-        "file": "agendacenter-2075.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_11022026-2075"
+        "id": "2103",
+        "sha256": "f0d4a900e8ab96676eb3bbdad9fdaea94fd685c53aebe655bcd5fdd76ad1bd75"
       }
     },
     {
-      "custom_id": "doc-13",
-      "kind": "minutes",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "22e9a7ced1ccfbc9bd6b20516505e99fc115f72ee09989379e669a61a9cd3c38",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Cape Ann Joint Cable Advisory Committee",
+        "date": "2026-12-14",
+        "body": "Cape Ann Regional Cable Advisory Committee"
+      },
+      "doc": {
+        "id": "2102",
+        "sha256": "ff3db0bd03a5195bebe77e500fe51552aab902f057ae7fcb9dbb8801f91245c3"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e2d6f66beb5f1a4275ff692c954051f9a6763fbe50fb867c471edc670388fedd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
-        "date": "2026-10-29",
+        "date": "2026-12-09",
         "body": "Board of Fire Engineers"
       },
       "doc": {
-        "id": "agendacenter-2072",
-        "sha256": "e54d85317ece26c13067373ff632f45899f6a19aeea9f4aec2fa0febdfa71ce5",
-        "file": "agendacenter-2072.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10292026-2072"
+        "id": "2095",
+        "sha256": "93b852aa9b8fc3f87e94a03bc5153a459cd0056bb72dfcada20e8c9c82d9a284"
       }
     },
     {
-      "custom_id": "doc-14",
-      "kind": "minutes",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "b923dec98b8b8e6dace6397957d4dac18b530a831ac1f865cf63a9c082eb7d39",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "Community Preservation Committee Meeting",
-        "date": "2026-10-21",
-        "body": "Community Preservation Committee"
+        "title": "Board of Fire Engineers Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Fire Engineers"
       },
       "doc": {
-        "id": "agendacenter-2059",
-        "sha256": "4e75f49ceeccf745a23e6c13efcacc719824065dad4a8a401f26b9b18fa41e23",
-        "file": "agendacenter-2059.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10212026-2059"
+        "id": "2094",
+        "sha256": "d77caaf91d2f8eabcddb3b447de5a9365f6320cd0171d2fd775ae272f20434b5"
       }
     },
     {
-      "custom_id": "doc-15",
-      "kind": "minutes",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "4948eee6affc05e0572180a9b2d654d08ef283f3b6d66caa2dcd34cd7cc6640f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-10-20",
-        "body": "School Committee"
+        "title": "Conservation Commission",
+        "date": "2026-12-02",
+        "body": "Conservation Commission"
       },
       "doc": {
-        "id": "03ae70540f71b37f-f3790aff",
-        "sha256": "f3790affc6c4b7002e51248d68026186e8e5c24a057b3793cab74fa4b6e58698",
-        "file": "03ae70540f71b37f-f3790aff.pdf",
-        "source_url": "https://www.mersd.org/fs/resource-manager/view/1042c913-ea85-4fd1-84b9-325239918f45"
+        "id": "2101",
+        "sha256": "55c1bf5540b1715e7e24396bd71254435ee682eaab58e144db79e01843f15a64"
       }
     },
     {
-      "custom_id": "doc-16",
-      "kind": "minutes",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "dcdf0cc6c97a7f2d2f3cd3444a2ed3988ba0af1fd9b94b0cad8640637ff21912",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "Board of Selectmen Meeting",
-        "date": "2026-10-19",
-        "body": "Board of Selectmen"
+        "title": "Preliminary Screening Committee",
+        "date": "2026-12-02",
+        "body": "Fire Chief Preliminary Screening Committee"
       },
       "doc": {
-        "id": "agendacenter-2060",
-        "sha256": "071ef36cada65175c4e6952142ceea6e0c7bafcccd70638b41bd0038e9f14abd",
-        "file": "agendacenter-2060.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10192026-2060"
+        "id": "2104",
+        "sha256": "ec4be948f3fe00ecda1c549a39537e03292b7133c30e7157aba1c57971d42a33"
       }
     },
     {
-      "custom_id": "doc-17",
-      "kind": "minutes",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "Open Space Committee Meeting",
-        "date": "2026-10-14",
-        "body": "Open Space Committee"
+      "source_hash": "149422a7491bf1e4998b3acf1bd954d0bddd065033ac2df6b33824831ad6e9c4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "agendacenter-2058",
-        "sha256": "826cb0f2d175b9d99df82c0a365de19d37102d4739507611bf17bed767ff19e5",
-        "file": "agendacenter-2058.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10142026-2058"
-      }
-    },
-    {
-      "custom_id": "doc-18",
-      "kind": "minutes",
-      "older": false,
-      "meeting": {
-        "title": "Board of Health Meeting",
-        "date": "2026-10-08",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "agendacenter-2052",
-        "sha256": "b51e10be0f94c5b77cac9e4c03366a1801eb6de965c9b2bd9bf20bf5ac87cc9e",
-        "file": "agendacenter-2052.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10082026-2052"
-      }
-    },
-    {
-      "custom_id": "doc-19",
-      "kind": "minutes",
-      "older": false,
       "meeting": {
         "title": "Council on Aging Meeting",
-        "date": "2026-10-06",
+        "date": "2026-12-01",
         "body": "Council on Aging"
       },
       "doc": {
-        "id": "agendacenter-2036",
-        "sha256": "9c66699e414971f754004f5b1124980feebc6cf52aded40597e8f711c367a186",
-        "file": "agendacenter-2036.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10062026-2036"
+        "id": "2105",
+        "sha256": "e4304059c0cb1bfe706a8beda1fbf6081f42892f57584ed57782b8cb9f90d2f0"
       }
     },
     {
-      "custom_id": "doc-20",
-      "kind": "minutes",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "983e0e57cb7183ef4fae7ee6fa4a9385fa0eca743b29f3b67d956b88911b8483",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
-        "date": "2026-10-06",
+        "date": "2026-12-01",
         "body": "School Committee"
       },
       "doc": {
-        "id": "246dafa50f3576c3-03bec0e0",
-        "sha256": "03bec0e0791957775eee941d067c5035f577c243a0158c994256d46a7f9e6a20",
-        "file": "246dafa50f3576c3-03bec0e0.pdf",
-        "source_url": "https://www.mersd.org/fs/resource-manager/view/ed7b5933-d3f6-4332-ba41-244b0aef5ccf"
+        "id": "6a85c9c4404dc2fa-4f50e64a",
+        "sha256": "4f50e64a6c84a6a7249b8bd593a0b29ed94ead585d90e0db3eb5790ecb3d7df3"
       }
     },
     {
-      "custom_id": "doc-21",
-      "kind": "minutes",
-      "older": false,
-      "meeting": {
-        "title": "Board of Selectmen Meeting",
-        "date": "2026-10-05",
-        "body": "Board of Selectmen"
-      },
-      "doc": {
-        "id": "agendacenter-2044",
-        "sha256": "9deaf3cc87a950544eddfe525644ecc7b2492c5b5f95378df838c4d5af5b43b4",
-        "file": "agendacenter-2044.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_10052026-2044"
-      }
-    },
-    {
-      "custom_id": "doc-22",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "5c73dc559a98b60d8428e6b7a2359abf26fdda87f55d9b311827813128ad2593",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Finance Subcommittee Meeting",
+        "date": "2026-12-01",
+        "body": "School Committee Finance Subcommittee"
+      },
+      "doc": {
+        "id": "11af276969790268-4098d52b",
+        "sha256": "4098d52b1a1ff80a79c76bc075fcbef03aa94e01ba9018b820a679e52e17b297"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "db1ad22d5c775ca960c9efab386a520f0c5b766be5d3295a213e34815a1119b8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Essex Cultural Council",
+        "date": "2026-11-30",
+        "body": "Essex Cultural Council"
+      },
+      "doc": {
+        "id": "2097",
+        "sha256": "de87b60b36f08f64e18f65bc7e4b18df424e4e0bbb7c63df4ca6e552404cd808"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "3f8cf1eebdb96565eabddfdda3b73839cb84db688e6d5bf41df002ad0fdf71fc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-11-17",
@@ -373,15 +271,21 @@
       },
       "doc": {
         "id": "47578557ec444e6e-8f411f89",
-        "sha256": "8f411f893a89853faf500b96c8fd8840f079dc4f7c3c829a9453c0602376d4f3",
-        "file": "47578557ec444e6e-8f411f89.pdf",
-        "source_url": "https://resources.finalsite.net/images/v1794582324/mersdorg/jke52kst6qcmmh9ebnkf/SCAgenda111726.pdf"
+        "sha256": "8f411f893a89853faf500b96c8fd8840f079dc4f7c3c829a9453c0602376d4f3"
       }
     },
     {
-      "custom_id": "doc-23",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "f8d90817a4f67c7d8336fad3facb5ab2ae822253eb81ead72a0328a76791226c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Policy and Advocacy Subcommittee Meeting",
         "date": "2026-11-17",
@@ -389,15 +293,263 @@
       },
       "doc": {
         "id": "8a3534363d0d5634-e6cd3746",
-        "sha256": "e6cd3746c05cda33bff75c3f104ceeaa8355dcc36ec2007d8c70c14b053ac46c",
-        "file": "8a3534363d0d5634-e6cd3746.pdf",
-        "source_url": "https://resources.finalsite.net/images/v1794583580/mersdorg/oedxm4xryqloa7hxybbx/111726PolicyAgenda11_1.pdf"
+        "sha256": "e6cd3746c05cda33bff75c3f104ceeaa8355dcc36ec2007d8c70c14b053ac46c"
       }
     },
     {
-      "custom_id": "doc-24",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "c2e468a39a50db2bdf9c47988dea98cc691febe7d9ee319436be5c608cbbb3a7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-11-03",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "69936c10bcba8c89-04bb7009",
+        "sha256": "04bb7009ec549978bafb9f93a117df4fc7b1523a206a9a181bf49b9101716787"
+      }
+    },
+    {
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "81e73a8b4f8a814ed2321e7d96bf02f42a0386eb9f82d411fa58cc3554efa016",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Selectmen",
+        "date": "2026-11-02",
+        "body": "Board of Selectmen"
+      },
+      "doc": {
+        "id": "agendacenter-2075",
+        "sha256": "48576bc65dd45da9f9956484d6eb1a4412d600560251a14430aca626418c96fb"
+      }
+    },
+    {
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "e5537d9fdb91a442722f081d9bb5964b7acc9720848753dc1598af3707618a68",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Fire Engineers Meeting",
+        "date": "2026-10-29",
+        "body": "Board of Fire Engineers"
+      },
+      "doc": {
+        "id": "agendacenter-2072",
+        "sha256": "e54d85317ece26c13067373ff632f45899f6a19aeea9f4aec2fa0febdfa71ce5"
+      }
+    },
+    {
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "dcac4561e439f4443030e7a93a4dfc14bf9c0476c8e8a123a0fb35e2ea29a10c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Community Preservation Committee Meeting",
+        "date": "2026-10-21",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "agendacenter-2059",
+        "sha256": "4e75f49ceeccf745a23e6c13efcacc719824065dad4a8a401f26b9b18fa41e23"
+      }
+    },
+    {
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "046cc878d06d687437ac27477968b57fc0fcf0813136da346c9708eadf868702",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-20",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "03ae70540f71b37f-f3790aff",
+        "sha256": "f3790affc6c4b7002e51248d68026186e8e5c24a057b3793cab74fa4b6e58698"
+      }
+    },
+    {
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "145790eb892991e1c901ad17ef2a5e1892d1db9fe38bf47bdddb505baf7c7048",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Selectmen Meeting",
+        "date": "2026-10-19",
+        "body": "Board of Selectmen"
+      },
+      "doc": {
+        "id": "agendacenter-2060",
+        "sha256": "071ef36cada65175c4e6952142ceea6e0c7bafcccd70638b41bd0038e9f14abd"
+      }
+    },
+    {
+      "custom_id": "tr-19",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "7a94892859cff6bac95fb3315c1b7ca440e60d28d6e4cb64f94aa34bc956d53a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Open Space Committee Meeting",
+        "date": "2026-10-14",
+        "body": "Open Space Committee"
+      },
+      "doc": {
+        "id": "agendacenter-2058",
+        "sha256": "826cb0f2d175b9d99df82c0a365de19d37102d4739507611bf17bed767ff19e5"
+      }
+    },
+    {
+      "custom_id": "tr-20",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "3cde5fea4b378f04b5378c4acfdda974040b3b56a9edfbeae9eeaf9d398ac50a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-10-08",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "agendacenter-2052",
+        "sha256": "b51e10be0f94c5b77cac9e4c03366a1801eb6de965c9b2bd9bf20bf5ac87cc9e"
+      }
+    },
+    {
+      "custom_id": "tr-21",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "b978c4778011136f4ebd230bf52823a55103e657cd8ed40879577ab7dfd015a5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-10-06",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "agendacenter-2036",
+        "sha256": "9c66699e414971f754004f5b1124980feebc6cf52aded40597e8f711c367a186"
+      }
+    },
+    {
+      "custom_id": "tr-22",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "2a576d6a877a170fc4f5c043e4416fbe3b145fa43ebc96524ce01f39f1ee7feb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-06",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "246dafa50f3576c3-03bec0e0",
+        "sha256": "03bec0e0791957775eee941d067c5035f577c243a0158c994256d46a7f9e6a20"
+      }
+    },
+    {
+      "custom_id": "tr-23",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "dda8a3450f09248673bd894fdc03f596880f52aa5037b5a77a59528ff8a73d56",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Selectmen Meeting",
+        "date": "2026-10-05",
+        "body": "Board of Selectmen"
+      },
+      "doc": {
+        "id": "agendacenter-2044",
+        "sha256": "9deaf3cc87a950544eddfe525644ecc7b2492c5b5f95378df838c4d5af5b43b4"
+      }
+    },
+    {
+      "custom_id": "tr-24",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "ee9401437969cf02e44ef13fae2a39189f39cfba8d51bb5758d9397d09b43b64",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
         "date": "2026-09-28",
@@ -405,15 +557,21 @@
       },
       "doc": {
         "id": "agendacenter-2032",
-        "sha256": "1af55c35711fff1cd0f5cc26bd5fd8a4f4e584c3b1afbd3737b8ca196362b60e",
-        "file": "agendacenter-2032.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09282026-2032"
+        "sha256": "1af55c35711fff1cd0f5cc26bd5fd8a4f4e584c3b1afbd3737b8ca196362b60e"
       }
     },
     {
-      "custom_id": "doc-25",
+      "custom_id": "tr-25",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "7deae4680cd4b6da24567140d52ae968f68025d3e6c65bcb5f121d576701af81",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Selectmen Meeting",
         "date": "2026-09-28",
@@ -421,15 +579,21 @@
       },
       "doc": {
         "id": "agendacenter-2030",
-        "sha256": "431163a3179ecac1d605a20aa9615d6c7f475fbc1dd69e636c049b4a78c6026f",
-        "file": "agendacenter-2030.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09282026-2030"
+        "sha256": "431163a3179ecac1d605a20aa9615d6c7f475fbc1dd69e636c049b4a78c6026f"
       }
     },
     {
-      "custom_id": "doc-26",
+      "custom_id": "tr-26",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "66d9881f72e2fd7dec0aa805604571536ddf5834b02085bdf044545a2cd18e5c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
         "date": "2026-09-16",
@@ -437,15 +601,21 @@
       },
       "doc": {
         "id": "agendacenter-2020",
-        "sha256": "419cd302ced56eff2e99d6a7d8f8cc747ffc21e442b3b62e2aa513e7694aa2ad",
-        "file": "agendacenter-2020.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09162026-2020"
+        "sha256": "419cd302ced56eff2e99d6a7d8f8cc747ffc21e442b3b62e2aa513e7694aa2ad"
       }
     },
     {
-      "custom_id": "doc-27",
+      "custom_id": "tr-27",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "3b7941233eb1eaf39115b83817aa022e70fc1ea65ca06f2abb025ee1cf826fc0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Open Space Committee Meeting",
         "date": "2026-09-16",
@@ -453,15 +623,21 @@
       },
       "doc": {
         "id": "agendacenter-2009",
-        "sha256": "fe70c8c1e7e78bd2f6ad91132a28a52566b32733c0d1a4aada762b59a87030bb",
-        "file": "agendacenter-2009.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09162026-2009"
+        "sha256": "fe70c8c1e7e78bd2f6ad91132a28a52566b32733c0d1a4aada762b59a87030bb"
       }
     },
     {
-      "custom_id": "doc-28",
+      "custom_id": "tr-28",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "889f36e7d8d0df5699a6ba6f42174682a4e9cffe91336c8638f61d69f9dfbb99",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-09-16",
@@ -469,15 +645,21 @@
       },
       "doc": {
         "id": "agendacenter-2022",
-        "sha256": "1ef0f5e42e3a069c295d7a6dd28b487783bc88c56a5dab5dac79db05d1494577",
-        "file": "agendacenter-2022.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09162026-2022"
+        "sha256": "1ef0f5e42e3a069c295d7a6dd28b487783bc88c56a5dab5dac79db05d1494577"
       }
     },
     {
-      "custom_id": "doc-29",
+      "custom_id": "tr-29",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "2504159d6f2d87c3f1b4da36848d8a673cb427fcb816878cd0294f6e2a9b2225",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-09-15",
@@ -485,15 +667,21 @@
       },
       "doc": {
         "id": "4b36c23d33af7280-ba3beda2",
-        "sha256": "ba3beda2f5b06fe476089111514e2e4803cc2bfb5dbd20e8c5f9c7ea76c54e0b",
-        "file": "4b36c23d33af7280-ba3beda2.pdf",
-        "source_url": "https://www.mersd.org/fs/resource-manager/view/854e2fb9-a267-4414-87db-26444c749e92"
+        "sha256": "ba3beda2f5b06fe476089111514e2e4803cc2bfb5dbd20e8c5f9c7ea76c54e0b"
       }
     },
     {
-      "custom_id": "doc-30",
+      "custom_id": "tr-30",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "82257b5742a2c55f19fd53df60f03c11509ba5201715c995be2adf116de35f05",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Selectmen Meeting",
         "date": "2026-09-14",
@@ -501,15 +689,21 @@
       },
       "doc": {
         "id": "agendacenter-2016",
-        "sha256": "efd0584bd5818b2ed3d7fe47286b372a1c11604f2736e9ca8eaf1e7619c36d9a",
-        "file": "agendacenter-2016.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09142026-2016"
+        "sha256": "efd0584bd5818b2ed3d7fe47286b372a1c11604f2736e9ca8eaf1e7619c36d9a"
       }
     },
     {
-      "custom_id": "doc-31",
+      "custom_id": "tr-31",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "7f235afafbb8a097acc953ef85e136f9b57e8897635ba87c3b223a03823e3e25",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-09-10",
@@ -517,15 +711,21 @@
       },
       "doc": {
         "id": "agendacenter-2010",
-        "sha256": "74bb7fd26f742c8a714eebf9517a37359d42325ce148d6b0963089bd9c206ddc",
-        "file": "agendacenter-2010.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09102026-2010"
+        "sha256": "74bb7fd26f742c8a714eebf9517a37359d42325ce148d6b0963089bd9c206ddc"
       }
     },
     {
-      "custom_id": "doc-32",
+      "custom_id": "tr-32",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "45e53f4ceaf8956643f92b8826d94312dbecdc85c53aa670568f4f4c69652f7d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-09-10",
@@ -533,15 +733,21 @@
       },
       "doc": {
         "id": "agendacenter-2013",
-        "sha256": "10c8b9cc7103ce8716a9d076e3be1fb07b7cab2113ecf843d9a536e17b934a18",
-        "file": "agendacenter-2013.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09102026-2013"
+        "sha256": "10c8b9cc7103ce8716a9d076e3be1fb07b7cab2113ecf843d9a536e17b934a18"
       }
     },
     {
-      "custom_id": "doc-33",
+      "custom_id": "tr-33",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "9843abc312e6180e8ce28d004a6b3e35cb74a16f14fade7dc8b69c42c452de73",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
         "date": "2026-09-09",
@@ -549,15 +755,21 @@
       },
       "doc": {
         "id": "agendacenter-2006",
-        "sha256": "17114b634ea140198cb729de0bcebb8cf64abf6135d6dda23606d573ab6686e5",
-        "file": "agendacenter-2006.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09092026-2006"
+        "sha256": "17114b634ea140198cb729de0bcebb8cf64abf6135d6dda23606d573ab6686e5"
       }
     },
     {
-      "custom_id": "doc-34",
+      "custom_id": "tr-34",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "fb726596d1ace2bbe544fbf4121b741a0835723f94e77f458887c573fe455135",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Community Preservation Committee Meeting",
         "date": "2026-09-09",
@@ -565,15 +777,21 @@
       },
       "doc": {
         "id": "agendacenter-2005",
-        "sha256": "e3b55909e948e45b8b7e24888c37c9547df200e1e04b911f1ead7b2852b0f2e7",
-        "file": "agendacenter-2005.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09092026-2005"
+        "sha256": "e3b55909e948e45b8b7e24888c37c9547df200e1e04b911f1ead7b2852b0f2e7"
       }
     },
     {
-      "custom_id": "doc-35",
+      "custom_id": "tr-35",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "2f19db80a303e03f0554c74a6410775ab2a924ea39fae492f1dd51d078b56e0d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
         "date": "2026-09-02",
@@ -581,15 +799,21 @@
       },
       "doc": {
         "id": "agendacenter-2003",
-        "sha256": "3186a19d34ff3d2d066f5863d8e5d880aadcf973410c269e109579c53754271d",
-        "file": "agendacenter-2003.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09022026-2003"
+        "sha256": "3186a19d34ff3d2d066f5863d8e5d880aadcf973410c269e109579c53754271d"
       }
     },
     {
-      "custom_id": "doc-36",
+      "custom_id": "tr-36",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "46cc00fed5063da6e9bb5825352f9425c9d2147afc68438cc3ffc5cd84bd230f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-09-02",
@@ -597,15 +821,21 @@
       },
       "doc": {
         "id": "agendacenter-2004",
-        "sha256": "d69ec5dc9339df7fe8be07b0cb7e3bb42a0cb875497d4950e971de2b9fac7542",
-        "file": "agendacenter-2004.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09022026-2004"
+        "sha256": "d69ec5dc9339df7fe8be07b0cb7e3bb42a0cb875497d4950e971de2b9fac7542"
       }
     },
     {
-      "custom_id": "doc-37",
+      "custom_id": "tr-37",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "3c5862bf87c94984d8e8b57a0be70ce0edf4cbe62f3d96a4b40757c6a998e9f3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Council on Aging Meeting",
         "date": "2026-09-01",
@@ -613,15 +843,21 @@
       },
       "doc": {
         "id": "agendacenter-2002",
-        "sha256": "70886b28399a9f65b574317a8a97093b03dae76b65615cefca4f96f2bb5aab19",
-        "file": "agendacenter-2002.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_09012026-2002"
+        "sha256": "70886b28399a9f65b574317a8a97093b03dae76b65615cefca4f96f2bb5aab19"
       }
     },
     {
-      "custom_id": "doc-38",
+      "custom_id": "tr-38",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "bd1ec71683b81ee5a003c900e693d9fb0a68fb74e464ba5fd83a5da5994b4eb8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-09-01",
@@ -629,15 +865,21 @@
       },
       "doc": {
         "id": "bb95fcb1b4070936-d6922d1a",
-        "sha256": "d6922d1a95facace01922456b0c5e659b49b9b0de9de103f2c9bb17ddd261cf0",
-        "file": "bb95fcb1b4070936-d6922d1a.pdf",
-        "source_url": "https://www.mersd.org/fs/resource-manager/view/c0c6c55f-1029-4001-93ed-00aa6cc21167"
+        "sha256": "d6922d1a95facace01922456b0c5e659b49b9b0de9de103f2c9bb17ddd261cf0"
       }
     },
     {
-      "custom_id": "doc-39",
+      "custom_id": "tr-39",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "d75ca07bc3d1f021061350e82266156f370a6dcad9903bbc99623134863a96b2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Selectmen Meeting",
         "date": "2026-08-28",
@@ -645,9 +887,7 @@
       },
       "doc": {
         "id": "agendacenter-1994",
-        "sha256": "2838ad57d6dcfff810e38e4595b6d852dbd7b4566894e7f4f7e4e17bb63dc910",
-        "file": "agendacenter-1994.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_08282026-1994"
+        "sha256": "2838ad57d6dcfff810e38e4595b6d852dbd7b4566894e7f4f7e4e17bb63dc910"
       }
     }
   ]

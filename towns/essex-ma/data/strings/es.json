@@ -65,12 +65,12 @@
    "generated_at": "2026-11-28T22:39:03-05:00"
   },
   "Fire Chief Preliminary Screening Committee": {
-   "text": "Comité de Selección Preliminar para Jefe de Bomberos",
-   "check": "review: 'Jefe de Bomberos' da un género masculino al cargo; la traducción debería evitar dar género, por ejemplo 'Comité de Selección Preliminar para la jefatura de Bomberos'.",
+   "text": "Comité de Preselección para la Jefatura de Bomberos",
+   "check": "ok",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-11-28T22:39:03-05:00"
+   "attempts": 2,
+   "generated_at": "2026-11-28T22:44:43-05:00"
   },
   "Joint Board of Public Works and Board of Selectmen": {
    "text": "Junta Conjunta de Obras Públicas y Junta de Gobierno",
@@ -129,12 +129,12 @@
    "generated_at": "2026-11-28T22:39:03-05:00"
   },
   "The Board means to hold a public comment period at its meetings, after its scheduled appointments, unless the Chair decides there isn't time; the agenda says when there is one. Up to 15 minutes in all and two minutes a speaker, on matters within the Board's jurisdiction. Meetings are held in person, and may also be joined by video call or phone, with the details on the agenda's last page. Written remarks can be sent to the Town Administrator.": {
-   "text": "La Junta tiene la intención de hacer un período de comentarios públicos en sus reuniones, después de las presentaciones programadas, a menos que la presidencia decida que no hay tiempo; la agenda indica cuándo lo hay. Hasta 15 minutos en total y dos minutos por persona que hable, sobre asuntos dentro de la jurisdicción de la Junta. Las reuniones se realizan en persona, y también se pueden seguir por videollamada o teléfono; los detalles están en la última página de la agenda. Los comentarios por escrito pueden enviarse a la administración municipal.",
-   "check": "review: 'Town Administrator' se tradujo como 'la administración municipal', lo cual es aceptable, pero 'scheduled appointments' se tradujo como 'presentaciones programadas', que cambia el sentido (citas o comparecencias programadas, no presentaciones).",
+   "text": "La Junta planea abrir un período de comentarios del público en sus reuniones, después de los puntos programados, a menos que la presidencia decida que no hay tiempo. La agenda indica cuándo lo hay. Hasta 15 minutos en total y dos minutos por persona que hable, sobre asuntos que son de la competencia de la Junta. Las reuniones se realizan en persona y también se pueden unir por videollamada o teléfono; los detalles están en la última página de la agenda. Los comentarios por escrito se pueden enviar a la Administración Municipal.",
+   "check": "ok",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-11-28T22:39:03-05:00"
+   "attempts": 2,
+   "generated_at": "2026-11-28T22:44:43-05:00"
   },
   "The Board of Selectmen and Essex's members of the regional School Committee, and how to reach them.": {
    "text": "La Junta de Gobierno y los integrantes de Essex en el Comité Escolar regional, y cómo comunicarse con ellos.",
@@ -221,6 +221,10 @@
   {
    "generated_at": "2026-11-28T22:39:03-05:00",
    "texts": 27
+  },
+  {
+   "generated_at": "2026-11-28T22:44:43-05:00",
+   "texts": 2
   }
  ]
 }
