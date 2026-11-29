@@ -1,6 +1,6 @@
 {
   "headline": "Los planos de 7 Main Street no pueden agregarse al sistema hasta después de enero de 2027; se aprobaron las actas del 9 de julio.",
-  "summary": "Otros temas incluyeron la nómina, las reducciones de impuestos especiales, la numeración de casas y las descripciones de las tarjetas de propiedad. El contrato final de servicios de tasación del año fiscal 2027 y algunos cambios en la numeración de casas se presentarán en la próxima reunión.",
+  "summary": "Otros temas incluyeron la nómina, las reducciones de impuestos sobre vehículos de motor (abatement), la numeración de casas y las descripciones de las tarjetas de propiedad. El contrato final de servicios de tasación del año fiscal 2027 y algunos cambios en la numeración de casas se presentarán en la próxima reunión.",
   "decisions": [
     "Se aprobaron las actas de la reunión del 9 de julio de 2026.",
     "Se dictaminó que los planos de 7 Main Street no pueden agregarse al sistema hasta después de enero de 2027."
@@ -14,12 +14,12 @@
   "source_sha256": "996d50f8b505bd8b069a8738f8315ca4a2b1217d8e350663af488e9ceb165aaf",
   "source_hash": "9fd02e9a493051a87002ca0045fbd7340ba05b0ee34ff73e9c2a480ebcef2b4a",
   "check": "ok",
-  "review": "summary: La palabra \"abatements\" se tradujo como \"reducciones de impuestos especiales\", pero la regla exige \"reducción de impuestos (abatement)\" con el término en inglés entre paréntesis la primera vez que aparece. Aquí falta \"(abatement)\". Además, \"excise\" es un impuesto de consumo/sobre vehículos; \"impuestos especiales\" puede confundir, pues el abatement es de un impuesto sobre vehículos de motor (excise), no de impuestos en general.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-28T23:52:13-05:00",
+  "generated_at": "2026-11-29T00:38:03-05:00",
   "reviewed": [
     "4025ff47ddd157a3",
     "47ee7043bd4b6cb9",

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_012Yd9E8CQG2yxWjwCLv7qwP",
-  "sent_at": "2026-11-29T04:56:04+00:00",
+  "id": "msgbatch_01N4bM7t8NZgQAyuamxRFz3a",
+  "sent_at": "2026-11-29T05:38:13+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,37 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-11-17",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "8f411f893a89853faf500b96c8fd8840f079dc4f7c3c829a9453c0602376d4f3"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-wtg_Wl8wzdw",
+        "sha256": "5aa4aadd60e7b586bb2c54cef944a3f0bd0e85931d01fddd6d3576ba9f4574e2",
+        "file": "youtube-wtg_Wl8wzdw.txt",
+        "source_url": "https://www.youtube.com/watch?v=wtg_Wl8wzdw"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "58ed32f3048a0b5a50afef308d807a2d25f6c8c436b52c2034c5684c7ef7b386",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
@@ -34,15 +55,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "835a9e8854526a9a242eb05ca48b50720ca71678df59cd2a3fb92a60a1106f02",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Selectmen Meeting",
@@ -56,15 +77,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "25e98bbf9d1ad165e078a6f2ad2d3d5a47fe98a12c62b41fd64a0a7d37914673",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
@@ -78,15 +99,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7bb00de28eea5d74303231c5cdcd3e393246019af9f489be2676c6d0eba474ca",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
@@ -100,15 +121,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "9fd02e9a493051a87002ca0045fbd7340ba05b0ee34ff73e9c2a480ebcef2b4a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting",
