@@ -1,0 +1,380 @@
+# Site configuration for Manchester-by-the-Sea, Massachusetts. Everything
+# town-specific lives here; the code is the Publick engine
+# (github.com/publick-org/publick-engine).
+#
+# Started on 2026-11-29 by the engine's helper (python -m pipeline.new_town),
+# from Sutton's config.
+#
+# Manchester-by-the-Sea is governed by a five-member Select Board, which
+# appoints a Town Administrator, with open Town Meeting as its legislature. Its
+# website runs on CivicPlus: the town's boards and committees post agendas and
+# minutes in the Agenda Center, each under its own category, and the town's
+# "Town Meetings" calendar lists meetings before their agendas are posted,
+# with times and places ([meetings.civicplus]). Minutes are mostly text.
+# Meetings are recorded and posted on the town's YouTube channel
+# ([recordings]).
+# The School Committee is the Manchester Essex Regional School District's,
+# shared with Essex; the district posts its agendas and minutes on its own
+# website ([page_meetings]), and its figures are the district's ([schools]).
+# There is no 311 section ([absences]). Its tax bill and budget figures are
+# Massachusetts's ([finance]).
+#
+# The site is in English and Spanish ([site] languages), as every town's is.
+# The first runs draft the Spanish for the town's own text; a [strings.es]
+# table can correct it.
+
+[site]
+name = "Manchester-by-the-Sea Publick"
+# The masthead shows name_prefix in dark ink and name_suffix in the accent
+# color: the town, then the network.
+name_prefix = "Manchester-by-the-Sea "
+domain = "manchester-by-the-sea-ma.publick.org"
+tagline = "Public data on how Manchester-by-the-Sea, Massachusetts decides and spends. Updated daily."
+# One line under the name at the top of every page.
+masthead = "An independent guide to town government in Manchester-by-the-Sea, Massachusetts"
+# Public contact address. Shown on the About and Accessibility pages when set.
+contact_email = "manchester-by-the-sea-ma@publick.org"
+user_agent = "manchester-by-the-sea-ma.publick.org (+https://manchester-by-the-sea-ma.publick.org/about/)"
+
+# From the town website's stylesheets (www.manchester.ma.us): its two most
+# used blues (75 and 75 uses); the most used of another hue (24 uses);
+# primary_soft a light tint of primary. Each passes WCAG AA on white (9.2,
+# 13.4, 6.9 to 1). Checked against the homepage: its navy and blue header,
+# buttons and bands, and its teal lettering.
+[site.colors]
+primary = "#154786"
+primary_dark = "#0d2f57"
+primary_soft = "#e8edf3"
+accent = "#03665b"
+
+[town]
+name = "Manchester-by-the-Sea"
+state_abbr = "MA"
+official_site = "https://www.manchester.ma.us"
+# Manchester-by-the-Sea has no wards: its areas are its voting precincts
+# (MassGIS's 2022 file has no WARD).
+areas = "precincts"
+
+# Sections appear in the main navigation in this order. Each one is a folder
+# under site/pages/<slug>/ and is served at https://<domain>/<slug>/.
+[[sections]]
+slug = "meetings"
+title = "Meetings"
+summary = "When the Select Board, the regional School Committee and the town's boards and committees meet, from the town calendar, the Agenda Center and the school district's website, with agendas and minutes from 2026 on."
+status = "live"
+
+[[sections]]
+slug = "schools"
+title = "Schools"
+summary = "Graduation, attendance, and MCAS results compared with the state."
+status = "live"
+
+[[sections]]
+slug = "budget"
+title = "Town budget"
+nav = "Budget"
+summary = "Where general fund money comes from and how it is spent, reserves, and the property tax limit."
+status = "live"
+
+[[sections]]
+slug = "housing"
+title = "Housing"
+summary = "New homes permitted, home values and rents, affordable housing, and the housing stock."
+status = "live"
+
+[[sections]]
+slug = "officials"
+title = "Who represents you"
+nav = "Officials"
+summary = "The Select Board and Manchester-by-the-Sea's members of the regional School Committee, and how to reach them."
+status = "live"
+
+[[sections]]
+slug = "about"
+title = "About"
+summary = "Data sources, update schedule, metric definitions, and corrections."
+status = "live"
+
+# Page view counting with GoatCounter, on the network's site; prefix is this
+# town's folder.
+[analytics]
+prefix = "manchester-by-the-sea-ma"
+
+# Public meetings, from the town calendar and its Agenda Center.
+[meetings]
+base_url = "https://www.manchester.ma.us"
+archive_url = "https://www.manchester.ma.us/AgendaCenter"
+archive_name = "town's Agenda Center"
+governing_body = "Select Board"
+# The town's site resets some connections (4 of the helper's); a slower pace
+# and the client's retries help.
+request_delay = 5.0
+max_event_pages = 40
+
+# The town calendar, read month by month: the meetings the town lists before
+# their agendas are posted, with their times and places. Read: the "Town
+# Meetings" calendar, the town's boards' meetings. Not read: Holidays and Town
+# Events, which had none of them over the last three months and the next
+# three.
+[meetings.civicplus]
+calendars = ["Town Meetings"]
+# Only titles naming a board, or Town Meeting, are kept: the calendar lists
+# Town Meeting's sessions ("Special Town Meeting"), and bodies named a trust,
+# a team or a district (the Affordable Housing Trust, the Coastal Stream Team,
+# the regional mosquito control district) and Parks and Recreation. Left out:
+# public forums and an open house, which name none.
+include_pattern = '\b(boards?|commissions?|committees?|subcommittees?|councils?|authority|trusts?|trustees|teams?|district|ZBA|task force|town meeting|parks and recreation)\b'
+# A meeting on the calendar and in the Agenda Center is shown once.
+
+# The calendar's and the Agenda Center's names for one body: the cable
+# committee's category is "Cable Advisory Committee", its agendas and the
+# calendar "Cape Ann Regional Cable Advisory Committee", as Essex and the other
+# Cape Ann towns name it.
+[meetings.aliases]
+"Cable Advisory Committee" = "Cape Ann Regional Cable Advisory Committee"
+# The calendar names two bodies with "Manchester" in front, which the engine
+# keeps, as it leaves out only the town's full name.
+"Manchester Affordable Housing Trust" = "Affordable Housing Trust"
+"Manchester Coastal Stream Team" = "Coastal Stream Team"
+
+[meetings.agenda_center]
+base_url = "https://www.manchester.ma.us"
+# The first run lists meetings from here, and minutes are collected from here
+# on.
+since = "2026-01-01"
+# The Town Clerk's category posts election work, not meetings of a public body
+# ("Ballot Testing for March 3, 2026 Special State Primary").
+exclude_categories = ["Town Clerk"]
+
+# Titles naming a second board are joint sessions, each the meeting of the
+# board that posts it ("Joint Finance Committee & Select Board" under each
+# board's category), or the category's own board under another form of its
+# name ("Facility Planning Committee", "ADA Advisory Council", "Board of
+# Library Trustees"), which the engine already shows under the category's
+# board. Every posting in the Council on Aging's category is its Executive
+# Board's, which the calendar names so too, so they're shown as one body.
+[meetings.agenda_center.committees."Council on Aging"]
+"Executive Board" = "Council on Aging Executive Board"
+
+# The School Committee is the Manchester Essex Regional School District's,
+# shared with Essex. The district's website (Finalsite) posts its agendas on
+# its Meeting Agendas page, the current school year's ("SC Meeting Agenda
+# 12.1.26", "Finance Subcommittee Agenda 12.1.26", each a PDF, the five newest
+# shown), with earlier years on pages of their own, and the year's minutes on
+# its Meeting Minutes page, each linked by its meeting's date alone ("November
+# 3, 2026", a file in the site's resource manager).
+[page_meetings]
+page_url = "https://www.mersd.org/school-committee/meeting-agendas"
+other_pages = ["https://www.mersd.org/school-committee/meeting-minutes"]
+source_name = "Manchester Essex Regional School District"
+# The first run lists meetings from here, and documents are collected from here on.
+since = "2026-07-01"
+body = "School Committee"
+# The minutes page's links are labelled with their meeting's date alone.
+minutes_pattern = '\bminutes\b|^\s*[A-Z][a-z]+\.? \d{1,2}, \d{4}\s*$'
+# A day's agenda ("SC Meeting Agenda 12.1.26") and minutes ("November 3,
+# 2026") are one meeting of the board, whatever their names.
+one_meeting_a_day = true
+# The committee's subcommittees, by a word of the names the district gives
+# them: "Finance Subcommittee", "Policy Subcommittee" and "Policy/Advocacy
+# Subcommittee" on its agendas, "Policy & Advocacy", "Facilities" and
+# "Negotiation Subcommittee" in its Member Directory ("the Negotiation Team"
+# on its School Committee page). Anything else is the committee's own.
+[page_meetings.bodies]
+"Finance" = "School Committee Finance Subcommittee"
+"Policy" = "School Committee Policy and Advocacy Subcommittee"
+"Facilities" = "School Committee Facilities Subcommittee"
+"Negotiation" = "School Committee Negotiation Subcommittee"
+
+# Agenda and minutes PDFs live in the network's documents bucket, not in git
+# (see pipeline/documents.py). Keys: STORAGE_ACCESS_KEY_ID,
+# STORAGE_SECRET_ACCESS_KEY.
+[storage]
+prefix = "manchester-by-the-sea-ma"
+
+# Plain-English agenda text and previews, and decisions from minutes, written
+# by a language model and labeled as AI-generated on the site. Only meetings
+# from `since` on are summarized, about three months before the site started,
+# so the summaries begin with recent meetings.
+[summaries]
+since = "2026-08-01"
+
+[recordings]
+since = "2026-11-01"
+
+# The town's YouTube channel ("Town of Manchester-by-the-Sea"), which the
+# homepage links (www.manchester.ma.us/youtube): its titles give the date, then
+# the board ("November 2, 2026 Select Board Meeting", "November 12, 2026
+# Finance Committee Meeting", "October 28, 2026 Zoning Board of Appeals").
+# Public forums that aren't a board's meeting name no board and are left out.
+# From September to November 2026, its recordings of one board's meeting
+# matched that meeting, but one: "September 23, 2026 Conservation Commission",
+# a meeting the Agenda Center dates September 22. A joint session's ("October 5, 2026 Joint
+# Select Board & Finance Committee Meeting") names two boards listed that day
+# equally, so it isn't matched to either, and those meetings wait for their
+# minutes.
+[[recordings.sources]]
+platform = "youtube"
+channel = "UCCTQLLBwGz8_PTY7bIiDwOQ"
+boards = "listed"
+
+# The district's School Committee, recorded by 1623 Studios, Cape Ann's
+# community media station, which the district's 1623 Studios page names and
+# whose Manchester-Essex Education playlist it links ("Manchester-Essex
+# Regional School District School Committee Meeting | October 20, 2026").
+# Its titles name the committee after the district's name, which reads to the
+# engine as another body's, so the board is matched by a pattern. Its
+# "Essex-Manchester-MERSD Joint Collaboration Meeting" is no board's meeting,
+# and is left out.
+[[recordings.sources]]
+platform = "youtube"
+playlist = "PLTfh1ln9eCurlVeWk3a36a-caK1UxzpXp"
+
+[recordings.sources.boards]
+"School Committee" = '\bschool\s+committee\s+meeting\b'
+
+# 1623 Studios posts some of the School Committee's meetings first, or only,
+# in its Manchester-By-The-Sea Government playlist (November 17, 2026), the
+# same videos as the Education playlist's where both have them (a recording is
+# kept once, by its video). Only the School Committee's are read from it: the
+# town's other boards are read from the town's own channel.
+[[recordings.sources]]
+platform = "youtube"
+playlist = "PLTfh1ln9eCupOim-9mF-Ttc9sqcLLxR67"
+
+[recordings.sources.boards]
+"School Committee" = '\bschool\s+committee\s+meeting\b'
+
+# How residents can take part, per board, shown on its meeting pages. Only
+# what the town and the school district have published; each entry names its
+# source. From the Select Board's agenda of November 23, 2026 (item 2,
+# "Public Comment on Non-Agenda Items", and the Zoom details and notice at its
+# top); when and where it meets is from the Board's page.
+[participation."Select Board"]
+comment = "Each regular meeting has Public Comment on Non-Agenda Items near its start. The Board meets on the first and third Mondays of the month at 6:30 p.m., at Town Hall (10 Central Street) and on Zoom, with the meeting ID on the agenda; it can be watched and joined from Zoom, and continues in person if the connection fails."
+source_title = "the Select Board's agenda of November 23, 2026"
+source_url = "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_11232026-4800"
+video_title = "the town's YouTube channel"
+video_url = "https://www.youtube.com/channel/UCCTQLLBwGz8_PTY7bIiDwOQ"
+
+# From the district's School Committee page ("The Committee recognizes Public
+# Comment at the start of each meeting", and where and when it meets), and
+# its Member Directory (the Committee's group address).
+[participation."School Committee"]
+comment = "The Committee hears public comment at the start of each meeting. It meets on the first and third Tuesday of each month at 6:00 p.m. in the Manchester Essex Regional Middle High School's library (2nd floor), unless the agenda says otherwise. To write to the whole Committee, email MERSDSC@mersd.org."
+source_title = "the district's School Committee page"
+source_url = "https://www.mersd.org/school-committee/manchester-essex-regional-school-district-school-committee"
+video_title = "1623 Studios' Manchester-Essex Education playlist"
+video_url = "https://www.youtube.com/playlist?list=PLTfh1ln9eCurlVeWk3a36a-caK1UxzpXp"
+
+# No glossary terms of the town's own yet: the state's and the network's cover
+# its agendas' terms.
+
+# School district figures from the state's education data portal (DESE): the
+# Manchester Essex Regional School District, which the town shares with
+# Essex, so its figures are the district's, not Manchester-by-the-Sea's alone.
+[schools]
+district_code = "06980000"
+district_name = "Manchester Essex Regional"
+
+# Tax bill and budget figures (Mass. Division of Local Services). Some DLS
+# reports take the name, others the DOR code: DLS writes the town "Manchester
+# By The Sea".
+[finance]
+dls_municipality = "Manchester By The Sea"
+dls_code = "166"
+
+# Housing: Census building permits (state and place FIPS codes), American
+# Community Survey through Census Reporter (geo ids), and the state's
+# Subsidized Housing Inventory PDF (the town's name as the PDF lists it,
+# "Manchester-By-The-Sea").
+[housing]
+bps_mcd = "37995"
+census_geo = "06000US2500937995"
+shi_name = "Manchester-By-The-Sea"
+
+# Unemployment rate (BLS Local Area Unemployment Statistics, area
+# CS2537995000000, Manchester-by-the-Sea town, MA). City rates are not
+# seasonally adjusted; the state series is shown for context.
+[labor]
+local_series = "LAUCS253799500000003"
+
+# How often each data source should update. Figures published monthly or
+# yearly are judged by the engine, by the period they cover
+# (pipeline/rhythms.py).
+[freshness]
+sources = [
+  { label = "Meetings (Agenda Center)", file = "meetings/status.json", max_days = 2 },
+  { label = "School Committee (district website)", file = "meetings/page_status.json", max_days = 2 },
+]
+
+# The About page's "What this site doesn't cover": why there's no 311 section.
+# SeeClickFix has no place named for the town, and its website takes requests
+# through department forms and a Contact Us form (Form Center), which publish
+# nothing (on 2026-11-29).
+[absences]
+311 = "The town takes residents' requests through its departments and the forms on its website, which don't publish them, so there's no data to show."
+
+# Who represents you (the Officials page). Kept by hand from official town and
+# school websites; checked is the date the list was last checked against them.
+# Only town- and school-issued email addresses. The annual town election is
+# held on the third Tuesday in May (General By-Laws, Article II, Section 2);
+# the Select Board's five members are elected for staggered three-year terms
+# (the Board's page). Every seat is elected townwide, so the Officials page
+# has no ward map.
+[officials]
+checked = "2026-11-29"
+# The next annual town election: Tuesday, May 18, 2027, the third Tuesday in
+# May. The last three were on May 21, 2024, May 20, 2025 and May 19, 2026.
+# The special town election of December 2026 is for ballot questions, not
+# offices.
+next_election = "2027-05-18"
+# No wards: data/static/manchester-by-the-sea-precincts-2022.geojson (MassGIS)
+# has the voting precinct.
+
+# Names, officers, terms and town-issued addresses from the Select Board's
+# page, which gives the three-year terms. Confirmed against the Town Clerk's
+# official results of the annual town elections of May 21, 2024 (Delaney), May
+# 20, 2025 (Bilotta, Sollosy) and May 19, 2026 (Round, Harrison); all five are
+# on the roll
+# of the Board's minutes of November 2, 2026, with Round as Chair and Bilotta
+# as Vice-Chair.
+[[officials.bodies]]
+name = "Select Board"
+url = "https://www.manchester.ma.us/343/Select-Board"
+note = "Five members, elected townwide for staggered three-year terms at the annual town election in May. The Select Board is the town's governing body; it appoints the Town Administrator and most boards, committees and commissions. Town Meeting, open to every registered voter, is the town's legislature."
+members = [
+  { name = "John Round", seat = "At-large", role = "Chair", term_ends = "2029-05", email = "Roundj@manchester.ma.us" },
+  { name = "Catherine Bilotta", seat = "At-large", role = "Vice-Chair", term_ends = "2028-05", email = "Bilottac@manchester.ma.us" },
+  { name = "Brian Sollosy", seat = "At-large", term_ends = "2028-05", email = "Sollosyb@manchester.ma.us" },
+  { name = "Jeffrey Delaney", seat = "At-large", term_ends = "2027-05", email = "Delaneyj@manchester.ma.us" },
+  { name = "Ann Harrison", seat = "At-large", term_ends = "2029-05", email = "Harrisona@manchester.ma.us" },
+]
+
+# Manchester-by-the-Sea's four members of the regional School Committee, from
+# the district's Member Directory (officers and terms) and the Town Clerk's
+# official results of the annual town elections of May 21, 2024 (Christopher
+# Alan Reed, three years), May 20, 2025 (Lindsay Torres Banks, Nadia Wetzler)
+# and May 19, 2026 (Sarah Ann Stone; her term, which neither the directory
+# nor the results give, ends in 2029 by the district's School Committee page:
+# members "hold office for a period of three years"). All seven voting
+# members are on the roll of the Committee's minutes of November 3, 2026. The Committee's
+# other three are elected in Essex, and Manchester-by-the-Sea's voters don't
+# elect them, so they aren't listed as the town's. The directory gives one
+# address for the whole Committee.
+[[officials.bodies]]
+name = "School Committee"
+url = "https://www.mersd.org/school-committee/member-directory"
+note = "The Manchester Essex Regional School District's committee has seven voting members: four elected by Manchester-by-the-Sea's voters, listed here, and three by Essex's, each for three years at their town's annual election. Write to the whole Committee at MERSDSC@mersd.org."
+members = [
+  { name = "Chris Reed", seat = "At-large", role = "Vice Chair", term_ends = "2027-05" },
+  { name = "Lindsay Torres Banks", seat = "At-large", term_ends = "2028-05" },
+  { name = "Nadia Wetzler", seat = "At-large", term_ends = "2028-05" },
+  { name = "Sarah Stone", seat = "At-large", term_ends = "2029-05" },
+]
+
+# The weekly digest by email, from launch: the signup on /digest/, and the
+# network's scheduler emails each town with this table. A week with no
+# meetings and no new minutes has no issue, so a town with no data yet sends
+# nothing.
+[digest]
