@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01198KRUhTRByjV7NV9SRDtZ",
-  "sent_at": "2026-11-29T05:16:36+00:00",
+  "id": "msgbatch_01DHfF9Yqe7LVUJu5i6tBzYZ",
+  "sent_at": "2026-11-29T07:44:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,293 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-11-17",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "8f411f893a89853faf500b96c8fd8840f079dc4f7c3c829a9453c0602376d4f3"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-wtg_Wl8wzdw",
+        "sha256": "a977c96f39ad117ebabb8f40b56ce1bab2636ae6c3ff8ea88c8e6e78fb8849e0",
+        "file": "youtube-wtg_Wl8wzdw.txt",
+        "source_url": "https://www.youtube.com/watch?v=wtg_Wl8wzdw"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Finance Committee Meeting",
+        "date": "2026-08-20",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4708",
+        "sha256": "1eda3ba6b665dfe41fa3efe7422d9d840ab326e5cecd07c307110ceeedd9df1e",
+        "file": "agendacenter-4708.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08202026-4708"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Open Space & Recreation Committee Meeting",
+        "date": "2026-08-20",
+        "body": "Open Space & Recreation Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4702",
+        "sha256": "db75811c24bd6b61c0058764574043ce31c2ab1c507b1c9560ffc9b47635284e",
+        "file": "agendacenter-4702.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08202026-4702"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Bike and Pedestrian Committee Meeting",
+        "date": "2026-08-19",
+        "body": "Bike & Pedestrian Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4707",
+        "sha256": "96396a4d75e1bdc4ad77e7f4f9687be2b31469577f5b15952cdcd5dc8624c408",
+        "file": "agendacenter-4707.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08192026-4707"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Facilities Planning Committee Meeting",
+        "date": "2026-08-19",
+        "body": "Facilities Planning Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4706",
+        "sha256": "235a201275c926366ab2e4603d77bb246e17c783e363834dd60e904ee7c70324",
+        "file": "agendacenter-4706.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08192026-4706"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Manchester Housing Authority Meeting",
+        "date": "2026-08-19",
+        "body": "Manchester Housing Authority"
+      },
+      "doc": {
+        "id": "agendacenter-4701",
+        "sha256": "0cf86662d23a94d040e1fb7cd3b0f50b3fdfade8fc21486d1fc05f34adc53e13",
+        "file": "agendacenter-4701.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08192026-4701"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Sustainability Committee Meeting",
+        "date": "2026-08-19",
+        "body": "Sustainability Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4687",
+        "sha256": "a90d3eda948b44c188f9cf7443c81ea38896fb10c9c3cd229f810ba3b2a6dfe5",
+        "file": "agendacenter-4687.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08192026-4687"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Ranked Choice Voting Study Committee Meeting",
+        "date": "2026-08-18",
+        "body": "Ranked Choice Voting Study Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4703",
+        "sha256": "7c61d43826fc8cc1c72b9f5798c68e1b791a25cb655fc29e4ebadbc9bde18f4a",
+        "file": "agendacenter-4703.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08182026-4703"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-08-17",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "agendacenter-4704",
+        "sha256": "aa2fc8394b199ce1c2fdbc6a9724d72d87ccd67085f3ff90e965d00eaeb8619d",
+        "file": "agendacenter-4704.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08172026-4704"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Library Board of Trustees Meeting",
+        "date": "2026-08-14",
+        "body": "Library Board of Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-4698",
+        "sha256": "a78b87591f5d1eae0ed651d7c046a93e70d92a30f08fe4dd33bef83cfc179a97",
+        "file": "agendacenter-4698.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08142026-4698"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-08-13",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "agendacenter-4694",
+        "sha256": "92571379911f653c8059b0c2f24de451518cd0c77f5d39c8821ee5ddcf19cdd2",
+        "file": "agendacenter-4694.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08132026-4694"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-08-13",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "agendacenter-4695",
+        "sha256": "a5268ab713bf695ef1df3daa5fcc9049f468d9b73062b7f77c0bb8a6f4261aba",
+        "file": "agendacenter-4695.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08132026-4695"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Council on Aging Executive Board Meeting",
+        "date": "2026-08-12",
+        "body": "Council on Aging Executive Board"
+      },
+      "doc": {
+        "id": "agendacenter-4696",
+        "sha256": "08820f2773c322c36145e16d114f9b42f2fc7bd1588bafc7d264ca8242380157",
+        "file": "agendacenter-4696.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08122026-4696"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-08-11",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-4692",
+        "sha256": "49d1522cc65f14edfdc65897e56e6d84b88843a741109001abf144d6cb433ed7",
+        "file": "agendacenter-4692.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08112026-4692"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-08-10",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "agendacenter-4693",
+        "sha256": "814a6b86643be41fd6875a2234d52672b959c181aefa00d815e581e8329a9d68",
+        "file": "agendacenter-4693.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08102026-4693"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Parks and Recreation Committee Meeting",
+        "date": "2026-08-05",
+        "body": "Parks and Recreation Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4689",
+        "sha256": "cf5772f35206bd6bd5df61c4e0b0a435aa07e50f0a875aeb15ed68012c4a2d0f",
+        "file": "agendacenter-4689.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08052026-4689"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-08-03",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "agendacenter-4688",
+        "sha256": "5bc856a8251303363c17b26e4a0f3ecac9c6bec27667250e2797e89d23b9a933",
+        "file": "agendacenter-4688.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08032026-4688"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7eb4d3b5de36e3c003c3edffe4d1ce816e84667ddd159bf9ff0911ea575945a2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cape Ann Regional Cable Advisory Committee",
@@ -34,15 +311,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bb57ba4a85aeeb6a466b1fbb90211d0c68d77d086bfdca3ec05cec034446735b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health",
@@ -56,15 +333,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "08a1f46294b0c36361ac364bbf560005a7d21eb985e39aa89cc3ac0e25a89a1c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Winthrop Field Committee",
@@ -78,15 +355,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2a046bced96922a22038c22260317b29ca78056ec7c10d147ab99d2e04f762ba",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission",
@@ -100,15 +377,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9227d560c4f97df934277f7a2e1915eeebaf9af40927c8a351275406ee137f94",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Sustainability Committee",
@@ -122,15 +399,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4b2e0d226e261d2abc8d1e68e93ef060d81fb3ebbe158b32ea453437f8889e4e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Manchester Coastal Stream Team",
@@ -144,15 +421,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "834c1cb66112ab2d25540184ee07f6ed6ccb631e4c3b6881b9402a3b98450856",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board",
@@ -166,15 +443,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "3f46162a0004c4d1e873ce6ceba0ff56aa30a980b6ba4a26af1c54244b48f93c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -188,15 +465,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a8472182cc629433e48e7b7b95a45ba5aae043c4044ad1e4bb4599aa129ea683",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -210,15 +487,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "449f2c4655ee47bf8348a7ef4491c809ad34432ef7295f018a8171468865a401",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Manchester Housing Authority Meeting",
@@ -232,15 +509,15 @@
     },
     {
       "custom_id": "tr-10",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "66b1d28bb2053c18e29109abb8922dfc5cef24b3907692a4117e28aa61b529c8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Affordable Housing Trust Meeting",
@@ -254,15 +531,15 @@
     },
     {
       "custom_id": "tr-11",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "84f58842c5a842c564ea2c4524aa9e0b383a88fc830a6bde5ad6b85e823ab128",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Bike and Pedestrian Committee Meeting",
@@ -276,15 +553,15 @@
     },
     {
       "custom_id": "tr-12",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ee37717c33e0d3b88c20722f13866275bd31a68922c31d51020b4f4d2f07039f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -298,15 +575,15 @@
     },
     {
       "custom_id": "tr-13",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "93a3820278679412ef4565891abce21beb61421985113ed7ba630cf0c16df851",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee Meeting",
@@ -320,15 +597,15 @@
     },
     {
       "custom_id": "tr-14",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e219c3f66bb278ba12d823fc02ea61f6c3b01924f29274d1e8e32534d2ce174c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -342,15 +619,15 @@
     },
     {
       "custom_id": "tr-15",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "43c0ec9259dc6bd960d89b63d42ec16e609ada3c72c1db4fbddf7590eebc9c30",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -364,15 +641,15 @@
     },
     {
       "custom_id": "tr-16",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "248ee6f9ab2de9accfafdfb65baa0e46113f9c8abd29534257a118d3cfa38141",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -386,15 +663,15 @@
     },
     {
       "custom_id": "tr-17",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "64c4a7b965e1f61b45b47f31be234b1b0aceb55aa3c5c677447cdcf85f98bd7d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -408,15 +685,15 @@
     },
     {
       "custom_id": "tr-18",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "566e64e8062b9b751a9c77368f45222280a78cf67a31fa092658b43f305cf45c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Facilities Planning Committee Meeting",
@@ -430,15 +707,15 @@
     },
     {
       "custom_id": "tr-19",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f4e47f2143674f7603b64797054c7c41915d1c009f434cac165b34f7542a6479",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Bike and Pedestrian Committee Meeting",
@@ -452,15 +729,15 @@
     },
     {
       "custom_id": "tr-20",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f18ea6054c7fe73c4f67dd6aa759b37b079dbc14cb08acf169ee27da3b1c8649",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Coastal Stream Team Meeting",
@@ -474,15 +751,15 @@
     },
     {
       "custom_id": "tr-21",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8d92815c56ab74e54206e9cc6d252b8b017dee781a91be756af88ead25cea272",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -496,15 +773,15 @@
     },
     {
       "custom_id": "tr-22",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "559def67d094d654ffc456ea0440d88869ce0f82bec8488e1b356ea908a1cfe7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Winthrop Field Committee Meeting",
@@ -518,15 +795,15 @@
     },
     {
       "custom_id": "tr-23",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "bc2005cd0d0b3962b0eee22d11c9d041400a05f1895f969ec5aec6e080ad9d67",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -562,15 +839,15 @@
     },
     {
       "custom_id": "tr-25",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "cc4b924e80c116f1cf3ebb3f67f72681852f3def7e23c080786b12b6e6fce309",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Sustainability Committee Meeting",
@@ -584,15 +861,15 @@
     },
     {
       "custom_id": "tr-26",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e8d8c3a1cf2750dcfce254e6e4b6653b18ba00b586b62d20900ccd112b5085db",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -628,15 +905,15 @@
     },
     {
       "custom_id": "tr-28",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "308c68a94b2f77caea46cf007309f86c38aa6cf15651bc8bfc25acaf9b2455a4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Open Space & Recreation Committee Meeting",
@@ -650,15 +927,15 @@
     },
     {
       "custom_id": "tr-29",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "47a75f7228756813cc0170663a949bd073decf9e84c8c6295f490b0344771b2b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -672,15 +949,15 @@
     },
     {
       "custom_id": "tr-30",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "918317a611a328587af5776089d93aa0221e8db30b6dfef87cc50701f1cae4a3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Harbor Advisory Committee Meeting",
@@ -694,15 +971,15 @@
     },
     {
       "custom_id": "tr-31",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "6f8a242f4b52053f3cca412e55921babe2f67efea79e7c967b2e0ec76b5d1efe",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Affordable Housing Trust Meeting",
@@ -716,15 +993,15 @@
     },
     {
       "custom_id": "tr-32",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2b8b6c9d871a6041291afdd0d5443152e64dc5515711a10e507a334059170711",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -738,15 +1015,15 @@
     },
     {
       "custom_id": "tr-33",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8c87d1aea23e1efd66beb47ad2875df033799dd4681276c1303bf00bd4708b31",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -760,15 +1037,15 @@
     },
     {
       "custom_id": "tr-34",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "5fe67d2e4ced1f1d292ce60482fa7118531aa20d01a415abe11387baaacf71e0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -782,15 +1059,15 @@
     },
     {
       "custom_id": "tr-35",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e81bd4cf1da130e2e0a65fae35b5f4ca7b5cd059b4c7b17671cb08bf30b1df26",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
@@ -804,15 +1081,15 @@
     },
     {
       "custom_id": "tr-36",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2361c916ba183eb75cf540626fe80691d43778a559cbfdf09de123ffb49bdb7b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging Executive Board Meeting",
@@ -826,15 +1103,15 @@
     },
     {
       "custom_id": "tr-37",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "793bf8e5d11baaf83f0b02fbdc5818c3df3442a4e92049b067de5608cccfcb4e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
@@ -848,15 +1125,15 @@
     },
     {
       "custom_id": "tr-38",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ef8905b3c244ef3d4e104c541b1b98f1bebe1b5aca321c4e6a257e037eeba3fe",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -870,15 +1147,15 @@
     },
     {
       "custom_id": "tr-39",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "835fa19dcf78f66b57ecf5624ee5f733f1653ca9af9ac1cb2c3d22cc2004bb41",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Facilities Planning Committee Meeting",
@@ -892,15 +1169,15 @@
     },
     {
       "custom_id": "tr-40",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "16d7adabc8da26dcf345d98a6d3e8bb4035ac86e0eaa3ccfedc76bbaca78f376",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Winthrop Field Committee Meeting",
