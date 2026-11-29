@@ -1,0 +1,370 @@
+# Site configuration for Essex, Massachusetts. Everything town-specific lives
+# here; the code is the Publick engine
+# (github.com/publick-org/publick-engine).
+#
+# Started on 2026-11-29 by the engine's helper (python -m pipeline.new_town),
+# from Sutton's config.
+#
+# Essex is governed by a three-member Board of Selectmen, with a Town
+# Administrator, and open Town Meeting as its legislature. Its website runs on
+# CivicPlus: the town's boards and committees post agendas and minutes in the
+# Agenda Center, each under its own category, and the town's calendars list
+# meetings before their agendas are posted, with times and places
+# ([meetings.civicplus]). The Board of Selectmen's minutes are text; some
+# other boards' are scanned, read by the model. Meetings are recorded by 1623
+# Studios, Cape Ann's community media station, and posted on its YouTube
+# channel ([recordings]).
+# The School Committee is the Manchester Essex Regional School District's,
+# shared with Manchester-by-the-Sea; the district posts its agendas and
+# minutes on its own website ([page_meetings]), and its figures are the
+# district's ([schools]).
+# There is no 311 section ([absences]). Its tax bill and budget figures are
+# Massachusetts's ([finance]).
+#
+# The site is in English and Spanish ([site] languages), as every town's is.
+# The first runs draft the Spanish for the town's own text; a [strings.es]
+# table can correct it.
+
+[site]
+name = "Essex Publick"
+# The masthead shows name_prefix in dark ink and name_suffix in the accent
+# color: the town, then the network.
+name_prefix = "Essex "
+domain = "essex-ma.publick.org"
+tagline = "Public data on how Essex, Massachusetts decides and spends. Updated daily."
+# One line under the name at the top of every page.
+masthead = "An independent guide to town government in Essex, Massachusetts"
+# Public contact address. Shown on the About and Accessibility pages when set.
+contact_email = "essex-ma@publick.org"
+user_agent = "essex-ma.publick.org (+https://essex-ma.publick.org/about/)"
+
+# From the town website's stylesheets (www.essexma.org): its two most used
+# blues (42 and 31 uses); the most used of another hue (29 uses); primary_soft
+# a light tint of primary. Each passes WCAG AA on white (7.2, 11.6, 7.5 to 1).
+# Checked against the homepage: its navy bands and headings, and its brown
+# buttons.
+[site.colors]
+primary = "#2d598b"
+primary_dark = "#083678"
+primary_soft = "#eaeef3"
+accent = "#774a22"
+
+[town]
+name = "Essex"
+state_abbr = "MA"
+official_site = "https://www.essexma.org"
+# Essex has no wards: its areas are its voting precincts (MassGIS's 2022 file
+# has no WARD).
+areas = "precincts"
+
+# Sections appear in the main navigation in this order. Each one is a folder
+# under site/pages/<slug>/ and is served at https://<domain>/<slug>/.
+[[sections]]
+slug = "meetings"
+title = "Meetings"
+summary = "When the Board of Selectmen, the regional School Committee and the town's boards and committees meet, from the town calendars, the Agenda Center and the school district's website, with agendas and minutes from 2026 on."
+status = "live"
+
+[[sections]]
+slug = "schools"
+title = "Schools"
+summary = "Graduation, attendance, and MCAS results compared with the state."
+status = "live"
+
+[[sections]]
+slug = "budget"
+title = "Town budget"
+nav = "Budget"
+summary = "Where general fund money comes from and how it is spent, reserves, and the property tax limit."
+status = "live"
+
+[[sections]]
+slug = "housing"
+title = "Housing"
+summary = "New homes permitted, home values and rents, affordable housing, and the housing stock."
+status = "live"
+
+[[sections]]
+slug = "officials"
+title = "Who represents you"
+nav = "Officials"
+summary = "The Board of Selectmen and Essex's members of the regional School Committee, and how to reach them."
+status = "live"
+
+[[sections]]
+slug = "about"
+title = "About"
+summary = "Data sources, update schedule, metric definitions, and corrections."
+status = "live"
+
+# Page view counting with GoatCounter, on the network's site; prefix is this
+# town's folder.
+[analytics]
+prefix = "essex-ma"
+
+# Public meetings, from the town calendar and its Agenda Center.
+[meetings]
+base_url = "https://www.essexma.org"
+archive_url = "https://www.essexma.org/AgendaCenter"
+archive_name = "town's Agenda Center"
+governing_body = "Board of Selectmen"
+# The town's site resets some connections (4 of the helper's); a slower pace
+# and the client's retries help.
+request_delay = 5.0
+max_event_pages = 40
+
+# The town calendars, read month by month: the meetings the town lists before
+# their agendas are posted, with their times and places. Every calendar is
+# read (most are a room's: Town Hall Auditorium, Town Hall Stage Conference
+# Room, Public Safety Building), as the boards' meetings are spread over
+# them, and only titles naming a board are kept.
+[meetings.civicplus]
+include_pattern = '\b(boards?|commissions?|committees?|subcommittees?|councils?|authority|trusts?|trustees|ZBA|task force)\b'
+# Left out: the Conservation Commission's "Setup" events, an hour before its
+# meetings in the same room (the room being set up); a cancelled meeting's
+# notice that it's continued for lack of a quorum ("Conservation Commission,
+# no quorum, continued until 11/17/26"), the later meeting being listed on its
+# own; the Council on Aging's events ("Celebration of Life"); and a state
+# senator's committee meeting held at Town Hall. Also not kept: "Friends of
+# the Library Meeting" (a private group), "Northeast Coastal Coalition
+# Meeting" (a regional group of municipalities) and "Risk Assessment Meeting"
+# (a staff meeting), which name no board.
+exclude_pattern = '\bsetup\b|\bno quorum\b|\bcelebration\b|\bsenator\b'
+# A meeting on the calendar and in the Agenda Center is shown once.
+
+# The calendars' names for boards the Agenda Center names otherwise.
+[meetings.aliases]
+"Cape Ann Joint Cable Advisory Committee" = "Cape Ann Regional Cable Advisory Committee"
+"Community Preservaton Committee" = "Community Preservation Committee"
+# The regional public health coalition's Advisory Board ("EERPHC Advisory
+# Board Meeting #13" on its agendas), which meets at Town Hall.
+"Board of Health EERPHC" = "Eastern Essex Regional Public Health Coalition Advisory Board"
+"EERPHC Advisory Board" = "Eastern Essex Regional Public Health Coalition Advisory Board"
+
+[meetings.agenda_center]
+base_url = "https://www.essexma.org"
+# The first run lists meetings from here, and minutes are collected from here
+# on.
+since = "2026-01-01"
+
+# The regional public health coalition's advisory board posts under the
+# Board of Health's category ("EERPHC Advisory Board Meeting"). Other titles
+# naming a second board are the category's own board's meetings: the Housing
+# Authority's board ("Notice of Board Mtg."), the Council on Aging's ("COA
+# Board Meeting"), joint sessions held by the board that posts them ("Board of
+# Fire Engineers with Finance Committee"), and the Board of Selectmen's
+# postings to attend another board's meeting ("attend Planning Board
+# meeting"), which are its own posted meetings under the Open Meeting Law.
+[meetings.agenda_center.committees."Board of Health"]
+"EERPHC" = "Eastern Essex Regional Public Health Coalition Advisory Board"
+
+# The School Committee is the Manchester Essex Regional School District's,
+# shared with Manchester-by-the-Sea. The district's website (Finalsite) posts
+# its agendas on its Meeting Agendas page, the current school year's ("SC
+# Meeting Agenda 12.1.26", "Finance Subcommittee Agenda 12.1.26", each a PDF,
+# the five newest shown), with earlier years on pages of their own, and the
+# year's minutes on its Meeting Minutes page, each linked by its meeting's
+# date alone ("November 3, 2026", a file in the site's resource manager).
+[page_meetings]
+page_url = "https://www.mersd.org/school-committee/meeting-agendas"
+other_pages = ["https://www.mersd.org/school-committee/meeting-minutes"]
+source_name = "Manchester Essex Regional School District"
+# The first run lists meetings from here, and documents are collected from here on.
+since = "2026-07-01"
+body = "School Committee"
+# The minutes page's links are labelled with their meeting's date alone.
+minutes_pattern = '\bminutes\b|^\s*[A-Z][a-z]+\.? \d{1,2}, \d{4}\s*$'
+# A day's agenda ("SC Meeting Agenda 12.1.26") and minutes ("November 3,
+# 2026") are one meeting of the board, whatever their names.
+one_meeting_a_day = true
+# The committee's subcommittees, by a word of the names the district gives
+# them: "Finance Subcommittee", "Policy Subcommittee" and "Policy/Advocacy
+# Subcommittee" on its agendas, "Policy & Advocacy", "Facilities" and
+# "Negotiation Subcommittee" in its Member Directory ("the Negotiation Team"
+# on its School Committee page). Anything else is the committee's own.
+[page_meetings.bodies]
+"Finance" = "School Committee Finance Subcommittee"
+"Policy" = "School Committee Policy and Advocacy Subcommittee"
+"Facilities" = "School Committee Facilities Subcommittee"
+"Negotiation" = "School Committee Negotiation Subcommittee"
+
+# Agenda and minutes PDFs live in the network's documents bucket, not in git
+# (see pipeline/documents.py). Keys: STORAGE_ACCESS_KEY_ID,
+# STORAGE_SECRET_ACCESS_KEY.
+[storage]
+prefix = "essex-ma"
+
+# Plain-English agenda text and previews, and decisions from minutes, written
+# by a language model and labeled as AI-generated on the site. Only meetings
+# from `since` on are summarized, about three months before the site started,
+# so the summaries begin with recent meetings.
+[summaries]
+since = "2026-08-01"
+
+# Meetings are recorded by 1623 Studios, Cape Ann's community media station
+# (the Board of Selectmen's agendas say "This meeting is being broadcast and
+# recorded", and its minutes list 1623 Studios among those present), and
+# posted on its YouTube channel in a playlist a town; the town's website
+# doesn't link the channel. Its titles name the board and the date ("Essex Board of
+# Selectmen Meeting | November 2, 2026", "Essex Fall Town Meeting | November
+# 16, 2026"). The district's School Committee is in the channel's
+# Manchester-Essex Education playlist ("Manchester-Essex Regional School
+# District School Committee Meeting | November 17"), which the district's
+# School Committee page links. YouTube is transcribed by Gemini from the
+# video's link. The town's calendars don't list Town Meeting's sessions, so
+# their recordings aren't matched to a meeting.
+[recordings]
+since = "2026-11-01"
+
+[[recordings.sources]]
+platform = "youtube"
+playlist = "PLTfh1ln9eCuqiJFnpc5qM9H9JOidc0yqP"
+boards = "listed"
+
+# The district's titles name the committee after the district's name
+# ("Manchester-Essex Regional School District School Committee Meeting |
+# November 17"), which reads to the engine as another body's, so the board is
+# matched by a pattern. Its "Essex-Manchester-MERSD Joint Collaboration
+# Meeting" is no board's meeting, and is left out.
+[[recordings.sources]]
+platform = "youtube"
+playlist = "PLTfh1ln9eCurlVeWk3a36a-caK1UxzpXp"
+
+[recordings.sources.boards]
+"School Committee" = '\bschool\s+committee\s+meeting\b'
+
+# 1623 Studios posts some of the School Committee's meetings first, or only,
+# in its Manchester-By-The-Sea Government playlist (November 17, 2026), the
+# same videos as the Education playlist's where both have them (a recording is
+# kept once, by its video). Only the School Committee's are read from it.
+[[recordings.sources]]
+platform = "youtube"
+playlist = "PLTfh1ln9eCupOim-9mF-Ttc9sqcLLxR67"
+
+[recordings.sources.boards]
+"School Committee" = '\bschool\s+committee\s+meeting\b'
+
+# How residents can take part, per board, shown on its meeting pages. Only
+# what the town and the school district have published; each entry names its
+# source. From the Board of Selectmen's Public Comment Policy, and its agenda
+# of November 2, 2026 (held in the Town Hall's 3rd floor auditorium, with a
+# Public Comment item, and remote access offered as a courtesy, with the
+# details on the agenda's last page).
+[participation."Board of Selectmen"]
+comment = "The Board means to hold a public comment period at its meetings, after its scheduled appointments, unless the Chair decides there isn't time; the agenda says when there is one. Up to 15 minutes in all and two minutes a speaker, on matters within the Board's jurisdiction. Meetings are held in person, and may also be joined by video call or phone, with the details on the agenda's last page. Written remarks can be sent to the Town Administrator."
+source_title = "the Board of Selectmen's Public Comment Policy"
+source_url = "https://www.essexma.org/DocumentCenter/View/2190"
+video_title = "1623 Studios' Essex Government playlist"
+video_url = "https://www.youtube.com/playlist?list=PLTfh1ln9eCuqiJFnpc5qM9H9JOidc0yqP"
+
+# From the district's School Committee page ("The Committee recognizes Public
+# Comment at the start of each meeting", and where and when it meets), and
+# its Member Directory (the Committee's group address).
+[participation."School Committee"]
+comment = "The Committee hears public comment at the start of each meeting. It meets on the first and third Tuesday of each month at 6:00 p.m. in the Manchester Essex Regional Middle High School's library (2nd floor), unless the agenda says otherwise. To write to the whole Committee, email MERSDSC@mersd.org."
+source_title = "the district's School Committee page"
+source_url = "https://www.mersd.org/school-committee/manchester-essex-regional-school-district-school-committee"
+video_title = "1623 Studios' Manchester-Essex Education playlist"
+video_url = "https://www.youtube.com/playlist?list=PLTfh1ln9eCurlVeWk3a36a-caK1UxzpXp"
+
+# No glossary terms of the town's own yet: the state's and the network's cover
+# its agendas' terms.
+
+# School district figures from the state's education data portal (DESE): the
+# Manchester Essex Regional School District, which the town shares with
+# Manchester-by-the-Sea, so its figures are the district's, not Essex's alone.
+[schools]
+district_code = "06980000"
+district_name = "Manchester Essex Regional"
+
+# Tax bill and budget figures (Mass. Division of Local Services). Some DLS
+# reports take the name, others the DOR code.
+[finance]
+dls_municipality = "Essex"
+dls_code = "92"
+
+# Housing: Census building permits (state and place FIPS codes), American
+# Community Survey through Census Reporter (geo ids), and the state's
+# Subsidized Housing Inventory PDF (the town's name as the PDF lists it).
+[housing]
+bps_mcd = "21850"
+census_geo = "06000US2500921850"
+shi_name = "Essex"
+
+# Unemployment rate (BLS Local Area Unemployment Statistics, area
+# CS2521850000000, Essex town, MA). City rates are not seasonally adjusted;
+# the state series is shown for context.
+[labor]
+local_series = "LAUCS252185000000003"
+
+# How often each data source should update. Figures published monthly or
+# yearly are judged by the engine, by the period they cover
+# (pipeline/rhythms.py).
+[freshness]
+sources = [
+  { label = "Meetings (Agenda Center)", file = "meetings/status.json", max_days = 2 },
+  { label = "School Committee (district website)", file = "meetings/page_status.json", max_days = 2 },
+]
+
+# The About page's "What this site doesn't cover": why there's no 311 section.
+# The town takes residents' concerns through a "Report a Concern" form on its
+# website (Form Center), which publishes nothing; SeeClickFix has a place
+# named Essex (9981), which the town's website doesn't link (on 2026-11-29).
+[absences]
+311 = "The town takes residents' concerns through a form on its website, which doesn't publish them, so there's no data to show."
+
+# Who represents you (the Officials page). Kept by hand from official town and
+# school websites; checked is the date the list was last checked against them.
+# Only town- and school-issued email addresses. The annual town election is
+# held on the second Monday in May (General Bylaws, Section 2-2, "Election of
+# Officers"); the Board of Selectmen's three members are elected for
+# three-year terms, one each year. Every seat is elected townwide, so the
+# Officials page has no ward map.
+[officials]
+checked = "2026-11-29"
+# The next annual town election: Monday, May 10, 2027, the second Monday in
+# May. The last three were on May 13, 2024, May 12, 2025 and May 11, 2026.
+next_election = "2027-05-10"
+# No wards: data/static/essex-precincts-2022.geojson (MassGIS) has the voting
+# precinct.
+
+# Names, officers and terms from the Board of Selectmen's page. Confirmed
+# against the Town Clerk's official results of the annual town elections of
+# May 13, 2024 (Phippen), May 12, 2025 (Cameron) and May 11, 2026
+# (Lee-Viator), each for three years; all three are on the roll of the
+# Board's minutes of November 2, 2026, with Cameron as Chairman. The page
+# gives no addresses.
+[[officials.bodies]]
+name = "Board of Selectmen"
+url = "https://www.essexma.org/1315/Board-of-Selectmen"
+note = "Three members, elected townwide for staggered three-year terms at the annual town election in May. The Board of Selectmen is the town's executive body; the Town Administrator reports to it. Town Meeting, open to every registered voter, is the town's legislature."
+members = [
+  { name = "Ann O. Cameron", seat = "At-large", role = "Chairman", term_ends = "2028-05" },
+  { name = "Peter D. Phippen", seat = "At-large", role = "Clerk", term_ends = "2027-05" },
+  { name = "Dexter Lee-Viator", seat = "At-large", term_ends = "2029-05" },
+]
+
+# Essex's three members of the regional School Committee, from the district's
+# Member Directory (officers and terms) and the Town Clerk's official results
+# of the annual town elections of May 13, 2024 (Katrina S. Koch Sundquist),
+# May 12, 2025 (Jacob Geoffrey Foster) and May 11, 2026 (Theresa Lee
+# Whitman), each "Regional School Committee, for 3 years". All seven voting
+# members are on the roll of the Committee's minutes of November 3, 2026. The
+# Committee's other four are elected in Manchester-by-the-Sea, and Essex's
+# voters don't elect them, so they aren't listed as Essex's. The directory
+# gives one address for the whole Committee.
+[[officials.bodies]]
+name = "School Committee"
+url = "https://www.mersd.org/school-committee/member-directory"
+note = "The Manchester Essex Regional School District's committee has seven voting members: three elected by Essex's voters, listed here, and four by Manchester-by-the-Sea's, each for three years at their town's annual election. Write to the whole Committee at MERSDSC@mersd.org."
+members = [
+  { name = "Kate Koch-Sundquist", seat = "At-large", role = "Chair", term_ends = "2027-05" },
+  { name = "Jacob Foster", seat = "At-large", term_ends = "2028-05" },
+  { name = "Theresa Whitman", seat = "At-large", term_ends = "2029-05" },
+]
+
+# The weekly digest by email, from launch: the signup on /digest/, and the
+# network's scheduler emails each town with this table. A week with no
+# meetings and no new minutes has no issue, so a town with no data yet sends
+# nothing.
+[digest]
