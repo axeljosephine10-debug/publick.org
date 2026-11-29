@@ -1,46 +1,46 @@
 {
   "town": "salem",
   "folder": "salem-ma",
-  "started_at": "2026-11-28T10:22:08+00:00",
-  "finished_at": "2026-11-28T10:26:31+00:00",
-  "engine": "v1.115.0",
+  "started_at": "2026-11-29T09:24:46+00:00",
+  "finished_at": "2026-11-29T09:29:59+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 91.4
+      "seconds": 87.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 106.6
+      "seconds": 110.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 61.9
+      "seconds": 82.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.7
+      "seconds": 31.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "salem",
     "sources": "all",
-    "started_at": "2026-11-28T10:22:08+00:00",
+    "started_at": "2026-11-29T09:24:46+00:00",
     "ok": true,
     "steps": [
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -154,7 +154,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.1,
+        "seconds": 16.2,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.3,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -172,7 +172,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 11 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -181,7 +181,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -190,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 11 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 11 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -208,14 +208,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -223,7 +223,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -240,7 +240,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 4.6,
         "cadence": "continuous"
       },
       {
@@ -248,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -256,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.4,
+        "seconds": 8.9,
         "cadence": "continuous"
       },
       {
@@ -273,7 +273,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.7,
+        "seconds": 2.8,
         "cadence": "continuous"
       }
     ]
@@ -283,21 +283,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T05:22:08-05:00",
+      "updated_at": "2026-11-29T04:24:47-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-28T05:23:28-05:00",
+      "updated_at": "2026-11-29T04:26:02-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-28T05:23:37-05:00",
+      "updated_at": "2026-11-29T04:26:11-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -386,10 +386,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-28T10:37:20+00:00",
-  "full_fetch_at": "2026-11-28T10:26:31+00:00",
-  "data_bytes": 13498372,
-  "data_bytes_added": 9021622,
+  "last_good_at": "2026-11-29T09:29:59+00:00",
+  "full_fetch_at": "2026-11-29T09:29:59+00:00",
+  "data_bytes": 13506313,
+  "data_bytes_added": 9026818,
   "activity": {
     "boards": 54,
     "meetings_by_date": {
@@ -415,8 +415,8 @@
     "vote_counts_left_out": 49
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -439,13 +439,13 @@
     ]
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 135,
     "boards": 45,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 3,
+      "no_minutes": 4,
       "pairs": 0,
       "beside": 1
     },
@@ -457,6 +457,10 @@
       },
       {
         "board": "Beautification Committee",
+        "meetings": 2
+      },
+      {
+        "board": "Salem High School Building Committee",
         "meetings": 2
       },
       {
@@ -477,9 +481,7 @@
   },
   "gemini": null,
   "officials": {
-    "checked_at": "2026-11-21T14:35:23-05:00",
+    "checked_at": "2026-11-29T04:25:57-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-28T10:37:20+00:00",
-  "published_engine": "v1.115.0"
+  }
 }
