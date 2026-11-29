@@ -1,46 +1,46 @@
 {
   "town": "waltham",
   "folder": "waltham-ma",
-  "started_at": "2026-11-28T10:15:58+00:00",
-  "finished_at": "2026-11-28T10:19:01+00:00",
-  "engine": "v1.115.0",
+  "started_at": "2026-11-29T09:18:28+00:00",
+  "finished_at": "2026-11-29T09:21:41+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 79.9
+      "seconds": 58.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 67.2
+      "seconds": 69.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 31.9
+      "seconds": 43.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 19.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "waltham",
     "sources": "all",
-    "started_at": "2026-11-28T10:15:58+00:00",
+    "started_at": "2026-11-29T09:18:29+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 41.2,
+        "seconds": 40.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.7,
+        "seconds": 12.2,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 19.1,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -207,14 +207,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -239,7 +239,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -247,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -284,14 +284,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T05:15:59-05:00",
+      "updated_at": "2026-11-29T04:18:29-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-11-28T05:16:40-05:00",
+      "updated_at": "2026-11-29T04:19:11-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -380,10 +380,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-28T10:19:01+00:00",
-  "full_fetch_at": "2026-11-28T10:19:01+00:00",
-  "data_bytes": 2141913,
-  "data_bytes_added": 1256,
+  "last_good_at": "2026-11-29T09:21:41+00:00",
+  "full_fetch_at": "2026-11-29T09:21:41+00:00",
+  "data_bytes": 2141896,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 24,
     "meetings_by_date": {
@@ -406,8 +406,8 @@
     "vote_counts_left_out": 47
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -431,8 +431,8 @@
     ]
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 60,
     "boards": 18,
     "counts": {
