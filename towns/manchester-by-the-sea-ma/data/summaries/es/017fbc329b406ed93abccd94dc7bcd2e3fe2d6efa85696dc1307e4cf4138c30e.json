@@ -16,10 +16,19 @@
   "source_sha256": "017fbc329b406ed93abccd94dc7bcd2e3fe2d6efa85696dc1307e4cf4138c30e",
   "source_hash": "3f46162a0004c4d1e873ce6ceba0ff56aa30a980b6ba4a26af1c54244b48f93c",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Town Counsel\" se tradujo como \"Abogado de la Ciudad\", lo que indica género masculino que el inglés no da; debería ser \"la asesoría legal de la ciudad\" o similar. Además, \"General District\" quedó como \"Downtown General District\" (se agregó \"Downtown\" que no está en el inglés) y se dejó en inglés dentro de la oración en español.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-29T02:44:22-05:00"
+  "generated_at": "2026-11-29T02:46:09-05:00",
+  "reviewed": [
+    "4e46d383dde4e19e",
+    "4e68091e5ccba5ce",
+    "4eef3ac5737219ef",
+    "618f77bcf7cd71d5",
+    "6cdc3d2645aac389",
+    "8b42a0270219eda6",
+    "9a17d9f6df1b4915"
+  ]
 }
