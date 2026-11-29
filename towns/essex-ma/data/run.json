@@ -1,8 +1,8 @@
 {
   "town": "essex",
   "folder": "essex-ma",
-  "started_at": "2026-11-29T04:21:57+00:00",
-  "finished_at": "2026-11-29T04:30:41+00:00",
+  "started_at": "2026-11-29T04:46:33+00:00",
+  "finished_at": "2026-11-29T04:52:09+00:00",
   "engine": "v1.115.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 442.1
+      "seconds": 245.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 41.2
+      "seconds": 43.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.3
+      "seconds": 40.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 7.3
+      "seconds": 4.9
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "essex",
     "sources": "all",
-    "started_at": "2026-11-29T04:21:58+00:00",
+    "started_at": "2026-11-29T04:46:34+00:00",
     "ok": true,
     "steps": [
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 295.8,
+        "seconds": 117.8,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 81.7,
+        "seconds": 63.3,
         "cadence": "continuous"
       },
       {
@@ -284,14 +284,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T23:21:58-05:00",
+      "updated_at": "2026-11-28T23:46:34-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee (district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-11-28T23:27:50-05:00",
+      "updated_at": "2026-11-28T23:49:28-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -380,10 +380,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-29T04:40:26+00:00",
-  "full_fetch_at": "2026-11-29T04:30:41+00:00",
-  "data_bytes": 1114792,
-  "data_bytes_added": 114269,
+  "last_good_at": "2026-11-29T04:52:09+00:00",
+  "full_fetch_at": "2026-11-29T04:52:09+00:00",
+  "data_bytes": 1401244,
+  "data_bytes_added": 33131,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
@@ -398,14 +398,14 @@
     }
   },
   "fact_checks": {
-    "summaries": 37,
-    "ok": 29,
-    "failed": 2,
+    "summaries": 51,
+    "ok": 47,
+    "failed": 3,
     "weak": 1,
-    "unchecked": 5,
+    "unchecked": 0,
     "not_yet": 0,
-    "held_back": 2,
-    "entries_not_shown": 2,
+    "held_back": 3,
+    "entries_not_shown": 3,
     "vote_counts_left_out": 3
   },
   "recordings": {
@@ -471,7 +471,5 @@
   "officials": {
     "checked_at": "2026-11-28T22:43:37-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-29T04:40:26+00:00",
-  "published_engine": "v1.115.0"
+  }
 }
