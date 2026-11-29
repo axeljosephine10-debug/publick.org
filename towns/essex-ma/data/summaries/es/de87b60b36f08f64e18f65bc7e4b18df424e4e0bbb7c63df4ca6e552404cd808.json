@@ -10,10 +10,13 @@
   "source_sha256": "de87b60b36f08f64e18f65bc7e4b18df424e4e0bbb7c63df4ca6e552404cd808",
   "source_hash": "db1ad22d5c775ca960c9efab386a520f0c5b766be5d3295a213e34815a1119b8",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: 'ECC' was translated as 'Consejo Cultural de Essex', a name the English never gives. ECC is not expanded in the source, so this adds an unsupported name. Keep 'ECC' instead.; summary: 'ECC' was expanded to 'Consejo Cultural de Essex', which the English doesn't state. 'review and award' was also changed to 'revisión y aprobación', and 'award' is not 'approval'. It should say 'otorgamiento' or 'adjudicación'.; items 2: 'ECC' was expanded to 'Consejo Cultural de Essex', which the English doesn't state. Keep 'ECC'.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-28T23:27:56-05:00"
+  "generated_at": "2026-11-28T23:30:45-05:00",
+  "reviewed": [
+    "a39deaecd866ac14"
+  ]
 }
