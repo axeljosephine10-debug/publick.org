@@ -1,46 +1,46 @@
 {
   "town": "bangor",
   "folder": "bangor-me",
-  "started_at": "2026-11-28T09:21:11+00:00",
-  "finished_at": "2026-11-28T09:25:17+00:00",
-  "engine": "v1.115.0",
+  "started_at": "2026-11-29T09:10:31+00:00",
+  "finished_at": "2026-11-29T09:14:40+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 104.5
+      "seconds": 91.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 73.5
+      "seconds": 71.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 57.7
+      "seconds": 58.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 26.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "bangor",
     "sources": "all",
-    "started_at": "2026-11-28T09:21:11+00:00",
+    "started_at": "2026-11-29T09:10:32+00:00",
     "ok": true,
     "steps": [
       {
@@ -154,7 +154,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 12.2,
+        "seconds": 13.0,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.6,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -207,14 +207,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -255,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.7,
+        "seconds": 7.8,
         "cadence": "continuous"
       },
       {
@@ -272,7 +272,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 0.9,
+        "seconds": 1.0,
         "cadence": "continuous"
       }
     ]
@@ -282,21 +282,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T04:21:12-05:00",
+      "updated_at": "2026-11-29T04:10:32-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-28T04:22:47-05:00",
+      "updated_at": "2026-11-29T04:11:54-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-28T04:22:55-05:00",
+      "updated_at": "2026-11-29T04:12:02-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -374,9 +374,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-11-15T09:59:30+00:00",
-  "full_fetch_at": "2026-11-28T09:25:17+00:00",
-  "data_bytes": 4590586,
-  "data_bytes_added": 1928308,
+  "full_fetch_at": "2026-11-29T09:14:40+00:00",
+  "data_bytes": 4591732,
+  "data_bytes_added": 1928228,
   "activity": {
     "boards": 36,
     "meetings_by_date": {
@@ -401,8 +401,8 @@
     "vote_counts_left_out": 42
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -419,8 +419,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 87,
     "boards": 28,
     "counts": {
@@ -483,7 +483,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-28T02:23:56-05:00",
+    "at": "2026-11-29T02:23:59-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T08:23:54-05:00"
@@ -500,7 +500,5 @@
         ]
       }
     ]
-  },
-  "published_at": "2026-11-28T10:02:39+00:00",
-  "published_engine": "v1.115.0"
+  }
 }
