@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-11-28T23:07:20-05:00",
+  "bodies": [
+    {
+      "name": "Select Board",
+      "url": "https://www.manchester.ma.us/343/Select-Board",
+      "members": [
+        "John Round",
+        "Catherine Bilotta",
+        "Brian Sollosy",
+        "Jeffrey Delaney",
+        "Ann Harrison"
+      ],
+      "error": "https://www.manchester.ma.us/343/Select-Board: HTTPSConnectionPool(host='www.manchester.ma.us', port=443): Max retries exceeded with url: /343/Select-Board (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.manchester.ma.us', port=443) at 0x7490dceb3da0>, 'Connection to www.manchester.ma.us timed out. (connect timeout=60.0)'))",
+      "failing_since": "2026-11-28T23:07:20-05:00"
+    },
+    {
+      "name": "School Committee",
+      "url": "https://www.mersd.org/school-committee/member-directory",
+      "members": [
+        "Chris Reed",
+        "Lindsay Torres Banks",
+        "Nadia Wetzler",
+        "Sarah Stone"
+      ],
+      "read": "page",
+      "missing": [],
+      "read_at": "2026-11-28T23:07:20-05:00"
+    }
+  ]
+}
