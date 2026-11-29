@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01N4bM7t8NZgQAyuamxRFz3a",
-  "sent_at": "2026-11-29T05:38:13+00:00",
+  "id": "msgbatch_01QuRJYgsTC8YA8xexQyXeiP",
+  "sent_at": "2026-11-29T05:43:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,134 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
       "older": false,
+      "source_hash": "6c51d9a2a3bee612f2981678af9c2a47923eada7ae3e3da60e56709b809b7778",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-11-17",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "8f411f893a89853faf500b96c8fd8840f079dc4f7c3c829a9453c0602376d4f3"
-          }
-        ]
+        "body": "School Committee"
       },
       "doc": {
         "id": "youtube-wtg_Wl8wzdw",
-        "sha256": "5aa4aadd60e7b586bb2c54cef944a3f0bd0e85931d01fddd6d3576ba9f4574e2",
-        "file": "youtube-wtg_Wl8wzdw.txt",
-        "source_url": "https://www.youtube.com/watch?v=wtg_Wl8wzdw"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "58ed32f3048a0b5a50afef308d807a2d25f6c8c436b52c2034c5684c7ef7b386",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Fire Engineers Meeting",
-        "date": "2026-08-27",
-        "body": "Board of Fire Engineers"
-      },
-      "doc": {
-        "id": "agendacenter-1999",
-        "sha256": "29245ff9b1c52593bccbb8ebd434487ed23801f43793b61f3fb4e5a69bc8d3de"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "835a9e8854526a9a242eb05ca48b50720ca71678df59cd2a3fb92a60a1106f02",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Selectmen Meeting",
-        "date": "2026-08-24",
-        "body": "Board of Selectmen"
-      },
-      "doc": {
-        "id": "agendacenter-1997",
-        "sha256": "31988b488445348bd7055f4f3cdb3b034816b31b614544bb89556ee59e9fed9b"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "25e98bbf9d1ad165e078a6f2ad2d3d5a47fe98a12c62b41fd64a0a7d37914673",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Fire Engineers Meeting",
-        "date": "2026-08-19",
-        "body": "Board of Fire Engineers"
-      },
-      "doc": {
-        "id": "agendacenter-1989",
-        "sha256": "2e37b29249feeabc769df4e6835ef10a6666b528f30d0c52252c7b7068b9c293"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "7bb00de28eea5d74303231c5cdcd3e393246019af9f489be2676c6d0eba474ca",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Fire Engineers Meeting",
-        "date": "2026-08-18",
-        "body": "Board of Fire Engineers"
-      },
-      "doc": {
-        "id": "agendacenter-1984",
-        "sha256": "e8c4f5870ec3061e9f00522f4772b513f2f976d60972f436cb6b705667eb0d17"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "9fd02e9a493051a87002ca0045fbd7340ba05b0ee34ff73e9c2a480ebcef2b4a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors Meeting",
-        "date": "2026-08-06",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "agendacenter-1977",
-        "sha256": "996d50f8b505bd8b069a8738f8315ca4a2b1217d8e350663af488e9ceb165aaf"
+        "sha256": "5aa4aadd60e7b586bb2c54cef944a3f0bd0e85931d01fddd6d3576ba9f4574e2"
       }
     }
   ]
