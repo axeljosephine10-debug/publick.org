@@ -16,25 +16,25 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 60.2
+      "seconds": 61.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 61.7
+      "seconds": 65.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 17.5
+      "seconds": 2.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 0.6
     }
   ],
   "update": {
@@ -394,7 +394,7 @@
     "Correction for City Council 2026-11-02: its recording summary was made again after the correction was checked on 2026-11-09, so it isn't shown. Check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-11-29T09:19:41+00:00",
+  "last_good_at": "2026-11-29T09:46:44+00:00",
   "full_fetch_at": "2026-11-29T09:19:41+00:00",
   "data_bytes": 5711364,
   "data_bytes_added": 3379810,
@@ -492,5 +492,7 @@
   "officials": {
     "checked_at": "2026-11-29T04:14:54-05:00",
     "leads": []
-  }
+  },
+  "published_at": "2026-11-29T09:46:44+00:00",
+  "published_engine": "v1.116.0"
 }
