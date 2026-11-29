@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GJnDVky9YYT7NbKimEqrg8",
-  "sent_at": "2026-11-29T05:10:25+00:00",
+  "id": "msgbatch_01198KRUhTRByjV7NV9SRDtZ",
+  "sent_at": "2026-11-29T05:16:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,89 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "Manchester Coastal Stream Team",
-        "date": "2026-11-30",
-        "body": "Coastal Stream Team"
+      "source_hash": "7eb4d3b5de36e3c003c3edffe4d1ce816e84667ddd159bf9ff0911ea575945a2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "4801-202611250849",
-        "sha256": "9bd51cd9c30bffc3b61478b616ff4cce05926d39f14f0d1851bd1b27880e5fc5",
-        "file": "4801-202611250849.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_11302026-4801"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Historic District Commission",
-        "date": "2026-12-02",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "4799-202611191150",
-        "sha256": "8f8d6638914b400dee8e5c746a90fcf920ace65a65642749b39f1ab276ba1ba3",
-        "file": "4799-202611191150.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12022026-4799"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Sustainability Committee",
-        "date": "2026-12-02",
-        "body": "Sustainability Committee"
-      },
-      "doc": {
-        "id": "4782-202611091040",
-        "sha256": "7e9c9f755ac09b16999f288c9f63f723c8a0703ae2bf051bd68e14d21022023f",
-        "file": "4782-202611091040.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12022026-4782"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Winthrop Field Committee",
-        "date": "2026-12-05",
-        "body": "Winthrop Field Committee"
-      },
-      "doc": {
-        "id": "4776-202611040941",
-        "sha256": "fd9cace673613ce003c85f854c3c940c3f226a7b677c6f23f30b68a5a013d50a",
-        "file": "4776-202611040941.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12052026-4776"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Board of Health",
-        "date": "2026-12-10",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "4778-202611051107",
-        "sha256": "a571418937d24587a4efc167562b2b25abe3571d07dce88fd04a01ca13ad2e9c",
-        "file": "4778-202611051107.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12102026-4778"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Cape Ann Regional Cable Advisory Committee",
         "date": "2026-12-14",
@@ -101,15 +29,131 @@
       },
       "doc": {
         "id": "4802-202611251015",
-        "sha256": "c52384b3ef0dbe547d70ca73fb85ace50b9c3ef39bc1aed49e08ed5f38b41875",
-        "file": "4802-202611251015.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12142026-4802"
+        "sha256": "c52384b3ef0dbe547d70ca73fb85ace50b9c3ef39bc1aed49e08ed5f38b41875"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "bb57ba4a85aeeb6a466b1fbb90211d0c68d77d086bfdca3ec05cec034446735b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Health",
+        "date": "2026-12-10",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "4778-202611051107",
+        "sha256": "a571418937d24587a4efc167562b2b25abe3571d07dce88fd04a01ca13ad2e9c"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "08a1f46294b0c36361ac364bbf560005a7d21eb985e39aa89cc3ac0e25a89a1c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Winthrop Field Committee",
+        "date": "2026-12-05",
+        "body": "Winthrop Field Committee"
+      },
+      "doc": {
+        "id": "4776-202611040941",
+        "sha256": "fd9cace673613ce003c85f854c3c940c3f226a7b677c6f23f30b68a5a013d50a"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2a046bced96922a22038c22260317b29ca78056ec7c10d147ab99d2e04f762ba",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-12-02",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "4799-202611191150",
+        "sha256": "8f8d6638914b400dee8e5c746a90fcf920ace65a65642749b39f1ab276ba1ba3"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "9227d560c4f97df934277f7a2e1915eeebaf9af40927c8a351275406ee137f94",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Sustainability Committee",
+        "date": "2026-12-02",
+        "body": "Sustainability Committee"
+      },
+      "doc": {
+        "id": "4782-202611091040",
+        "sha256": "7e9c9f755ac09b16999f288c9f63f723c8a0703ae2bf051bd68e14d21022023f"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "4b2e0d226e261d2abc8d1e68e93ef060d81fb3ebbe158b32ea453437f8889e4e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Manchester Coastal Stream Team",
+        "date": "2026-11-30",
+        "body": "Coastal Stream Team"
+      },
+      "doc": {
+        "id": "4801-202611250849",
+        "sha256": "9bd51cd9c30bffc3b61478b616ff4cce05926d39f14f0d1851bd1b27880e5fc5"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "834c1cb66112ab2d25540184ee07f6ed6ccb631e4c3b6881b9402a3b98450856",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-11-02",
@@ -117,15 +161,21 @@
       },
       "doc": {
         "id": "agendacenter-4775",
-        "sha256": "418616ae65f3a8b96c7a67218c531fdb8d5da9f8490a14022a46fdf7d1213b55",
-        "file": "agendacenter-4775.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_11022026-4775"
+        "sha256": "418616ae65f3a8b96c7a67218c531fdb8d5da9f8490a14022a46fdf7d1213b55"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "3f46162a0004c4d1e873ce6ceba0ff56aa30a980b6ba4a26af1c54244b48f93c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-10-26",
@@ -133,15 +183,21 @@
       },
       "doc": {
         "id": "agendacenter-4768",
-        "sha256": "017fbc329b406ed93abccd94dc7bcd2e3fe2d6efa85696dc1307e4cf4138c30e",
-        "file": "agendacenter-4768.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10262026-4768"
+        "sha256": "017fbc329b406ed93abccd94dc7bcd2e3fe2d6efa85696dc1307e4cf4138c30e"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "a8472182cc629433e48e7b7b95a45ba5aae043c4044ad1e4bb4599aa129ea683",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-10-22",
@@ -149,15 +205,21 @@
       },
       "doc": {
         "id": "agendacenter-4752",
-        "sha256": "b531e312702773deca3eb8c93de437cc0135ea5295042c6d785b58ee6cc0ec0b",
-        "file": "agendacenter-4752.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10222026-4752"
+        "sha256": "b531e312702773deca3eb8c93de437cc0135ea5295042c6d785b58ee6cc0ec0b"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "449f2c4655ee47bf8348a7ef4491c809ad34432ef7295f018a8171468865a401",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Manchester Housing Authority Meeting",
         "date": "2026-10-21",
@@ -165,15 +227,21 @@
       },
       "doc": {
         "id": "agendacenter-4757",
-        "sha256": "b2b91a9578f12fdaecce405a7a52ef449182c91ea33f799dcd90c24cd7634bca",
-        "file": "agendacenter-4757.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10212026-4757"
+        "sha256": "b2b91a9578f12fdaecce405a7a52ef449182c91ea33f799dcd90c24cd7634bca"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "66b1d28bb2053c18e29109abb8922dfc5cef24b3907692a4117e28aa61b529c8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Affordable Housing Trust Meeting",
         "date": "2026-10-20",
@@ -181,15 +249,21 @@
       },
       "doc": {
         "id": "agendacenter-4756",
-        "sha256": "b2511db8bc4e0a982c5f4569b27940d126672a53547e5ed080ed1a52c5c863f5",
-        "file": "agendacenter-4756.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10202026-4756"
+        "sha256": "b2511db8bc4e0a982c5f4569b27940d126672a53547e5ed080ed1a52c5c863f5"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "84f58842c5a842c564ea2c4524aa9e0b383a88fc830a6bde5ad6b85e823ab128",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Bike and Pedestrian Committee Meeting",
         "date": "2026-10-20",
@@ -197,15 +271,21 @@
       },
       "doc": {
         "id": "agendacenter-4751",
-        "sha256": "cdb24a2a0701912f1dbd16aabed4f777ea88fc14aa7a0d64152851d3c81c3090",
-        "file": "agendacenter-4751.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10202026-4751"
+        "sha256": "cdb24a2a0701912f1dbd16aabed4f777ea88fc14aa7a0d64152851d3c81c3090"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "ee37717c33e0d3b88c20722f13866275bd31a68922c31d51020b4f4d2f07039f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board Meeting",
         "date": "2026-10-19",
@@ -213,15 +293,21 @@
       },
       "doc": {
         "id": "agendacenter-4754",
-        "sha256": "5669f4eb5cdeb896e063d7ebec5729da47b42468c6da98ba47f16e960e90acd5",
-        "file": "agendacenter-4754.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10192026-4754"
+        "sha256": "5669f4eb5cdeb896e063d7ebec5729da47b42468c6da98ba47f16e960e90acd5"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "93a3820278679412ef4565891abce21beb61421985113ed7ba630cf0c16df851",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee Meeting",
         "date": "2026-10-15",
@@ -229,15 +315,21 @@
       },
       "doc": {
         "id": "agendacenter-4748",
-        "sha256": "cd9694379d6094da14c907f1b9c6e6a3ab2d408adcfa6825ef9720f0949ae1aa",
-        "file": "agendacenter-4748.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10152026-4748"
+        "sha256": "cd9694379d6094da14c907f1b9c6e6a3ab2d408adcfa6825ef9720f0949ae1aa"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "e219c3f66bb278ba12d823fc02ea61f6c3b01924f29274d1e8e32534d2ce174c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board Meeting",
         "date": "2026-10-14",
@@ -245,15 +337,21 @@
       },
       "doc": {
         "id": "agendacenter-4747",
-        "sha256": "13ccce8fc6e4b351c039bf0ce85d10d602d6d54c31128e74fababb292f98237b",
-        "file": "agendacenter-4747.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10142026-4747"
+        "sha256": "13ccce8fc6e4b351c039bf0ce85d10d602d6d54c31128e74fababb292f98237b"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "43c0ec9259dc6bd960d89b63d42ec16e609ada3c72c1db4fbddf7590eebc9c30",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-10-13",
@@ -261,15 +359,21 @@
       },
       "doc": {
         "id": "agendacenter-4746",
-        "sha256": "230faf4f752476b82a60745fbcd683cae8758b1db9eabae086ad4232808ce7ce",
-        "file": "agendacenter-4746.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10132026-4746"
+        "sha256": "230faf4f752476b82a60745fbcd683cae8758b1db9eabae086ad4232808ce7ce"
       }
     },
     {
-      "custom_id": "doc-16",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "248ee6f9ab2de9accfafdfb65baa0e46113f9c8abd29534257a118d3cfa38141",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-10-08",
@@ -277,15 +381,21 @@
       },
       "doc": {
         "id": "agendacenter-4742",
-        "sha256": "0c329d25cf4394cf5f6861c49c3d16395af3ff7d409a11eacae45677fa02a23f",
-        "file": "agendacenter-4742.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10082026-4742"
+        "sha256": "0c329d25cf4394cf5f6861c49c3d16395af3ff7d409a11eacae45677fa02a23f"
       }
     },
     {
-      "custom_id": "doc-17",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "64c4a7b965e1f61b45b47f31be234b1b0aceb55aa3c5c677447cdcf85f98bd7d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board Meeting",
         "date": "2026-10-05",
@@ -293,15 +403,21 @@
       },
       "doc": {
         "id": "agendacenter-4740",
-        "sha256": "3065b1156af2f770a7c535fccccffa8e87ce7f6bbecb52f7c977b5d9fa8367be",
-        "file": "agendacenter-4740.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10052026-4740"
+        "sha256": "3065b1156af2f770a7c535fccccffa8e87ce7f6bbecb52f7c977b5d9fa8367be"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "566e64e8062b9b751a9c77368f45222280a78cf67a31fa092658b43f305cf45c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Facilities Planning Committee Meeting",
         "date": "2026-09-30",
@@ -309,15 +425,21 @@
       },
       "doc": {
         "id": "agendacenter-4738",
-        "sha256": "017d5366edbd82dd1a2b7573c3ef65fe39d6c4aa643f8b98a6802608c62ba2b4",
-        "file": "agendacenter-4738.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09302026-4738"
+        "sha256": "017d5366edbd82dd1a2b7573c3ef65fe39d6c4aa643f8b98a6802608c62ba2b4"
       }
     },
     {
-      "custom_id": "doc-19",
+      "custom_id": "tr-19",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "f4e47f2143674f7603b64797054c7c41915d1c009f434cac165b34f7542a6479",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Bike and Pedestrian Committee Meeting",
         "date": "2026-09-29",
@@ -325,15 +447,21 @@
       },
       "doc": {
         "id": "agendacenter-4735",
-        "sha256": "bdbfa254248b1c935e865ced361f000212cf3bc920cac719ff55230ad3fcbb73",
-        "file": "agendacenter-4735.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09292026-4735"
+        "sha256": "bdbfa254248b1c935e865ced361f000212cf3bc920cac719ff55230ad3fcbb73"
       }
     },
     {
-      "custom_id": "doc-20",
+      "custom_id": "tr-20",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "f18ea6054c7fe73c4f67dd6aa759b37b079dbc14cb08acf169ee27da3b1c8649",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Coastal Stream Team Meeting",
         "date": "2026-09-28",
@@ -341,15 +469,21 @@
       },
       "doc": {
         "id": "agendacenter-4736",
-        "sha256": "72f552e7f22f474e3b5eb12b68610a7bfc12c6d6d76b623fee092abd977c430c",
-        "file": "agendacenter-4736.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09282026-4736"
+        "sha256": "72f552e7f22f474e3b5eb12b68610a7bfc12c6d6d76b623fee092abd977c430c"
       }
     },
     {
-      "custom_id": "doc-21",
+      "custom_id": "tr-21",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "8d92815c56ab74e54206e9cc6d252b8b017dee781a91be756af88ead25cea272",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-09-28",
@@ -357,15 +491,21 @@
       },
       "doc": {
         "id": "agendacenter-4737",
-        "sha256": "8a9236bac1f9d359808b9955be9db7d7cc549f62343693698a7ae49b28d82012",
-        "file": "agendacenter-4737.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09282026-4737"
+        "sha256": "8a9236bac1f9d359808b9955be9db7d7cc549f62343693698a7ae49b28d82012"
       }
     },
     {
-      "custom_id": "doc-22",
+      "custom_id": "tr-22",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "559def67d094d654ffc456ea0440d88869ce0f82bec8488e1b356ea908a1cfe7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Winthrop Field Committee Meeting",
         "date": "2026-09-26",
@@ -373,15 +513,21 @@
       },
       "doc": {
         "id": "agendacenter-4713",
-        "sha256": "7a7c16fb492c8a813c40e213eb3fac4fce4e7cb3411cfff880a8e95dc65bc02d",
-        "file": "agendacenter-4713.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09262026-4713"
+        "sha256": "7a7c16fb492c8a813c40e213eb3fac4fce4e7cb3411cfff880a8e95dc65bc02d"
       }
     },
     {
-      "custom_id": "doc-23",
+      "custom_id": "tr-23",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "bc2005cd0d0b3962b0eee22d11c9d041400a05f1895f969ec5aec6e080ad9d67",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-09-24",
@@ -389,15 +535,21 @@
       },
       "doc": {
         "id": "agendacenter-4732",
-        "sha256": "b540acb0e826e00a66509fdf672a3a94607b7411a201e95ce1653b833b47690f",
-        "file": "agendacenter-4732.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09242026-4732"
+        "sha256": "b540acb0e826e00a66509fdf672a3a94607b7411a201e95ce1653b833b47690f"
       }
     },
     {
-      "custom_id": "doc-24",
+      "custom_id": "tr-24",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "8b77f31aa26dc1c5e2244439d425a7209753f41d5fab92c8da6fe79a72d503e4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Parks and Recreation Committee Meeting",
         "date": "2026-09-23",
@@ -405,15 +557,21 @@
       },
       "doc": {
         "id": "agendacenter-4734",
-        "sha256": "9898ed027030788378e02354e817c9879a5babb46b85775e4531771841483fda",
-        "file": "agendacenter-4734.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09232026-4734"
+        "sha256": "9898ed027030788378e02354e817c9879a5babb46b85775e4531771841483fda"
       }
     },
     {
-      "custom_id": "doc-25",
+      "custom_id": "tr-25",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "cc4b924e80c116f1cf3ebb3f67f72681852f3def7e23c080786b12b6e6fce309",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Sustainability Committee Meeting",
         "date": "2026-09-23",
@@ -421,15 +579,21 @@
       },
       "doc": {
         "id": "agendacenter-4720",
-        "sha256": "da04afdb6e3104f71a01151a1bf1289d4de7e0e912957c25369baabf723a8e14",
-        "file": "agendacenter-4720.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09232026-4720"
+        "sha256": "da04afdb6e3104f71a01151a1bf1289d4de7e0e912957c25369baabf723a8e14"
       }
     },
     {
-      "custom_id": "doc-26",
+      "custom_id": "tr-26",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "e8d8c3a1cf2750dcfce254e6e4b6653b18ba00b586b62d20900ccd112b5085db",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board Meeting",
         "date": "2026-09-21",
@@ -437,15 +601,21 @@
       },
       "doc": {
         "id": "agendacenter-4733",
-        "sha256": "3dbf903c4f68c684699d6048b128519b472974db639f7f6b6dada79fa41530d5",
-        "file": "agendacenter-4733.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09212026-4733"
+        "sha256": "3dbf903c4f68c684699d6048b128519b472974db639f7f6b6dada79fa41530d5"
       }
     },
     {
-      "custom_id": "doc-27",
+      "custom_id": "tr-27",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "713c2a56f1738835a98e569278df99fd64f8889563e922bb7d6db97b88fa9126",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee Meeting",
         "date": "2026-09-17",
@@ -453,15 +623,21 @@
       },
       "doc": {
         "id": "agendacenter-4729",
-        "sha256": "bbb95913f52bfaeaa5e37a63497e739d018724be97f044bd0b145090fe063d5d",
-        "file": "agendacenter-4729.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09172026-4729"
+        "sha256": "bbb95913f52bfaeaa5e37a63497e739d018724be97f044bd0b145090fe063d5d"
       }
     },
     {
-      "custom_id": "doc-28",
+      "custom_id": "tr-28",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "308c68a94b2f77caea46cf007309f86c38aa6cf15651bc8bfc25acaf9b2455a4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Open Space & Recreation Committee Meeting",
         "date": "2026-09-17",
@@ -469,15 +645,21 @@
       },
       "doc": {
         "id": "agendacenter-4728",
-        "sha256": "88bc301d9d3fa8dd8cfc498a392e5fc2660085f79a9618bf7dd4cea1d669c8e4",
-        "file": "agendacenter-4728.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09172026-4728"
+        "sha256": "88bc301d9d3fa8dd8cfc498a392e5fc2660085f79a9618bf7dd4cea1d669c8e4"
       }
     },
     {
-      "custom_id": "doc-29",
+      "custom_id": "tr-29",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "47a75f7228756813cc0170663a949bd073decf9e84c8c6295f490b0344771b2b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board Meeting",
         "date": "2026-09-17",
@@ -485,15 +667,21 @@
       },
       "doc": {
         "id": "agendacenter-4730",
-        "sha256": "36d5a6f5f452e3a72605b7f5fe82a8868ab98742b3fc2e6e040a8a0d63aaf807",
-        "file": "agendacenter-4730.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09172026-4730"
+        "sha256": "36d5a6f5f452e3a72605b7f5fe82a8868ab98742b3fc2e6e040a8a0d63aaf807"
       }
     },
     {
-      "custom_id": "doc-30",
+      "custom_id": "tr-30",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "918317a611a328587af5776089d93aa0221e8db30b6dfef87cc50701f1cae4a3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Harbor Advisory Committee Meeting",
         "date": "2026-09-16",
@@ -501,15 +689,21 @@
       },
       "doc": {
         "id": "agendacenter-4719",
-        "sha256": "b0f162707d7dbb3a465331da48099c64b4fbad457ec8414fb682b4395a1ab337",
-        "file": "agendacenter-4719.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09162026-4719"
+        "sha256": "b0f162707d7dbb3a465331da48099c64b4fbad457ec8414fb682b4395a1ab337"
       }
     },
     {
-      "custom_id": "doc-31",
+      "custom_id": "tr-31",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "6f8a242f4b52053f3cca412e55921babe2f67efea79e7c967b2e0ec76b5d1efe",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Affordable Housing Trust Meeting",
         "date": "2026-09-15",
@@ -517,304 +711,20 @@
       },
       "doc": {
         "id": "agendacenter-4725",
-        "sha256": "6e94d04f22a1d349f622182dd07279e97c6a614995cd3955c73fcbfeac1d4701",
-        "file": "agendacenter-4725.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09152026-4725"
+        "sha256": "6e94d04f22a1d349f622182dd07279e97c6a614995cd3955c73fcbfeac1d4701"
       }
     },
     {
-      "custom_id": "doc-32",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-09-14",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "agendacenter-4723",
-        "sha256": "25399f7f710bfa8661c0fbb8bfc767eed5371e364ff82b6068ea408188d2227b",
-        "file": "agendacenter-4723.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09142026-4723"
-      }
-    },
-    {
-      "custom_id": "doc-33",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Board of Health Meeting",
-        "date": "2026-09-10",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "agendacenter-4716",
-        "sha256": "a8e7b4b6609c40b417126d6ea3f60e34d651ad6a26de7e03ad6b08e79bdcf6e5",
-        "file": "agendacenter-4716.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09102026-4716"
-      }
-    },
-    {
-      "custom_id": "doc-34",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-09-10",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "agendacenter-4717",
-        "sha256": "2f1bcd39c4aa4437695312d2415213783aca651e562534bc80089c8f6d65cc27",
-        "file": "agendacenter-4717.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09102026-4717"
-      }
-    },
-    {
-      "custom_id": "doc-35",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Council on Aging Executive Board Meeting",
-        "date": "2026-09-09",
-        "body": "Council on Aging Executive Board"
-      },
-      "doc": {
-        "id": "agendacenter-4712",
-        "sha256": "43cdc0824728bb79e51d7a950a06b5fceffc9827c294495fb31818cc57717a76",
-        "file": "agendacenter-4712.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09092026-4712"
-      }
-    },
-    {
-      "custom_id": "doc-36",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-09-08",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "agendacenter-4711",
-        "sha256": "d7e3a59358901f12584c1639537fa9b08361cd4d65e204c898167ae89203d4a5",
-        "file": "agendacenter-4711.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09082026-4711"
-      }
-    },
-    {
-      "custom_id": "doc-37",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Select Board Meeting",
-        "date": "2026-09-08",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "agendacenter-4714",
-        "sha256": "9853553a779496ca81d964c360eaf825500f844b573ab6226c25877b35399d32",
-        "file": "agendacenter-4714.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09082026-4714"
-      }
-    },
-    {
-      "custom_id": "doc-38",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Facilities Planning Committee Meeting",
-        "date": "2026-09-02",
-        "body": "Facilities Planning Committee"
-      },
-      "doc": {
-        "id": "agendacenter-4710",
-        "sha256": "fedb05ecf886a3af7494fa3ab1103936a84c7812050e22c4b549909ec04c1a5e",
-        "file": "agendacenter-4710.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_09022026-4710"
-      }
-    },
-    {
-      "custom_id": "doc-39",
-      "kind": "minutes",
-      "older": true,
-      "meeting": {
-        "title": "Winthrop Field Committee Meeting",
-        "date": "2026-08-22",
-        "body": "Winthrop Field Committee"
-      },
-      "doc": {
-        "id": "agendacenter-4690",
-        "sha256": "689e8ae4b3663f65e003a24c70a83bd03b38fd6c4aac5b80d89185692cd19135",
-        "file": "agendacenter-4690.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_08222026-4690"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3be8547282b1935d7294524f02da8be6216f6891ac1e64b8c147f20afb167536",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "6a85c9c4404dc2fa-4f50e64a",
-        "sha256": "4f50e64a6c84a6a7249b8bd593a0b29ed94ead585d90e0db3eb5790ecb3d7df3"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e58af2f096322b0f2e9a9e3199772c9b0a308c7b0097f0760b65ecabf543a002",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Finance Subcommittee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee Finance Subcommittee"
-      },
-      "doc": {
-        "id": "11af276969790268-4098d52b",
-        "sha256": "4098d52b1a1ff80a79c76bc075fcbef03aa94e01ba9018b820a679e52e17b297"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "580783fb164c1a68df7bf1f307a43060b055f6d95f349bef4b63bf90ca933199",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-17",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "47578557ec444e6e-8f411f89",
-        "sha256": "8f411f893a89853faf500b96c8fd8840f079dc4f7c3c829a9453c0602376d4f3"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "16ce2dc0e1f5e872f062469fbde7514175ec3262be445cf47a6c88a3a50b0d64",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Policy and Advocacy Subcommittee Meeting",
-        "date": "2026-11-17",
-        "body": "School Committee Policy and Advocacy Subcommittee"
-      },
-      "doc": {
-        "id": "8a3534363d0d5634-e6cd3746",
-        "sha256": "e6cd3746c05cda33bff75c3f104ceeaa8355dcc36ec2007d8c70c14b053ac46c"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "94a0f718145090dd545cc4c28059607bed234951b022056a0014f14477e41de2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-03",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "69936c10bcba8c89-04bb7009",
-        "sha256": "04bb7009ec549978bafb9f93a117df4fc7b1523a206a9a181bf49b9101716787"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "e3be8b779ee6d3bb0ae3448eee9d25482f52f00b06c74e71bbf6d035b8b46e15",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-10-20",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "03ae70540f71b37f-f3790aff",
-        "sha256": "f3790affc6c4b7002e51248d68026186e8e5c24a057b3793cab74fa4b6e58698"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "9945544217e1d0ec887ee378a77aada1669046a61e1cf4a1c191fbdf4ab353fd",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-10-06",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "246dafa50f3576c3-03bec0e0",
-        "sha256": "03bec0e0791957775eee941d067c5035f577c243a0158c994256d46a7f9e6a20"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-32",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2b8b6c9d871a6041291afdd0d5443152e64dc5515711a10e507a334059170711",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -827,47 +737,179 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "review",
+      "custom_id": "tr-33",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "9978ce4ec10a9c8b0428c8da71da526ed27097a368c4cb831856e8de929ca076",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "8c87d1aea23e1efd66beb47ad2875df033799dd4681276c1303bf00bd4708b31",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-09-01",
-        "body": "School Committee"
+        "title": "Planning Board Meeting",
+        "date": "2026-09-14",
+        "body": "Planning Board"
       },
       "doc": {
-        "id": "bb95fcb1b4070936-d6922d1a",
-        "sha256": "d6922d1a95facace01922456b0c5e659b49b9b0de9de103f2c9bb17ddd261cf0"
+        "id": "agendacenter-4723",
+        "sha256": "25399f7f710bfa8661c0fbb8bfc767eed5371e364ff82b6068ea408188d2227b"
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-34",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "8ec901448faef7867ccc33e9376e2e52e64d887ce9b21d3894bd9ca087de6e3f",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "5fe67d2e4ced1f1d292ce60482fa7118531aa20d01a415abe11387baaacf71e0",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-08-17",
-        "body": "School Committee"
+        "title": "Board of Health Meeting",
+        "date": "2026-09-10",
+        "body": "Board of Health"
       },
       "doc": {
-        "id": "98fd2b53bf75b4d6-2edb5f6c",
-        "sha256": "2edb5f6c2b1e32c13a44eea9f929c3c28f2c7c704056c2f79e1b0652681c8e8f"
+        "id": "agendacenter-4716",
+        "sha256": "a8e7b4b6609c40b417126d6ea3f60e34d651ad6a26de7e03ad6b08e79bdcf6e5"
+      }
+    },
+    {
+      "custom_id": "tr-35",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "e81bd4cf1da130e2e0a65fae35b5f4ca7b5cd059b4c7b17671cb08bf30b1df26",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-09-10",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "agendacenter-4717",
+        "sha256": "2f1bcd39c4aa4437695312d2415213783aca651e562534bc80089c8f6d65cc27"
+      }
+    },
+    {
+      "custom_id": "tr-36",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "2361c916ba183eb75cf540626fe80691d43778a559cbfdf09de123ffb49bdb7b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Council on Aging Executive Board Meeting",
+        "date": "2026-09-09",
+        "body": "Council on Aging Executive Board"
+      },
+      "doc": {
+        "id": "agendacenter-4712",
+        "sha256": "43cdc0824728bb79e51d7a950a06b5fceffc9827c294495fb31818cc57717a76"
+      }
+    },
+    {
+      "custom_id": "tr-37",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "793bf8e5d11baaf83f0b02fbdc5818c3df3442a4e92049b067de5608cccfcb4e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-09-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-4711",
+        "sha256": "d7e3a59358901f12584c1639537fa9b08361cd4d65e204c898167ae89203d4a5"
+      }
+    },
+    {
+      "custom_id": "tr-38",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "ef8905b3c244ef3d4e104c541b1b98f1bebe1b5aca321c4e6a257e037eeba3fe",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-09-08",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "agendacenter-4714",
+        "sha256": "9853553a779496ca81d964c360eaf825500f844b573ab6226c25877b35399d32"
+      }
+    },
+    {
+      "custom_id": "tr-39",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "835fa19dcf78f66b57ecf5624ee5f733f1653ca9af9ac1cb2c3d22cc2004bb41",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Facilities Planning Committee Meeting",
+        "date": "2026-09-02",
+        "body": "Facilities Planning Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4710",
+        "sha256": "fedb05ecf886a3af7494fa3ab1103936a84c7812050e22c4b549909ec04c1a5e"
+      }
+    },
+    {
+      "custom_id": "tr-40",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "16d7adabc8da26dcf345d98a6d3e8bb4035ac86e0eaa3ccfedc76bbaca78f376",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Winthrop Field Committee Meeting",
+        "date": "2026-08-22",
+        "body": "Winthrop Field Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4690",
+        "sha256": "689e8ae4b3663f65e003a24c70a83bd03b38fd6c4aac5b80d89185692cd19135"
       }
     }
   ]
