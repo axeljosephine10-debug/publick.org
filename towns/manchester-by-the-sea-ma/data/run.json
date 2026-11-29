@@ -1,8 +1,8 @@
 {
   "town": "manchester-by-the-sea",
   "folder": "manchester-by-the-sea-ma",
-  "started_at": "2026-11-29T03:53:51+00:00",
-  "finished_at": "2026-11-29T04:14:12+00:00",
+  "started_at": "2026-11-29T05:03:42+00:00",
+  "finished_at": "2026-11-29T05:11:45+00:00",
   "engine": "v1.115.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 1181.8
+      "seconds": 408.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.0
+      "seconds": 12.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 22.3
+      "seconds": 36.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.8
+      "seconds": 25.0
     },
     {
       "name": "Check live site",
@@ -40,15 +40,15 @@
   "update": {
     "town": "manchester-by-the-sea",
     "sources": "all",
-    "started_at": "2026-11-29T03:53:52+00:00",
+    "started_at": "2026-11-29T05:03:42+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "exited with status 1",
-        "seconds": 501.7,
+        "error": null,
+        "seconds": 76.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 296.2,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 34.5,
+        "seconds": 4.8,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 32.0,
+        "seconds": 26.3,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -169,47 +169,52 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.7,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 235.1,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.8,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -234,7 +239,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 372.4,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -279,14 +284,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T22:53:52-05:00",
+      "updated_at": "2026-11-29T00:03:43-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee (district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-11-28T23:02:14-05:00",
+      "updated_at": "2026-11-29T00:09:56-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -375,19 +380,23 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-29T04:18:18+00:00",
-  "full_fetch_at": "2026-11-29T04:14:12+00:00",
-  "data_bytes": 82854,
-  "data_bytes_added": 59947,
+  "last_good_at": "2026-11-29T05:11:45+00:00",
+  "full_fetch_at": "2026-11-29T05:11:45+00:00",
+  "data_bytes": 695916,
+  "data_bytes_added": 477927,
   "activity": {
-    "boards": 3,
+    "boards": 41,
     "meetings_by_date": {
-      "2026-12-01": 2
+      "2026-11-30": 1,
+      "2026-12-01": 2,
+      "2026-12-02": 2,
+      "2026-12-05": 1,
+      "2026-12-10": 1
     }
   },
   "fact_checks": {
-    "summaries": 0,
-    "ok": 0,
+    "summaries": 10,
+    "ok": 10,
     "failed": 0,
     "weak": 0,
     "unchecked": 0,
@@ -397,9 +406,9 @@
     "vote_counts_left_out": 0
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
-    "held": 0,
+    "since": "2026-11-22",
+    "until": "2026-11-28",
+    "held": 2,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -408,25 +417,45 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 0,
+      "not_found": 2,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": []
+    "misses": [
+      {
+        "date": "2026-11-23",
+        "board": "Planning Board",
+        "step": "not_found"
+      },
+      {
+        "date": "2026-11-23",
+        "board": "Select Board",
+        "step": "not_found"
+      }
+    ]
   },
   "documents": {
     "since": "2026-08-31",
     "until": "2026-11-28",
-    "held": 7,
-    "boards": 2,
+    "held": 92,
+    "boards": 29,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 0,
+      "no_minutes": 2,
       "pairs": 0,
       "beside": 0
     },
     "no_documents": [],
-    "no_minutes": [],
+    "no_minutes": [
+      {
+        "board": "Community Preservation Committee",
+        "meetings": 2
+      },
+      {
+        "board": "Zoning Board of Appeals",
+        "meetings": 2
+      }
+    ],
     "pairs": [],
     "beside": [],
     "waiting": {},
@@ -436,7 +465,5 @@
   "officials": {
     "checked_at": "2026-11-28T23:07:20-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-29T04:18:18+00:00",
-  "published_engine": "v1.115.0"
+  }
 }

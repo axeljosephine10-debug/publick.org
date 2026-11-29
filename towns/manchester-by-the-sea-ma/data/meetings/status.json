@@ -1,23 +1,30 @@
 {
   "agendas_revised": 0,
-  "calendars": {},
-  "errors": [
-    "city calendar: https://www.manchester.ma.us/Calendar.aspx?CID=0&view=list&month=11&year=2026: HTTPSConnectionPool(host='www.manchester.ma.us', port=443): Max retries exceeded with url: /Calendar.aspx?CID=0&view=list&month=11&year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.manchester.ma.us', port=443) at 0x7a4283409430>, 'Connection to www.manchester.ma.us timed out. (connect timeout=30.0)'))",
-    "Agenda Center: https://www.manchester.ma.us/AgendaCenter/Search/?term=&CIDs=all&startDate=01/01/2026&endDate=01/27/2027&dateRange=&dateSelector=: HTTPSConnectionPool(host='www.manchester.ma.us', port=443): Max retries exceeded with url: /AgendaCenter/Search/?term=&CIDs=all&startDate=01/01/2026&endDate=01/27/2027&dateRange=&dateSelector= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.manchester.ma.us', port=443) at 0x7a42836da930>, 'Connection to www.manchester.ma.us timed out. (connect timeout=30.0)'))"
-  ],
-  "event_pages_checked": 0,
-  "failed_calendars": [
-    "city calendar",
-    "Agenda Center"
-  ],
+  "calendars": {
+    "Agenda Center": {
+      "filed_by_title": {
+        "count": 0,
+        "rows": []
+      },
+      "listed": 339,
+      "updated_at": "2026-11-29T00:03:43-05:00"
+    },
+    "city calendar": {
+      "listed": 30,
+      "updated_at": "2026-11-29T00:03:43-05:00"
+    }
+  },
+  "errors": [],
+  "event_pages_checked": 12,
+  "failed_calendars": [],
   "filed_with_meeting": {
     "count": 0,
     "listings": []
   },
-  "listed_in_feed": 0,
-  "new_meetings": 0,
-  "renamed": 0,
-  "requests": 8,
+  "listed_in_feed": 369,
+  "new_meetings": 369,
+  "renamed": 4,
+  "requests": 16,
   "seen_once_beside_another": [],
-  "updated_at": "2026-11-28T22:53:52-05:00"
+  "updated_at": "2026-11-29T00:03:43-05:00"
 }
