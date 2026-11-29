@@ -1,46 +1,46 @@
 {
   "town": "manchester",
   "folder": "manchester-nh",
-  "started_at": "2026-11-28T09:06:57+00:00",
-  "finished_at": "2026-11-28T09:14:47+00:00",
-  "engine": "v1.114.0",
+  "started_at": "2026-11-29T09:10:31+00:00",
+  "finished_at": "2026-11-29T09:24:40+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 192.7
+      "seconds": 561.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 168.1
+      "seconds": 172.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 62.1
+      "seconds": 94.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.9
+      "seconds": 20.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.4
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "manchester",
     "sources": "all",
-    "started_at": "2026-11-28T09:06:58+00:00",
+    "started_at": "2026-11-29T09:10:31+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 42.9,
+        "seconds": 43.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.7,
+        "seconds": 14.1,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.4,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -169,9 +169,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "seconds": 11.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
@@ -180,34 +179,31 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "seconds": 0.9,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 22.8,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -255,7 +251,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.9,
+        "seconds": 354.3,
         "cadence": "continuous"
       },
       {
@@ -282,35 +278,35 @@
     {
       "label": "Meetings (city calendar, CivicClerk, and school district calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T04:06:58-05:00",
+      "updated_at": "2026-11-29T04:10:32-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Planning and zoning boards' documents (city website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-11-28T04:07:41-05:00",
+      "updated_at": "2026-11-29T04:11:15-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-28T04:09:57-05:00",
+      "updated_at": "2026-11-29T04:13:54-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-28T04:10:06-05:00",
+      "updated_at": "2026-11-29T04:19:48-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Tax bill (calculated)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-10-30T05:28:52-04:00",
+      "updated_at": "2026-11-29T04:13:17-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -322,7 +318,7 @@
     {
       "label": "City budget",
       "file": "finance/budget.json",
-      "updated_at": "2026-10-30T05:29:03-04:00",
+      "updated_at": "2026-11-29T04:13:29-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -334,7 +330,7 @@
     {
       "label": "School figures",
       "file": "schools/schools.json",
-      "updated_at": "2026-10-30T05:29:02-04:00",
+      "updated_at": "2026-11-29T04:13:28-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -358,13 +354,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-21T14:23:40-05:00",
+      "updated_at": "2026-11-29T04:13:30-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; September 2026 building permits; ACS 2024 5-year estimates",
-      "next": "2026 building permits usually by June 1, 2027; October 2026 building permits usually by December 1, 2026; ACS 2025 5-year estimates usually by December 15, 2026",
+      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates",
+      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
       "behind": null
     },
     {
@@ -394,10 +390,10 @@
     "Correction for Planning Board 2026-11-05: \"Coppas Avenue\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-11-28T10:08:51+00:00",
-  "full_fetch_at": "2026-11-28T09:14:47+00:00",
-  "data_bytes": 23377602,
-  "data_bytes_added": 15972529,
+  "last_good_at": "2026-11-29T09:24:40+00:00",
+  "full_fetch_at": "2026-11-29T09:24:40+00:00",
+  "data_bytes": 23382827,
+  "data_bytes_added": 15976253,
   "activity": {
     "boards": 38,
     "meetings_by_date": {
@@ -420,8 +416,8 @@
     "vote_counts_left_out": 84
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -438,13 +434,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 88,
     "boards": 34,
     "counts": {
       "no_documents": 2,
-      "no_minutes": 0,
+      "no_minutes": 1,
       "pairs": 0,
       "beside": 0
     },
@@ -458,7 +454,12 @@
         "meetings": 3
       }
     ],
-    "no_minutes": [],
+    "no_minutes": [
+      {
+        "board": "Manchester Development Corporation",
+        "meetings": 3
+      }
+    ],
     "pairs": [],
     "beside": [],
     "waiting": {},
@@ -468,7 +469,5 @@
   "officials": {
     "checked_at": "2026-11-22T09:09:54-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-28T10:08:51+00:00",
-  "published_engine": "v1.115.0"
+  }
 }
