@@ -1,46 +1,46 @@
 {
   "town": "springfield",
   "folder": "springfield-ma",
-  "started_at": "2026-11-28T09:37:07+00:00",
-  "finished_at": "2026-11-28T09:40:04+00:00",
-  "engine": "v1.115.0",
+  "started_at": "2026-11-29T09:10:30+00:00",
+  "finished_at": "2026-11-29T09:13:48+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 72.7
+      "seconds": 62.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 52.1
+      "seconds": 54.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.1
+      "seconds": 51.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.7
+      "seconds": 29.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "springfield",
     "sources": "all",
-    "started_at": "2026-11-28T09:37:07+00:00",
+    "started_at": "2026-11-29T09:10:30+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 42.6,
+        "seconds": 42.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -145,7 +145,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.6,
+        "seconds": 4.7,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.8,
+        "seconds": 10.1,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.7,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -207,14 +207,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -222,7 +222,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -239,7 +239,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -247,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -284,14 +284,14 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T04:37:07-05:00",
+      "updated_at": "2026-11-29T04:10:31-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee minutes (school district website)",
       "file": "meetings/sharpschool_status.json",
-      "updated_at": "2026-11-28T04:37:50-05:00",
+      "updated_at": "2026-11-29T04:11:14-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -380,10 +380,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-28T10:09:40+00:00",
-  "full_fetch_at": "2026-11-28T09:40:04+00:00",
-  "data_bytes": 2251291,
-  "data_bytes_added": 1227,
+  "last_good_at": "2026-11-29T09:13:48+00:00",
+  "full_fetch_at": "2026-11-29T09:13:48+00:00",
+  "data_bytes": 2251668,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 47,
     "meetings_by_date": {
@@ -409,8 +409,8 @@
     "vote_counts_left_out": 184
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -427,13 +427,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 146,
     "boards": 42,
     "counts": {
       "no_documents": 1,
-      "no_minutes": 12,
+      "no_minutes": 13,
       "pairs": 0,
       "beside": 0
     },
@@ -453,11 +453,11 @@
         "meetings": 4
       },
       {
-        "board": "Conservation Commission",
-        "meetings": 3
+        "board": "Historical Commission",
+        "meetings": 4
       },
       {
-        "board": "Historical Commission",
+        "board": "Conservation Commission",
         "meetings": 3
       },
       {
@@ -474,6 +474,10 @@
       },
       {
         "board": "Community Preservation Committee",
+        "meetings": 2
+      },
+      {
+        "board": "EMS Commission",
         "meetings": 2
       },
       {
@@ -499,7 +503,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-28T04:23:56-05:00",
+    "at": "2026-11-29T02:28:42-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T04:23:58-05:00"
@@ -507,7 +511,5 @@
   "officials": {
     "checked_at": "2026-11-23T04:14:47-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-28T10:09:40+00:00",
-  "published_engine": "v1.115.0"
+  }
 }
