@@ -1,46 +1,46 @@
 {
   "town": "lawrence",
   "folder": "lawrence-ma",
-  "started_at": "2026-11-28T10:20:32+00:00",
-  "finished_at": "2026-11-28T10:22:32+00:00",
-  "engine": "v1.115.0",
+  "started_at": "2026-11-29T09:19:15+00:00",
+  "finished_at": "2026-11-29T09:21:33+00:00",
+  "engine": "v1.116.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 60.2
+      "seconds": 44.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 27.5
+      "seconds": 29.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.3
+      "seconds": 38.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.9
+      "seconds": 24.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "lawrence",
     "sources": "all",
-    "started_at": "2026-11-28T10:20:32+00:00",
+    "started_at": "2026-11-29T09:19:15+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 30.8,
+        "seconds": 30.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -154,7 +154,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.8,
+        "seconds": 9.0,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.0,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -172,7 +172,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 27 days ago; checked every 30 days"
+        "skipped": "checked 28 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -181,7 +181,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -190,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 27 days ago; checked every 30 days"
+        "skipped": "checked 28 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 27 days ago; checked every 30 days"
+        "skipped": "checked 28 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -208,14 +208,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -223,7 +223,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -240,7 +240,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.9,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -248,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -285,7 +285,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-28T05:20:32-05:00",
+      "updated_at": "2026-11-29T04:19:16-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -379,10 +379,10 @@
     "Correction for City Council 2026-11-04: \"8 Henlow Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-11-28T10:22:32+00:00",
-  "full_fetch_at": "2026-11-28T10:22:32+00:00",
-  "data_bytes": 1398771,
-  "data_bytes_added": 1400,
+  "last_good_at": "2026-11-29T09:21:33+00:00",
+  "full_fetch_at": "2026-11-29T09:21:33+00:00",
+  "data_bytes": 1398693,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 34,
     "meetings_by_date": {
@@ -405,8 +405,8 @@
     "vote_counts_left_out": 7
   },
   "recordings": {
-    "since": "2026-11-21",
-    "until": "2026-11-27",
+    "since": "2026-11-22",
+    "until": "2026-11-28",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -429,13 +429,13 @@
     ]
   },
   "documents": {
-    "since": "2026-08-30",
-    "until": "2026-11-27",
+    "since": "2026-08-31",
+    "until": "2026-11-28",
     "held": 86,
     "boards": 30,
     "counts": {
       "no_documents": 1,
-      "no_minutes": 8,
+      "no_minutes": 10,
       "pairs": 1,
       "beside": 0
     },
@@ -464,6 +464,14 @@
       },
       {
         "board": "City Council Budget and Finance Committee",
+        "meetings": 3
+      },
+      {
+        "board": "Airport Commission",
+        "meetings": 2
+      },
+      {
+        "board": "City Council Personnel and Administration Committee",
         "meetings": 2
       },
       {
@@ -491,7 +499,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-28T04:23:59-05:00",
+    "at": "2026-11-29T02:24:06-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-18T12:29:04-05:00"
