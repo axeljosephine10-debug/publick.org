@@ -16,19 +16,19 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 128.5
+      "seconds": 130.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 45.8
+      "seconds": 44.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.8
+      "seconds": 2.8
     },
     {
       "name": "Check live site",
@@ -373,16 +373,11 @@
   "failing": [],
   "deployed": true,
   "corrections": [
-    "Correction for City Council 2026-10-27: \"A letter opposing that use was approved.\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for Planning Board 2026-11-02: \"Protected Boulevard\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for Planning Board 2026-11-02: \"41 Third Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for City Council 2026-11-03: \"Centerville\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for City Council 2026-11-03: its recording summary was made again after the correction was checked on 2026-11-09, so it isn't shown. Check it again.",
-    "Correction for City Council 2026-11-03: \"57 Weir Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for License Commission 2026-11-05: its recording summary was made again after the correction was checked on 2026-11-09, so it isn't shown. Check it again."
+    "Correction for Planning Board 2026-11-02: \"585 protected Boulevard\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
+    "Correction for Planning Board 2026-11-02: \"41 Third Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-11-30T10:45:02+00:00",
+  "last_good_at": "2026-11-30T21:04:25+00:00",
   "full_fetch_at": "2026-11-30T09:24:46+00:00",
   "data_bytes": 3223623,
   "data_bytes_added": 2,
@@ -454,6 +449,6 @@
     "checked_at": "2026-11-29T04:25:21-05:00",
     "leads": []
   },
-  "published_at": "2026-11-30T10:45:02+00:00",
+  "published_at": "2026-11-30T21:04:25+00:00",
   "published_engine": "v1.117.0"
 }
