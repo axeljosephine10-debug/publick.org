@@ -1,8 +1,8 @@
 {
   "town": "rockport",
   "folder": "rockport-ma",
-  "started_at": "2026-11-30T12:55:59+00:00",
-  "finished_at": "2026-11-30T13:00:41+00:00",
+  "started_at": "2026-11-30T13:10:28+00:00",
+  "finished_at": "2026-11-30T13:15:12+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 236.3
+      "seconds": 237.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 7.4
+      "seconds": 7.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 32.4
+      "seconds": 30.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 6.6
+      "seconds": 8.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "rockport",
     "sources": "all",
-    "started_at": "2026-11-30T12:56:00+00:00",
+    "started_at": "2026-11-30T13:10:29+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.0,
+        "seconds": 60.9,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 3.8,
+        "seconds": 3.7,
         "cadence": "continuous"
       },
       {
@@ -144,7 +144,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 135.4,
+        "seconds": 133.8,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 32.1,
+        "seconds": 35.1,
         "cadence": "continuous"
       },
       {
@@ -292,21 +292,21 @@
     {
       "label": "Meetings (town calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T07:56:00-05:00",
+      "updated_at": "2026-11-30T08:10:29-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Agendas and minutes (Laserfiche)",
       "file": "meetings/laserfiche_status.json",
-      "updated_at": "2026-11-30T07:57:05-05:00",
+      "updated_at": "2026-11-30T08:11:34-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee (district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-11-30T07:57:02-05:00",
+      "updated_at": "2026-11-30T08:11:30-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -384,10 +384,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-30T13:07:31+00:00",
-  "full_fetch_at": "2026-11-30T13:00:41+00:00",
-  "data_bytes": 1165342,
-  "data_bytes_added": 118438,
+  "last_good_at": "2026-11-30T13:15:12+00:00",
+  "full_fetch_at": "2026-11-30T13:15:12+00:00",
+  "data_bytes": 1337406,
+  "data_bytes_added": 89404,
   "activity": {
     "boards": 32,
     "meetings_by_date": {
@@ -400,11 +400,11 @@
     }
   },
   "fact_checks": {
-    "summaries": 80,
-    "ok": 79,
+    "summaries": 109,
+    "ok": 109,
     "failed": 0,
     "weak": 0,
-    "unchecked": 1,
+    "unchecked": 0,
     "not_yet": 0,
     "held_back": 0,
     "entries_not_shown": 0,
@@ -457,19 +457,11 @@
     "pairs": [],
     "beside": [],
     "waiting": {},
-    "backlog": {
-      "laserfiche_status": {
-        "count": 59,
-        "unit": "documents",
-        "newest": "2026-03-26"
-      }
-    }
+    "backlog": {}
   },
   "gemini": null,
   "officials": {
     "checked_at": "2026-11-30T07:36:19-05:00",
     "leads": []
-  },
-  "published_at": "2026-11-30T13:07:31+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
