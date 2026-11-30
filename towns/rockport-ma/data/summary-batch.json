@@ -1,0 +1,654 @@
+{
+  "id": "msgbatch_01UDJwziP46VghTKRDVt3AnY",
+  "sent_at": "2026-11-30T12:35:49+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Library Trustees",
+        "date": "2026-11-30",
+        "body": "Board of Library Trustees"
+      },
+      "doc": {
+        "id": "laserfiche-372396-7abf6806",
+        "sha256": "7abf6806cbc0e4c3e7d47cff4daade80e83565e0e9b686e414aae1dee9c82e16",
+        "file": "laserfiche-372396-7abf6806.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6497/Board-of-Library-Trustees-Agenda-11-30-26-6pm-REVISED-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-12-01",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-372528-39e85747",
+        "sha256": "39e85747d8ec0564aa75e664b6129e45befd903b9ba471eb7dea83932731c106",
+        "file": "laserfiche-372528-39e85747.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6502/Select-Board-Agenda-12-1-26-6pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "laserfiche-372529-fca908f1",
+        "sha256": "fca908f187153ed33da53761d1933eca73ba62250d1b3fb35977dc3cfac5dbca",
+        "file": "laserfiche-372529-fca908f1.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6503/Conservation-Commission-Agenda-12-2-2026-630PM-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Tri-Board: Joint Meeting of the Select Board, School Committee, Finance Committee",
+        "date": "2026-12-02",
+        "body": "Joint Tri-Board"
+      },
+      "doc": {
+        "id": "laserfiche-372527-fc0eda84",
+        "sha256": "fc0eda8474a64f61d1a1b3e4858bd03583eaad0545acec809a5ce240a7788008",
+        "file": "laserfiche-372527-fc0eda84.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6501/Tri-Board-Agenda-12-2-26-730pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Millbrook Meadow Meeting",
+        "date": "2026-12-02",
+        "body": "Millbrook Meadow Committee"
+      },
+      "doc": {
+        "id": "laserfiche-372395-abaddc59",
+        "sha256": "abaddc59cb338ef54e07a4140fcb00339dd8e5820fd2e7e2d058f69325a4641c",
+        "file": "laserfiche-372395-abaddc59.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6496/Millbrook-Meadow-Committee-Agenda-12-02-2026-7-PM-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "laserfiche-372525-87308303",
+        "sha256": "8730830306ce3aff5db209338b6e428a5888d650b08ac323ac741a5835bd6158",
+        "file": "laserfiche-372525-87308303.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6500/Historical-Commission-Agenda-12-03-26-4pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "laserfiche-372539-e9f77d99",
+        "sha256": "e9f77d99e267d2b4fb9c8cede5f6ba424b131779178f735f267d91d5f943df4c",
+        "file": "laserfiche-372539-e9f77d99.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6505/Planning-Board-Agenda-12-3-2026-630pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Affordable Housing Trust Meeting",
+        "date": "2026-12-05",
+        "body": "Affordable Housing Trust"
+      },
+      "doc": {
+        "id": "laserfiche-372532-4b8181a0",
+        "sha256": "4b8181a00ddd10d3ae9f8d59e967eb6691f7724d1291418b4a547479bd1746fb",
+        "file": "laserfiche-372532-4b8181a0.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6504/Affordable-Housing-Trust-Agenda-12-5-26-1030am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-06",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "laserfiche-364671-2284a896",
+        "sha256": "2284a89660a002c3ff3fd25846c3bed87ff3782317e471221eb74c2d39fdcacb",
+        "file": "laserfiche-364671-2284a896.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6344/Rockport-Cultural-Council-Agenda-12-6-26-9am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Town Art Committee Meeting",
+        "date": "2026-11-24",
+        "body": "Town Art Committee"
+      },
+      "doc": {
+        "id": "laserfiche-367752-1e033c56",
+        "sha256": "1e033c56a8a84896c6771f905927462e87ef174f1956c62b08e5f7914c6cd3cf",
+        "file": "laserfiche-367752-1e033c56.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6389/Town-Art-Committee-Agenda-11-24-26-11am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Finance Committee Meeting",
+        "date": "2026-11-23",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "laserfiche-371733-f9b7b072",
+        "sha256": "f9b7b0727f43c1cf35fdd6e9bef6627e4e2be4a80901707147de7e0ce55893df",
+        "file": "laserfiche-371733-f9b7b072.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6482/Finance-Committee-Agenda-11-23-26-530pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-11-20",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-371052-aa7ab9df",
+        "sha256": "aa7ab9df05cd0a558fab161d1ef9c677e9597372b75d05555df02c32bb07d631",
+        "file": "laserfiche-371052-aa7ab9df.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6478/Select-Board-Agenda-11-20-26-930am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-11-19",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "laserfiche-370116-dd8e6d94",
+        "sha256": "dd8e6d94b44139b12a4013830627171fd0c0911aea65236f5615d05e17911423",
+        "file": "laserfiche-370116-dd8e6d94.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6437/Board-of-Health-Agenda-11-19-2026-530PM-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-11-19",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "laserfiche-370117-c708be1d",
+        "sha256": "c708be1da2829ba3a9f9210d5bdb36fe25757fbfa33d59d8b15c72ffcfc52f29",
+        "file": "laserfiche-370117-c708be1d.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6438/Planning-Board-Agenda-11-19-2026-630pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-11-19",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-370913-fe24e736",
+        "sha256": "fe24e7360d1560a0da785e8cdc7eb92151e3c7a9ec4a99bbf85373a4ab0d1d2b",
+        "file": "laserfiche-370913-fe24e736.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6475/Select-Board-Agenda-11-19-26-6pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Rights of Way Committee Meeting",
+        "date": "2026-11-18",
+        "body": "Rights of Way Committee"
+      },
+      "doc": {
+        "id": "laserfiche-370248-7db94819",
+        "sha256": "7db948191f168cdcdf54dcd65cbc798a90fb04ef1c724f16bf04ae15ae6e3218",
+        "file": "laserfiche-370248-7db94819.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6449/Rights-of-Way-Committee-Agenda-11-18-2026-7pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Rockport School Committee Meeting",
+        "date": "2026-11-18",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "laserfiche-370347-eb7d3e8a",
+        "sha256": "eb7d3e8acc8bcdae08f5e17a999b637b19d516781319f37b248b640d8a22e68f",
+        "file": "laserfiche-370347-eb7d3e8a.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6442/School-Committee-Posting-11-18-26-7pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Rockport School Committee Policy Subcommittee Meeting",
+        "date": "2026-11-18",
+        "body": "School Committee Policy Subcommittee"
+      },
+      "doc": {
+        "id": "laserfiche-370221-6e262029",
+        "sha256": "6e262029feb92b79ba4f8555d4488e52c3d884a32e91b5ea1df0a003b99b568e",
+        "file": "laserfiche-370221-6e262029.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6441/Policy-Subcommittee-Meeting-Posting-11-18-26-615pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-11-17",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "laserfiche-370053-96cb43a9",
+        "sha256": "96cb43a9fdd49fc80f6f63abeaae7e0428da0ecbd0d6fffc85fcc0f04458a55f",
+        "file": "laserfiche-370053-96cb43a9.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6435/Council-on-Aging-Agenda-11-17-26-5pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-11-17",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-370252-8f1ade6a",
+        "sha256": "8f1ade6af0e05539c1101fcfe957992f21961de92f860dfb318c113e55159196",
+        "file": "laserfiche-370252-8f1ade6a.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6451/Select-Board-Agenda-11-17-26-6pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-20",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Ad Hoc Water Committee Meeting",
+        "date": "2026-11-16",
+        "body": "Ad Hoc Water Committee"
+      },
+      "doc": {
+        "id": "laserfiche-370052-7ce15e41",
+        "sha256": "7ce15e4150c68d4e973a5ea68659bee07306a8fb2ac020fd32f2d4ccb10d1170",
+        "file": "laserfiche-370052-7ce15e41.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6436/Ad-Hoc-Water-Committee-Agenda-11-16-26-430pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-21",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-11-13",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "laserfiche-369294-28075c0b",
+        "sha256": "28075c0bd56338c53fad60ace7f0ae764fce5efd2033f399c9a5e72c9a52468f",
+        "file": "laserfiche-369294-28075c0b.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6420/Historical-Commission-Agenda-11-13-26-10am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-22",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Rockport Affordable Housing Trust",
+        "date": "2026-11-12",
+        "body": "Affordable Housing Trust"
+      },
+      "doc": {
+        "id": "laserfiche-369297-256cf2a9",
+        "sha256": "256cf2a9049a1f81078e1ddd24e55521ac506f5b246633108dcc44163aacb2f1",
+        "file": "laserfiche-369297-256cf2a9.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6422/Affordable-Housing-Trust-Agenda-11-12-26-630pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-23",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Granite Pier Committee Meeting",
+        "date": "2026-11-12",
+        "body": "Granite Pier Committee"
+      },
+      "doc": {
+        "id": "laserfiche-369241-3abfbc38",
+        "sha256": "3abfbc38a6618ef0c78bada22c930edea74daca9d9d2c0a0bf08cb6a02634a22",
+        "file": "laserfiche-369241-3abfbc38.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6419/Granite-Pier-Committee-Agenda-11-12-26-5pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-24",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Rockport Housing Authority Meeting",
+        "date": "2026-11-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "laserfiche-368829-aaeeb9f0",
+        "sha256": "aaeeb9f0cc3780edbbd33812690c1dfd8cda2e5fe8221540517ef55d58b70a99",
+        "file": "laserfiche-368829-aaeeb9f0.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6404/Housing-Authority-Agenda-11-10-26-530-pm"
+      }
+    },
+    {
+      "custom_id": "doc-25",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Community Preservation Committee Meeting",
+        "date": "2026-11-09",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "laserfiche-367940-fe786759",
+        "sha256": "fe78675982ee3a9bb3e7a2361d216ba0b869bc208a856bc8dfe8f3d987c562da",
+        "file": "laserfiche-367940-fe786759.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6391/Community-Preservation-Committee-Agenda-11-09-26-7pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-26",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-11-08",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "laserfiche-364672-4fa7a741",
+        "sha256": "4fa7a7412ecf445161028e9c7a8f5b240957dc6fd439b9533e7aa77fc6abc617",
+        "file": "laserfiche-364672-4fa7a741.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6345/Rockport-Cultural-Council-Agenda-11-8-26-10am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-27",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-11-05",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "laserfiche-367939-69e5df0a",
+        "sha256": "69e5df0aa8ab96cdfb50cb6d6d43d9b8028eae06762af941cae459e4cecff6c4",
+        "file": "laserfiche-367939-69e5df0a.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6392/Historical-Commission-Agenda-11-05-26-4pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-28",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-11-05",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "laserfiche-366915-2826029b",
+        "sha256": "2826029ba626e07d281931579f17f8894f090864bc916bc0ee605c89af099c0c",
+        "file": "laserfiche-366915-2826029b.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6373/Planning-Board-Agenda-11-5-2026-630-pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-29",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-11-05",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-367872-7c5c334b",
+        "sha256": "7c5c334b80fdc10f413f4b7f94b5705252261bcc1cdd21713a6e5e209c2aaced",
+        "file": "laserfiche-367872-7c5c334b.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6390/Select-Board-Agenda-11-05-26-12-noon-PDF-CANCELED"
+      }
+    },
+    {
+      "custom_id": "doc-30",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Fire Engineers Meeting",
+        "date": "2026-11-04",
+        "body": "Board of Fire Engineers"
+      },
+      "doc": {
+        "id": "laserfiche-367695-4231965f",
+        "sha256": "4231965fbaccf73673ca051e7eae278f2888edb751f43967741e14ee09aa9436",
+        "file": "laserfiche-367695-4231965f.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6387/Board-of-Fire-Engineers-Agenda-11-4-26-630-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-31",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-11-04",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "laserfiche-366964-3e6e35f3",
+        "sha256": "3e6e35f33d54a94672f59b4ac0d2783e7214445ac62e343e29828207da091021",
+        "file": "laserfiche-366964-3e6e35f3.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6376/Conservation-Commission-Agenda-11-4-26--630PM-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-32",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-11-04",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "laserfiche-367707-3f93b4e5",
+        "sha256": "3f93b4e5df18ab20ce2af4fe1b186504d6857048313f8d976a5ce72b3363dd29",
+        "file": "laserfiche-367707-3f93b4e5.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6388/Historical-Commission-Agenda-11-04-26-1pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-33",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Millbrook Meadow Committee Meeting",
+        "date": "2026-11-04",
+        "body": "Millbrook Meadow Committee"
+      },
+      "doc": {
+        "id": "laserfiche-366951-4d31d59f",
+        "sha256": "4d31d59f235ef655ea2d4acb828954c4297b6dec57ce80abaf69d990c28e1222",
+        "file": "laserfiche-366951-4d31d59f.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6374/Millbrook-Meadow-Committeee-Agenda-11-04-26-7pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-34",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Rockport Housing Authority Meeting",
+        "date": "2026-11-03",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "laserfiche-366949-83c76ff1",
+        "sha256": "83c76ff10da30c583fff6f73e5cc394b8f5a03b129c8605ebf62f03f78456ae3",
+        "file": "laserfiche-366949-83c76ff1.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6375/Housing-Authority-Agenda-11-03-26-530-pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-35",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-11-03",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-370224-03137a9c",
+        "sha256": "03137a9cfed06d8a1fa173d072f5469fcbf45531c8f76831e108540f9c589492",
+        "file": "laserfiche-370224-03137a9c.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6383/Select-Board-Agenda-11-03-26-6pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-36",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Granite Pier Committee Meeting",
+        "date": "2026-11-02",
+        "body": "Granite Pier Committee"
+      },
+      "doc": {
+        "id": "laserfiche-365034-3dca84e7",
+        "sha256": "3dca84e721646262dec287769b1d9abc9b33ba1d9f211656d8ebd0ab7fad3559",
+        "file": "laserfiche-365034-3dca84e7.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6349/Granite-Pier-Committee-Agenda-11-02-26-5pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-37",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-10-28",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "laserfiche-364710-8cf02ede",
+        "sha256": "8cf02edeb621bb1889b7310df8aed6a07231933ce03ab96adfd7d890c6b13d52",
+        "file": "laserfiche-364710-8cf02ede.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6346/Zoning-Board-of-Appeals-Agenda--10-28-2026-6pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-38",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Housing Authority Meeting",
+        "date": "2026-10-27",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "laserfiche-365232-47cf228e",
+        "sha256": "47cf228e2b8812be2f682ebc964a4831283da22a2d9fec04fc54c81a1ff2619b",
+        "file": "laserfiche-365232-47cf228e.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6358/Housing-Authority-Agenda-10-27-26-5pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-39",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "DPW Commissioners Meeting",
+        "date": "2026-10-26",
+        "body": "DPW Commissioners"
+      },
+      "doc": {
+        "id": "laserfiche-364811-dcc686c4",
+        "sha256": "dcc686c4bd1e4a2273fb4633475e6d1ab9ae10c740b90e7a81fa36d6d1292d91",
+        "file": "laserfiche-364811-dcc686c4.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6348/DPW-Commissioners-Agenda-10-26-26-10am-PDF"
+      }
+    }
+  ]
+}
