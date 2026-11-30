@@ -1,0 +1,654 @@
+{
+  "id": "msgbatch_01EfQgZf2eSnVSDgbL7Um8UK",
+  "sent_at": "2026-11-30T10:29:10+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Design Review Board",
+        "date": "2026-10-26",
+        "body": "Design Review Board"
+      },
+      "doc": {
+        "id": "15674",
+        "sha256": "25501fa903f7792b3f77adc0ed20adc9e67fd53c3a10347da16c75d50cfeae96",
+        "file": "15674.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15674"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-20",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202611181442-02118b6b",
+        "sha256": "02118b6b96b9947a45dcc7dce30c8649a2b055254007316d66f63e9b372fdaa3",
+        "file": "sharpschool-202611181442-02118b6b.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=X7RVBfVO"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors",
+        "date": "2026-10-16",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "15701",
+        "sha256": "36df463f540577cc74703ccdedf24c0a57a86abc95619a864c413af8e23aed84",
+        "file": "15701.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15701"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-10-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "15624",
+        "sha256": "35c86c59c7e403f12fc004e8927004d5859d6f2b166a3b78cfc463425b90dcfd",
+        "file": "15624.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15624"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-06",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202610211941-44dbe03b",
+        "sha256": "44dbe03b883a44f7a697898d6e0fe5a11789f354411e0e27666e46dac9f0e324",
+        "file": "sharpschool-202610211941-44dbe03b.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=QuNIBfUZ"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission",
+        "date": "2026-10-05",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "15664",
+        "sha256": "43b26cba49bf6e727b3986a36c8477c86ac2b733497bc3cb3028745c74b098eb",
+        "file": "15664.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15664"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Select Board Subcommittee Meeting",
+        "date": "2026-10-05",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15571",
+        "sha256": "23c3438b9bb0b29b2ec36f8ab08f163b27ba4c796bb7b39f0ba0bafa5a55b918",
+        "file": "15571.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15571"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-10-01",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "15633",
+        "sha256": "07ae81c89588d5a449ee940b788c60dae838692db9cea85a9608aebddc32d8fc",
+        "file": "15633.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15633"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Finance Committee",
+        "date": "2026-09-30",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "15569",
+        "sha256": "b01c1de8411a12de1eda7b23d74858052e78b8dd86e7c00fed66358c644bf331",
+        "file": "15569.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15569"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board Subcommittee Meeting",
+        "date": "2026-09-30",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15552",
+        "sha256": "0fa8533c855e9244040dfeee5b2cecf612277a328305452072b9bbe86b3f3868",
+        "file": "15552.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15552"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Design Review Board",
+        "date": "2026-09-28",
+        "body": "Design Review Board"
+      },
+      "doc": {
+        "id": "15613",
+        "sha256": "58177696249cd884f70862486e3d3e4f58531a3c86cc79db6ae9568c10519069",
+        "file": "15613.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15613"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Board of Assessors",
+        "date": "2026-09-25",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "15605",
+        "sha256": "de79bdc185b3e6b8adb97d7982ebd2cb09f37ceb9057a9ecc8e64d627047863e",
+        "file": "15605.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15605"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Board of Health",
+        "date": "2026-09-24",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "15678",
+        "sha256": "66feb6095bff21465ccec2c9ce877b855d5338fab234e09ad5d0a79cb13e0fdf",
+        "file": "15678.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15678"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-09-24",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "15623",
+        "sha256": "b01479c8a882b42ebfd3cd7f2cfb9e86b98e6f83e33bf9d35eb6aa33b2953324",
+        "file": "15623.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15623"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Park & Recreation Commission",
+        "date": "2026-09-24",
+        "body": "Park and Recreation Commission"
+      },
+      "doc": {
+        "id": "15693",
+        "sha256": "bc397df55f826553dcd2e8d568e322f4728770cc657f2d4fdfcb6061613cee0f",
+        "file": "15693.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15693"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Finance Committee",
+        "date": "2026-09-23",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "15568",
+        "sha256": "a2fe992b745ef4420626c1c19de5ec0e89ffa9878611f783a8b364048819003f",
+        "file": "15568.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15568"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-09-23",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "15632",
+        "sha256": "930089e93aa9a483a3a7eda1570751a682838ea2cc69424adef235c4c68e2399",
+        "file": "15632.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15632"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Charles River Public Health District Advisory Board",
+        "date": "2026-09-22",
+        "body": "Charles River Public Health District Advisory Board"
+      },
+      "doc": {
+        "id": "15688",
+        "sha256": "10c855be537a9e4b9749218edacc4d2867c368b61b4a4862b8214caa9f6795b2",
+        "file": "15688.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15688"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board",
+        "date": "2026-09-22",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15615",
+        "sha256": "19b4ed9501e357a8d5514e5aef8565a55a9faf0a7c1c928b707626c914f1c094",
+        "file": "15615.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15615"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-09-17",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "15670",
+        "sha256": "68b4b7d133852e101dd99cbe908f201a7155c5e187b153eeaf5ebedbffd8a3ca",
+        "file": "15670.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15670"
+      }
+    },
+    {
+      "custom_id": "doc-20",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-09-16",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "15684",
+        "sha256": "e78fa51c06ad646d3e4b5ceb2832b296d95c6c50e5746e2e7cf9a6bd49f9d8d1",
+        "file": "15684.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15684"
+      }
+    },
+    {
+      "custom_id": "doc-21",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-09-15",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15594",
+        "sha256": "fb1f8ca42b54f0830e40974a1846afc3be934128f41c80238cddfb3795f93b26",
+        "file": "15594.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15594"
+      }
+    },
+    {
+      "custom_id": "doc-22",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-09-15",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202610071458-5fcffd4f",
+        "sha256": "5fcffd4f6e5ccfeee1df612342c3657c248b79917a137b41450936ed10e5e513",
+        "file": "sharpschool-202610071458-5fcffd4f.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=rkRDBRK%2b"
+      }
+    },
+    {
+      "custom_id": "doc-23",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Park & Recreation Commission",
+        "date": "2026-09-14",
+        "body": "Park and Recreation Commission"
+      },
+      "doc": {
+        "id": "15536",
+        "sha256": "6e8907c0577b3a2ed92e32d8b4a77b93c784b203dcdc3a0d8f76b65f2aa978f6",
+        "file": "15536.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15536"
+      }
+    },
+    {
+      "custom_id": "doc-24",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board Subcommittee Meeting",
+        "date": "2026-09-14",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15532",
+        "sha256": "2a78add0d2a855117cbca4ac404fbb4d05b41e2e8389e5d4f4add57156f8bdfc",
+        "file": "15532.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15532"
+      }
+    },
+    {
+      "custom_id": "doc-25",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Board of Assessors",
+        "date": "2026-09-10",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "15529",
+        "sha256": "760da3d83414041d0fc6a5dc81d69b9043c382c23a10eb7d882d03133d4814c8",
+        "file": "15529.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15529"
+      }
+    },
+    {
+      "custom_id": "doc-26",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-09-10",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "15622",
+        "sha256": "3a9dd5cff652574c1652f178de144df2d0a8dc02c4c3806398ff4d907bd7c0a2",
+        "file": "15622.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15622"
+      }
+    },
+    {
+      "custom_id": "doc-27",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Council on Aging",
+        "date": "2026-09-10",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "15562",
+        "sha256": "a98d02c7e1ea454c8996538b0ff2a6a431a02f74def06218afda9820254947c5",
+        "file": "15562.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15562"
+      }
+    },
+    {
+      "custom_id": "doc-28",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-09-10",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15636",
+        "sha256": "4d4e12649b6249ff3f5e65ec511e1523eef34e4e40c152ef71a429671d567dfe",
+        "file": "15636.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15636"
+      }
+    },
+    {
+      "custom_id": "doc-29",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board Subcommittee Meeting",
+        "date": "2026-09-09",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15531",
+        "sha256": "bbd330aeefb6eada0736bbec535034d17f3a237558449b131cc61d8747597deb",
+        "file": "15531.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15531"
+      }
+    },
+    {
+      "custom_id": "doc-30",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board",
+        "date": "2026-09-08",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15614",
+        "sha256": "cdd9f7705662c96330c6a9024aa551967600bf0ad405f8d9062cd94015f84065",
+        "file": "15614.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15614"
+      }
+    },
+    {
+      "custom_id": "doc-31",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-09-02",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "15518",
+        "sha256": "2f924c1115a804fc92b791961712cae570dc7d729b6dbe6fc0a0cca3f845eac0",
+        "file": "15518.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15518"
+      }
+    },
+    {
+      "custom_id": "doc-32",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-09-01",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15593",
+        "sha256": "5504e42cfd31012db34d88738443664b232992a86cfe4dbd2bb7ead3455c0818",
+        "file": "15593.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15593"
+      }
+    },
+    {
+      "custom_id": "doc-33",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Historical Commission",
+        "date": "2026-08-31",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "15630",
+        "sha256": "e092347a4e02583ca256f780c0ba134084f21a990010d73d5b6713729f6ac24a",
+        "file": "15630.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15630"
+      }
+    },
+    {
+      "custom_id": "doc-34",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Select Board Subcommittee Meeting",
+        "date": "2026-08-31",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15465",
+        "sha256": "5bcfca4d101e51c18bf52f069563577093c0dd6742c8f4a70ed0ba7527288fca",
+        "file": "15465.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15465"
+      }
+    },
+    {
+      "custom_id": "doc-35",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-08-27",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "15491",
+        "sha256": "4c6d2d25909a37f53d2c04ef159c0402076e4feb582fbbce7ff26e751a282e3e",
+        "file": "15491.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15491"
+      }
+    },
+    {
+      "custom_id": "doc-36",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-08-26",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202609171510-6c13757c",
+        "sha256": "6c13757c62e08802841c50207dcb9f0a1fb5950b1a2830ec31f38de9fa7f3dae",
+        "file": "sharpschool-202609171510-6c13757c.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=hXo6BUCA"
+      }
+    },
+    {
+      "custom_id": "doc-37",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Charles River Public Health District Advisory Board",
+        "date": "2026-08-25",
+        "body": "Charles River Public Health District Advisory Board"
+      },
+      "doc": {
+        "id": "15535",
+        "sha256": "bcfaaf9ac4ee08f843fa16a25a3cfd51be0a270b54a378d3f8b422e5bf8d8843",
+        "file": "15535.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15535"
+      }
+    },
+    {
+      "custom_id": "doc-38",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-08-25",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "15442",
+        "sha256": "816ea172d77839a3e9cfb7c27db00f62c475acfd18e4199afc08fd6b778a12a9",
+        "file": "15442.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15442"
+      }
+    },
+    {
+      "custom_id": "doc-39",
+      "kind": "minutes",
+      "older": true,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-08-25",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15592",
+        "sha256": "da6662f4596c4669534fe1fecea4344ef4bb512aac49799f95dab79c3dbac6e2",
+        "file": "15592.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15592"
+      }
+    }
+  ]
+}
