@@ -1,8 +1,8 @@
 {
   "town": "needham",
   "folder": "needham-ma",
-  "started_at": "2026-11-30T10:09:06+00:00",
-  "finished_at": "2026-11-30T10:34:45+00:00",
+  "started_at": "2026-11-30T10:43:56+00:00",
+  "finished_at": "2026-11-30T10:56:13+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,53 +10,53 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 1470.0
+      "seconds": 664.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 35.8
+      "seconds": 33.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 36.4
+      "seconds": 32.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.7
+      "seconds": 5.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "needham",
     "sources": "all",
-    "started_at": "2026-11-30T10:09:07+00:00",
+    "started_at": "2026-11-30T10:43:56+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 56.3,
+        "error": "exited with status 1",
+        "seconds": 252.4,
         "cadence": "continuous"
       },
       {
         "name": "Fetch minutes",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 1057.9,
+        "error": "exited with status 1",
+        "seconds": 253.7,
         "cadence": "continuous"
       },
       {
@@ -154,7 +154,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 44.3,
+        "seconds": 6.5,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 48.5,
+        "seconds": 39.5,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -178,47 +178,52 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -243,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.1,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -259,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 228.4,
+        "seconds": 108.9,
         "cadence": "continuous"
       },
       {
@@ -276,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 0.9,
+        "seconds": 0.8,
         "cadence": "continuous"
       }
     ]
@@ -293,21 +298,21 @@
     {
       "label": "School Committee minutes (school district website)",
       "file": "meetings/sharpschool_status.json",
-      "updated_at": "2026-11-30T05:27:41-05:00",
+      "updated_at": "2026-11-30T05:52:23-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T05:29:47-05:00",
+      "updated_at": "2026-11-30T05:53:11-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T05:33:36-05:00",
+      "updated_at": "2026-11-30T05:55:00-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -396,10 +401,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-30T10:45:38+00:00",
-  "full_fetch_at": "2026-11-30T10:34:45+00:00",
-  "data_bytes": 1903505,
-  "data_bytes_added": 1843932,
+  "last_good_at": "2026-11-30T10:56:13+00:00",
+  "full_fetch_at": "2026-11-30T10:56:13+00:00",
+  "data_bytes": 3543205,
+  "data_bytes_added": 2360569,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
@@ -411,15 +416,15 @@
     }
   },
   "fact_checks": {
-    "summaries": 0,
-    "ok": 0,
-    "failed": 0,
-    "weak": 0,
-    "unchecked": 0,
+    "summaries": 40,
+    "ok": 34,
+    "failed": 4,
+    "weak": 1,
+    "unchecked": 1,
     "not_yet": 0,
-    "held_back": 0,
-    "entries_not_shown": 0,
-    "vote_counts_left_out": 0
+    "held_back": 4,
+    "entries_not_shown": 5,
+    "vote_counts_left_out": 8
   },
   "recordings": {
     "since": "2026-11-23",
@@ -459,7 +464,7 @@
       "no_documents": 4,
       "no_minutes": 0,
       "pairs": 0,
-      "beside": 10
+      "beside": 5
     },
     "no_documents": [
       {
@@ -493,11 +498,6 @@
         "other": "Community Preservation Committee"
       },
       {
-        "date": "2026-11-18",
-        "board": "Community Preservation Committee",
-        "other": "Trustees of Memorial Park"
-      },
-      {
         "date": "2026-11-17",
         "board": "Minuteman School Committee",
         "other": "Norfolk County Conservation District and School Committee"
@@ -511,26 +511,6 @@
         "date": "2026-11-12",
         "board": "Transportation Safety Committee",
         "other": "Conservation Commission"
-      },
-      {
-        "date": "2026-11-12",
-        "board": "Conservation Commission",
-        "other": "Transportation Safety Committee"
-      },
-      {
-        "date": "2026-11-10",
-        "board": "Library Board of Trustees",
-        "other": "Planning Board"
-      },
-      {
-        "date": "2026-11-09",
-        "board": "Town-Financed Community Housing Oversight Committee",
-        "other": "Mobility Planning & Coordination Committee"
-      },
-      {
-        "date": "2026-11-09",
-        "board": "Mobility Planning & Coordination Committee",
-        "other": "Town-Financed Community Housing Oversight Committee"
       }
     ],
     "waiting": {},
@@ -546,7 +526,5 @@
         "none": true
       }
     ]
-  },
-  "published_at": "2026-11-30T10:45:38+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
