@@ -16,12 +16,12 @@
   "source_sha256": "955632b4d7f8fbd737c8abd33dc39f125bb6662a82c7626fdcc8f05d01b389a7",
   "source_hash": "23c22ac57d743df87a9a6cd1d003d0238c2debb34eb5351ac4d6af91ad7d9ba8",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 3: The English says \"Watershed districts overlay parcel monitoring\". The Spanish drops \"districts\" and renders \"overlay\" as \"zonas de cuenca superpuestas\", which describes the watershed zones as overlapping. In the English the overlay is a zoning layer applied to the parcels. A reader would take it to mean something different, so this is a mistranslation.; summary: The English says \"watershed overlay parcel monitoring\". The Spanish says \"parcelas en zonas de cuenca superpuestas\", which describes overlapping watershed zones rather than an overlay zoning district. This changes the meaning.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-30T08:31:45-05:00",
+  "generated_at": "2026-11-30T08:32:50-05:00",
   "reviewed": [
     "0c1fce5765e85f3d",
     "0efc1b2c067b8e06",
@@ -29,6 +29,7 @@
     "620fe884b0ec5b23",
     "a8aab8e576639759",
     "b07f1fc3e05ebbfe",
+    "b4faad00bcddb2f4",
     "b9ee1dfc27153147"
   ]
 }

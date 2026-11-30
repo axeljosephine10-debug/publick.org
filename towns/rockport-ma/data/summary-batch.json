@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Ly9zXrGSpuGxR4u9iuDEvr",
-  "sent_at": "2026-11-30T13:31:54+00:00",
+  "id": "msgbatch_016oW1V1dAkD8EU89aptai9p",
+  "sent_at": "2026-11-30T13:37:03+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,269 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
       "older": false,
+      "source_hash": "c14833fed6a18868a355ff5db7f6004e031380c472d43a3570a4d5ad6151c8bb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Rockport School Committee Meeting",
         "date": "2026-11-18",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "55efbd3253607c1dfb8243b3790b02184871c7e7e8fd2158a87cdd2a5a2f9da5"
-          },
-          {
-            "sha256": "eb7d3e8acc8bcdae08f5e17a999b637b19d516781319f37b248b640d8a22e68f"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-1ZazPwyykqI",
-        "sha256": "25ea663cca71bfe9b6e4bb5c59c2c668bee2216bd91fed3e91dc149afbf38e2e",
-        "file": "youtube-1ZazPwyykqI.txt",
-        "source_url": "https://www.youtube.com/watch?v=1ZazPwyykqI"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a850cea2196205d622d13367a96b84fe1555784b2ce45a7ed6812d2e2b6def99",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Millbrook Meadow Committee Meeting",
-        "date": "2026-09-02",
-        "body": "Millbrook Meadow Committee"
-      },
-      "doc": {
-        "id": "laserfiche-353451-4111f7df",
-        "sha256": "4111f7df198e905c39022456cc933b3668ea0a065475e31e9323ed3188b5e765"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f30f8a675d792509b108f9cfd440d0993bc455b4387c255c35e3eceae5a823f2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-09-02",
         "body": "School Committee"
       },
       "doc": {
-        "id": "laserfiche-354012-00860be5",
-        "sha256": "00860be5a3dfed0e1b8dc11c4c22d6318087c693a9dfd9d3de31ce6d452d6656"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b935b51df706c9c6976b822deb868626641ddc6cd04ad000cb14a3c4ad396c0f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-08-27",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "laserfiche-353550-82255d52",
-        "sha256": "82255d52ef72fe17a8f7ff7839b2840e72ae7739258f1a73700154683c85faa4"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e081141d2e12838f65916fe65005d31ed5773d57b4fe290120acd6f7d9d02e88",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-08-26",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "laserfiche-353088-f5d45c40",
-        "sha256": "f5d45c403f4da16ae115e2b1bfca0e277cca4292a06261e47aeef738fbc915cb"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b7eaaf464ac72434070de3f6d322dc826e18c2773852a555b6c915081a86db2c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Granite Pier Committee Meeting",
-        "date": "2026-08-24",
-        "body": "Granite Pier Committee"
-      },
-      "doc": {
-        "id": "laserfiche-352560-66b79264",
-        "sha256": "66b792642f620383b5786b557b56cbb2d19986c25151dc9d215e33359c3051e9"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "aab6d4e399edd983f3fa12fddcd6107061cdea4aa8e7001484612ada1945512e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Rights of Way Committee Meeting",
-        "date": "2026-08-19",
-        "body": "Rights of Way Committee"
-      },
-      "doc": {
-        "id": "laserfiche-351538-bc63ce8f",
-        "sha256": "bc63ce8ff1f4a1442251705f0b157d915ff02b7a04d9777d092fee10f35cf38d"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4c5d32a62dd4eace1f6c3e0e37ceea6a3d3bbf57df74798c881107cf3f809c1e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board Meeting",
-        "date": "2026-08-18",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "laserfiche-351537-2f0b6198",
-        "sha256": "2f0b6198a4ba5202f8e24493696afc35dcbb9dcb8cc6538e4b984a72438c73de"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "23c22ac57d743df87a9a6cd1d003d0238c2debb34eb5351ac4d6af91ad7d9ba8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Ad Hoc Water Committee Meeting",
-        "date": "2026-08-17",
-        "body": "Ad Hoc Water Committee"
-      },
-      "doc": {
-        "id": "laserfiche-351207-955632b4",
-        "sha256": "955632b4d7f8fbd737c8abd33dc39f125bb6662a82c7626fdcc8f05d01b389a7"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6eaed4f768e4baf322c5d5eaf32da49a01ed9e35eb72861cc0c3ba6134752351",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-08-12",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "laserfiche-350514-ac766091",
-        "sha256": "ac7660917c39e9a227fbfd05875c9499bbc39037d42c0d585301fc06cc59b7ad"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4d41fd40b68d11ff376463cdce8825ac9b7c76cd6b78a114bef5e233092d646b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historical Commission Meeting",
-        "date": "2026-08-06",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "laserfiche-350284-959d3168",
-        "sha256": "959d316887f9fafab01a5f1666af0f4c237ad8bc95adb9df798283fed1276040"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0e50a73f582d5f4422f9a9b3ccde6c4c9c113d9565e0f224cc7d13745f95088d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-08-06",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "laserfiche-350285-22f3a6ca",
-        "sha256": "22f3a6ca9b89e076fd6f8422223819e05856b1ea8e841fef13d3dcc1a414e015"
+        "id": "youtube-1ZazPwyykqI",
+        "sha256": "25ea663cca71bfe9b6e4bb5c59c2c668bee2216bd91fed3e91dc149afbf38e2e"
       }
     }
   ]
