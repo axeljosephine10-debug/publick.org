@@ -16,19 +16,19 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 30.4
+      "seconds": 28.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.8
+      "seconds": 30.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.4
+      "seconds": 2.0
     },
     {
       "name": "Check live site",
@@ -374,12 +374,10 @@
   "deployed": true,
   "corrections": [
     "Correction for City Council 2026-10-20: \"66 Jackson Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for City Council 2026-11-04: \"$7,881,647\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for City Council 2026-11-04: its recording summary was made again after the correction was checked on 2026-11-09, so it isn't shown. Check it again.",
-    "Correction for City Council 2026-11-04: \"8 Henlow Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
+    "Correction for City Council 2026-11-04: \"$7,881,647\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-11-30T10:42:34+00:00",
+  "last_good_at": "2026-11-30T21:02:29+00:00",
   "full_fetch_at": "2026-11-30T09:12:43+00:00",
   "data_bytes": 1398961,
   "data_bytes_added": 2,
@@ -508,6 +506,6 @@
     "checked_at": "2026-11-28T05:21:27-05:00",
     "leads": []
   },
-  "published_at": "2026-11-30T10:42:34+00:00",
+  "published_at": "2026-11-30T21:02:29+00:00",
   "published_engine": "v1.117.0"
 }
