@@ -1,6 +1,6 @@
 {
   "headline": "Nueve peticiones de tránsito, incluidas medidas para calmar el tránsito en East Forest Park, cambios de estacionamiento prohibido en Abbott Street y una señal de alto en Dwight Road.",
-  "summary": "Se listan solicitudes de cruces peatonales para la Springfield Commonwealth Academy y el D'Amour Cancer Center. Otras peticiones piden señales de alto, cambios de estacionamiento y medidas para calmar el tránsito.",
+  "summary": "Se listan solicitudes de cruce peatonal para la Springfield Commonwealth Academy y el D'Amour Cancer Center. Otros piden señales de alto, cambios de estacionamiento y medidas para calmar el tránsito.",
   "items": [
     "26-32 Petición para calmar el tránsito, East Forest Park",
     "26-41 Estacionamiento prohibido, Abbott Street desde Plumtree Rd. hasta Sumner Ave.",
@@ -16,16 +16,15 @@
   "kind": "agenda",
   "source_sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d",
   "source_hash": "0289cf58fc626bd40aa8abd6182bade0a18ea33b6278e407492c3ad8141f77c0",
-  "check": "ok",
-  "review": "ok",
-  "attempts": 1,
+  "check": "summary: Crosswalk not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-25T16:55:10-05:00",
+  "generated_at": "2026-12-01T00:42:37-05:00",
   "reviewed": [
     "0d5e413c68b8846c",
-    "3137eabafecbfa72",
     "56769de7e122609c",
     "5fddd4f9b8411972",
     "738458aca3b4db77",
