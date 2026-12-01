@@ -1,0 +1,62 @@
+{
+  "id": "msgbatch_016nQntWx29AnH7Wkv7hbgQv",
+  "sent_at": "2026-12-01T02:17:28+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "boardbook-774093-agenda-261d6ca3",
+        "sha256": "261d6ca304026b63e63cdfc7230130dd904a17954b51615900126b01128a5699",
+        "file": "boardbook-774093-agenda-261d6ca3.pdf",
+        "source_url": "https://meetings.boardbook.org/Public/Agenda/bristol?meeting=774093"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Special Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "boardbook-780270-agenda-5570b771",
+        "sha256": "5570b771dfeb0851935fcdba5f2b5f47cc38dbb54d7ab64971aa9028e49cebe9",
+        "file": "boardbook-780270-agenda-5570b771.pdf",
+        "source_url": "https://meetings.boardbook.org/Public/Agenda/bristol?meeting=780270"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Education School Safety Committee Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Education School Safety Committee"
+      },
+      "doc": {
+        "id": "boardbook-774090-agenda-6e218b5d",
+        "sha256": "6e218b5df6c8abd593c5c70220c0d86f0974b5c541ebfdb9460a9b6778ba8994",
+        "file": "boardbook-774090-agenda-6e218b5d.pdf",
+        "source_url": "https://meetings.boardbook.org/Public/Agenda/bristol?meeting=774090"
+      }
+    }
+  ]
+}
