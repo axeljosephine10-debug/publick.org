@@ -1,0 +1,46 @@
+{
+  "id": "msgbatch_01FNYohKgoLAkurWqv6pGsgX",
+  "sent_at": "2026-12-01T02:13:31+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-12-03",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "1190",
+        "sha256": "ebefa9a91d4c3f60f4271dfc765994de456ee121962804e5d842561ece51e0fd",
+        "file": "1190.pdf",
+        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1190"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "1191",
+        "sha256": "2cd6b5bfaf00a0fb90fd8757e514ea8d19261eab3dc4c08dfb9d17696061a436",
+        "file": "1191.pdf",
+        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1191"
+      }
+    }
+  ]
+}
