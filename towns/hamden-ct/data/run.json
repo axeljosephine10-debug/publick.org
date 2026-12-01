@@ -1,8 +1,8 @@
 {
   "town": "hamden",
   "folder": "hamden-ct",
-  "started_at": "2026-11-30T09:23:53+00:00",
-  "finished_at": "2026-11-30T09:32:55+00:00",
+  "started_at": "2026-12-01T02:19:41+00:00",
+  "finished_at": "2026-12-01T02:23:20+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 355.6
+      "seconds": 99.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 85.0
+      "seconds": 76.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 64.3
+      "seconds": 37.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.0
+      "seconds": 5.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "hamden",
     "sources": "all",
-    "started_at": "2026-11-30T09:23:54+00:00",
+    "started_at": "2026-12-01T02:19:41+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 42.6,
+        "seconds": 57.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 3.8,
+        "seconds": 3.5,
         "cadence": "continuous"
       },
       {
@@ -140,6 +140,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -153,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.9,
+        "seconds": 25.7,
         "cadence": "continuous"
       },
       {
@@ -161,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -171,15 +180,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "skipped": "checked 29 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -188,23 +198,25 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "skipped": "checked 29 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -219,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -236,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -244,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -252,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 247.9,
+        "seconds": 8.3,
         "cadence": "continuous"
       },
       {
@@ -269,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.0,
+        "seconds": 0.9,
         "cadence": "continuous"
       }
     ]
@@ -279,21 +291,21 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T04:23:54-05:00",
+      "updated_at": "2026-11-30T21:19:41-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T04:25:40-05:00",
+      "updated_at": "2026-11-30T21:21:11-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T04:29:48-05:00",
+      "updated_at": "2026-11-30T21:21:19-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -382,21 +394,21 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:13:47+00:00",
-  "full_fetch_at": "2026-11-30T09:32:55+00:00",
-  "data_bytes": 5912509,
-  "data_bytes_added": 2546440,
+  "last_good_at": "2026-12-01T02:23:20+00:00",
+  "full_fetch_at": "2026-12-01T02:23:20+00:00",
+  "data_bytes": 5921394,
+  "data_bytes_added": 2555502,
   "activity": {
-    "boards": 51,
+    "boards": 52,
     "meetings_by_date": {
-      "2026-11-30": 2,
       "2026-12-01": 2,
-      "2026-12-02": 5,
+      "2026-12-02": 6,
       "2026-12-03": 2,
       "2026-12-07": 2,
       "2026-12-08": 6,
       "2026-12-09": 4,
-      "2026-12-10": 2
+      "2026-12-10": 2,
+      "2026-12-14": 2
     }
   },
   "fact_checks": {
@@ -429,13 +441,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
-    "held": 141,
-    "boards": 47,
+    "since": "2026-09-02",
+    "until": "2026-11-30",
+    "held": 139,
+    "boards": 48,
     "counts": {
       "no_documents": 1,
-      "no_minutes": 2,
+      "no_minutes": 1,
       "pairs": 0,
       "beside": 1
     },
@@ -448,10 +460,6 @@
     "no_minutes": [
       {
         "board": "Board of Education Finance Committee",
-        "meetings": 2
-      },
-      {
-        "board": "Board of Education Operations Committee",
         "meetings": 2
       }
     ],
@@ -470,7 +478,5 @@
   "officials": {
     "checked_at": "2026-11-24T06:08:30-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:13:47+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
