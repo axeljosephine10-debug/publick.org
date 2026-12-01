@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01UVK9Xh48uQQVCU2eu9Xbpr",
-  "sent_at": "2026-12-01T02:30:23+00:00",
+  "id": "msgbatch_019wsPGm7ztDbBD7sWM8xFWZ",
+  "sent_at": "2026-12-01T02:49:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,9 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "ef8347d76f5cd8732bdbbc4e224a6158aeed427e5b2713a6f5760451a8d55418",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Special Meeting",
         "date": "2026-12-07",
@@ -21,15 +29,21 @@
       },
       "doc": {
         "id": "8540-202611301324",
-        "sha256": "a0fd836a89a128dd975d51cbf4e68c85c8590afa41b68512a6a056f0b1791376",
-        "file": "8540-202611301324.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12072026-8540"
+        "sha256": "a0fd836a89a128dd975d51cbf4e68c85c8590afa41b68512a6a056f0b1791376"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "e3c25b5c85695c0d457eb065f8f2ae9a0179f06973980f6c70e4c32bf8e465ec",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
         "date": "2026-11-17",
@@ -37,15 +51,21 @@
       },
       "doc": {
         "id": "agendacenter-8519",
-        "sha256": "a173b1879e9461bbbeddcd0113594ce9f65a41e5e8c76a785923964df135c914",
-        "file": "agendacenter-8519.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11172026-8519"
+        "sha256": "a173b1879e9461bbbeddcd0113594ce9f65a41e5e8c76a785923964df135c914"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "01ed938a69672f3e09bb458f92d822a0f5dfeaa6a95ed65592afd7c90bc15b1b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs co-posted with the Committee of the Whole November16, 2026",
         "date": "2026-11-16",
@@ -53,15 +73,21 @@
       },
       "doc": {
         "id": "agendacenter-8484",
-        "sha256": "1721d7a8bc24b6e482369305d60d46508bf2e930380db5dc0e5b34aa4f40b0d7",
-        "file": "agendacenter-8484.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11162026-8484"
+        "sha256": "1721d7a8bc24b6e482369305d60d46508bf2e930380db5dc0e5b34aa4f40b0d7"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "d0f80cc3170754fa7c605a679a7c5dff0b9e9c1757eaa0dc13c333f5d8645ffc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Salem City Council Regular Meeting November 12, 2026",
         "date": "2026-11-12",
@@ -69,15 +95,21 @@
       },
       "doc": {
         "id": "agendacenter-8512",
-        "sha256": "d32e090b2cf51a12909f66df802b41bc11a6f1ea9fd51f24105e649ae25123c1",
-        "file": "agendacenter-8512.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11122026-8512"
+        "sha256": "d32e090b2cf51a12909f66df802b41bc11a6f1ea9fd51f24105e649ae25123c1"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "de998e79f9f8a5c8e8b586eb04415cee4d75b36c9b6c4672661c6e2c71dc0616",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council",
         "date": "2026-10-22",
@@ -85,15 +117,21 @@
       },
       "doc": {
         "id": "agendacenter-8474",
-        "sha256": "2095f0b5d338188f5063397a36539210beb3f9b89911419ad8f5d24b6a0285c5",
-        "file": "agendacenter-8474.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_10222026-8474"
+        "sha256": "2095f0b5d338188f5063397a36539210beb3f9b89911419ad8f5d24b6a0285c5"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "b6541345abcb9ec5937629950629c2c7905d6f605380843205c65c844a45b253",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
         "date": "2026-10-21",
@@ -101,15 +139,21 @@
       },
       "doc": {
         "id": "agendacenter-8471",
-        "sha256": "684289cafef96061d1da24cb93820d9fc57141cd1c991c62a89d4e51cfbf2a15",
-        "file": "agendacenter-8471.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_10212026-8471"
+        "sha256": "684289cafef96061d1da24cb93820d9fc57141cd1c991c62a89d4e51cfbf2a15"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "0d5a9b53044c0e50adee8679a9c5e337e50d26ab497613ab521a96a1fd37bd38",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
         "date": "2026-09-15",
@@ -117,15 +161,21 @@
       },
       "doc": {
         "id": "agendacenter-8423",
-        "sha256": "291569df04c9bfd21683cc1e5ff1c411301e8550d281ee90488be815d4f248b3",
-        "file": "agendacenter-8423.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_09152026-8423"
+        "sha256": "291569df04c9bfd21683cc1e5ff1c411301e8550d281ee90488be815d4f248b3"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "older": true,
+      "older": false,
+      "source_hash": "e6bf55f1e1a3cee962ad16ef7a9f65daf093ff5e5c50e651bb7af7ece57e9aa6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
         "date": "2026-07-21",
@@ -133,9 +183,7 @@
       },
       "doc": {
         "id": "agendacenter-8306",
-        "sha256": "d9aab951816825ade35aeefc47d36779e6f82025c5c1db7de23ebc2949239684",
-        "file": "agendacenter-8306.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_07212026-8306"
+        "sha256": "d9aab951816825ade35aeefc47d36779e6f82025c5c1db7de23ebc2949239684"
       }
     }
   ]
