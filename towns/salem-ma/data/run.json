@@ -1,8 +1,8 @@
 {
   "town": "salem",
   "folder": "salem-ma",
-  "started_at": "2026-11-30T09:47:29+00:00",
-  "finished_at": "2026-11-30T09:59:18+00:00",
+  "started_at": "2026-12-01T02:28:29+00:00",
+  "finished_at": "2026-12-01T02:34:09+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,45 +10,45 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 526.1
+      "seconds": 133.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 109.6
+      "seconds": 111.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 56.4
+      "seconds": 85.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 8.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 1.1
     }
   ],
   "update": {
     "town": "salem",
     "sources": "all",
-    "started_at": "2026-11-30T09:47:29+00:00",
+    "started_at": "2026-12-01T02:28:29+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "exited with status 1",
-        "seconds": 501.4,
+        "error": null,
+        "seconds": 51.4,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 31.4,
         "cadence": "continuous"
       },
       {
@@ -141,6 +141,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -154,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.1,
+        "seconds": 32.6,
         "cadence": "continuous"
       },
       {
@@ -162,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 2.0,
         "cadence": "continuous"
       },
       {
@@ -170,17 +179,17 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -214,7 +223,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -222,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -239,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -247,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -255,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.2,
+        "seconds": 10.2,
         "cadence": "continuous"
       },
       {
@@ -272,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 3.3,
         "cadence": "continuous"
       }
     ]
@@ -282,28 +291,28 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-29T04:24:47-05:00",
+      "updated_at": "2026-11-30T21:28:30-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T04:56:05-05:00",
+      "updated_at": "2026-11-30T21:30:29-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T04:56:14-05:00",
+      "updated_at": "2026-11-30T21:30:39-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-18T04:10:28-05:00",
+      "updated_at": "2026-11-30T21:30:27-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -385,14 +394,13 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:19:32+00:00",
-  "full_fetch_at": "2026-11-30T09:59:18+00:00",
-  "data_bytes": 13512801,
-  "data_bytes_added": 9033988,
+  "last_good_at": "2026-12-01T02:34:09+00:00",
+  "full_fetch_at": "2026-12-01T02:34:09+00:00",
+  "data_bytes": 13545656,
+  "data_bytes_added": 9065899,
   "activity": {
     "boards": 54,
     "meetings_by_date": {
-      "2026-11-30": 1,
       "2026-12-01": 2,
       "2026-12-02": 3,
       "2026-12-03": 6,
@@ -438,10 +446,10 @@
     ]
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
+    "since": "2026-09-02",
+    "until": "2026-11-30",
     "held": 135,
-    "boards": 45,
+    "boards": 46,
     "counts": {
       "no_documents": 0,
       "no_minutes": 4,
@@ -482,7 +490,5 @@
   "officials": {
     "checked_at": "2026-11-29T04:25:57-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:19:32+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
