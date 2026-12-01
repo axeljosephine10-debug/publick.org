@@ -1,0 +1,30 @@
+{
+  "id": "msgbatch_018MDS73qWBeJzzuHwMJPUsA",
+  "sent_at": "2026-12-01T02:28:33+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Public Hearings",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "dnn-ac444f276948174b",
+        "sha256": "2781fdef5f624c573cccc33526cc946fe86e52a90f3f11070c2a808a727c0f2f",
+        "file": "dnn-ac444f276948174b.pdf",
+        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/pcd/BoardsCommissions/PlanningBoard/Agendas2/2026-12-03_PB_AGENDA_REV._11.30.26.PDF?ver=2026-11-30-104336-000"
+      }
+    }
+  ]
+}
