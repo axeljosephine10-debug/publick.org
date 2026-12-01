@@ -1,0 +1,46 @@
+{
+  "id": "msgbatch_015vgxCosT2BzPeLoBiu9wX4",
+  "sent_at": "2026-12-01T02:32:00+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "opengov-572616-64bb797e",
+        "sha256": "64bb797e7797b761d4e03b2570a5ed0e6a40b6044fc6221cf7e7730fb4115220",
+        "file": "opengov-572616-64bb797e.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4832%5C2026%5C572616.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "opengov-572569-3016bc40",
+        "sha256": "3016bc408371ba556b08e68cb4388de2ae0fbca5b35e07c9ff9e1fd94da01a04",
+        "file": "opengov-572569-3016bc40.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4011%5C2026%5C572569.pdf"
+      }
+    }
+  ]
+}
