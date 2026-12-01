@@ -1,8 +1,8 @@
 {
   "town": "somerville",
   "folder": "somerville-ma",
-  "started_at": "2026-11-30T09:22:53+00:00",
-  "finished_at": "2026-11-30T09:26:48+00:00",
+  "started_at": "2026-12-01T02:15:49+00:00",
+  "finished_at": "2026-12-01T02:19:46+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 33.5
+      "seconds": 37.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 132.3
+      "seconds": 131.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 46.2
+      "seconds": 60.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.8
+      "seconds": 6.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "somerville",
     "sources": "all",
-    "started_at": "2026-11-30T09:22:54+00:00",
+    "started_at": "2026-12-01T02:15:49+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.4,
+        "seconds": 5.1,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -118,7 +118,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -140,6 +140,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -153,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.6,
+        "seconds": 15.2,
         "cadence": "continuous"
       },
       {
@@ -161,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 2.1,
         "cadence": "continuous"
       },
       {
@@ -171,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -214,7 +223,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -222,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -239,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -247,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -264,7 +273,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.2,
+        "seconds": 5.6,
         "cadence": "continuous"
       },
       {
@@ -272,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 3.1,
+        "seconds": 3.8,
         "cadence": "continuous"
       }
     ]
@@ -282,14 +291,14 @@
     {
       "label": "Meetings (Legistar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T04:22:54-05:00",
+      "updated_at": "2026-11-30T21:15:49-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee documents (city events calendar)",
       "file": "meetings/meetingdocs_status.json",
-      "updated_at": "2026-11-30T04:22:59-05:00",
+      "updated_at": "2026-11-30T21:15:56-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -303,7 +312,7 @@
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T04:23:24-05:00",
+      "updated_at": "2026-11-30T21:16:23-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -392,10 +401,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:19:45+00:00",
-  "full_fetch_at": "2026-11-30T09:26:48+00:00",
-  "data_bytes": 42542513,
-  "data_bytes_added": 40477885,
+  "last_good_at": "2026-12-01T02:19:46+00:00",
+  "full_fetch_at": "2026-12-01T02:19:46+00:00",
+  "data_bytes": 42543682,
+  "data_bytes_added": 40478975,
   "activity": {
     "boards": 16,
     "meetings_by_date": {
@@ -424,8 +433,8 @@
     "next_day": 0,
     "steps": {
       "summarized": 0,
-      "minutes": 0,
-      "transcribed": 1,
+      "minutes": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -433,18 +442,11 @@
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-11-24",
-        "board": "City Council",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      }
-    ]
+    "misses": []
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
+    "since": "2026-09-02",
+    "until": "2026-11-30",
     "held": 59,
     "boards": 16,
     "counts": {
@@ -466,7 +468,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T02:24:13-05:00",
+    "at": "2026-11-30T12:29:07-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:23:57-05:00"
@@ -474,7 +476,5 @@
   "officials": {
     "checked_at": "2026-11-29T04:28:23-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:19:45+00:00",
-  "published_engine": "v1.117.0"
+  }
 }

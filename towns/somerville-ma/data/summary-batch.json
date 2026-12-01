@@ -1,0 +1,30 @@
+{
+  "id": "msgbatch_01GjB5t7sposU35haTeKz6gZ",
+  "sent_at": "2026-12-01T02:16:12+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "City Council",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "legistar-4085-minutes-20261130165214",
+        "sha256": "71582a8593e24ff16d94c21d70036ec87c481e69e7c8fbe68e19c0efe44d3ea0",
+        "file": "legistar-4085-minutes-20261130165214.pdf",
+        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/11/4085_M_City_Council_26-11-24_Meeting_Minutes.pdf"
+      }
+    }
+  ]
+}
