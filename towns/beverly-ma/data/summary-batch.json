@@ -1,0 +1,30 @@
+{
+  "id": "msgbatch_017s5PyfJUpe7vyyHeFLsKHE",
+  "sent_at": "2026-12-01T02:28:46+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Beverly License Board Meeting",
+        "date": "2026-12-03",
+        "body": "Licensing Board"
+      },
+      "doc": {
+        "id": "3021-202611301154",
+        "sha256": "a81ff9d40bc4091adcdfcc05a6e208a17f18e6a30d96774bc4d8c1040a8ff168",
+        "file": "3021-202611301154.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3021"
+      }
+    }
+  ]
+}

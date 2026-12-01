@@ -1,8 +1,8 @@
 {
   "town": "beverly",
   "folder": "beverly-ma",
-  "started_at": "2026-11-30T09:29:02+00:00",
-  "finished_at": "2026-11-30T09:34:08+00:00",
+  "started_at": "2026-12-01T02:27:46+00:00",
+  "finished_at": "2026-12-01T02:31:38+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 69.5
+      "seconds": 64.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 135.7
+      "seconds": 134.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.6
+      "seconds": 28.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.7
+      "seconds": 3.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "beverly",
     "sources": "all",
-    "started_at": "2026-11-30T09:29:02+00:00",
+    "started_at": "2026-12-01T02:27:46+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 37.5,
+        "seconds": 40.8,
         "cadence": "continuous"
       },
       {
@@ -141,6 +141,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -154,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.4,
+        "seconds": 19.6,
         "cadence": "continuous"
       },
       {
@@ -162,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -170,9 +179,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 29 days ago; checked every 30 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
@@ -188,18 +196,16 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 29 days ago; checked every 30 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 29 days ago; checked every 30 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch housing figures",
@@ -240,7 +246,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.6,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -285,14 +291,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T04:29:02-05:00",
+      "updated_at": "2026-11-30T21:27:46-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-10-31T14:15:41-04:00",
+      "updated_at": "2026-11-30T21:28:48-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -304,19 +310,19 @@
     {
       "label": "City budget (Mass. DLS)",
       "file": "finance/budget.json",
-      "updated_at": "2026-10-31T14:15:42-04:00",
+      "updated_at": "2026-11-30T21:28:49-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
       "stale": false,
-      "latest": "Fiscal year 2025 spending",
-      "next": "Fiscal year 2026 spending usually by June 1, 2027",
+      "latest": "Fiscal year 2026 spending",
+      "next": "Fiscal year 2027 spending usually by June 1, 2028",
       "behind": null
     },
     {
       "label": "School figures (DESE)",
       "file": "schools/schools.json",
-      "updated_at": "2026-10-31T14:15:42-04:00",
+      "updated_at": "2026-11-30T21:28:48-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -374,17 +380,16 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:11:54+00:00",
-  "full_fetch_at": "2026-11-30T09:34:08+00:00",
-  "data_bytes": 4496595,
-  "data_bytes_added": 2,
+  "last_good_at": "2026-12-01T02:31:38+00:00",
+  "full_fetch_at": "2026-12-01T02:31:38+00:00",
+  "data_bytes": 4499790,
+  "data_bytes_added": 2984,
   "activity": {
     "boards": 56,
     "meetings_by_date": {
-      "2026-11-30": 1,
       "2026-12-01": 1,
       "2026-12-02": 1,
-      "2026-12-03": 2,
+      "2026-12-03": 3,
       "2026-12-07": 3,
       "2026-12-08": 1,
       "2026-12-09": 1,
@@ -433,9 +438,9 @@
     ]
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
-    "held": 136,
+    "since": "2026-09-02",
+    "until": "2026-11-30",
+    "held": 137,
     "boards": 48,
     "counts": {
       "no_documents": 4,
@@ -519,7 +524,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T04:24:15-05:00",
+    "at": "2026-11-30T12:24:20-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T12:30:00-05:00"
@@ -527,7 +532,5 @@
   "officials": {
     "checked_at": "2026-11-30T04:30:07-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:11:54+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
