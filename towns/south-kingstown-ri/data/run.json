@@ -1,8 +1,8 @@
 {
   "town": "south-kingstown",
   "folder": "south-kingstown-ri",
-  "started_at": "2026-11-30T09:20:43+00:00",
-  "finished_at": "2026-11-30T09:24:05+00:00",
+  "started_at": "2026-12-01T02:20:14+00:00",
+  "finished_at": "2026-12-01T02:23:55+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 78.2
+      "seconds": 105.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 61.9
+      "seconds": 60.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 32.9
+      "seconds": 50.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.0
+      "seconds": 3.2
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "south-kingstown",
     "sources": "all",
-    "started_at": "2026-11-30T09:20:43+00:00",
+    "started_at": "2026-12-01T02:20:14+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 39.8,
+        "seconds": 43.3,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -109,7 +109,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 18.8,
+        "seconds": 19.3,
         "cadence": "continuous"
       },
       {
@@ -140,6 +140,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -153,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.2,
+        "seconds": 25.8,
         "cadence": "continuous"
       },
       {
@@ -161,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 2.0,
         "cadence": "continuous"
       },
       {
@@ -169,7 +178,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -179,7 +188,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -188,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 17 days ago; checked every 30 days"
+        "skipped": "checked 18 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -197,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -206,14 +215,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -221,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -238,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 3.4,
         "cadence": "continuous"
       },
       {
@@ -246,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -254,7 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.4,
+        "seconds": 8.0,
         "cadence": "continuous"
       },
       {
@@ -271,38 +280,38 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 1.1,
         "cadence": "continuous"
       }
     ]
   },
-  "stale": true,
+  "stale": false,
   "sources": [
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T04:20:43-05:00",
+      "updated_at": "2026-11-30T21:20:15-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-11-30T04:21:23-05:00",
+      "updated_at": "2026-11-30T21:20:59-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T04:21:53-05:00",
+      "updated_at": "2026-11-30T21:21:51-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T04:22:00-05:00",
+      "updated_at": "2026-11-30T21:21:59-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -357,12 +366,12 @@
     {
       "label": "Elected officials",
       "file": "config",
-      "updated_at": "2026-10-04",
+      "updated_at": "2026-11-30",
       "max_days": null,
-      "stale": true,
+      "stale": false,
       "latest": null,
-      "next": null,
-      "behind": "not checked since the election of November 3, 2026",
+      "next": "a check after the election of November 7, 2028",
+      "behind": null,
       "passed": false
     },
     {
@@ -379,19 +388,19 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-05T00:13:27+00:00",
-  "full_fetch_at": "2026-11-30T09:24:05+00:00",
-  "data_bytes": 2477693,
-  "data_bytes_added": 382021,
+  "last_good_at": "2026-12-01T02:23:55+00:00",
+  "full_fetch_at": "2026-12-01T02:23:55+00:00",
+  "data_bytes": 2480304,
+  "data_bytes_added": 384634,
   "activity": {
     "boards": 21,
     "meetings_by_date": {
-      "2026-11-30": 1,
       "2026-12-02": 1,
-      "2026-12-03": 1,
+      "2026-12-03": 2,
       "2026-12-08": 2,
       "2026-12-09": 1,
-      "2026-12-10": 1
+      "2026-12-10": 1,
+      "2026-12-14": 3
     }
   },
   "fact_checks": {
@@ -440,9 +449,9 @@
     ]
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
-    "held": 68,
+    "since": "2026-09-02",
+    "until": "2026-11-30",
+    "held": 69,
     "boards": 18,
     "counts": {
       "no_documents": 0,
@@ -467,15 +476,21 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T02:24:14-05:00",
+    "at": "2026-11-30T12:29:09-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-10T12:23:56-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-28T05:15:09-05:00",
-    "leads": []
-  },
-  "published_at": "2026-12-01T02:19:22+00:00",
-  "published_engine": "v1.117.0"
+    "checked_at": "2026-11-30T21:21:47-05:00",
+    "leads": [
+      {
+        "name": "School Committee",
+        "url": "https://www.skschools.net/our_district/school_committee/meet_our_school_committee",
+        "missing": [
+          "Jennifer Krueger"
+        ]
+      }
+    ]
+  }
 }
