@@ -23,10 +23,12 @@
 # The weekly digest's email (the engine's worker/digest.js) takes a Buttondown key for each
 # Worker, each set when it's there: BUTTONDOWN_SUBSCRIBE_KEY for the sites Worker's signup
 # form (subscribers read and write, sending disabled), and BUTTONDOWN_SEND_KEY for the
-# scheduler's Sunday send (emails read and write, sending enabled). The towns the scheduler sends to,
-# its DIGEST_TOWNS, are made here from the towns' configs (each with a [digest] table, the one that
-# shows the signup form; scripts/digest_towns.py) and passed with its deploy; each gets its
-# Buttondown tag (<town>-<state>-en) here, made if it isn't there yet.
+# scheduler's Sunday send (emails read and write, sending enabled). The towns the scheduler sends to
+# are made here from the towns' configs (each with a [digest] table, the one that shows the signup
+# form; scripts/digest_towns.py) and written with its deploy to its DIGEST_STORE KV namespace, under
+# the key "towns", which the engine's worker/digest.js reads. While the list fits in one Worker
+# variable (5 KB) it's also passed as DIGEST_TOWNS, for an engine that reads only that. Each town gets
+# its Buttondown tag (<town>-<state>-en) here, made if it isn't there yet.
 #
 # Address alerts (the engine's worker/alerts.js) take three secrets on the sites Worker, each set when
 # it's there: POSTMARK_TOKEN (the Postmark server's API token, which sends the emails),
@@ -207,7 +209,7 @@ jobs:
           python-version: "3.12"
 
       # The towns whose digest is emailed: every town whose config has a [digest] table, read with the engine's
-      # config reader. The scheduler's DIGEST_TOWNS, and the towns whose Buttondown tags are made below. After
+      # config reader. The scheduler's list of towns, and the towns whose Buttondown tags are made below. After
       # the sites Worker's steps, so a config it can't read stops only the scheduler's deploy and the tags.
       - id: digest
         env:
@@ -231,8 +233,51 @@ jobs:
             echo "::warning::SCHEDULER_GITHUB_TOKEN isn't set, so the scheduler isn't deployed; runs start on GitHub's schedule."
             exit 0
           fi
-          npx --yes wrangler@4.137.0 deploy -c wrangler.scheduler.toml --var "DIGEST_TOWNS:$DIGEST_TOWNS"
+          # The list as a Worker variable too, while it fits in one (Cloudflare's 5 KB): an engine before the
+          # list in KV reads only the variable (digest_towns.py --check fails a list past it on such an engine).
+          vars=()
+          if [ "${#DIGEST_TOWNS}" -le 5120 ]; then
+            vars=(--var "DIGEST_TOWNS:$DIGEST_TOWNS")
+          elif ! grep -q TOWNS_KEY .publick-engine/worker/digest.js; then
+            echo "::error::The digest's towns are past 5 KB, and engine-version's scheduler reads them only from DIGEST_TOWNS."
+            exit 1
+          else
+            echo "The digest's towns are past 5 KB, so they're passed in DIGEST_STORE alone."
+          fi
+          # The scheduler's config, without its queues for an engine whose scheduler has no queue consumer (its
+          # digest.js without sendQueued): it would be given messages it can't take.
+          config=wrangler.scheduler.toml
+          if ! grep -q "export async function sendQueued" .publick-engine/worker/digest.js; then
+            echo "engine-version's scheduler has no queue consumer, so it's deployed without the digest's queues."
+            python - <<'PY'
+          import re
+          text = open("wrangler.scheduler.toml").read()
+          # Each [[queues.*]] table, up to the next table or comment block.
+          text = re.sub(r"^\[\[queues\.[a-z]+\]\]\n(?:[^\n\[#][^\n]*\n)*\n?", "", text, flags=re.M)
+          open("wrangler.scheduler.noqueue.toml", "w").write(text)
+          PY
+            config=wrangler.scheduler.noqueue.toml
+          fi
+          # The digest's queues (the scheduler's config), made if they aren't there: a deploy that names a queue
+          # that isn't there is refused. One that's there already is left as it is; any other failure stops here.
+          for queue in $(CONFIG="$config" python -c 'import os, tomllib; q = tomllib.load(open(os.environ["CONFIG"], "rb")).get("queues", {}); print(*sorted({e["queue"] for e in q.get("producers", []) + q.get("consumers", [])} | {e["dead_letter_queue"] for e in q.get("consumers", []) if "dead_letter_queue" in e}))'); do
+            if made=$(npx --yes wrangler@4.137.0 queues create "$queue" 2>&1); then
+              echo "Made the queue $queue."
+            elif grep -qi "already exists\|already taken" <<< "$made" \
+              || npx --yes wrangler@4.137.0 queues info "$queue" > /dev/null; then
+              echo "The queue $queue is there."
+            else
+              echo "$made"
+              exit 1
+            fi
+          done
+          npx --yes wrangler@4.137.0 deploy -c "$config" "${vars[@]}"
           printf '%s' "$SCHEDULER_GITHUB_TOKEN" | npx --yes wrangler@4.137.0 secret put GITHUB_TOKEN -c wrangler.scheduler.toml
+          # The list the scheduler reads (the engine's worker/digest.js, TOWNS_KEY), one hostname a line. Written
+          # after the deploy, as a send in between reads the list before it, which is no worse than the deploy before.
+          tr ',' '\n' <<< "$DIGEST_TOWNS" > digest-towns.txt
+          npx --yes wrangler@4.137.0 kv key put towns --path digest-towns.txt --binding DIGEST_STORE \
+            -c wrangler.scheduler.toml --remote
 
       # Who the scheduler's issues ("network stopped", "digest not sent", "site down") are assigned to, so they
       # reach them: a secret on the Worker, from the repository secret, so neither its config nor a log names them.
