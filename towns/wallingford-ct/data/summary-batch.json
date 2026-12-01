@@ -1,0 +1,62 @@
+{
+  "id": "msgbatch_015xLxRZojn7FVdvcvsCcF1v",
+  "sent_at": "2026-12-01T02:22:08+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Ordinance Committee Meeting",
+        "date": "2026-12-01",
+        "body": "Ordinance Committee"
+      },
+      "doc": {
+        "id": "filelist-12287",
+        "sha256": "1acaf4b2eca396fee6efb385669ae27bf142faf777ee662e1c33de33c94e6f95",
+        "file": "filelist-12287.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12287"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Special Meeting",
+        "date": "2026-11-25",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik-0ad5a376",
+        "sha256": "0ad5a376d0cba89bc3eabd4de8e881f1623c0fe77ddc95c898d51e94a308dda4",
+        "file": "1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik-0ad5a376.pdf",
+        "source_url": "https://docs.google.com/document/d/1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik/edit?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Meeting",
+        "date": "2026-11-23",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "1d3iyAEWTETsRIhDauQv74O_lWD2K4iNZt2tJlTSCWdA-f8831d79",
+        "sha256": "f8831d79ee2010704d4d3d7c296a56b1bef5480bfc39f3a514bb21256cf7d87b",
+        "file": "1d3iyAEWTETsRIhDauQv74O_lWD2K4iNZt2tJlTSCWdA-f8831d79.pdf",
+        "source_url": "https://docs.google.com/document/d/1d3iyAEWTETsRIhDauQv74O_lWD2K4iNZt2tJlTSCWdA/edit?usp=sharing"
+      }
+    }
+  ]
+}
