@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017Npqr7rnjQ2wHkisWnyqwZ",
-  "sent_at": "2026-12-01T02:23:19+00:00",
+  "id": "msgbatch_01Hv4LAozvMPpnzGqZVrGppp",
+  "sent_at": "2026-12-01T02:40:32+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "School Board Special Meeting",
-        "date": "2026-12-02",
-        "body": "School Board"
+      "source_hash": "3e9b357d892c26e963d6c0f1bb6faff7ff0eae80b7096c211e28a510ffec621f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c-b8d70cff",
-        "sha256": "b8d70cffa9701ae8bca2bb8577d201cdd14a5920490dcb99836f59566d270e14",
-        "file": "1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c-b8d70cff.pdf",
-        "source_url": "https://docs.google.com/document/d/1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c/preview"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Winooski Memorial Library Committee Meeting",
         "date": "2026-12-03",
@@ -37,15 +29,43 @@
       },
       "doc": {
         "id": "1733",
-        "sha256": "25afa6d34b4aad552a2e03fcbf412d4750244fe51ff9a0faba05f690d5d7461f",
-        "file": "1733.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12032026-1733"
+        "sha256": "25afa6d34b4aad552a2e03fcbf412d4750244fe51ff9a0faba05f690d5d7461f"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2496517b3a48b2b0180a7ba406661a341de9ee097fd1bd4200d3021b6e2b8ebb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Board Special Meeting",
+        "date": "2026-12-02",
+        "body": "School Board"
+      },
+      "doc": {
+        "id": "1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c-b8d70cff",
+        "sha256": "b8d70cffa9701ae8bca2bb8577d201cdd14a5920490dcb99836f59566d270e14"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "82b8aa2f287c78e7f12d2fe99829c1c68e4ccd71a048c870bdc4569eb094c3e4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Special Meeting",
         "date": "2026-11-25",
@@ -53,9 +73,7 @@
       },
       "doc": {
         "id": "agendacenter-1730",
-        "sha256": "8f91b60f0a119ce2dd0f5c819ce27638452738b34b41bc133b4e31149627a0ba",
-        "file": "agendacenter-1730.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Minutes/_11252026-1730"
+        "sha256": "8f91b60f0a119ce2dd0f5c819ce27638452738b34b41bc133b4e31149627a0ba"
       }
     }
   ]
