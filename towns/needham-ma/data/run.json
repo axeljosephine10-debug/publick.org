@@ -1,46 +1,28 @@
 {
   "town": "needham",
   "folder": "needham-ma",
-  "started_at": "2026-12-01T02:26:58+00:00",
-  "finished_at": "2026-12-01T02:32:17+00:00",
-  "engine": "v1.117.0",
+  "started_at": "2026-12-01T11:57:03+00:00",
+  "finished_at": "2026-12-01T12:04:34+00:00",
+  "engine": "v1.118.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 210.2
+      "seconds": 445.5
     },
     {
       "name": "Build site",
-      "ok": true,
-      "error": null,
-      "seconds": 49.7
-    },
-    {
-      "name": "Check site",
-      "ok": true,
-      "error": null,
-      "seconds": 56.3
-    },
-    {
-      "name": "Publish site",
-      "ok": true,
-      "error": null,
-      "seconds": 3.5
-    },
-    {
-      "name": "Check live site",
-      "ok": true,
-      "error": null,
-      "seconds": 1.1
+      "ok": false,
+      "error": "exited with status 1",
+      "seconds": 5.5
     }
   ],
   "update": {
     "town": "needham",
     "sources": "all",
-    "started_at": "2026-12-01T02:26:58+00:00",
+    "started_at": "2026-12-01T11:57:03+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +30,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 66.5,
+        "seconds": 51.3,
         "cadence": "continuous"
       },
       {
@@ -56,7 +38,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 300.9,
         "cadence": "continuous"
       },
       {
@@ -154,7 +136,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.7,
+        "seconds": 6.6,
         "cadence": "continuous"
       },
       {
@@ -162,7 +144,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 28.0,
+        "seconds": 15.6,
         "cadence": "continuous"
       },
       {
@@ -170,7 +152,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -180,7 +162,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,7 +171,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 30 days"
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 30 days"
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -216,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -231,7 +213,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -256,7 +238,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -264,7 +246,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 102.1,
+        "seconds": 66.6,
         "cadence": "continuous"
       },
       {
@@ -281,7 +263,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.1,
         "cadence": "continuous"
       }
     ]
@@ -291,28 +273,28 @@
     {
       "label": "Meetings (town calendar and CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T21:26:59-05:00",
+      "updated_at": "2026-12-01T06:57:03-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee minutes (school district website)",
       "file": "meetings/sharpschool_status.json",
-      "updated_at": "2026-11-30T21:28:07-05:00",
+      "updated_at": "2026-12-01T07:02:56-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T21:28:45-05:00",
+      "updated_at": "2026-12-01T07:03:21-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T21:30:27-05:00",
+      "updated_at": "2026-12-01T07:04:27-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -398,13 +380,12 @@
     }
   ],
   "failing": [],
-  "deployed": true,
-  "corrections": [],
-  "ok": true,
+  "deployed": false,
+  "ok": false,
   "last_good_at": "2026-12-01T09:54:34+00:00",
-  "full_fetch_at": "2026-12-01T02:32:17+00:00",
-  "data_bytes": 4464829,
-  "data_bytes_added": 2997941,
+  "full_fetch_at": "2026-12-01T12:04:34+00:00",
+  "data_bytes": 4913543,
+  "data_bytes_added": 3423932,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
@@ -416,8 +397,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 54,
-    "ok": 48,
+    "summaries": 55,
+    "ok": 49,
     "failed": 5,
     "weak": 1,
     "unchecked": 0,
@@ -427,9 +408,9 @@
     "vote_counts_left_out": 10
   },
   "recordings": {
-    "since": "2026-11-23",
-    "until": "2026-11-29",
-    "held": 2,
+    "since": "2026-11-24",
+    "until": "2026-11-30",
+    "held": 1,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -438,16 +419,11 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 2,
+      "not_found": 1,
       "no_source": 0,
       "no_recordings": 0
     },
     "misses": [
-      {
-        "date": "2026-11-23",
-        "board": "Planning Board",
-        "step": "not_found"
-      },
       {
         "date": "2026-11-24",
         "board": "Select Board",
@@ -458,12 +434,12 @@
   "documents": {
     "since": "2026-09-02",
     "until": "2026-11-30",
-    "held": 86,
-    "boards": 43,
+    "held": 105,
+    "boards": 44,
     "counts": {
       "no_documents": 4,
       "no_minutes": 0,
-      "pairs": 0,
+      "pairs": 1,
       "beside": 5
     },
     "no_documents": [
@@ -485,7 +461,13 @@
       }
     ],
     "no_minutes": [],
-    "pairs": [],
+    "pairs": [
+      {
+        "date": "2026-11-17",
+        "board": "Select Board & Council on Aging Appointment Subcommittee",
+        "other": "Select Board"
+      }
+    ],
     "beside": [
       {
         "date": "2026-11-19",
@@ -513,7 +495,12 @@
         "other": "Conservation Commission"
       }
     ],
-    "waiting": {},
+    "waiting": {
+      "minutes_status": {
+        "count": 30,
+        "unit": "agendas"
+      }
+    },
     "backlog": {}
   },
   "gemini": null,
@@ -527,6 +514,34 @@
       }
     ]
   },
-  "published_at": "2026-12-01T09:54:34+00:00",
-  "published_engine": "v1.118.0"
+  "filed_by_title": null,
+  "agenda_actions": {
+    "agendas": 1,
+    "given": 1,
+    "taken_away": 1,
+    "grouped": 0,
+    "counted": 0,
+    "one_action": 0,
+    "shown": {
+      "vote": 0,
+      "hearing": 0,
+      "continued": 0,
+      "referred": 0,
+      "information": 0,
+      "unstated": 0
+    },
+    "mix": {
+      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 0,
+        "hearing": 0,
+        "continued": 0,
+        "referred": 0,
+        "information": 0,
+        "unstated": 0
+      }
+    },
+    "baseline": null
+  },
+  "count_errors": null
 }
