@@ -1,8 +1,8 @@
 {
   "town": "essex",
   "folder": "essex-ma",
-  "started_at": "2026-11-30T09:24:49+00:00",
-  "finished_at": "2026-11-30T09:27:29+00:00",
+  "started_at": "2026-12-01T02:40:32+00:00",
+  "finished_at": "2026-12-01T02:43:26+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 70.8
+      "seconds": 90.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 40.5
+      "seconds": 41.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.3
+      "seconds": 37.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.6
+      "seconds": 4.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "essex",
     "sources": "all",
-    "started_at": "2026-11-30T09:24:49+00:00",
+    "started_at": "2026-12-01T02:40:32+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 55.8,
+        "seconds": 70.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -140,6 +140,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -153,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.6,
+        "seconds": 9.2,
         "cadence": "continuous"
       },
       {
@@ -161,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -171,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -247,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -284,14 +293,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T04:24:49-05:00",
+      "updated_at": "2026-11-30T21:40:32-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee (district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-11-30T04:25:46-05:00",
+      "updated_at": "2026-11-30T21:41:45-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -380,21 +389,21 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:10:24+00:00",
-  "full_fetch_at": "2026-11-30T09:27:29+00:00",
-  "data_bytes": 1403381,
-  "data_bytes_added": -953,
+  "last_good_at": "2026-12-01T02:43:26+00:00",
+  "full_fetch_at": "2026-12-01T02:43:26+00:00",
+  "data_bytes": 1413615,
+  "data_bytes_added": 10319,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
-      "2026-11-30": 1,
       "2026-12-01": 3,
       "2026-12-02": 4,
       "2026-12-07": 1,
       "2026-12-08": 2,
-      "2026-12-09": 1,
+      "2026-12-09": 3,
       "2026-12-10": 2,
-      "2026-12-11": 1
+      "2026-12-11": 1,
+      "2026-12-14": 2
     }
   },
   "fact_checks": {
@@ -433,10 +442,10 @@
     ]
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
-    "held": 88,
-    "boards": 21,
+    "since": "2026-09-02",
+    "until": "2026-11-30",
+    "held": 87,
+    "boards": 22,
     "counts": {
       "no_documents": 0,
       "no_minutes": 3,
@@ -464,7 +473,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T04:24:01-05:00",
+    "at": "2026-11-30T12:24:01-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-29T00:24:00-05:00"
@@ -472,7 +481,5 @@
   "officials": {
     "checked_at": "2026-11-28T22:43:37-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:10:24+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
