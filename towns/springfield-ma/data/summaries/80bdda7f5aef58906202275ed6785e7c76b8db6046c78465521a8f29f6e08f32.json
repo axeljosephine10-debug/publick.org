@@ -1,0 +1,39 @@
+{
+  "headline": "Eversource petition to install a 2.8-mile underground transmission line from Rose Street to Wilbraham Road.",
+  "summary": "Eversource petitions to install an underground transmission line to improve system capacity and reliability. The line would run from its East Springfield 5J Substation, off Rose Street, to its Breckwood 20A Substation at 1105 Wilbraham Road.",
+  "items": [
+    "Eversource underground transmission line petition, Breckwood Blvd."
+  ],
+  "start_time": "15:00",
+  "location": "70 Tapley Street (Conference Room) Springfield MA, 01104",
+  "item_actions": [
+    "hearing"
+  ],
+  "item_action_words": [
+    "Hearings Meeting Agenda"
+  ],
+  "kind": "agenda",
+  "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25819,plainText=false)",
+  "source_sha256": "80bdda7f5aef58906202275ed6785e7c76b8db6046c78465521a8f29f6e08f32",
+  "model": "claude-haiku-5-5",
+  "prompt_version": 8,
+  "generated_at": "2026-11-30T21:23:12-05:00",
+  "text_version": 2,
+  "plain_text": "Board of Public Works                                          1                                       Printed 11/30/2026 \n \n \n                         BOARD OF PUBLIC WORKS       \n  \n                                Hearings Meeting Agenda \n   \n  \nI hereby notify you that the following items of business have been filed with this office and can be acted \nupon at the meeting of the Board of Public Works Tuesday, December 15, 2026 at 3:00 PM.  \n  \nCity Clerk  \n \nLocation \n70 Tapley Street (Conference Room) Springfield MA, 01104 \n \nPetition \nTo install an underground transmission line in the City of Springfield to improve system \ncapacity and reliability. From Eversource’s East Springfield 5J Substation located off Rose \nStreet to Eversource’s Breckwood 20A Substation located at 1105 Wilbraham Road. \nApproximately 2.8 miles.  \n 1. EVERSOURCE — Breckwood Blvd.",
+  "text_note": "not a supported style",
+  "needs_transcript": false,
+  "fact_check": {
+    "version": 11,
+    "source": "pdf",
+    "result": "ok",
+    "problems": [
+      {
+        "field": "item_actions",
+        "entry": 1,
+        "kind": "action",
+        "what": "hearing: Hearings Meeting Agenda"
+      }
+    ],
+    "item_action_version": 1
+  }
+}

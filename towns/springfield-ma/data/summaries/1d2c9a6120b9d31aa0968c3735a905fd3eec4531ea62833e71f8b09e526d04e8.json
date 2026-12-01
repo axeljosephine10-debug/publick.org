@@ -1,0 +1,43 @@
+{
+  "headline": "Variance request for a 45 ft illuminated ground sign at 1027 East Columbus Ave.",
+  "summary": "Springfield Spirit LLC asks for a variance to erect an illuminated ground sign at 1027 East Columbus Ave. The sign would be 45 ft in height with 200sq ft per side, which the agenda says would violate Springfield Zoning Ordinance Article 9, section 8, paragraphs 42, 43, and 44 and Table 9-2.",
+  "items": [
+    "Variance request for illuminated ground sign at 1027 East Columbus Ave (45 ft tall, 200sq ft per side)"
+  ],
+  "start_time": "",
+  "location": "",
+  "item_actions": [
+    "unstated"
+  ],
+  "item_action_words": [
+    ""
+  ],
+  "kind": "agenda",
+  "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25820,plainText=false)",
+  "source_sha256": "1d2c9a6120b9d31aa0968c3735a905fd3eec4531ea62833e71f8b09e526d04e8",
+  "model": "claude-haiku-5-5",
+  "prompt_version": 8,
+  "generated_at": "2026-11-30T21:23:12-05:00",
+  "text_version": 2,
+  "plain_text": "ZONING BOARD OF APPEALS \nCOURT ORDERED MEETING \n \n \nWEDNESDAY, DECEMBER 9, 2026 \n \n \n \n \nI. MEETING- COURT ORDERED MEETING \na. Address:    1027 East Columbus Ave \nb. Property ID #:   043030539 \nc. Applicant:   Springfield Spirit LLC \nd. Zoning District:   Business “B” \ne. Reason:    A variation from the requirements of the Springfield \nZoning Ordinance. “So as to be allowed to erect an illuminated ground sign that \nis 45 ft in height and has 200sq ft per side” that would be in violation of the \nSpringfield Zoning Ordinance Article 9 section 8 paragraphs 42,43, and 44 and \nTable 9-2 \nII. OTHER BUSINESS \na. NEXT MEETING – WEDNESDAY, JANUARY 27, 2027 \nIII. ADJOURN",
+  "text_note": "not a supported style",
+  "needs_transcript": false,
+  "fact_check": {
+    "version": 11,
+    "source": "pdf",
+    "result": "failed",
+    "problems": [
+      {
+        "field": "summary",
+        "kind": "number",
+        "what": "42"
+      },
+      {
+        "field": "summary",
+        "kind": "number",
+        "what": "43"
+      }
+    ],
+    "item_action_version": 1
+  }
+}
