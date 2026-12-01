@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01D8ijH2KXMqzNZRWvd4QRg9",
-  "sent_at": "2026-12-01T02:18:26+00:00",
+  "id": "msgbatch_01UFKFjrbuqF8CiJaQ5as7z3",
+  "sent_at": "2026-12-01T02:24:43+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a69649067acdc9e0183282846b892038d2b144408cf62376babb90013e28814d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d392f07045761d0f20dd871a2769de1f1b0f7fe65bdcee8c558b0188f3fd0b31",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
