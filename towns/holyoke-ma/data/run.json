@@ -1,8 +1,8 @@
 {
   "town": "holyoke",
   "folder": "holyoke-ma",
-  "started_at": "2026-11-30T09:15:46+00:00",
-  "finished_at": "2026-11-30T09:18:20+00:00",
+  "started_at": "2026-12-01T02:12:25+00:00",
+  "finished_at": "2026-12-01T02:15:07+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 49.1
+      "seconds": 44.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 50.4
+      "seconds": 52.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 57.4
+      "seconds": 60.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 3.1
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "holyoke",
     "sources": "all",
-    "started_at": "2026-11-30T09:15:46+00:00",
+    "started_at": "2026-12-01T02:12:26+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -127,7 +127,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 26.8,
+        "seconds": 15.0,
         "cadence": "continuous"
       },
       {
@@ -138,6 +138,15 @@
         "seconds": 0,
         "cadence": "continuous",
         "skipped": "no [wordpress_meetings] in the config"
+      },
+      {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
       },
       {
         "name": "Fetch the school district's minutes library",
@@ -153,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.8,
+        "seconds": 14.8,
         "cadence": "continuous"
       },
       {
@@ -161,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -169,9 +178,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
@@ -180,7 +188,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -189,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "skipped": "checked 13 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,14 +215,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -222,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -239,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -247,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -255,7 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.3,
+        "seconds": 7.8,
         "cadence": "continuous"
       },
       {
@@ -272,7 +280,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 0.8,
+        "seconds": 1.2,
         "cadence": "continuous"
       }
     ]
@@ -282,28 +290,28 @@
     {
       "label": "Meetings (city website)",
       "file": "meetings/proudcity_status.json",
-      "updated_at": "2026-11-30T04:15:47-05:00",
+      "updated_at": "2026-11-30T21:12:27-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T04:16:27-05:00",
+      "updated_at": "2026-11-30T21:13:01-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T04:16:34-05:00",
+      "updated_at": "2026-11-30T21:13:09-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-17T13:37:32-05:00",
+      "updated_at": "2026-11-30T21:12:59-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -386,19 +394,19 @@
   "corrections": [],
   "ok": true,
   "last_good_at": null,
-  "full_fetch_at": "2026-11-30T09:18:20+00:00",
-  "data_bytes": 4446888,
-  "data_bytes_added": 969718,
+  "full_fetch_at": "2026-12-01T02:15:07+00:00",
+  "data_bytes": 4453473,
+  "data_bytes_added": 978523,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
-      "2026-11-30": 1,
       "2026-12-01": 2,
-      "2026-12-02": 1,
-      "2026-12-03": 1,
+      "2026-12-02": 2,
+      "2026-12-03": 2,
       "2026-12-07": 1,
       "2026-12-08": 1,
-      "2026-12-10": 2
+      "2026-12-10": 2,
+      "2026-12-14": 1
     }
   },
   "fact_checks": {
@@ -431,15 +439,15 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
-    "held": 104,
+    "since": "2026-09-02",
+    "until": "2026-11-30",
+    "held": 105,
     "boards": 37,
     "counts": {
       "no_documents": 0,
       "no_minutes": 8,
       "pairs": 0,
-      "beside": 2
+      "beside": 0
     },
     "no_documents": [],
     "no_minutes": [
@@ -477,23 +485,12 @@
       }
     ],
     "pairs": [],
-    "beside": [
-      {
-        "date": "2026-11-24",
-        "board": "School Committee Superintendent Search Committee",
-        "other": "School Committee"
-      },
-      {
-        "date": "2026-11-24",
-        "board": "Superintendent Interview Question Accessibility Task Force",
-        "other": "School Committee and School Committee Policy and Governance Subcommittee"
-      }
-    ],
+    "beside": [],
     "waiting": {},
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T02:24:08-05:00",
+    "at": "2026-11-30T12:24:04-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-27T00:23:58-05:00"
@@ -501,7 +498,5 @@
   "officials": {
     "checked_at": "2026-11-24T20:43:54-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:13:07+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
