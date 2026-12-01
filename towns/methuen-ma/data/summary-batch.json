@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01FNYohKgoLAkurWqv6pGsgX",
-  "sent_at": "2026-12-01T02:13:31+00:00",
+  "id": "msgbatch_01D8ijH2KXMqzNZRWvd4QRg9",
+  "sent_at": "2026-12-01T02:18:26+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,9 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "a69649067acdc9e0183282846b892038d2b144408cf62376babb90013e28814d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-12-03",
@@ -21,15 +29,21 @@
       },
       "doc": {
         "id": "1190",
-        "sha256": "ebefa9a91d4c3f60f4271dfc765994de456ee121962804e5d842561ece51e0fd",
-        "file": "1190.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1190"
+        "sha256": "ebefa9a91d4c3f60f4271dfc765994de456ee121962804e5d842561ece51e0fd"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "d392f07045761d0f20dd871a2769de1f1b0f7fe65bdcee8c558b0188f3fd0b31",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historic District Commission Meeting",
         "date": "2026-12-03",
@@ -37,9 +51,7 @@
       },
       "doc": {
         "id": "1191",
-        "sha256": "2cd6b5bfaf00a0fb90fd8757e514ea8d19261eab3dc4c08dfb9d17696061a436",
-        "file": "1191.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1191"
+        "sha256": "2cd6b5bfaf00a0fb90fd8757e514ea8d19261eab3dc4c08dfb9d17696061a436"
       }
     }
   ]
