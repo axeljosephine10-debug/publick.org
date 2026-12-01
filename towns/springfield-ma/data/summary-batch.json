@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Ntpb15MdZgLXHQqhULERd4",
-  "sent_at": "2026-12-01T02:55:44+00:00",
+  "id": "msgbatch_01FxpvBBXHNCwX1Auh6d27AP",
+  "sent_at": "2026-12-01T05:39:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,67 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "older": false,
+      "meeting": {
+        "title": "License Commission Hearing - November 25th, 2026",
+        "date": "2026-11-25",
+        "body": "License Commission",
+        "agendas": [
+          {
+            "sha256": "1410fe0a5f68c71613f98e8f55c9a636c96648024e0e0e6ff6f0093fe076c576"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-VqBGmD9mxGc",
+        "sha256": "f0f83967db835df9397a272e40d72cea89914b925c02d9c214621fdc92b35d43",
+        "file": "youtube-VqBGmD9mxGc.txt",
+        "source_url": "https://www.youtube.com/watch?v=VqBGmD9mxGc"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "older": false,
+      "meeting": {
+        "title": "Special Public Hearing /Tax Rate",
+        "date": "2026-11-24",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "f34938ee1ed75700ebb5b26980b9d4276447f7b123cc5b7042321a37b05b4324"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-4ih2rhfQ9DM",
+        "sha256": "4fbecaaadedca7cbf6efa077f621b1e1859497193c9db1e750ff68ced41ab39c",
+        "file": "youtube-4ih2rhfQ9DM.txt",
+        "source_url": "https://www.youtube.com/watch?v=4ih2rhfQ9DM"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "04b55b95b093bea65d361510097d4c0190ed34ea25ba1c9e5691c8effaaad817",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "0289cf58fc626bd40aa8abd6182bade0a18ea33b6278e407492c3ad8141f77c0",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Board of Public Works Meeting",
-        "date": "2026-12-15",
-        "body": "Board of Public Works"
+        "title": "Traffic Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Traffic Commission"
       },
       "doc": {
-        "id": "civicclerk-25819",
-        "sha256": "80bdda7f5aef58906202275ed6785e7c76b8db6046c78465521a8f29f6e08f32"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "91399a402719bc48ea88269d0d394d435c9e550417b5d4081a15b4d56c9cb62d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Audit Subcommittee Meeting",
-        "date": "2026-11-17",
-        "body": "Audit Subcommittee"
-      },
-      "doc": {
-        "id": "civicclerk-25817",
-        "sha256": "6546b7c40e2f812c8e5557e8c6b133f52d27d10194a5a8428fcef5d59ee15a46"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "29686fbf25ede634e2a9010b0a59c4c0d3ee028b9a1816aae2a5582082c995d9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Safety Committee Meeting",
-        "date": "2026-11-17",
-        "body": "Public Safety Committee"
-      },
-      "doc": {
-        "id": "civicclerk-25818",
-        "sha256": "4eeddee90a04b35da8de26d3dc7e2190a0d583c85bfcdcbbcbd56f4039467e15"
+        "id": "civicclerk-25808",
+        "sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d"
       }
     }
   ]
