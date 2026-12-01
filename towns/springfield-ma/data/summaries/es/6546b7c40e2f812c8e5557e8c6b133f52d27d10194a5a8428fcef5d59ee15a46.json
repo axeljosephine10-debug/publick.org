@@ -7,10 +7,13 @@
   "source_sha256": "6546b7c40e2f812c8e5557e8c6b133f52d27d10194a5a8428fcef5d59ee15a46",
   "source_hash": "91399a402719bc48ea88269d0d394d435c9e550417b5d4081a15b4d56c9cb62d",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Attorney Thomas Moore\" is translated as \"a cargo de la asesoría legal\", which gives him a different role. The English says he is an attorney, not that he is in charge of legal advice. The translation changes his title and could mislead readers about his position.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-30T21:33:25-05:00"
+  "generated_at": "2026-11-30T21:43:31-05:00",
+  "reviewed": [
+    "2e35e46bd9456740"
+  ]
 }
