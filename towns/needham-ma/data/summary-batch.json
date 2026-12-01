@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BiNVgBDwQXWTBkdx5A1hKv",
-  "sent_at": "2026-12-01T13:05:26+00:00",
+  "id": "msgbatch_01BTudvm9uYaLx1yRfXPNc5V",
+  "sent_at": "2026-12-01T13:11:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,504 +11,16 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Town-Financed Community Housing Oversight Committee",
-        "date": "2026-08-17",
-        "body": "Town-Financed Community Housing Oversight Committee"
-      },
-      "doc": {
-        "id": "15362",
-        "sha256": "a5dce059a8c951c514483dd63349eb8ea83ebe5597a191f51d936d74b019d95e",
-        "file": "15362.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15362"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-08-13",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "15355",
-        "sha256": "a053d9930f8709b79369292afae927dd692e3b37cacfb32dd6da7df4c4d2e325",
-        "file": "15355.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15355"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Library Board of Trustees",
-        "date": "2026-08-11",
-        "body": "Library Board of Trustees"
-      },
-      "doc": {
-        "id": "15578",
-        "sha256": "9f3ac68785e0aa6e7099060184416a043ce4b12b0a05834f5d88618cc56037c3",
-        "file": "15578.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15578"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Mobility Planning & Coordination Committee",
-        "date": "2026-08-10",
-        "body": "Mobility Planning & Coordination Committee"
-      },
-      "doc": {
-        "id": "15455",
-        "sha256": "c5475fa5b18dff5ad68e74887b8af628b27614ce20fb0d4478a518a084a981ff",
-        "file": "15455.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15455"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-08-10",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15426",
-        "sha256": "21875bafb4fe418671b7476ce732bcc6156bbb51f527d5fec18c812dad3aef34",
-        "file": "15426.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15426"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Historic District Commission",
-        "date": "2026-08-06",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "15333",
-        "sha256": "3e6efbb3df4ea0d99cb63e54f15e980ab905ef3797589ff37d5a960aaf90cd4d",
-        "file": "15333.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15333"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-08-04",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15340",
-        "sha256": "884a47ad8432c73799e7ed0842cd699d8a7367c2c69e81c8824d8eea8b23b2a2",
-        "file": "15340.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15340"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 9,
-      "older": true,
-      "meeting": {
-        "title": "Climate Action Committee",
-        "date": "2026-08-03",
-        "body": "Climate Action Committee"
-      },
-      "doc": {
-        "id": "15394",
-        "sha256": "85d18010c9148635eb09202b40ccaea1dc395fd76b206013866a0fe36195baee",
-        "file": "15394.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15394"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b40476a5fba70a8669d677fe64b2964013c90a1b76530e399d64097fcedd336a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "civicclerk-69",
-        "sha256": "52d6e9b8b40aa26b9acc718af8efc625583a3755f964a04ccd3256a94578cbda"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ab6a7d7714a66f1505a306f9769e17170d4500409a9deaf29a21adc3ff164821",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Health - Hybrid",
-        "date": "2026-11-20",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "15666",
-        "sha256": "9b3b17ac3558f15e7ff98f5f7c44bd5bac61eb675f8ebd5642a1e245e7fdeca4"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "15828d58ecd48af8d5de230e1987112f9bbcc17e45e23fe5686dafc10d744f22",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "COMMUNITY PRESERVATION COMMITTEE - Hybrid",
-        "date": "2026-11-18",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "15682",
-        "sha256": "215fda90c97c2156f6ecc7d7b2ddf38488fd5480e97612554ab990a835303ae6"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "38285f29df955597060de7db39e54231013c1fdccc091a2ce9098f1cbf083de6",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board - LEGAL NOTICE (HYBRID)",
-        "date": "2026-11-17",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15660",
-        "sha256": "e261d5f07a102f783b913ad30223f35c0c18be6e24664af82b9d4d988261ec55"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "26af1ba19d46f228aff5e18aa961ed0b48e780e767feb692c7debb022fe232e2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board Subcommittee Meeting",
-        "date": "2026-11-17",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15652",
-        "sha256": "effd0931bef949604941283563e9de46e35a4b1bd3d3729798bfda17646c24e8"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ee343db2c9266a09bb2ead0469dbf3cd0739baedb58c4c0f4cb5bbab0294c9db",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Design Review Board",
-        "date": "2026-11-16",
-        "body": "Design Review Board"
-      },
-      "doc": {
-        "id": "15649",
-        "sha256": "458e6109622e9fa04162de14ee4772116b0a1b6bfdb5495024c7f2e412cbb481"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "74307dcbffc9c2fa7d512e533be4497b5004399e0a148e5e1bafaf85de8c4267",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council on Aging Board of Director\u2019s Meeting - Hybrid",
-        "date": "2026-11-12",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "15638",
-        "sha256": "2419de2ea1866e29c95ce1fd8c5d41d5430422fbdb8e8e56e730fa2d5a2d3e2d"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9521b0bc1d4e0cce87ebe4acab9776b1010044219ac3c77bf83b55bbbcaaa27a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board",
-        "date": "2026-10-30",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15588",
-        "sha256": "e255b3021cf8dbf7ff971cb43c223e2b2e7b9a971ada3b256443ca6ef946e2f9"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "05ec922a4f3b628c44ad91891c9f118788b3fb0854e3d1811c40896f12bd3583",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Health",
-        "date": "2026-10-23",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "15595",
-        "sha256": "b33004cab3d7938a9bb512ced5567781a566110935c7886a6fdffb6278cbec02"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "fae04312db737a548a8ac3528a234d208d679022cf9c7fef65f02c9d8a6a13c7",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-10-19",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15587",
-        "sha256": "13551b34295888beebb011cf32ab0010af8cd455cc176e0d9ba0a48cc6080939"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4eff4c1d01ac50507ba96c38e7824ffe484d3346472184f4146bd41dfce9b9c2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors",
-        "date": "2026-10-16",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "15564",
-        "sha256": "d169cabe22c58143f9f980dccac3695f6e0aa93a95cb6446d87b3cd777ec8bd3"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6ef995828f7535697f036ea9c8a83344c7998e581535594e218a01d9578fab4c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board",
-        "date": "2026-10-13",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15558",
-        "sha256": "e5cc38e732c8799a58eadc1ffe702d09e8f8c5ed24793271dd321dbd75b774dd"
-      }
-    },
-    {
-      "custom_id": "tr-12",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "efa4a9566bc82e9be95c29e4f52badf11d398759e59fe77ac56e6d833730da8a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historical Commission",
-        "date": "2026-10-05",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "15548",
-        "sha256": "58076d28909f0ccc77e5b22eb05d7e751f6c8c7ba95d0745b45e18450aaf2eb8"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ceea9af7e706617fbbe8fb331d24277a432fbc8bf31d5c63c3af5a98861081db",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board Subcommittee Meeting",
-        "date": "2026-10-05",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15547",
-        "sha256": "3c1109fa401c36da90192af6ca33c95c1be248d3392403888e17f7d9e2c9b0c6"
-      }
-    },
-    {
-      "custom_id": "tr-14",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4963c27c107fab49f319898fda1694c43c8d8a78203e7463c13cefc3778b6b28",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission",
-        "date": "2026-10-01",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "15517",
-        "sha256": "9d933a9d575dd4016c50c54462af558b712e6184fc411e6ea713872daee927f0"
-      }
-    },
-    {
-      "custom_id": "tr-15",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "dfca61a94e5eaec8e2cca9aaa8b48b8040d63f8f7728d266a419e1ab7ad85073",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee",
-        "date": "2026-09-30",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "15537",
-        "sha256": "987e2d11076ccb8cc09ce1c5612eb6762507aa25fea48ed505718dd6282a5179"
-      }
-    },
-    {
-      "custom_id": "tr-16",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "db2497fa341e74efd6c1b5a2d66efc2a863a56971240f98d2e709d6b0c74822f",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
@@ -521,16 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-17",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5e67587c9fa15958d708300682295f0a83f56467486698f524148f21f64c425c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Design Review Board",
@@ -543,12 +55,78 @@
       }
     },
     {
-      "custom_id": "tr-18",
+      "custom_id": "tr-2",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "2359de3678c80879dad8497c2b2101a21dadd3532d2bece6dd4d8a662eadb734",
+      "source_hash": "c8e9bee24d1a438a8d2c3bd9059b43a39e37f816e4d9423c316408c6792a280f",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Board of Assessors",
+        "date": "2026-09-25",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "15498",
+        "sha256": "cc7544e2f476ad29d947b07730d6235ffb4b31581f3f058f9ffb97fc25c05666"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8636f49c060ccc7d5c5862dfc5d6e5c5c758ec72e1891908f6d88459d434c11a",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Board of Health",
+        "date": "2026-09-24",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "15506",
+        "sha256": "fa3bcb377300d2be20db4ac802778711a229743ea41d2fcc3fef17a1afa8ec85"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "08c43aa5d6797ad517c7355ec65e0cb05e357c628640c60f1ef206aba18b1ac5",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-09-24",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "15503",
+        "sha256": "3c4e09787a4f0610bf646fd202e394b24c0498de355d635ddefdc940880a3be2"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f45281eaba6f780c9dca8961e4bf4fa72dce88e663a31a39d1b7941200c67371",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
@@ -556,34 +134,56 @@
       },
       "meeting": {
         "title": "Park & Recreation Commission",
-        "date": "2026-09-28",
+        "date": "2026-09-24",
         "body": "Park and Recreation Commission"
       },
       "doc": {
-        "id": "15689",
-        "sha256": "eb9e6ed99390960340b2f9c61c015fcda62fec593f09f81846accdbe6c6baa26"
+        "id": "15512",
+        "sha256": "f50d34d0ff624a69702d933916736b448ddb312bda5a6b13d84017f3112609ad"
       }
     },
     {
-      "custom_id": "tr-19",
+      "custom_id": "tr-6",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "26070974c1463cf9887a5294651ca96096f5fe5bc49b208bc2fcfb5ab86ec729",
+      "source_hash": "ea96cb82c0f3f67bc766dc6b0106f4c5c8f5d7a8c32a90c89f5d4b5f2f8b3b8a",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
       },
       "meeting": {
-        "title": "Town-Financed Community Housing Oversight Committee",
-        "date": "2026-09-28",
-        "body": "Town-Financed Community Housing Oversight Committee"
+        "title": "Historic District Commission",
+        "date": "2026-09-23",
+        "body": "Historic District Commission"
       },
       "doc": {
-        "id": "15521",
-        "sha256": "7f9bce10b5d8cbeaa1bd16916ce64f21df9214bed5f9c39cfeac89e6d608e174"
+        "id": "15499",
+        "sha256": "af39a9bdb3be5aeb507241731bc149f18e11bdf84ba4a8ea94f574f38c01440e"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "334847a2175bb4e5beab6d2abf0ad291c45f0e476c4e75398cacb53a334638b3",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-09-22",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15497",
+        "sha256": "a6dc3864285b4ad09e973067bc51dc144e81b995004d6a52b2d237c0a381e07e"
       }
     }
   ]
