@@ -13,10 +13,6 @@
   ],
   "free_cash": [
     {
-      "amount": 12166541,
-      "fiscal_year": 2017
-    },
-    {
       "amount": 14159321,
       "fiscal_year": 2018
     },
@@ -51,17 +47,13 @@
     {
       "amount": 18394361,
       "fiscal_year": 2026
+    },
+    {
+      "amount": 10600301,
+      "fiscal_year": 2027
     }
   ],
   "levy": [
-    {
-      "assessed_value": 3401516360,
-      "excess_capacity": 1921878,
-      "fiscal_year": 2017,
-      "levy": 65288993,
-      "levy_ceiling": 85037909,
-      "max_levy": 67210871
-    },
     {
       "assessed_value": 3807694630,
       "excess_capacity": 3610771,
@@ -133,6 +125,14 @@
       "levy": 92737583,
       "levy_ceiling": 224678306,
       "max_levy": 105858890
+    },
+    {
+      "assessed_value": 9791657344,
+      "excess_capacity": 13125247,
+      "fiscal_year": 2027,
+      "levy": 97555267,
+      "levy_ceiling": 244791434,
+      "max_levy": 110680514
     }
   ],
   "per_resident": {
@@ -143,16 +143,6 @@
     "town": 5042
   },
   "revenue": [
-    {
-      "fiscal_year": 2017,
-      "sources": {
-        "Local receipts": 12044054,
-        "Other": 3708556,
-        "Property tax": 65288993,
-        "State aid": 206202610
-      },
-      "total": 287244213
-    },
     {
       "fiscal_year": 2018,
       "sources": {
@@ -242,6 +232,16 @@
         "State aid": 352249544
       },
       "total": 476418237
+    },
+    {
+      "fiscal_year": 2027,
+      "sources": {
+        "Local receipts": 18970465,
+        "Other": 24358400,
+        "Property tax": 97555267,
+        "State aid": 365551516
+      },
+      "total": 506435648
     }
   ],
   "source": "Massachusetts Department of Revenue, Division of Local Services, Municipal Databank",
@@ -419,10 +419,6 @@
   "stabilization": [
     {
       "amount": 0,
-      "fiscal_year": 2016
-    },
-    {
-      "amount": 0,
       "fiscal_year": 2017
     },
     {
@@ -456,7 +452,11 @@
     {
       "amount": 10361073,
       "fiscal_year": 2025
+    },
+    {
+      "amount": 10428788,
+      "fiscal_year": 2026
     }
   ],
-  "updated_at": "2026-10-31T18:22:55-04:00"
+  "updated_at": "2026-11-30T21:13:20-05:00"
 }
