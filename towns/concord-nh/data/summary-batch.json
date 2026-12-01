@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017C7AjkygPafo8t229MqjXF",
-  "sent_at": "2026-12-01T16:19:25+00:00",
+  "id": "msgbatch_01RGHwpm1RnuSCF38wgtpCf2",
+  "sent_at": "2026-12-01T16:23:49+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,78 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Architectural Design Review Committee",
-        "date": "2026-12-01",
-        "body": "Architectural Design Review Committee"
+      "source_hash": "3c6c5a07cecf48705b161e3beab719626368893c933bddf7db72c74efff30f59",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "9768",
-        "sha256": "2fc78d137c284087f5fd5b572467190b934a0cde31d25b60890859f96965ebd7",
-        "file": "9768.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9768"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Zoning Board of Adjustment",
-        "date": "2026-12-02",
-        "body": "Zoning Board of Adjustment"
-      },
-      "doc": {
-        "id": "9767",
-        "sha256": "5d0c4c9fb355c9d932b403a35946fbd2436997a9f4df8876fd517f46e7d96c97",
-        "file": "9767.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9767"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Transportation Policy Advisory Committee",
-        "date": "2026-12-03",
-        "body": "Transportation Policy Advisory Committee"
-      },
-      "doc": {
-        "id": "9775",
-        "sha256": "6c6d8ef60887a8ccea347972bc43cf084746fb3c6f4bfeb23d554f83cb7aa349",
-        "file": "9775.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9775"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Heritage Commission",
-        "date": "2026-12-03",
-        "body": "Heritage Commission"
-      },
-      "doc": {
-        "id": "9769",
-        "sha256": "20a7f8475fb47b7b8d8d8b0dee20aa1a0dd43c6527cfb247e51b304297fb0637",
-        "file": "9769.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9769"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Architectural Design Review Committee",
         "date": "2027-01-05",
@@ -90,33 +29,109 @@
       },
       "doc": {
         "id": "9470",
-        "sha256": "03d6a38fb41d2b3e5033df7d9119d203ed2628d8eb73c387db5ccede67bc4650",
-        "file": "9470.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9470"
+        "sha256": "03d6a38fb41d2b3e5033df7d9119d203ed2628d8eb73c387db5ccede67bc4650"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "856576ac44aec786119c5ef045e82620643795a23bd2bccb75bd80da32a10bdd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Transportation Policy Advisory Committee",
+        "date": "2026-12-03",
+        "body": "Transportation Policy Advisory Committee"
+      },
+      "doc": {
+        "id": "9775",
+        "sha256": "6c6d8ef60887a8ccea347972bc43cf084746fb3c6f4bfeb23d554f83cb7aa349"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "fa6e16d84d723db08f4fcc94edb0ce6f4cf41aa0ad08eb6f1db8ba97ac79f976",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Heritage Commission",
-        "date": "2027-01-07",
+        "date": "2026-12-03",
         "body": "Heritage Commission"
       },
       "doc": {
-        "id": "9667",
-        "sha256": "0277f028f5212cf29d944f6f6aa55cb1cbe69692c4f7e1d0c0d53e551ff85bef",
-        "file": "9667.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9667"
+        "id": "9769",
+        "sha256": "20a7f8475fb47b7b8d8d8b0dee20aa1a0dd43c6527cfb247e51b304297fb0637"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0b3a00a10d72d3e6753136f6d259d02732188e50b32d8564fb085f1b650279d0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Zoning Board of Adjustment",
+        "date": "2026-12-02",
+        "body": "Zoning Board of Adjustment"
+      },
+      "doc": {
+        "id": "9767",
+        "sha256": "5d0c4c9fb355c9d932b403a35946fbd2436997a9f4df8876fd517f46e7d96c97"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "c26e15c56a1351051e0694a449844b9c4ea576a78bb12c0a1eaabba5a07e440d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Architectural Design Review Committee",
+        "date": "2026-12-01",
+        "body": "Architectural Design Review Committee"
+      },
+      "doc": {
+        "id": "9768",
+        "sha256": "2fc78d137c284087f5fd5b572467190b934a0cde31d25b60890859f96965ebd7"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e7b56444d82c6a800f4074a12d3f66b3dd435448ff8f66a2c2c9571c1a5002ef",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Rules Committee Meeting",
         "date": "2026-11-30",
@@ -124,16 +139,21 @@
       },
       "doc": {
         "id": "9762",
-        "sha256": "bf2689bc4224c478022f0be97bc07335f04a42d3df887480580b659b988b5588",
-        "file": "9762.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9762"
+        "sha256": "bf2689bc4224c478022f0be97bc07335f04a42d3df887480580b659b988b5588"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "db08b2fa85a252c0bb77209fb8b2ed8ea7146f06984fdd331e0ff868fd7b9105",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Economic Development Advisory Committee Meeting",
         "date": "2026-11-24",
@@ -141,16 +161,21 @@
       },
       "doc": {
         "id": "9757",
-        "sha256": "692e3c796560a6b24024fa37c995c79d1a4b7d9420d36fabcf81f2413f88f041",
-        "file": "9757.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9757"
+        "sha256": "692e3c796560a6b24024fa37c995c79d1a4b7d9420d36fabcf81f2413f88f041"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "efd8f9ae0d8ff1bb84baf6f3f4addeed2b8a223729f016d98d872cbc975847f6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Tree Subcommittee Meeting",
         "date": "2026-11-19",
@@ -158,16 +183,21 @@
       },
       "doc": {
         "id": "9751",
-        "sha256": "81a494ba4dc53bedfa26d36051bcc1d20a8dc30c63f2595ecef86fbe5a72a869",
-        "file": "9751.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9751"
+        "sha256": "81a494ba4dc53bedfa26d36051bcc1d20a8dc30c63f2595ecef86fbe5a72a869"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "7693ad314ca9775c040e04dc91db4814f0107b66d59357988f68a69ef1c57d34",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Public Safety Board Meeting",
         "date": "2026-11-19",
@@ -175,16 +205,21 @@
       },
       "doc": {
         "id": "9744",
-        "sha256": "3997c76fb1bdf0309688ba0ebad226be988ca7947580787018423a9260067455",
-        "file": "9744.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9744"
+        "sha256": "3997c76fb1bdf0309688ba0ebad226be988ca7947580787018423a9260067455"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0af141d05aa63f130ac4e5edfa11ffe0c223411aecf5142928c0b142e2cbffe2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Recreation and Parks Advisory Committee meeting (RPAC)",
         "date": "2026-11-19",
@@ -192,16 +227,21 @@
       },
       "doc": {
         "id": "9754",
-        "sha256": "afb4a9a1e7a8507fc34f6cacc48b841fd308ca57911e23a0b71ca0fa8f4b4e70",
-        "file": "9754.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9754"
+        "sha256": "afb4a9a1e7a8507fc34f6cacc48b841fd308ca57911e23a0b71ca0fa8f4b4e70"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "2498acc2ad65e1c8ee1b0100db3219800305266c7875460bfa8c539e00b36f6d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Ad-Hoc Impact Fee Review Committee",
         "date": "2026-11-17",
@@ -209,16 +249,21 @@
       },
       "doc": {
         "id": "9750",
-        "sha256": "57b54d5a3bf2af6ed3cbb7d6410e64fb4fbe0398ab0cc6b52b1973cbf2febbf2",
-        "file": "9750.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9750"
+        "sha256": "57b54d5a3bf2af6ed3cbb7d6410e64fb4fbe0398ab0cc6b52b1973cbf2febbf2"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "b59cb2aa7e9dbee1f0f294f9c432da983491d2631f7cd50db3ea9376dff9f7b3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Ad-Hoc City Manager Search Committee",
         "date": "2026-11-12",
@@ -226,16 +271,21 @@
       },
       "doc": {
         "id": "9728",
-        "sha256": "571424f3295e0e5d0a11648cd26ac2f4832cf535633822be1611d26eb54a7f0b",
-        "file": "9728.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9728"
+        "sha256": "571424f3295e0e5d0a11648cd26ac2f4832cf535633822be1611d26eb54a7f0b"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "daf02c98a8c5fb7a0659d6dc26d94dfa994cc373e6459f90496385aa9fe3f0ce",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-11-10",
@@ -243,16 +293,21 @@
       },
       "doc": {
         "id": "9724",
-        "sha256": "03dc9a7b619e4db9efe2ae4de2c705b4f21ffd3cb999317a65c5a9c299ad9d1a",
-        "file": "9724.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9724"
+        "sha256": "03dc9a7b619e4db9efe2ae4de2c705b4f21ffd3cb999317a65c5a9c299ad9d1a"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6a001c73d0dfeb28577183071dc729eaa54aa0c2b0ff9a088b77a3e3b64eb160",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Solid Waste Advisory Committee Meeting",
         "date": "2026-11-10",
@@ -260,16 +315,21 @@
       },
       "doc": {
         "id": "9719",
-        "sha256": "1c898acecc64aff26ee2fef9c4cb1426ef1090657f1ee014096ac01a1d031d5d",
-        "file": "9719.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9719"
+        "sha256": "1c898acecc64aff26ee2fef9c4cb1426ef1090657f1ee014096ac01a1d031d5d"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "80d6489014f067c1b3ff6f500315d4798b28c1de3868dd97b427ec90ddab433c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Adjustment",
         "date": "2026-11-04",
@@ -277,16 +337,21 @@
       },
       "doc": {
         "id": "9721",
-        "sha256": "776df2eeab86079dd7062022c6aecaaa82699e9600cf23dd02a5c677cbc33abd",
-        "file": "9721.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9721"
+        "sha256": "776df2eeab86079dd7062022c6aecaaa82699e9600cf23dd02a5c677cbc33abd"
       }
     },
     {
-      "custom_id": "doc-16",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fb8b64e0b7f24fdefbab4dc9bfe31eb25c88fe41c5536b31c7867404c22720e9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Architectural Design Review Committee",
         "date": "2026-11-03",
@@ -294,16 +359,21 @@
       },
       "doc": {
         "id": "9718",
-        "sha256": "a820d6d9249772f056d43bf43f15254150344b74b3ae0a1e94c544f344ac78c6",
-        "file": "9718.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9718"
+        "sha256": "a820d6d9249772f056d43bf43f15254150344b74b3ae0a1e94c544f344ac78c6"
       }
     },
     {
-      "custom_id": "doc-17",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "2559edb3656b16fae8a374e55dcfbe07f27141e6891ae7c0b32dd4d7110812c7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Ad-Hoc City Manager Search Committee",
         "date": "2026-10-29",
@@ -311,16 +381,21 @@
       },
       "doc": {
         "id": "9708",
-        "sha256": "b1672b593b5972aaa2fdfd90d46b6377d2f1bd8f84090836d12d4f545dcec81e",
-        "file": "9708.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9708"
+        "sha256": "b1672b593b5972aaa2fdfd90d46b6377d2f1bd8f84090836d12d4f545dcec81e"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "da3f6718609a4f412444d0d72835ea5b3d3ee925b3b9e98d0ca00c1f2c8e90e3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Ad-Hoc Impact Fee Review Committee",
         "date": "2026-10-28",
@@ -328,16 +403,21 @@
       },
       "doc": {
         "id": "9710",
-        "sha256": "d31abd57718fcc3ac35f0aeda5b949e9639de8792a79d6bb7cf79e8b02d75caf",
-        "file": "9710.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9710"
+        "sha256": "d31abd57718fcc3ac35f0aeda5b949e9639de8792a79d6bb7cf79e8b02d75caf"
       }
     },
     {
-      "custom_id": "doc-19",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "d3054c7842c21dc49899b185150e0824fc16d1a2c653fb042cca7965c065d9f8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Economic Development Advisory Committee",
         "date": "2026-10-27",
@@ -345,16 +425,21 @@
       },
       "doc": {
         "id": "9706",
-        "sha256": "a7d8f30f49a0b0a79af2f36dd7ccdfb56a5c2beb1104bb686c02849f88108930",
-        "file": "9706.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9706"
+        "sha256": "a7d8f30f49a0b0a79af2f36dd7ccdfb56a5c2beb1104bb686c02849f88108930"
       }
     },
     {
-      "custom_id": "doc-20",
+      "custom_id": "tr-19",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "91f33a9ffd2c770a0b0a61e7c54db1b39f5d946b5cb93f774e1582ed4a3f2176",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission Tree Subcommittee",
         "date": "2026-10-22",
@@ -362,16 +447,21 @@
       },
       "doc": {
         "id": "9703",
-        "sha256": "b36b533e696ab2897f8f3d84f4139d04157c0ed9ddd1ed24b6f0b3fd756e3782",
-        "file": "9703.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9703"
+        "sha256": "b36b533e696ab2897f8f3d84f4139d04157c0ed9ddd1ed24b6f0b3fd756e3782"
       }
     },
     {
-      "custom_id": "doc-21",
+      "custom_id": "tr-20",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "456b79c20ff26982bef4075635a08d66ac0f3407a93d383cc36ed3f39acd85a0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Everett Arena Advisory Committee",
         "date": "2026-10-22",
@@ -379,16 +469,21 @@
       },
       "doc": {
         "id": "9653",
-        "sha256": "bffe440ea359150d16e5922d7bff32774076dabc7b9335aedfa7dbdfde700d17",
-        "file": "9653.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9653"
+        "sha256": "bffe440ea359150d16e5922d7bff32774076dabc7b9335aedfa7dbdfde700d17"
       }
     },
     {
-      "custom_id": "doc-22",
+      "custom_id": "tr-21",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "c22171faaddd29c658552b3fe936d58b197f20024cff744dbf80dc7df45c0563",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Transportation Policy Advisory Committee",
         "date": "2026-10-22",
@@ -396,16 +491,21 @@
       },
       "doc": {
         "id": "9699",
-        "sha256": "4be03499b3e176b14cd3b8a6a73bd7cce0e5146d7c9d7245ded33887aa5436ab",
-        "file": "9699.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9699"
+        "sha256": "4be03499b3e176b14cd3b8a6a73bd7cce0e5146d7c9d7245ded33887aa5436ab"
       }
     },
     {
-      "custom_id": "doc-23",
+      "custom_id": "tr-22",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "5f330256c686e4ce82660756d278ee0a7ad15758456b516c3b4a4831ea3d0a54",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Trustees of Trust Funds",
         "date": "2026-10-21",
@@ -413,16 +513,21 @@
       },
       "doc": {
         "id": "9702",
-        "sha256": "05738649920e7d8819e523f1b6d32d41963ecc9fe13c41dacfff7388d509391d",
-        "file": "9702.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9702"
+        "sha256": "05738649920e7d8819e523f1b6d32d41963ecc9fe13c41dacfff7388d509391d"
       }
     },
     {
-      "custom_id": "doc-24",
+      "custom_id": "tr-23",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "bd08448e914adf43318c04812782965e4c9d4c9599a3277742410703702bb2aa",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Diversity, Equity, Inclusion, Justice & Belonging Committee",
         "date": "2026-10-20",
@@ -430,16 +535,21 @@
       },
       "doc": {
         "id": "9687",
-        "sha256": "8c9c08f196eefff196125573fd9b37dd50074b41a6e42136e633fb9569707a1a",
-        "file": "9687.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9687"
+        "sha256": "8c9c08f196eefff196125573fd9b37dd50074b41a6e42136e633fb9569707a1a"
       }
     },
     {
-      "custom_id": "doc-25",
+      "custom_id": "tr-24",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "b148c071d90af4c7a33f0b1bdb262023bd43a98db6f10bd259855dcbf57592e2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Rules Committee",
         "date": "2026-10-20",
@@ -447,16 +557,21 @@
       },
       "doc": {
         "id": "9696",
-        "sha256": "0973f8d4cb408730b1c6f954880824dc6457db3f4ac7fe82b392d6cb5de5d6fc",
-        "file": "9696.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9696"
+        "sha256": "0973f8d4cb408730b1c6f954880824dc6457db3f4ac7fe82b392d6cb5de5d6fc"
       }
     },
     {
-      "custom_id": "doc-26",
+      "custom_id": "tr-25",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "3c51ec0f1e8df1cb9d8eaed9a19454d246ed3bf2d6ea35a65143b9542322eca8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Traffic Operations Committee",
         "date": "2026-10-20",
@@ -464,16 +579,21 @@
       },
       "doc": {
         "id": "9695",
-        "sha256": "2f4aab79688f1d3012c63a695a409c88cf9832d9fc770ba0deb4d19ac20800fd",
-        "file": "9695.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9695"
+        "sha256": "2f4aab79688f1d3012c63a695a409c88cf9832d9fc770ba0deb4d19ac20800fd"
       }
     },
     {
-      "custom_id": "doc-27",
+      "custom_id": "tr-26",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "f1a98edd928a4cf281071a6eb6e11b8d6957dfdadbea78c03b5e24ab1fea8ef6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Public Safety Board",
         "date": "2026-10-15",
@@ -481,16 +601,21 @@
       },
       "doc": {
         "id": "9689",
-        "sha256": "3f57c9aefa61d09fbd58d175dff070960a479efb5e632fe94f24c92514a737e2",
-        "file": "9689.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9689"
+        "sha256": "3f57c9aefa61d09fbd58d175dff070960a479efb5e632fe94f24c92514a737e2"
       }
     },
     {
-      "custom_id": "doc-28",
+      "custom_id": "tr-27",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "455457bb96eea89e2ae7508bd57bc548d9f2a394f45c8821ec54f12c80dadc6a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Recreation & Parks Advisory Committee",
         "date": "2026-10-15",
@@ -498,16 +623,21 @@
       },
       "doc": {
         "id": "9692",
-        "sha256": "4f23f60e267a85175f9d6463fd79764d7c5a3686b495c83aa8d0e008ac1a7233",
-        "file": "9692.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9692"
+        "sha256": "4f23f60e267a85175f9d6463fd79764d7c5a3686b495c83aa8d0e008ac1a7233"
       }
     },
     {
-      "custom_id": "doc-29",
+      "custom_id": "tr-28",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "dbc2f4144f86f3c4a1ad73900ff26c234e3a889dfca3e29c939271e8f3301b95",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-10-14",
@@ -515,16 +645,21 @@
       },
       "doc": {
         "id": "9684",
-        "sha256": "4bd376afec90b74bef6a9f6d2b1d62c111bef38c5672d46b0ee2b08079c91698",
-        "file": "9684.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9684"
+        "sha256": "4bd376afec90b74bef6a9f6d2b1d62c111bef38c5672d46b0ee2b08079c91698"
       }
     },
     {
-      "custom_id": "doc-30",
+      "custom_id": "tr-29",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "dad533b0e042f27404084bac2dc11e1569f5611c1e8cc7c054bc0d4328657838",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission Trails Subcommittee",
         "date": "2026-10-14",
@@ -532,16 +667,21 @@
       },
       "doc": {
         "id": "9685",
-        "sha256": "f1e5fdf509fc8e9568e18c9f89e4cdf89b1154837c253ad989dc90899d3a9bb0",
-        "file": "9685.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9685"
+        "sha256": "f1e5fdf509fc8e9568e18c9f89e4cdf89b1154837c253ad989dc90899d3a9bb0"
       }
     },
     {
-      "custom_id": "doc-31",
+      "custom_id": "tr-30",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "222f6d47c36e9dbbb1038c1a7d535f9f6edc4f710c19b6750359fd3af78fc4c2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "TPAC - Public Transportation Subcommittee",
         "date": "2026-10-14",
@@ -549,16 +689,21 @@
       },
       "doc": {
         "id": "9688",
-        "sha256": "98cc2dfdb07281ee0ec4d175e352ccb43b75a800b5cc77927adcd8e1fa88b1ec",
-        "file": "9688.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9688"
+        "sha256": "98cc2dfdb07281ee0ec4d175e352ccb43b75a800b5cc77927adcd8e1fa88b1ec"
       }
     },
     {
-      "custom_id": "doc-32",
+      "custom_id": "tr-31",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8f495ba563d853555acb36c753928c9b421b9b3ed65e92beb53d5a4a6145cea0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Poles and Wires Committee",
         "date": "2026-10-13",
@@ -566,16 +711,21 @@
       },
       "doc": {
         "id": "9673",
-        "sha256": "4504ab40146817ef93bf7a7a7ad6ccc695620e48eac76b4a21d65902d8b0308f",
-        "file": "9673.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9673"
+        "sha256": "4504ab40146817ef93bf7a7a7ad6ccc695620e48eac76b4a21d65902d8b0308f"
       }
     },
     {
-      "custom_id": "doc-33",
+      "custom_id": "tr-32",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a46279b35250fc92f45c1a3128e88cd5543b28b77c40b0dde8942c0443180258",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Adjustment",
         "date": "2026-10-07",
@@ -583,16 +733,21 @@
       },
       "doc": {
         "id": "9672",
-        "sha256": "be201318aa7854afb8c3cd41144318c0f6d264694f858aef29eea6da2d5f31b5",
-        "file": "9672.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9672"
+        "sha256": "be201318aa7854afb8c3cd41144318c0f6d264694f858aef29eea6da2d5f31b5"
       }
     },
     {
-      "custom_id": "doc-34",
+      "custom_id": "tr-33",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "9008cae92e7e44bc3ad40f3a53183db41816230176de65ceaa68e24ea0ba4c63",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Architectural Design Review Committee",
         "date": "2026-10-06",
@@ -600,16 +755,21 @@
       },
       "doc": {
         "id": "9675",
-        "sha256": "98c6a3509eb785fb6f488527521871e066b58461ee4150a570ebe5140af04990",
-        "file": "9675.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9675"
+        "sha256": "98c6a3509eb785fb6f488527521871e066b58461ee4150a570ebe5140af04990"
       }
     },
     {
-      "custom_id": "doc-35",
+      "custom_id": "tr-34",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "f01303a75bd2b6bcdcf0d619e70d24d6e3744e96183c3df4c424f2085aa61f13",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Solid Waste Advisory Committee",
         "date": "2026-10-06",
@@ -617,16 +777,43 @@
       },
       "doc": {
         "id": "9669",
-        "sha256": "092fad1d439129a27d1e96ab62652cc100c7c5a8b8b7a97f4d36b6d43376d1fa",
-        "file": "9669.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9669"
+        "sha256": "092fad1d439129a27d1e96ab62652cc100c7c5a8b8b7a97f4d36b6d43376d1fa"
       }
     },
     {
-      "custom_id": "doc-36",
+      "custom_id": "tr-35",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "645efc5c40c6ba185378d2f38f675755876d563efb8930983c183e4ce08dde2b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Heritage Commission",
+        "date": "2026-10-01",
+        "body": "Heritage Commission"
+      },
+      "doc": {
+        "id": "9667",
+        "sha256": "0277f028f5212cf29d944f6f6aa55cb1cbe69692c4f7e1d0c0d53e551ff85bef"
+      }
+    },
+    {
+      "custom_id": "tr-36",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "cd4d445e3f2ea070eaca90d49932471c41059ac5d0ebcbfddeb55ae3cf651bda",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Ad-Hoc City Manager Search Committee",
         "date": "2026-09-28",
@@ -634,16 +821,21 @@
       },
       "doc": {
         "id": "9652",
-        "sha256": "dca6509eb2b6436d06e9c296180e97b1557bf4f9b2c607312d52c13b2e376d29",
-        "file": "9652.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9652"
+        "sha256": "dca6509eb2b6436d06e9c296180e97b1557bf4f9b2c607312d52c13b2e376d29"
       }
     },
     {
-      "custom_id": "doc-37",
+      "custom_id": "tr-37",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "14c686b65631326ad62872e2427e8b68d4d0bd1dabd46c2cf360b1de055b4265",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Rules Committee",
         "date": "2026-09-28",
@@ -651,16 +843,21 @@
       },
       "doc": {
         "id": "9614",
-        "sha256": "66b7dc4bf6b1d88d346cb356be34c2136e45595d0124f76a5d8ecf00e5bdcf7f",
-        "file": "9614.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9614"
+        "sha256": "66b7dc4bf6b1d88d346cb356be34c2136e45595d0124f76a5d8ecf00e5bdcf7f"
       }
     },
     {
-      "custom_id": "doc-38",
+      "custom_id": "tr-38",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "8fc8de9c2d80e95e2302f487b64e8be24c21014a0aa633f23f4d4a3f09bad934",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Transportation Policy Advisory Committee",
         "date": "2026-09-24",
@@ -668,16 +865,21 @@
       },
       "doc": {
         "id": "9651",
-        "sha256": "caeeda2098a0765fd70f772e4d4096bac23a5276d0edbeaa1412a2a38c56cd9e",
-        "file": "9651.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9651"
+        "sha256": "caeeda2098a0765fd70f772e4d4096bac23a5276d0edbeaa1412a2a38c56cd9e"
       }
     },
     {
-      "custom_id": "doc-39",
+      "custom_id": "tr-39",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "ac54da3968ebe989376a472760fd9713aa30b8aee24d36e3a2ea1ce755a8853b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Community Development Advisory Committee",
         "date": "2026-09-23",
@@ -685,9 +887,7 @@
       },
       "doc": {
         "id": "9648",
-        "sha256": "cbe1a7fa2bdda68e385a0b319d8dca3eb56d49585f01df887f4ac4dee211e728",
-        "file": "9648.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9648"
+        "sha256": "cbe1a7fa2bdda68e385a0b319d8dca3eb56d49585f01df887f4ac4dee211e728"
       }
     }
   ]
