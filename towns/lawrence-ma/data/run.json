@@ -16,19 +16,19 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 31.4
+      "seconds": 29.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 41.2
+      "seconds": 40.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 2.3
     },
     {
       "name": "Check live site",
@@ -383,7 +383,7 @@
     "Correction for City Council 2026-11-04: \"$7,881,647\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-12-01T02:14:39+00:00",
+  "last_good_at": "2026-12-01T02:20:24+00:00",
   "full_fetch_at": "2026-12-01T02:14:39+00:00",
   "data_bytes": 1403041,
   "data_bytes_added": 4398,
@@ -511,5 +511,7 @@
   "officials": {
     "checked_at": "2026-11-28T05:21:27-05:00",
     "leads": []
-  }
+  },
+  "published_at": "2026-12-01T02:20:24+00:00",
+  "published_engine": "v1.117.0"
 }
