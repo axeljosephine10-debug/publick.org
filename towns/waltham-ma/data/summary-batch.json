@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01J4mM224HvMbJFL71SRi2cL",
-  "sent_at": "2026-12-01T02:34:29+00:00",
+  "id": "msgbatch_014csrUKz95vPQhaQSJujPiW",
+  "sent_at": "2026-12-01T02:41:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "89651a2861b36ff73eb4ef91fadb572469dcd7e030b144feabc31499291807e1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-03",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "787",
-        "sha256": "cc0200ca39dbc659abb52286f7cb4e899a1e2a7d15c1cbb7f811a7c181160409"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a7a4bb98a461b5316ce3f7bbe1efe3237063e265041499126258ea23f6795656",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Waltham City Council Meeting",
