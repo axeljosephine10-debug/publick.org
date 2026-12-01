@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LoGHRsTm33cNyFuXskNCeA",
-  "sent_at": "2026-12-01T02:37:02+00:00",
+  "id": "msgbatch_01UrTRqnB1U8ePSn89XKSvZv",
+  "sent_at": "2026-12-01T02:42:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fdfee8ee8ca8871e88c201dff6178f98039ed64bdd19c08ca99f0093271eeff1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Building Committee - Regular Meeting",
