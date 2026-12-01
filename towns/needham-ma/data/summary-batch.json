@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BTudvm9uYaLx1yRfXPNc5V",
-  "sent_at": "2026-12-01T13:11:28+00:00",
+  "id": "msgbatch_012agXcEaGdzy1gbgby4uceD",
+  "sent_at": "2026-12-01T17:23:32+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,696 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Council for Arts and Culture",
+        "date": "2026-12-02",
+        "body": "Needham Council for Arts and Culture"
+      },
+      "doc": {
+        "id": "page-27857-d3df52d6",
+        "sha256": "d3df52d6f6f2b957ed8e1f67845e23a9112d6aa68c62bd03a8a366b19b554021",
+        "file": "page-27857-d3df52d6.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27857"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham High School Council Meeting (REVISED 11/30/2026)",
+        "date": "2026-12-02",
+        "body": "Needham High School Council"
+      },
+      "doc": {
+        "id": "page-27852-ad387d76",
+        "sha256": "ad387d76b2cc2a3e3383374080ddf5c06e9fc601b0c7d7debc8df7055dd9e5f0",
+        "file": "page-27852-ad387d76.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27852"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Rail Trail Advisory Committee",
+        "date": "2026-12-02",
+        "body": "Rail Trail Advisory Committee"
+      },
+      "doc": {
+        "id": "page-27848-eb3815ef",
+        "sha256": "eb3815ef556e6a87c538cfab74217840cc2b1783a8341453cc49c0ca72bd0618",
+        "file": "page-27848-eb3815ef.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27848"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-12-03",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "15703",
+        "sha256": "e02f3baab60b5d6bf5cbd78281ee01b5dcd381fee95a1f1f16df1784b3514e3e",
+        "file": "15703.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15703"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Eliot School Council",
+        "date": "2026-12-04",
+        "body": "Eliot School Council"
+      },
+      "doc": {
+        "id": "page-27846-f6dd623f",
+        "sha256": "f6dd623f3e483938a39b31363f55d2401c5b44bea00973ec50f78ade57909109",
+        "file": "page-27846-f6dd623f.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27846"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "civicclerk-77",
+        "sha256": "bbdbd1da37a6c15bba916075d22b1b0ab7a718011b976cb26806a098bb314f38",
+        "file": "civicclerk-77.pdf",
+        "source_url": "https://needhamma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=77,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Technology Advisory Board Posting and Agenda - Hybrid",
+        "date": "2026-12-10",
+        "body": "Technology Advisory Board"
+      },
+      "doc": {
+        "id": "page-27854-3d9a59ab",
+        "sha256": "3d9a59abd4f173c12443b4de827c9e2629dbcaaff05e16ad551a0608b93520b7",
+        "file": "page-27854-3d9a59ab.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27854"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-10-29",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "15705",
+        "sha256": "a4e9d868301f58f251a9a892b508640e80e2339e2d7df62a210ee57373603e10",
+        "file": "15705.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15705"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Commissioners of Trust Funds- Hybrid",
+        "date": "2026-11-30",
+        "body": "Commissioners of Trust Funds"
+      },
+      "doc": {
+        "id": "page-27855-465bbf35",
+        "sha256": "465bbf352812021cb31e265be867eed532eab89b7d10e9dc74ae9db6ed6b9d74",
+        "file": "page-27855-465bbf35.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27855"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "SELECT BOARD AGENDA Regular Meeting",
+        "date": "2026-11-24",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "page-27845-1205e595",
+        "sha256": "1205e59586e3d4aebc4490eef0f7b36aaeb455ac9cb137e7f42f1b8d8757ebfd",
+        "file": "page-27845-1205e595.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27845"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "High Rock and Pollard Joint School Council Advisory Agenda",
+        "date": "2026-11-23",
+        "body": "High Rock and Pollard Joint School Council Advisory"
+      },
+      "doc": {
+        "id": "page-27756-03949f53",
+        "sha256": "03949f5321624e459ca9d7abd737eab173e4733190f64781dd3551e4f710fdac",
+        "file": "page-27756-03949f53.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27756"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Permanent Public Building Committee",
+        "date": "2026-11-23",
+        "body": "Permanent Public Building Committee"
+      },
+      "doc": {
+        "id": "page-27841-d965aa6e",
+        "sha256": "d965aa6e079e4fdcc675b25ba17bd56369afccd91939315e2dffe7f926aea303",
+        "file": "page-27841-d965aa6e.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27841"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Building Committee for the Pollard Middle School",
+        "date": "2026-11-23",
+        "body": "School Building Committee for the Pollard Middle School"
+      },
+      "doc": {
+        "id": "page-27842-bcb60c02",
+        "sha256": "bcb60c0214277f1c5c1c8346f3029f26b7766c9a7270bbe8d24ca038b5401a54",
+        "file": "page-27842-bcb60c02.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27842"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Council of Economic Advisors - Hybrid",
+        "date": "2026-11-20",
+        "body": "Council of Economic Advisors"
+      },
+      "doc": {
+        "id": "page-27836-56a40c16",
+        "sha256": "56a40c1661c0cc78fdf64ebcb024bcd37ee730a2bedcf0b8965e83a907e550d5",
+        "file": "page-27836-56a40c16.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27836"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Community Revitalization Trust Fund Committee (NCRTF)",
+        "date": "2026-11-19",
+        "body": "Community Revitalization Trust Fund Committee"
+      },
+      "doc": {
+        "id": "page-27819-ecc86440",
+        "sha256": "ecc8644079604ba11bb1316c519e606838ec0d7049ec65953e316c7ed4cb1f25",
+        "file": "page-27819-ecc86440.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27819"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Housing Authority Board of Commissioners - Hybrid",
+        "date": "2026-11-19",
+        "body": "Housing Authority Board of Commissioners"
+      },
+      "doc": {
+        "id": "page-27822-18992303",
+        "sha256": "18992303667a76ee06c4ea028315a5653bc18f9c738ce93d95a980ef90bb77da",
+        "file": "page-27822-18992303.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27822"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Council for Arts and Culture Meeting",
+        "date": "2026-11-19",
+        "body": "Needham Council for Arts and Culture"
+      },
+      "doc": {
+        "id": "page-27817-db10a37a",
+        "sha256": "db10a37a3e8252e6350eb6c0cac47a04a095eb9b1473515fa1337f74ce87b2b7",
+        "file": "page-27817-db10a37a.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27817"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Council agenda",
+        "date": "2026-11-19",
+        "body": "School Council"
+      },
+      "doc": {
+        "id": "page-27824-6d14ba7a",
+        "sha256": "6d14ba7a5e9af44614a42650c2d147b6f400ed04b489a68cb04399f501ba40ee",
+        "file": "page-27824-6d14ba7a.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27824"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Contributory Retirement System",
+        "date": "2026-11-18",
+        "body": "Contributory Retirement System"
+      },
+      "doc": {
+        "id": "page-27814-ff2ab9c3",
+        "sha256": "ff2ab9c3a87af72e74de2cee558aa815bb98e233d69b62685e2a036d2c1232ad",
+        "file": "page-27814-ff2ab9c3.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27814"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Trustees of Memorial Park",
+        "date": "2026-11-18",
+        "body": "Trustees of Memorial Park"
+      },
+      "doc": {
+        "id": "page-27805-dae94c41",
+        "sha256": "dae94c417c52b32601d37283d6194331c4397585283e5d4bb20cc3605828110f",
+        "file": "page-27805-dae94c41.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27805"
+      }
+    },
+    {
+      "custom_id": "doc-20",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "West Suburban Veterans District",
+        "date": "2026-11-18",
+        "body": "West Suburban Veterans District"
+      },
+      "doc": {
+        "id": "page-27795-dbd86e34",
+        "sha256": "dbd86e34483b2349dba94303ab4d5a2086b6458895daeed82d95de059ad4f290",
+        "file": "page-27795-dbd86e34.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27795"
+      }
+    },
+    {
+      "custom_id": "doc-21",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Youth and Family Services Board Meeting",
+        "date": "2026-11-18",
+        "body": "Youth and Family Services Board"
+      },
+      "doc": {
+        "id": "page-27806-fb524a2d",
+        "sha256": "fb524a2dd4a73aba8770f6635003de834628967b553b66614fbfcfa4891d7f05",
+        "file": "page-27806-fb524a2d.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27806"
+      }
+    },
+    {
+      "custom_id": "doc-22",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Commission on Disabilities",
+        "date": "2026-11-17",
+        "body": "Commission on Disabilities"
+      },
+      "doc": {
+        "id": "page-27811-580a96ad",
+        "sha256": "580a96ad57cb884e51ac38995ba95d6041919f60e4f59e81a1f6f9bea5ad4ec3",
+        "file": "page-27811-580a96ad.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27811"
+      }
+    },
+    {
+      "custom_id": "doc-23",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "MINUTEMAN SCHOOL COMMITTEE - REGULAR MEETING (Remote Only)",
+        "date": "2026-11-17",
+        "body": "Minuteman School Committee"
+      },
+      "doc": {
+        "id": "page-27801-8db5e28d",
+        "sha256": "8db5e28da30f7ad4505b2004376f4bbf9e61bcf6f15f012281bea087ed24e7ce",
+        "file": "page-27801-8db5e28d.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27801"
+      }
+    },
+    {
+      "custom_id": "doc-24",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Council for Arts and Culture",
+        "date": "2026-11-17",
+        "body": "Needham Council for Arts and Culture"
+      },
+      "doc": {
+        "id": "page-27815-fa573051",
+        "sha256": "fa573051a163a7dd2313e7cfedfcb1c429c9513ce38b896659a9700ef181dc7f",
+        "file": "page-27815-fa573051.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27815"
+      }
+    },
+    {
+      "custom_id": "doc-25",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Norfolk County Conservation District Meeting",
+        "date": "2026-11-17",
+        "body": "Norfolk County Conservation District"
+      },
+      "doc": {
+        "id": "page-27816-1af0c4ec",
+        "sha256": "1af0c4ec8d57c8fa5295e04bb867d3b39f9210866b5006c4c3c0d8e2ec5c2333",
+        "file": "page-27816-1af0c4ec.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27816"
+      }
+    },
+    {
+      "custom_id": "doc-26",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham School Committee Hybrid Meeting",
+        "date": "2026-11-17",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202611132001-b00cf495",
+        "sha256": "b00cf495d45946ccc1524faaeb4040c8c3fd222db082ff7224513ef2bfd4b731",
+        "file": "sharpschool-202611132001-b00cf495.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=ODpTBZTA"
+      }
+    },
+    {
+      "custom_id": "doc-27",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Select Board & Council on Aging Appointment Subcommittee",
+        "date": "2026-11-17",
+        "body": "Select Board & Council on Aging Appointment Subcommittee"
+      },
+      "doc": {
+        "id": "page-27812-7d443765",
+        "sha256": "7d443765bac6244b0781aceaf7110d0ef545e358636c9cd6bc3bdf207d93da92",
+        "file": "page-27812-7d443765.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27812"
+      }
+    },
+    {
+      "custom_id": "doc-28",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Golf Advisory Committee",
+        "date": "2026-11-16",
+        "body": "Needham Golf Club Advisory Committee"
+      },
+      "doc": {
+        "id": "page-27735-b4405e08",
+        "sha256": "b4405e08eada1f177342462a0f072b6c5e20966b14193f7b691bc504bd6b977a",
+        "file": "page-27735-b4405e08.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27735"
+      }
+    },
+    {
+      "custom_id": "doc-29",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Select Board - Subcommittee to Study the Minuteman School (Hybrid)",
+        "date": "2026-11-16",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "page-27807-f6e7b657",
+        "sha256": "f6e7b657b9ee0ef115745dbd23af2c5da7c96292363e380aadb3544dcc289ced",
+        "file": "page-27807-f6e7b657.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27807"
+      }
+    },
+    {
+      "custom_id": "doc-30",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Affordable Housing Trust Fund",
+        "date": "2026-11-12",
+        "body": "Affordable Housing Trust Fund"
+      },
+      "doc": {
+        "id": "page-27763-e0bdbce2",
+        "sha256": "e0bdbce2d0f0851704b6269fbad3e3ed7c10aaae7b807cea5965733b2d8beb16",
+        "file": "page-27763-e0bdbce2.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27763"
+      }
+    },
+    {
+      "custom_id": "doc-31",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "CONSERVATION COMMISSION - Hybrid ()",
+        "date": "2026-11-12",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "page-27803-a16b79b9",
+        "sha256": "a16b79b9b51dc6d604c0997bd666679e97ee3828c30dd3235459cd24d22ead78",
+        "file": "page-27803-a16b79b9.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27803"
+      }
+    },
+    {
+      "custom_id": "doc-32",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Needham Human Rights Committee",
+        "date": "2026-11-12",
+        "body": "Human Rights Committee"
+      },
+      "doc": {
+        "id": "page-27797-f5c822a8",
+        "sha256": "f5c822a8c576dbb34592e21eb52581aff0af0fee960dc83526d24d4967acc15c",
+        "file": "page-27797-f5c822a8.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27797"
+      }
+    },
+    {
+      "custom_id": "doc-33",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Library Trustees - Hybrid",
+        "date": "2026-11-10",
+        "body": "Library Board of Trustees"
+      },
+      "doc": {
+        "id": "page-27781-e9c7100e",
+        "sha256": "e9c7100ea178fcec7f9aa4e95429be3b8ff15420b7a54ccf089d79daf0a8a30b",
+        "file": "page-27781-e9c7100e.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27781"
+      }
+    },
+    {
+      "custom_id": "doc-34",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee - Hybrid",
+        "date": "2026-11-10",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202611062011-da762066",
+        "sha256": "da7620660f5416fab3ec249b894d353d3b11254f3fefddd778e0e33739ee5a9b",
+        "file": "sharpschool-202611062011-da762066.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=8plPBUJj"
+      }
+    },
+    {
+      "custom_id": "doc-35",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Building Committee for the Pollard Middle School - revised agenda",
+        "date": "2026-11-09",
+        "body": "School Building Committee for the Pollard Middle School"
+      },
+      "doc": {
+        "id": "page-27783-79ff7984",
+        "sha256": "79ff7984af28d82ba66388d02756d55270baaa4e4564128654b632d159f0710b",
+        "file": "page-27783-79ff7984.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27783"
+      }
+    },
+    {
+      "custom_id": "doc-36",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-20",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202610161925-a0b4930b",
+        "sha256": "a0b4930bbedecbd55ef54fdeb9786acbf043e734ff814567df67794172f12d01",
+        "file": "sharpschool-202610161925-a0b4930b.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=X%2f5GBeYE"
+      }
+    },
+    {
+      "custom_id": "doc-37",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-06",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202610021824-0e9741d5",
+        "sha256": "0e9741d55ff03ec291e5b0abe33b29c061aeca03ed30a9e615ad25af08584200",
+        "file": "sharpschool-202610021824-0e9741d5.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=5jJBBVjI"
+      }
+    },
+    {
+      "custom_id": "doc-38",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-09-10",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "15704",
+        "sha256": "90402117dc78ee578f1227ff6f9d61633ba91dd7b143247d435ac02b5815f9d6",
+        "file": "15704.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15704"
+      }
+    },
+    {
+      "custom_id": "doc-39",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-09-15",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202610021824-7c8776de",
+        "sha256": "7c8776ded1a5bd7ac3bad28d8c88d5dc565e90b4358842727439d2ce0d093e70",
+        "file": "sharpschool-202610021824-7c8776de.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=zIU3BQR%2f"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "db2497fa341e74efd6c1b5a2d66efc2a863a56971240f98d2e709d6b0c74822f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
@@ -34,15 +714,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5e67587c9fa15958d708300682295f0a83f56467486698f524148f21f64c425c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Design Review Board",
@@ -56,15 +736,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c8e9bee24d1a438a8d2c3bd9059b43a39e37f816e4d9423c316408c6792a280f",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Assessors",
@@ -82,20 +762,20 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "8636f49c060ccc7d5c5862dfc5d6e5c5c758ec72e1891908f6d88459d434c11a",
+      "source_hash": "62a4e84f7551c46a892213e34c53df92f2bd45f882efdefe586fc17a500e27a6",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
       },
       "meeting": {
-        "title": "Board of Health",
-        "date": "2026-09-24",
-        "body": "Board of Health"
+        "title": "Select Board",
+        "date": "2026-09-22",
+        "body": "Select Board"
       },
       "doc": {
-        "id": "15506",
-        "sha256": "fa3bcb377300d2be20db4ac802778711a229743ea41d2fcc3fef17a1afa8ec85"
+        "id": "15504",
+        "sha256": "8a03bb31610b5cb8dcbbe446452a8954007b4de610cffe52488101603b2ac021"
       }
     },
     {
@@ -104,20 +784,20 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "08c43aa5d6797ad517c7355ec65e0cb05e357c628640c60f1ef206aba18b1ac5",
+      "source_hash": "cb1090d20cd82c2ec0a543787edf8656a6dcd2fa7457905624e12ae149332961",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
       },
       "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-09-24",
-        "body": "Conservation Commission"
+        "title": "Human Rights Committee",
+        "date": "2026-09-17",
+        "body": "Human Rights Committee"
       },
       "doc": {
-        "id": "15503",
-        "sha256": "3c4e09787a4f0610bf646fd202e394b24c0498de355d635ddefdc940880a3be2"
+        "id": "15487",
+        "sha256": "57e09b9c6bdb51370a7bda5dda70c24d5515e824c7240ef7e2dcc668dd5a9b72"
       }
     },
     {
@@ -126,20 +806,20 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "f45281eaba6f780c9dca8961e4bf4fa72dce88e663a31a39d1b7941200c67371",
+      "source_hash": "824c4ce2a9732a7f82624d96c55ce668ce820c99a9bdf2c16a486258620d23a1",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
       },
       "meeting": {
-        "title": "Park & Recreation Commission",
-        "date": "2026-09-24",
-        "body": "Park and Recreation Commission"
+        "title": "Zoning Board of Appeals",
+        "date": "2026-09-17",
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
-        "id": "15512",
-        "sha256": "f50d34d0ff624a69702d933916736b448ddb312bda5a6b13d84017f3112609ad"
+        "id": "15484",
+        "sha256": "280dd92e13e9da2580903f7f648fc60dadcd2f785c75091ca38e5aa63f5b3acd"
       }
     },
     {
@@ -148,42 +828,20 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "ea96cb82c0f3f67bc766dc6b0106f4c5c8f5d7a8c32a90c89f5d4b5f2f8b3b8a",
+      "source_hash": "f62491d5a61030b5523f32aee149eaf7188ff735d1e6e5c560ac7373fb6fc9ba",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
       },
       "meeting": {
-        "title": "Historic District Commission",
-        "date": "2026-09-23",
-        "body": "Historic District Commission"
+        "title": "Community Preservation Committee",
+        "date": "2026-09-16",
+        "body": "Community Preservation Committee"
       },
       "doc": {
-        "id": "15499",
-        "sha256": "af39a9bdb3be5aeb507241731bc149f18e11bdf84ba4a8ea94f574f38c01440e"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "334847a2175bb4e5beab6d2abf0ad291c45f0e476c4e75398cacb53a334638b3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-09-22",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15497",
-        "sha256": "a6dc3864285b4ad09e973067bc51dc144e81b995004d6a52b2d237c0a381e07e"
+        "id": "15683",
+        "sha256": "09b931a6cac8e1c4904e2f786b847b48314788993ae56c12ac792acf813654da"
       }
     }
   ]

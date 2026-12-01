@@ -11,10 +11,16 @@
   "source_sha256": "cc7544e2f476ad29d947b07730d6235ffb4b31581f3f058f9ffb97fc25c05666",
   "source_hash": "c8e9bee24d1a438a8d2c3bd9059b43a39e37f816e4d9423c316408c6792a280f",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 1: \"personal property\" (bienes muebles, propiedad personal) was translated as \"bienes personales\", which means personal belongings and misstates the tax category.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-01T08:04:53-05:00"
+  "generated_at": "2026-12-01T12:22:54-05:00",
+  "reviewed": [
+    "55ffa81ac3e35f2e",
+    "625e986c0237124f",
+    "e4275c7f647ebbcc",
+    "ec2eae86ebb11424"
+  ]
 }
