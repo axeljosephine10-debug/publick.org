@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011KfLJUS6q6Su4UmxyymSNm",
-  "sent_at": "2026-12-01T13:34:39+00:00",
+  "id": "msgbatch_01VKj12yuu2bWdhoFYZVPaMY",
+  "sent_at": "2026-12-01T13:37:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,180 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Board of Public Works Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Public Works"
+      "source_hash": "bc77a248775a009d0408ff38d26f667bfeaf153d63f87b1ca4deb0d94722a716",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-24802",
-        "sha256": "412168f29abcb6dc010bd0a00f779598a1a476d3eb7a6ac50d44f4d340cefa8e",
-        "file": "civicclerk-24802.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24802,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Assessors Meeting 12/2/2026",
-        "date": "2026-12-02",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "civicclerk-25815",
-        "sha256": "ccda9ef6a9662c52df6b10340118c4edb834dbaf48aa09b4abcc672c890a022d",
-        "file": "civicclerk-25815.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25815,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Library Commissioners",
-        "date": "2026-12-02",
-        "body": "Board of Library Commissioners"
-      },
-      "doc": {
-        "id": "civicclerk-25822",
-        "sha256": "d4c73f7fbbaba08d1170c02a17286c6312c04f420be1d5246831ed50cafd14dd",
-        "file": "civicclerk-25822.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25822,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-12-02",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "civicclerk-24809",
-        "sha256": "04c15ede9a7b12fa74ab0653a8919ae4fb4fd3024561350c4b6f9a84fed9f614",
-        "file": "civicclerk-24809.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24809,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Traffic Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Traffic Commission"
-      },
-      "doc": {
-        "id": "civicclerk-25808",
-        "sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d",
-        "file": "civicclerk-25808.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25808,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Public Works Meeting",
-        "date": "2026-12-03",
-        "body": "Board of Public Works"
-      },
-      "doc": {
-        "id": "civicclerk-24807",
-        "sha256": "b7c9367f812964beb2db5a395033b7b250a51d51596290ee1bc6832d926ea989",
-        "file": "civicclerk-24807.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24807,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Residency Commission Meeting - December 3, 2026",
-        "date": "2026-12-03",
-        "body": "Residency Commission"
-      },
-      "doc": {
-        "id": "civicclerk-25816",
-        "sha256": "ea00393fe29a09874a33de25df2d3dcb060c74caafaf65352c1b15a008f264ea",
-        "file": "civicclerk-25816.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25816,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Sustainability & Environment Subcommittee",
-        "date": "2026-12-03",
-        "body": "Sustainability & Environment Committee"
-      },
-      "doc": {
-        "id": "civicclerk-25821",
-        "sha256": "a4ffc5a4b17f03f14b3965f5512b96bfb5bd94ad0fdd982af52ff650344825b1",
-        "file": "civicclerk-25821.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25821,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Public Works Meeting",
-        "date": "2026-12-08",
-        "body": "Board of Public Works"
-      },
-      "doc": {
-        "id": "civicclerk-25809",
-        "sha256": "f068ae5936b722484f731973ddef8329941c71cc778e6303d03e9f3fa3cda8ed",
-        "file": "civicclerk-25809.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25809,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Zoning Board of Appeals",
-        "date": "2026-12-09",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "civicclerk-25820",
-        "sha256": "1d2c9a6120b9d31aa0968c3735a905fd3eec4531ea62833e71f8b09e526d04e8",
-        "file": "civicclerk-25820.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25820,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of Public Works Meeting",
         "date": "2026-12-15",
@@ -192,38 +29,241 @@
       },
       "doc": {
         "id": "civicclerk-25819",
-        "sha256": "80bdda7f5aef58906202275ed6785e7c76b8db6046c78465521a8f29f6e08f32",
-        "file": "civicclerk-25819.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25819,plainText=false)"
+        "sha256": "80bdda7f5aef58906202275ed6785e7c76b8db6046c78465521a8f29f6e08f32"
       }
     },
     {
-      "custom_id": "doc-11",
-      "kind": "recording",
-      "version": 5,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "fc7503cf57b3c97defe7af3ed92118fe2f45386cdc8667e40b27acb84249d549",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "Springfield School Committee - Special Meeting",
-        "date": "2026-11-30",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "b4fb8052434197897953322eacb9722df6f0f2850f160285a8301f8c93f8ba8d"
-          }
-        ]
+        "title": "Zoning Board of Appeals",
+        "date": "2026-12-09",
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
-        "id": "youtube-x_aNSHPWxTY",
-        "sha256": "419126f2fb88306683fd3ef47d24d728d8f5aebef6b25eab9992d0b629badf7a",
-        "file": "youtube-x_aNSHPWxTY.txt",
-        "source_url": "https://www.youtube.com/watch?v=x_aNSHPWxTY"
+        "id": "civicclerk-25820",
+        "sha256": "1d2c9a6120b9d31aa0968c3735a905fd3eec4531ea62833e71f8b09e526d04e8"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "2b985da4eb5f9d66f5cd1371778ec7198c7debb18c218d73a2508985fb467a6f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-08",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-25809",
+        "sha256": "f068ae5936b722484f731973ddef8329941c71cc778e6303d03e9f3fa3cda8ed"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "76702dde8b7d679a60377f3dece6646552f9c682be9280553b64a45df4d20662",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-03",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-24807",
+        "sha256": "b7c9367f812964beb2db5a395033b7b250a51d51596290ee1bc6832d926ea989"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "9da144fb03cd0da540a76e522d63d8b28b0184137105d52dfbdc87d3ce5ce0d5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Residency Commission Meeting - December 3, 2026",
+        "date": "2026-12-03",
+        "body": "Residency Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25816",
+        "sha256": "ea00393fe29a09874a33de25df2d3dcb060c74caafaf65352c1b15a008f264ea"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d98136fc0a8b70ad51376e9e38e62df737f9842672f6aff6f91fafb056ac5868",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Sustainability & Environment Subcommittee",
+        "date": "2026-12-03",
+        "body": "Sustainability & Environment Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25821",
+        "sha256": "a4ffc5a4b17f03f14b3965f5512b96bfb5bd94ad0fdd982af52ff650344825b1"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "9176fae27b193b466c47a91a8fdad1b49e502ccdc75520ea2515b9ebc180e129",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Assessors Meeting 12/2/2026",
+        "date": "2026-12-02",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "civicclerk-25815",
+        "sha256": "ccda9ef6a9662c52df6b10340118c4edb834dbaf48aa09b4abcc672c890a022d"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "44deb010beacb14537c5d448634c1eda0996880a85a0827b4d9e7673301fdea0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Library Commissioners",
+        "date": "2026-12-02",
+        "body": "Board of Library Commissioners"
+      },
+      "doc": {
+        "id": "civicclerk-25822",
+        "sha256": "d4c73f7fbbaba08d1170c02a17286c6312c04f420be1d5246831ed50cafd14dd"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "887b0c47e28552c80d5840f76f4054f846473011856ff7d014454dcb08ea1e2b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-12-02",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "civicclerk-24809",
+        "sha256": "04c15ede9a7b12fa74ab0653a8919ae4fb4fd3024561350c4b6f9a84fed9f614"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ba9ca9158d77c7fa6b43178b24e8512b5151604a258fad5e43010b8557de2a26",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Traffic Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Traffic Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25808",
+        "sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "386c14a3231af26743f7ee1f457eaa6bbb8422c22c55ac23f34a4214deb52de1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-01",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-24802",
+        "sha256": "412168f29abcb6dc010bd0a00f779598a1a476d3eb7a6ac50d44f4d340cefa8e"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d1aef1ffef97e802fae7363665cd601faa1c615a34d46a270cffa55d5179e9ac",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "License Commission Hearing - November 30, 2026",
         "date": "2026-11-30",
@@ -231,16 +271,21 @@
       },
       "doc": {
         "id": "civicclerk-25813",
-        "sha256": "e6caafacea409b3826ddfe8b06a4febf660bb96a5a05afd1a30d7f2ac1edc110",
-        "file": "civicclerk-25813.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25813,plainText=false)"
+        "sha256": "e6caafacea409b3826ddfe8b06a4febf660bb96a5a05afd1a30d7f2ac1edc110"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "912f82b125b0b70e1b760acd6e3513ab1f9db0d98f32127ccb985d3c3f79282b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Springfield School Committee - Special Meeting",
         "date": "2026-11-30",
@@ -248,16 +293,43 @@
       },
       "doc": {
         "id": "civicclerk-25810",
-        "sha256": "b4fb8052434197897953322eacb9722df6f0f2850f160285a8301f8c93f8ba8d",
-        "file": "civicclerk-25810.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25810,plainText=false)"
+        "sha256": "b4fb8052434197897953322eacb9722df6f0f2850f160285a8301f8c93f8ba8d"
       }
     },
     {
-      "custom_id": "doc-14",
-      "kind": "agenda",
-      "version": 9,
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
       "older": false,
+      "source_hash": "24c2fd8e43560a6ca886042cf73c6203d0ba4bc5608d167f3841ab28500fabd3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Springfield School Committee - Special Meeting",
+        "date": "2026-11-30",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "youtube-x_aNSHPWxTY",
+        "sha256": "419126f2fb88306683fd3ef47d24d728d8f5aebef6b25eab9992d0b629badf7a"
+      }
+    },
+    {
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "717418f5489c079354f8f5e3365a5333bcfc8295a97ee1079e5ff42d6c811e0e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Special Meeting - Setting the FY27 Tax Rate",
         "date": "2026-11-25",
@@ -265,16 +337,21 @@
       },
       "doc": {
         "id": "civicclerk-24815",
-        "sha256": "17b6f8ab1dcef17886478fce58ae389bf85648bea5df2b2b74641b2680f0cc91",
-        "file": "civicclerk-24815.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24815,plainText=false)"
+        "sha256": "17b6f8ab1dcef17886478fce58ae389bf85648bea5df2b2b74641b2680f0cc91"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "4a7b96e24a00e59b4b14005c5ee23e6387c734715a4025faf23abf6da094caaf",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "License Commission Hearing - November 25th, 2026",
         "date": "2026-11-25",
@@ -282,16 +359,21 @@
       },
       "doc": {
         "id": "civicclerk-25807",
-        "sha256": "1410fe0a5f68c71613f98e8f55c9a636c96648024e0e0e6ff6f0093fe076c576",
-        "file": "civicclerk-25807.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25807,plainText=false)"
+        "sha256": "1410fe0a5f68c71613f98e8f55c9a636c96648024e0e0e6ff6f0093fe076c576"
       }
     },
     {
-      "custom_id": "doc-16",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "9cd9282fbfe123d5e96f9b968bd8f3648d39a02e45548618dab9533d17e89b2d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Special Meeting - Setting the FY27 Tax Rate",
         "date": "2026-11-24",
@@ -299,16 +381,21 @@
       },
       "doc": {
         "id": "civicclerk-24813",
-        "sha256": "9fcede93bea1eaed335345906fa9e0fc86deff946ef4802964afca81d4da6ec1",
-        "file": "civicclerk-24813.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24813,plainText=false)"
+        "sha256": "9fcede93bea1eaed335345906fa9e0fc86deff946ef4802964afca81d4da6ec1"
       }
     },
     {
-      "custom_id": "doc-17",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "487acda76d24b3275c542420565283acccf5b204b94d5d42fd7231ed32bbe288",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Public Works Meeting",
         "date": "2026-11-30",
@@ -316,16 +403,21 @@
       },
       "doc": {
         "id": "civicclerk-23796",
-        "sha256": "0884bee460ad6499abcd0f835e4053f61e443d02499b10e04dbdd20145b8ffc5",
-        "file": "civicclerk-23796.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=23796,plainText=false)"
+        "sha256": "0884bee460ad6499abcd0f835e4053f61e443d02499b10e04dbdd20145b8ffc5"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "fce007a6a1d3c70bcb6387d24f655effb882286411a531ea8fe890b0f27f1666",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Special Public Hearing /Tax Rate",
         "date": "2026-11-24",
@@ -333,9 +425,7 @@
       },
       "doc": {
         "id": "civicclerk-23720",
-        "sha256": "f34938ee1ed75700ebb5b26980b9d4276447f7b123cc5b7042321a37b05b4324",
-        "file": "civicclerk-23720.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=23720,plainText=false)"
+        "sha256": "f34938ee1ed75700ebb5b26980b9d4276447f7b123cc5b7042321a37b05b4324"
       }
     }
   ]
