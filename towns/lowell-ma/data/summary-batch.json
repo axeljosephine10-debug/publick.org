@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DTfcdgaXThR7qgFtw1B5HG",
-  "sent_at": "2026-12-01T02:33:03+00:00",
+  "id": "msgbatch_01QgHta41CvU4mzye2idFtF6",
+  "sent_at": "2026-12-01T02:39:07+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -16,33 +16,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "c10ad07454f31c3f1c5ca22550a54e47678bf96bfa0fbe920008e4d0204149fe",
+      "source_hash": "b72b76aabf02ac66df7014a72827a37b764217a2d3ea7d400b36ecf97c3fe3ca",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-12-07",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "4113-202611301607",
-        "sha256": "d8c71e252f491426ac5dabcc61ad7dfe42ec9abba5d1bb4309c171a19124502e"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b72b76aabf02ac66df7014a72827a37b764217a2d3ea7d400b36ecf97c3fe3ca",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -55,38 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5a0f69330d053cfe1143dd46e56a212f1ad933cd97c35ff9f6c9961a84335ca5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Hunger/Homeless Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Hunger/Homeless Commission"
-      },
-      "doc": {
-        "id": "4112-202611301351",
-        "sha256": "b9e5031bba5fad8f919aab9c6bff917a38259720a84b2480782a0ec702abbbef"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3335472b24083a9a98d239a4f3e68901bffee573cf328e89612a4a77c21b704d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Meeting",

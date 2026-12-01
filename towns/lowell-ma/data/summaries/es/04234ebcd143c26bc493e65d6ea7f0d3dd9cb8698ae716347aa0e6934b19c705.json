@@ -4,18 +4,18 @@
   "items": [
     "Licencias de 2027 para profesionales y establecimientos de arte corporal, y renovaciones",
     "Informes mensuales de Pridestar EMS",
-    "Informes mensuales de inspecciones de servicios de desarrollo e inspecciones reprobadas",
+    "Informes mensuales de inspecciones de servicios de desarrollo e inspecciones no aprobadas",
     "Informes de las divisiones de salud pública, salud escolar, abuso de sustancias y control del tabaco"
   ],
   "language": "es",
   "kind": "agenda",
   "source_sha256": "04234ebcd143c26bc493e65d6ea7f0d3dd9cb8698ae716347aa0e6934b19c705",
   "source_hash": "b72b76aabf02ac66df7014a72827a37b764217a2d3ea7d400b36ecf97c3fe3ca",
-  "check": "items 3: a \"not\", denied, or failed in the English isn't in the translation",
-  "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "check": "ok",
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-30T21:32:46-05:00"
+  "generated_at": "2026-11-30T21:38:20-05:00"
 }
