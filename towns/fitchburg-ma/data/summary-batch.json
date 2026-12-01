@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Da7rkMdZuLLrSExMi5C2sb",
-  "sent_at": "2026-12-01T02:24:29+00:00",
+  "id": "msgbatch_01EeJh7TKbyr68N2gmsxtjGY",
+  "sent_at": "2026-12-01T02:33:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,57 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-01",
-        "body": "City Council"
+      "source_hash": "40d647e1c5fa811209610060e394131b89f2ff14621f2f243744976c4851dbc4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "5501",
-        "sha256": "70c93a8c636037407af2ad22c952f3163c1cb575340a651d7b9c2895831ea961",
-        "file": "5501.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12012026-5501"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Agricultural Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Agricultural Commission"
-      },
-      "doc": {
-        "id": "5505-202611301006",
-        "sha256": "9ec354b7f596f97a6c77a8e5d456bc3232645e7e13435eb50a3ee0e9c8c42f34",
-        "file": "5505-202611301006.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12022026-5505"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "5506-202611301100",
-        "sha256": "18eb902686e99ab4c1761eabf6e90e43e11f058a950c1e2b638b500746365a08",
-        "file": "5506-202611301100.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12022026-5506"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Human Rights Commission Meeting",
         "date": "2026-12-08",
@@ -69,15 +29,87 @@
       },
       "doc": {
         "id": "5503-202611300914",
-        "sha256": "7f7e454293d6b04f3d5a43847749b63b74698dd1733e208dd1719c5f98b28312",
-        "file": "5503-202611300914.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12082026-5503"
+        "sha256": "7f7e454293d6b04f3d5a43847749b63b74698dd1733e208dd1719c5f98b28312"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "fc169d312d46a3dbdfc6f511ac5881aab0535ba2343af3a4aff3e59d11dff043",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Agricultural Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Agricultural Commission"
+      },
+      "doc": {
+        "id": "5505-202611301006",
+        "sha256": "9ec354b7f596f97a6c77a8e5d456bc3232645e7e13435eb50a3ee0e9c8c42f34"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "cb5c9cc2b268fc05fce8dacad8c981f1218c83726578a2728e0b09699e496ce1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "5506-202611301100",
+        "sha256": "18eb902686e99ab4c1761eabf6e90e43e11f058a950c1e2b638b500746365a08"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "547f31299ccf00b8fbd5c545a74b2f0e90b0f4c7e0347029b5520e3154370793",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-01",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "5501",
+        "sha256": "70c93a8c636037407af2ad22c952f3163c1cb575340a651d7b9c2895831ea961"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "0f6acb412a7b8fb332998f02bcc6d2c8b9d2aca0e580206ce96cdd52a72f4f13",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Water & Wastewater Commission Meeting",
         "date": "2026-10-21",
@@ -85,9 +117,7 @@
       },
       "doc": {
         "id": "agendacenter-5443",
-        "sha256": "f350e7eb6035742001af35dd5cdaacbb9839f8d1eb468a0e0afc2cfab8e6565a",
-        "file": "agendacenter-5443.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_10212026-5443"
+        "sha256": "f350e7eb6035742001af35dd5cdaacbb9839f8d1eb468a0e0afc2cfab8e6565a"
       }
     }
   ]
