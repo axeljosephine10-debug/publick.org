@@ -15,10 +15,20 @@
   "source_sha256": "6e218b5df6c8abd593c5c70220c0d86f0974b5c541ebfdb9460a9b6778ba8994",
   "source_hash": "7f8fe4efad4c9968b13e8befbdb05377378a8bcd35bb7faf54ae65440987faf9",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 6: \"Bus patrol school camera\" is rendered as \"cámaras de patrulla de autobuses escolares\", which changes the meaning. It refers to school bus cameras that catch drivers passing a stopped bus (Bus Patrol is likely a company name). The translation implies patrol cameras on school buses.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-11-30T21:44:32-05:00"
+  "generated_at": "2026-11-30T21:50:28-05:00",
+  "reviewed": [
+    "26a3493887651298",
+    "37da45945d3919e0",
+    "41156a5642fc3419",
+    "9151d644778da979",
+    "a3fff0724f3e96a7",
+    "dd6999a3f3f8ab4f",
+    "e0930cf13739579b",
+    "f3dd212b8397f421"
+  ]
 }

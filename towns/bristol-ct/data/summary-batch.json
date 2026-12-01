@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_014Qm8Ysbw5fMa3b4kRfgW2t",
-  "sent_at": "2026-12-01T02:44:46+00:00",
+  "id": "msgbatch_01JhWEbQwnQHPB3B6HnnRnXi",
+  "sent_at": "2026-12-01T02:50:47+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "cef3bf4a459db4ff3dcc7217ba7a010daebc71f10bc91963f95e0e9f76ff3bed",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Education Meeting",
@@ -34,37 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9687784211271912db0e1dfaaba3da1bbf4e12468d29329ad2a8646a9ed70e8f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Special Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "boardbook-780270-agenda-5570b771",
-        "sha256": "5570b771dfeb0851935fcdba5f2b5f47cc38dbb54d7ab64971aa9028e49cebe9"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7f8fe4efad4c9968b13e8befbdb05377378a8bcd35bb7faf54ae65440987faf9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Education School Safety Committee Meeting",
