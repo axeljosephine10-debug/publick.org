@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_016FejJmJoeVR7sY6JSqg1fs",
-  "sent_at": "2026-12-01T02:21:08+00:00",
+  "id": "msgbatch_01GXqAzkwuLQxmydhRdcovjQ",
+  "sent_at": "2026-12-01T02:36:05+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,73 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "Arts Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Arts Commission"
+      "source_hash": "8ff68423d0f9a5c3cbe330365615f503d81b43bd51e96637d5c47eca479ee405",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-14422",
-        "sha256": "c370d762792a67bd01cd239000707ddc0a7847828ebc14897ea89303f8f5c0f2",
-        "file": "civicclerk-14422.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14422,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Inland Wetlands Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Inland Wetlands Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14417",
-        "sha256": "e383562d0cb3b3488ca2cd45d6cfb6fda08131599e357cbe7f8e08252b14b642",
-        "file": "civicclerk-14417.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14417,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Newhall Foundations Repair Project Committee Special Meeting",
-        "date": "2026-12-02",
-        "body": "Newhall Foundations Repair Project Committee Special"
-      },
-      "doc": {
-        "id": "civicclerk-14418",
-        "sha256": "e3daec5822f6777377d9f2f1662d34b85182b0caa933081762ff7c46ab0f2fba",
-        "file": "civicclerk-14418.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14418,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "older": false,
-      "meeting": {
-        "title": "Technology Commission Regular Meeting",
-        "date": "2026-12-03",
-        "body": "Technology Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14421",
-        "sha256": "48e67e43bf848f6795047de84b399ec5c4b9f7baa396f541ffa2c7e52e778651",
-        "file": "civicclerk-14421.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14421,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Hamden Plains Cemetery Committee Regular Meeting",
         "date": "2026-12-08",
@@ -85,15 +29,109 @@
       },
       "doc": {
         "id": "civicclerk-14415",
-        "sha256": "130e608bde3e04af43bb6ae2806860674c86c7acce5ac5330af5e139f6daa90f",
-        "file": "civicclerk-14415.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14415,plainText=false)"
+        "sha256": "130e608bde3e04af43bb6ae2806860674c86c7acce5ac5330af5e139f6daa90f"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "4f82f111536a9760532db529b6db5e4f97e98f4d11d5422d79b4a2b331df390d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Technology Commission Regular Meeting",
+        "date": "2026-12-03",
+        "body": "Technology Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14421",
+        "sha256": "48e67e43bf848f6795047de84b399ec5c4b9f7baa396f541ffa2c7e52e778651"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1d8545251a14fb58ba387155be8108061087153d725095b5a1e5b0f2304e3fd3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Arts Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Arts Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14422",
+        "sha256": "c370d762792a67bd01cd239000707ddc0a7847828ebc14897ea89303f8f5c0f2"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2d43db6f78fcea62c150f615e073873921a2376dd018588ff078bc0cb4f21bbc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Inland Wetlands Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14417",
+        "sha256": "e383562d0cb3b3488ca2cd45d6cfb6fda08131599e357cbe7f8e08252b14b642"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f4c0931caea0015dc848cc502a371da10039d928659344e56f8f68d7c0ade4a2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Newhall Foundations Repair Project Committee Special Meeting",
+        "date": "2026-12-02",
+        "body": "Newhall Foundations Repair Project Committee Special"
+      },
+      "doc": {
+        "id": "civicclerk-14418",
+        "sha256": "e3daec5822f6777377d9f2f1662d34b85182b0caa933081762ff7c46ab0f2fba"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "7b100df65e4f6d009f8a466543c38e9a1997bab76b5dbd9139912ad24a4d748c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Parks & Recreation Commission Regular Meeting",
         "date": "2026-10-13",
@@ -101,9 +139,7 @@
       },
       "doc": {
         "id": "civicclerk-14416",
-        "sha256": "009194ae158d3f09561f5f424157af540c5b1612f2267a9d76ec6f81bc28a3d9",
-        "file": "civicclerk-14416.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14416,plainText=false)"
+        "sha256": "009194ae158d3f09561f5f424157af540c5b1612f2267a9d76ec6f81bc28a3d9"
       }
     }
   ]
