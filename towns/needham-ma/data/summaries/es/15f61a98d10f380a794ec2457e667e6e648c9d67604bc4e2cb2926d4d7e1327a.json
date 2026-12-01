@@ -4,7 +4,7 @@
   "items": [
     "Reunirse e iniciar el recorrido de los límites del municipio",
     "Parada en la MDC Reservation, en el límite con Dedham",
-    "Parada en 235 Westfield Street, en el límite entre Dedham y Westwood",
+    "Parada en 235 Westfield Street, en el límite Dedham-Westwood",
     "Parada en 344 Dedham Street, en el límite entre Westwood y Dover",
     "Parada en el vivero de Charles River Street, en el límite con Wellesley"
   ],
@@ -12,11 +12,11 @@
   "kind": "agenda",
   "source_sha256": "15f61a98d10f380a794ec2457e667e6e648c9d67604bc4e2cb2926d4d7e1327a",
   "source_hash": "39e0e145ea8b6451398a528ac832468eebe9e92c79807eaca9d4af8d0151c306",
-  "check": "items 3: Dedham-Westwood not in the translation",
+  "check": "items 4: Westwood-Dover not in the translation",
   "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-01T07:15:35-05:00"
+  "generated_at": "2026-12-01T07:17:56-05:00"
 }
