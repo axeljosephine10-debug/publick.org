@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01S6j5W13mHS5mp74umfNCyZ",
-  "sent_at": "2026-12-01T02:16:44+00:00",
+  "id": "msgbatch_01W9jp28BzaEi4RTQ4hzfFyz",
+  "sent_at": "2026-12-01T02:24:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,9 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "8308a3fd8bacda330aa6723474a7abd617768442c6029c8333f83a55e6d95be0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Special Portland Fish Pier Authority Board Meeting",
         "date": "2026-12-03",
@@ -21,9 +29,7 @@
       },
       "doc": {
         "id": "civicclerk-20726",
-        "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e",
-        "file": "civicclerk-20726.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20726,plainText=false)"
+        "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e"
       }
     }
   ]
