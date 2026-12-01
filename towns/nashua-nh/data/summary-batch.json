@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01N6PPo3pCPTdGiQ5f1kDS1u",
-  "sent_at": "2026-12-01T02:46:03+00:00",
+  "id": "msgbatch_019AbvJ6tLHSFoC9dhJVnfF5",
+  "sent_at": "2026-12-01T02:57:57+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "15188443a6fc7ec068616b3ae25226487c301b3e64a5fbda40aec90ffdc93877",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",

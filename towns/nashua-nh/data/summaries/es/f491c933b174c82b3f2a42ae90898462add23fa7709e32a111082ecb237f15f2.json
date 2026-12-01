@@ -11,10 +11,16 @@
   "source_sha256": "f491c933b174c82b3f2a42ae90898462add23fa7709e32a111082ecb237f15f2",
   "source_hash": "15188443a6fc7ec068616b3ae25226487c301b3e64a5fbda40aec90ffdc93877",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 2: The English reads \"Trespass orders and RSA 635:2-a\", but the translation says \"según el RSA 635:2-a\" (under RSA 635:2-a). This changes the relationship between the two items. The translation also omits \"(RSA)\" after the first mention of the term in this text, but that is minor. The main issue is the changed meaning from \"and\" to \"under\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "6b5af23a628fa469",
-  "generated_at": "2026-11-30T21:45:44-05:00"
+  "generated_at": "2026-11-30T21:57:37-05:00",
+  "reviewed": [
+    "4c43b622db8889b3",
+    "593502c14679cb54",
+    "d970109f5a4664c9",
+    "dabf715613aaa287"
+  ]
 }
