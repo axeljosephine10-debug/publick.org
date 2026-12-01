@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Ayaas5vcbcrLPzmQcyiD1P",
-  "sent_at": "2026-12-01T02:14:02+00:00",
+  "id": "msgbatch_01YU6HS59JKWbKcR2f14htny",
+  "sent_at": "2026-12-01T02:16:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,9 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
       "older": false,
+      "source_hash": "31af4e3994516699c246204991a276019b5250b1fb2e69360a2eced06f47911d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Board Meeting",
         "date": "2026-10-13",
@@ -21,9 +29,7 @@
       },
       "doc": {
         "id": "opengov-572594-3f078cc2",
-        "sha256": "3f078cc2ed053c9aa688d11597e0e93062ca1441e7252e417337f1b01fce3545",
-        "file": "opengov-572594-3f078cc2.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C8762%5C2026%5C572594.pdf"
+        "sha256": "3f078cc2ed053c9aa688d11597e0e93062ca1441e7252e417337f1b01fce3545"
       }
     }
   ]
