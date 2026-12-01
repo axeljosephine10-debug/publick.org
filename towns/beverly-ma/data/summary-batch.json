@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017s5PyfJUpe7vyyHeFLsKHE",
-  "sent_at": "2026-12-01T02:28:46+00:00",
+  "id": "msgbatch_016uZuCzwXMJgomAxJbW4hgX",
+  "sent_at": "2026-12-01T02:44:44+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,9 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "c9cfcb4288787864dab96bbf6bf3e0cc68b7ac044059bfa6e2e07ded068f2eb9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Beverly License Board Meeting",
         "date": "2026-12-03",
@@ -21,9 +29,7 @@
       },
       "doc": {
         "id": "3021-202611301154",
-        "sha256": "a81ff9d40bc4091adcdfcc05a6e208a17f18e6a30d96774bc4d8c1040a8ff168",
-        "file": "3021-202611301154.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3021"
+        "sha256": "a81ff9d40bc4091adcdfcc05a6e208a17f18e6a30d96774bc4d8c1040a8ff168"
       }
     }
   ]
