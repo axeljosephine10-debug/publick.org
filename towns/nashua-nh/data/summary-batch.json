@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01M5i3yKiyo7ucEYoGSkB2tF",
-  "sent_at": "2026-12-01T02:18:35+00:00",
+  "id": "msgbatch_01Ss7gGynfwvu7HXqzL4kMhB",
+  "sent_at": "2026-12-01T02:36:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,9 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "15188443a6fc7ec068616b3ae25226487c301b3e64a5fbda40aec90ffdc93877",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",
         "date": "2026-12-03",
@@ -21,9 +29,7 @@
       },
       "doc": {
         "id": "civicclerk-15161",
-        "sha256": "f491c933b174c82b3f2a42ae90898462add23fa7709e32a111082ecb237f15f2",
-        "file": "civicclerk-15161.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15161,plainText=false)"
+        "sha256": "f491c933b174c82b3f2a42ae90898462add23fa7709e32a111082ecb237f15f2"
       }
     }
   ]
