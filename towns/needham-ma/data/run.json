@@ -1,8 +1,8 @@
 {
   "town": "needham",
   "folder": "needham-ma",
-  "started_at": "2026-12-01T11:57:03+00:00",
-  "finished_at": "2026-12-01T12:04:34+00:00",
+  "started_at": "2026-12-01T12:11:59+00:00",
+  "finished_at": "2026-12-01T12:17:52+00:00",
   "engine": "v1.118.0",
   "fetched": true,
   "steps": [
@@ -10,19 +10,19 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 445.5
+      "seconds": 344.9
     },
     {
       "name": "Build site",
       "ok": false,
       "error": "exited with status 1",
-      "seconds": 5.5
+      "seconds": 8.1
     }
   ],
   "update": {
     "town": "needham",
-    "sources": "all",
-    "started_at": "2026-12-01T11:57:03+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-01T12:11:59+00:00",
     "ok": true,
     "steps": [
       {
@@ -30,7 +30,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 51.3,
+        "seconds": 51.6,
         "cadence": "continuous"
       },
       {
@@ -38,7 +38,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 300.9,
+        "seconds": 155.8,
         "cadence": "continuous"
       },
       {
@@ -136,7 +136,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.6,
+        "seconds": 7.1,
         "cadence": "continuous"
       },
       {
@@ -144,7 +144,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.6,
+        "seconds": 126.0,
         "cadence": "continuous"
       },
       {
@@ -152,7 +152,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -213,7 +213,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -240,31 +240,6 @@
         "error": null,
         "seconds": 0.4,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 66.6,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 1.1,
-        "cadence": "continuous"
       }
     ]
   },
@@ -273,14 +248,14 @@
     {
       "label": "Meetings (town calendar and CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-01T06:57:03-05:00",
+      "updated_at": "2026-12-01T07:12:00-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee minutes (school district website)",
       "file": "meetings/sharpschool_status.json",
-      "updated_at": "2026-12-01T07:02:56-05:00",
+      "updated_at": "2026-12-01T07:15:27-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -384,8 +359,8 @@
   "ok": false,
   "last_good_at": "2026-12-01T09:54:34+00:00",
   "full_fetch_at": "2026-12-01T12:04:34+00:00",
-  "data_bytes": 4913543,
-  "data_bytes_added": 3423932,
+  "data_bytes": 5144439,
+  "data_bytes_added": 3459200,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
@@ -397,11 +372,11 @@
     }
   },
   "fact_checks": {
-    "summaries": 55,
-    "ok": 49,
+    "summaries": 94,
+    "ok": 87,
     "failed": 5,
     "weak": 1,
-    "unchecked": 0,
+    "unchecked": 1,
     "not_yet": 0,
     "held_back": 5,
     "entries_not_shown": 6,
@@ -434,7 +409,7 @@
   "documents": {
     "since": "2026-09-02",
     "until": "2026-11-30",
-    "held": 105,
+    "held": 109,
     "boards": 44,
     "counts": {
       "no_documents": 4,
@@ -495,12 +470,7 @@
         "other": "Conservation Commission"
       }
     ],
-    "waiting": {
-      "minutes_status": {
-        "count": 30,
-        "unit": "agendas"
-      }
-    },
+    "waiting": {},
     "backlog": {}
   },
   "gemini": null,
@@ -516,29 +486,29 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 1,
-    "given": 1,
-    "taken_away": 1,
-    "grouped": 0,
-    "counted": 0,
-    "one_action": 0,
+    "agendas": 39,
+    "given": 74,
+    "taken_away": 12,
+    "grouped": 6,
+    "counted": 24,
+    "one_action": 1,
     "shown": {
-      "vote": 0,
-      "hearing": 0,
+      "vote": 9,
+      "hearing": 3,
       "continued": 0,
       "referred": 0,
-      "information": 0,
-      "unstated": 0
+      "information": 19,
+      "unstated": 13
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 0,
-        "hearing": 0,
+        "vote": 9,
+        "hearing": 3,
         "continued": 0,
         "referred": 0,
-        "information": 0,
-        "unstated": 0
+        "information": 19,
+        "unstated": 13
       }
     },
     "baseline": null
