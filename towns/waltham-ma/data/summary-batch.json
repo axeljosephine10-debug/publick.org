@@ -1,0 +1,46 @@
+{
+  "id": "msgbatch_0138dcm9E3QhVnkSmnR1aYQA",
+  "sent_at": "2026-12-01T02:13:35+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "787",
+        "sha256": "cc0200ca39dbc659abb52286f7cb4e899a1e2a7d15c1cbb7f811a7c181160409",
+        "file": "787.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12032026-787"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "older": false,
+      "meeting": {
+        "title": "Waltham City Council Meeting",
+        "date": "2026-11-09",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-773",
+        "sha256": "cb6cd6545cf102d2ec06b876772b031dd6a10ec50fcdccf7757a8464bb500f9d",
+        "file": "agendacenter-773.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Minutes/_11092026-773"
+      }
+    }
+  ]
+}
