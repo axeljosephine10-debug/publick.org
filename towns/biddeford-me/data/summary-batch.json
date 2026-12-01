@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BeeNGhVo8KKFJDdP6GwBjM",
-  "sent_at": "2026-12-01T02:29:47+00:00",
+  "id": "msgbatch_01384CKr9PNj9fPQQud9yQ6E",
+  "sent_at": "2026-12-01T02:39:07+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "Charter Revision Commission Meeting (Live)",
-        "date": "2026-11-30",
-        "body": "Charter Revision Commission"
+      "source_hash": "b7c816a2255e37421a74afe1022505f19d456b4a6461962061cecefe10bedcbd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-10138",
-        "sha256": "2aebb5f102e0e637fee3711aa08d631dc8a4c195ee20002d8da1051811e901f4",
-        "file": "civicclerk-10138.pdf",
-        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10138,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "City Council Meeting (Live)",
         "date": "2026-12-01",
@@ -37,15 +29,21 @@
       },
       "doc": {
         "id": "civicclerk-10136",
-        "sha256": "03e19d00a1d2362bd10f527becfe0f668d9d6b3ccc1d32999bac828701ef512b",
-        "file": "civicclerk-10136.pdf",
-        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10136,plainText=false)"
+        "sha256": "03e19d00a1d2362bd10f527becfe0f668d9d6b3ccc1d32999bac828701ef512b"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
+      "source_hash": "1c8e5a999851efededb7e00c556e9ab0b180c98fe3121635dbe78f94fc4c45ec",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee Meeting (Live)",
         "date": "2026-12-01",
@@ -53,9 +51,29 @@
       },
       "doc": {
         "id": "civicclerk-10134",
-        "sha256": "9d10f5b8ca2010a6bdb37162ea29dc369f5d7530beb86114d7a8ea88f371ccec",
-        "file": "civicclerk-10134.pdf",
-        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10134,plainText=false)"
+        "sha256": "9d10f5b8ca2010a6bdb37162ea29dc369f5d7530beb86114d7a8ea88f371ccec"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f459e99454ee069b9e350b6ff08e3b6c104b77adb654c56fa72c92c7ed19f20a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Charter Revision Commission Meeting (Live)",
+        "date": "2026-11-30",
+        "body": "Charter Revision Commission"
+      },
+      "doc": {
+        "id": "civicclerk-10138",
+        "sha256": "2aebb5f102e0e637fee3711aa08d631dc8a4c195ee20002d8da1051811e901f4"
       }
     }
   ]
