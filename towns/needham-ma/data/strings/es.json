@@ -592,6 +592,14 @@
    "attempts": 1,
    "generated_at": "2026-11-30T05:28:26-05:00"
   },
+  "When the Select Board, the School Committee and the town's boards and committees meet, from the town calendar, with agendas from the town's Archive Center from August 2026 on and minutes from January 2026 on, the School Committee's minutes from July 2026, and the Select Board's agendas from its CivicClerk portal.": {
+   "text": "Cuando la Junta de Gobierno (Select Board), el Comité Escolar y las juntas y comités del municipio se reúnen, según el calendario del municipio; con agendas del Archive Center a partir de agosto de 2026 y actas a partir de enero de 2026; las actas del Comité Escolar de julio de 2026, y las agendas de la Junta de Gobierno desde su portal CivicClerk.",
+   "check": "review: \"Archive Center\" se dejó en inglés sin traducir. Es el nombre de un centro del municipio (Centro de Archivo), no el nombre propio de una persona, lugar o negocio. Además, \"from July 2026\" se tradujo como \"de julio de 2026\", cuando la frase en inglés dice \"from July 2026 on\" para las actas del Comité Escolar, lo cual es un cambio de significado menor y probable.",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-11-30T21:28:15-05:00"
+  },
   "When the Select Board, the School Committee and the town's boards and committees meet, from the town calendar, with minutes from the town's Archive Center from January 2026 on and the School Committee's from July 2026, and the Select Board's agendas from its CivicClerk portal.": {
    "text": "Cuándo se reúnen la Junta de Gobierno (Select Board), el Comité Escolar y las juntas y comités del municipio, según el calendario municipal, con actas del Centro de Archivos del municipio desde enero de 2026 y las del Comité Escolar desde julio de 2026, y las agendas de la Junta de Gobierno de su portal de CivicClerk.",
    "check": "ok",
@@ -649,6 +657,10 @@
   {
    "generated_at": "2026-11-30T05:56:17-05:00",
    "texts": 4
+  },
+  {
+   "generated_at": "2026-11-30T21:28:15-05:00",
+   "texts": 1
   }
  ]
 }
