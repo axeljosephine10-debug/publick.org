@@ -1,8 +1,8 @@
 {
   "town": "lowell",
   "folder": "lowell-ma",
-  "started_at": "2026-11-30T09:21:20+00:00",
-  "finished_at": "2026-11-30T09:24:46+00:00",
+  "started_at": "2026-12-01T02:14:45+00:00",
+  "finished_at": "2026-12-01T02:18:07+00:00",
   "engine": "v1.117.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 19.3
+      "seconds": 44.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 130.7
+      "seconds": 123.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 51.7
+      "seconds": 28.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.9
+      "seconds": 3.1
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "lowell",
     "sources": "all",
-    "started_at": "2026-11-30T09:21:20+00:00",
+    "started_at": "2026-12-01T02:14:46+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 20.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.9,
+        "seconds": 0.8,
         "cadence": "continuous"
       },
       {
@@ -141,6 +141,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -154,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.6,
+        "seconds": 19.7,
         "cadence": "continuous"
       },
       {
@@ -162,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -170,18 +179,16 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 18 days ago; checked every 30 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -190,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 18 days ago; checked every 30 days"
+        "skipped": "checked 19 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -199,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 18 days ago; checked every 30 days"
+        "skipped": "checked 19 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -208,14 +215,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -223,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -240,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -285,14 +292,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T04:21:20-05:00",
+      "updated_at": "2026-11-30T21:14:46-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-11T07:19:00-05:00",
+      "updated_at": "2026-11-30T21:15:28-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -328,7 +335,7 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-11-23T22:43:18-05:00",
+      "updated_at": "2026-11-30T21:15:29-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -377,14 +384,16 @@
     "Correction for Planning Board 2026-11-02: \"41 Third Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
   ],
   "ok": true,
-  "last_good_at": "2026-12-01T02:15:44+00:00",
-  "full_fetch_at": "2026-11-30T09:24:46+00:00",
-  "data_bytes": 3223623,
-  "data_bytes_added": 2,
+  "last_good_at": "2026-12-01T02:18:07+00:00",
+  "full_fetch_at": "2026-12-01T02:18:07+00:00",
+  "data_bytes": 3231415,
+  "data_bytes_added": 8598,
   "activity": {
     "boards": 40,
     "meetings_by_date": {
-      "2026-12-03": 1
+      "2026-12-02": 3,
+      "2026-12-03": 1,
+      "2026-12-07": 1
     }
   },
   "fact_checks": {
@@ -417,9 +426,9 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
-    "held": 87,
+    "since": "2026-09-02",
+    "until": "2026-11-30",
+    "held": 86,
     "boards": 27,
     "counts": {
       "no_documents": 0,
@@ -440,7 +449,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T02:25:23-05:00",
+    "at": "2026-11-30T12:25:52-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:25:13-05:00"
@@ -448,7 +457,5 @@
   "officials": {
     "checked_at": "2026-11-29T04:25:21-05:00",
     "leads": []
-  },
-  "published_at": "2026-12-01T02:15:44+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
