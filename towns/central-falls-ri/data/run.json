@@ -1,28 +1,28 @@
 {
   "town": "central-falls",
   "folder": "central-falls-ri",
-  "started_at": "2026-11-30T09:10:38+00:00",
-  "finished_at": "2026-11-30T09:13:44+00:00",
-  "engine": "v1.116.0",
+  "started_at": "2026-12-01T02:12:09+00:00",
+  "finished_at": "2026-12-01T02:14:45+00:00",
+  "engine": "v1.117.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 137.6
+      "seconds": 116.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 18.1
+      "seconds": 15.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 34.9
+      "seconds": 21.1
     },
     {
       "name": "Publish site",
@@ -34,13 +34,13 @@
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "central-falls",
     "sources": "all",
-    "started_at": "2026-11-30T09:10:39+00:00",
+    "started_at": "2026-12-01T02:12:10+00:00",
     "ok": true,
     "steps": [
       {
@@ -109,7 +109,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 96.4,
+        "seconds": 103.1,
         "cadence": "continuous"
       },
       {
@@ -140,6 +140,15 @@
         "skipped": "no [wordpress_meetings] in the config"
       },
       {
+        "name": "Fetch the town's Laserfiche documents",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [laserfiche_meetings] in the config"
+      },
+      {
         "name": "Fetch the school district's minutes library",
         "ok": true,
         "required": false,
@@ -153,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.6,
+        "seconds": 8.9,
         "cadence": "continuous"
       },
       {
@@ -179,7 +188,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -188,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "skipped": "checked 29 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -197,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -238,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 28.7,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -278,12 +287,12 @@
       }
     ]
   },
-  "stale": true,
+  "stale": false,
   "sources": [
     {
       "label": "Meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-11-30T04:10:40-05:00",
+      "updated_at": "2026-11-30T21:12:11-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -338,12 +347,12 @@
     {
       "label": "Elected officials",
       "file": "config",
-      "updated_at": "2026-11-01",
+      "updated_at": "2026-11-30",
       "max_days": null,
-      "stale": true,
+      "stale": false,
       "latest": null,
-      "next": null,
-      "behind": "not checked since the election of November 3, 2026",
+      "next": "a check once new members take office on January 4, 2027",
+      "behind": null,
       "passed": false
     },
     {
@@ -360,10 +369,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-11-05T00:08:43+00:00",
-  "full_fetch_at": "2026-11-30T09:13:44+00:00",
-  "data_bytes": 855686,
-  "data_bytes_added": 2,
+  "last_good_at": "2026-12-01T02:14:45+00:00",
+  "full_fetch_at": "2026-12-01T02:14:45+00:00",
+  "data_bytes": 857488,
+  "data_bytes_added": 1683,
   "activity": {
     "boards": 8,
     "meetings_by_date": {
@@ -400,8 +409,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-01",
-    "until": "2026-11-29",
+    "since": "2026-09-02",
+    "until": "2026-11-30",
     "held": 24,
     "boards": 7,
     "counts": {
@@ -418,7 +427,7 @@
     "backlog": {}
   },
   "gemini": {
-    "at": "2026-11-30T02:24:03-05:00",
+    "at": "2026-11-30T12:23:59-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-12T12:23:57-05:00"
@@ -439,7 +448,5 @@
         "since": "2026-11-07T04:33:15-05:00"
       }
     ]
-  },
-  "published_at": "2026-12-01T02:10:11+00:00",
-  "published_engine": "v1.117.0"
+  }
 }
