@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Do6hv2PvRTysUJhhoUmmQi",
-  "sent_at": "2026-12-01T05:45:02+00:00",
+  "id": "msgbatch_01MYWzDmxTgQM5eNDnXfyuFg",
+  "sent_at": "2026-12-01T09:10:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,6 +12,28 @@
   "documents": [
     {
       "custom_id": "tr-0",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0289cf58fc626bd40aa8abd6182bade0a18ea33b6278e407492c3ad8141f77c0",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Traffic Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Traffic Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25808",
+        "sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d"
+      }
+    },
+    {
+      "custom_id": "tr-1",
       "type": "translation",
       "lang": "es",
       "kind": "recording",
@@ -33,7 +55,7 @@
       }
     },
     {
-      "custom_id": "tr-1",
+      "custom_id": "tr-2",
       "type": "translation",
       "lang": "es",
       "kind": "recording",
