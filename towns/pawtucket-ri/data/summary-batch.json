@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015vgxCosT2BzPeLoBiu9wX4",
-  "sent_at": "2026-12-01T02:32:00+00:00",
+  "id": "msgbatch_012jrqtPiCPB6g3682s2uzMz",
+  "sent_at": "2026-12-01T02:48:07+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Committee"
+      "source_hash": "5744e64e871ac4df5a0f7231b0a17a3d429a0cd1a0e05ca032cf9dbf10a7e30e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "opengov-572616-64bb797e",
-        "sha256": "64bb797e7797b761d4e03b2570a5ed0e6a40b6044fc6221cf7e7730fb4115220",
-        "file": "opengov-572616-64bb797e.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4832%5C2026%5C572616.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Historic District Commission Meeting",
         "date": "2026-12-08",
@@ -37,9 +29,29 @@
       },
       "doc": {
         "id": "opengov-572569-3016bc40",
-        "sha256": "3016bc408371ba556b08e68cb4388de2ae0fbca5b35e07c9ff9e1fd94da01a04",
-        "file": "opengov-572569-3016bc40.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4011%5C2026%5C572569.pdf"
+        "sha256": "3016bc408371ba556b08e68cb4388de2ae0fbca5b35e07c9ff9e1fd94da01a04"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "4b683b4f78e4173d4e18a5a360cc26a6c52750c5c02a1f163aecbd35288b41c2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "opengov-572616-64bb797e",
+        "sha256": "64bb797e7797b761d4e03b2570a5ed0e6a40b6044fc6221cf7e7730fb4115220"
       }
     }
   ]
