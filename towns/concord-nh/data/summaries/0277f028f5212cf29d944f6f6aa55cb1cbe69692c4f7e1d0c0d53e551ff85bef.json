@@ -49,8 +49,15 @@
   "fact_check": {
     "version": 11,
     "source": "pdf",
-    "result": "ok",
-    "problems": [],
-    "item_action_version": 1
+    "result": "failed",
+    "problems": [
+      {
+        "field": "items",
+        "entry": 7,
+        "kind": "name",
+        "what": "Recap"
+      }
+    ],
+    "item_action_version": 2
   }
 }
