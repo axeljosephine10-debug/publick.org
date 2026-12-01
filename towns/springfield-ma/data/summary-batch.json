@@ -1,0 +1,342 @@
+{
+  "id": "msgbatch_011KfLJUS6q6Su4UmxyymSNm",
+  "sent_at": "2026-12-01T13:34:39+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-01",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-24802",
+        "sha256": "412168f29abcb6dc010bd0a00f779598a1a476d3eb7a6ac50d44f4d340cefa8e",
+        "file": "civicclerk-24802.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24802,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors Meeting 12/2/2026",
+        "date": "2026-12-02",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "civicclerk-25815",
+        "sha256": "ccda9ef6a9662c52df6b10340118c4edb834dbaf48aa09b4abcc672c890a022d",
+        "file": "civicclerk-25815.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25815,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Library Commissioners",
+        "date": "2026-12-02",
+        "body": "Board of Library Commissioners"
+      },
+      "doc": {
+        "id": "civicclerk-25822",
+        "sha256": "d4c73f7fbbaba08d1170c02a17286c6312c04f420be1d5246831ed50cafd14dd",
+        "file": "civicclerk-25822.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25822,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-12-02",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "civicclerk-24809",
+        "sha256": "04c15ede9a7b12fa74ab0653a8919ae4fb4fd3024561350c4b6f9a84fed9f614",
+        "file": "civicclerk-24809.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24809,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Traffic Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Traffic Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25808",
+        "sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d",
+        "file": "civicclerk-25808.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25808,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-03",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-24807",
+        "sha256": "b7c9367f812964beb2db5a395033b7b250a51d51596290ee1bc6832d926ea989",
+        "file": "civicclerk-24807.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24807,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Residency Commission Meeting - December 3, 2026",
+        "date": "2026-12-03",
+        "body": "Residency Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25816",
+        "sha256": "ea00393fe29a09874a33de25df2d3dcb060c74caafaf65352c1b15a008f264ea",
+        "file": "civicclerk-25816.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25816,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Sustainability & Environment Subcommittee",
+        "date": "2026-12-03",
+        "body": "Sustainability & Environment Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25821",
+        "sha256": "a4ffc5a4b17f03f14b3965f5512b96bfb5bd94ad0fdd982af52ff650344825b1",
+        "file": "civicclerk-25821.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25821,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-08",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-25809",
+        "sha256": "f068ae5936b722484f731973ddef8329941c71cc778e6303d03e9f3fa3cda8ed",
+        "file": "civicclerk-25809.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25809,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-12-09",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "civicclerk-25820",
+        "sha256": "1d2c9a6120b9d31aa0968c3735a905fd3eec4531ea62833e71f8b09e526d04e8",
+        "file": "civicclerk-25820.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25820,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-15",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-25819",
+        "sha256": "80bdda7f5aef58906202275ed6785e7c76b8db6046c78465521a8f29f6e08f32",
+        "file": "civicclerk-25819.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25819,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Springfield School Committee - Special Meeting",
+        "date": "2026-11-30",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "b4fb8052434197897953322eacb9722df6f0f2850f160285a8301f8c93f8ba8d"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-x_aNSHPWxTY",
+        "sha256": "419126f2fb88306683fd3ef47d24d728d8f5aebef6b25eab9992d0b629badf7a",
+        "file": "youtube-x_aNSHPWxTY.txt",
+        "source_url": "https://www.youtube.com/watch?v=x_aNSHPWxTY"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "License Commission Hearing - November 30, 2026",
+        "date": "2026-11-30",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25813",
+        "sha256": "e6caafacea409b3826ddfe8b06a4febf660bb96a5a05afd1a30d7f2ac1edc110",
+        "file": "civicclerk-25813.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25813,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Springfield School Committee - Special Meeting",
+        "date": "2026-11-30",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25810",
+        "sha256": "b4fb8052434197897953322eacb9722df6f0f2850f160285a8301f8c93f8ba8d",
+        "file": "civicclerk-25810.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25810,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Special Meeting - Setting the FY27 Tax Rate",
+        "date": "2026-11-25",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-24815",
+        "sha256": "17b6f8ab1dcef17886478fce58ae389bf85648bea5df2b2b74641b2680f0cc91",
+        "file": "civicclerk-24815.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24815,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "License Commission Hearing - November 25th, 2026",
+        "date": "2026-11-25",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25807",
+        "sha256": "1410fe0a5f68c71613f98e8f55c9a636c96648024e0e0e6ff6f0093fe076c576",
+        "file": "civicclerk-25807.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25807,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Special Meeting - Setting the FY27 Tax Rate",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-24813",
+        "sha256": "9fcede93bea1eaed335345906fa9e0fc86deff946ef4802964afca81d4da6ec1",
+        "file": "civicclerk-24813.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=24813,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-11-30",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-23796",
+        "sha256": "0884bee460ad6499abcd0f835e4053f61e443d02499b10e04dbdd20145b8ffc5",
+        "file": "civicclerk-23796.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=23796,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "Special Public Hearing /Tax Rate",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-23720",
+        "sha256": "f34938ee1ed75700ebb5b26980b9d4276447f7b123cc5b7042321a37b05b4324",
+        "file": "civicclerk-23720.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=23720,plainText=false)"
+      }
+    }
+  ]
+}
