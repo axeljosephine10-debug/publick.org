@@ -16,19 +16,19 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 124.9
+      "seconds": 128.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.2
+      "seconds": 28.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.7
+      "seconds": 27.2
     },
     {
       "name": "Check live site",
@@ -379,12 +379,9 @@
   ],
   "failing": [],
   "deployed": true,
-  "corrections": [
-    "Correction for Planning Board 2026-11-02: \"585 protected Boulevard\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again.",
-    "Correction for Planning Board 2026-11-02: \"41 Third Street\" isn't in its summaries any more, so it isn't shown. Remove it, or check it again."
-  ],
+  "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:41:47+00:00",
+  "last_good_at": "2026-12-01T09:41:01+00:00",
   "full_fetch_at": "2026-12-01T02:18:07+00:00",
   "data_bytes": 3231415,
   "data_bytes_added": 8598,
@@ -458,6 +455,6 @@
     "checked_at": "2026-11-29T04:25:21-05:00",
     "leads": []
   },
-  "published_at": "2026-12-01T02:41:47+00:00",
-  "published_engine": "v1.117.0"
+  "published_at": "2026-12-01T09:41:01+00:00",
+  "published_engine": "v1.118.0"
 }
