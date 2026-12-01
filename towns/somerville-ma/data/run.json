@@ -16,19 +16,19 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 131.6
+      "seconds": 137.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 60.3
+      "seconds": 60.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 6.3
+      "seconds": 5.3
     },
     {
       "name": "Check live site",
@@ -401,7 +401,7 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T02:19:46+00:00",
+  "last_good_at": "2026-12-01T02:28:26+00:00",
   "full_fetch_at": "2026-12-01T02:19:46+00:00",
   "data_bytes": 42543682,
   "data_bytes_added": 40478975,
@@ -476,5 +476,7 @@
   "officials": {
     "checked_at": "2026-11-29T04:28:23-05:00",
     "leads": []
-  }
+  },
+  "published_at": "2026-12-01T02:28:26+00:00",
+  "published_engine": "v1.117.0"
 }
