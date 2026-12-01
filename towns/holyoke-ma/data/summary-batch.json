@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PJQBsDEAbEHYNqHKQUuF5V",
-  "sent_at": "2026-12-01T02:12:56+00:00",
+  "id": "msgbatch_01EGb9RA7UgMRfDLTpMdrfgx",
+  "sent_at": "2026-12-01T02:23:44+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "License Board Meeting",
-        "date": "2026-12-02",
-        "body": "License Board"
+      "source_hash": "d4aac32888ca8c403fce0cd8938ef351ac03ef625dc7ca39b21a1dc42ddb1eb2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "proudcity-51412-ce25d40e",
-        "sha256": "ce25d40e117426d45a6a94bd09367d128fae85a396cf89584c982eb45e019696",
-        "file": "proudcity-51412-ce25d40e.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/11/nov-4-stamped-agenda-991cedf3.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "older": false,
       "meeting": {
         "title": "Historical Commission Meeting",
         "date": "2026-12-03",
@@ -37,9 +29,29 @@
       },
       "doc": {
         "id": "proudcity-51405-cf6f212c",
-        "sha256": "cf6f212c3a90ecdcfe84fc74317b3b9eaf70c30a37505a75dfd1ab4d9e19d88e",
-        "file": "proudcity-51405-cf6f212c.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/11/holyoke-historical-commission-meeting-agenda-12.3.26-08ac88be.pdf"
+        "sha256": "cf6f212c3a90ecdcfe84fc74317b3b9eaf70c30a37505a75dfd1ab4d9e19d88e"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "eb53e949f8b58c3a7ad09fd32e0ff32964451297a68140146d7d0c285d649795",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "License Board Meeting",
+        "date": "2026-11-04",
+        "body": "License Board"
+      },
+      "doc": {
+        "id": "proudcity-50957-ce25d40e",
+        "sha256": "ce25d40e117426d45a6a94bd09367d128fae85a396cf89584c982eb45e019696"
       }
     }
   ]
