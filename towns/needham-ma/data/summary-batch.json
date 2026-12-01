@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01V3hN8hUTWGuHPRajUCV2Uz",
-  "sent_at": "2026-12-01T12:03:16+00:00",
+  "id": "msgbatch_01E8WsaRnS8oxtAAiPyCwuU2",
+  "sent_at": "2026-12-01T12:09:03+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Planning Board - Hybrid",
-        "date": "2026-12-01",
-        "body": "Planning Board"
+      "source_hash": "b40476a5fba70a8669d677fe64b2964013c90a1b76530e399d64097fcedd336a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "15700",
-        "sha256": "a36a8da5ca95e6fdf22c901c2442c5c023819763feaaa93df383134dfd89d194",
-        "file": "15700.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15700"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Historic District Commission Meeting",
         "date": "2026-12-08",
@@ -39,16 +29,43 @@
       },
       "doc": {
         "id": "civicclerk-69",
-        "sha256": "52d6e9b8b40aa26b9acc718af8efc625583a3755f964a04ccd3256a94578cbda",
-        "file": "civicclerk-69.pdf",
-        "source_url": "https://needhamma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=69,plainText=false)"
+        "sha256": "52d6e9b8b40aa26b9acc718af8efc625583a3755f964a04ccd3256a94578cbda"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ebf46552ccd04ce3f10c8edddf0736e33d8b32fcb3a429a512b3615a4998efa7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Planning Board - Hybrid",
+        "date": "2026-12-01",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15700",
+        "sha256": "a36a8da5ca95e6fdf22c901c2442c5c023819763feaaa93df383134dfd89d194"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "cefab4306f478098a235eaf61de18f962c630eb47513ab6b049b05773e26e52f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Park and Recreation Commission - (revised 11/30/2026 Zoom Only)",
         "date": "2026-11-30",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "15692",
-        "sha256": "3d72a1c602a4b40fdc1dbda720a4f564259273429aee9adf8f505bf419d88896",
-        "file": "15692.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15692"
+        "sha256": "3d72a1c602a4b40fdc1dbda720a4f564259273429aee9adf8f505bf419d88896"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8af20ff3d7a468baa76cc4400312e92cc29ebd778e6c457a9663651d6fbab0f8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board - Hybrid",
         "date": "2026-11-23",
@@ -73,16 +95,21 @@
       },
       "doc": {
         "id": "15673",
-        "sha256": "630252c56d930a5a98f26a1cbf35f6770d03aef4e342e6825117fecbe3e94ee9",
-        "file": "15673.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15673"
+        "sha256": "630252c56d930a5a98f26a1cbf35f6770d03aef4e342e6825117fecbe3e94ee9"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ab6a7d7714a66f1505a306f9769e17170d4500409a9deaf29a21adc3ff164821",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health - Hybrid",
         "date": "2026-11-20",
@@ -90,16 +117,21 @@
       },
       "doc": {
         "id": "15666",
-        "sha256": "9b3b17ac3558f15e7ff98f5f7c44bd5bac61eb675f8ebd5642a1e245e7fdeca4",
-        "file": "15666.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15666"
+        "sha256": "9b3b17ac3558f15e7ff98f5f7c44bd5bac61eb675f8ebd5642a1e245e7fdeca4"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "7994487a5d83d5e0e5d15e32c51825806e617c67bf08a0c03abf35c2bb836a77",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "ZONING BOARD OF APPEALS - 145 Rosemary St",
         "date": "2026-11-19",
@@ -107,16 +139,21 @@
       },
       "doc": {
         "id": "15668",
-        "sha256": "84af3dea36da3e6c6c6f57d414fbf42e798e5482d72ad0c68b458509838acf5b",
-        "file": "15668.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15668"
+        "sha256": "84af3dea36da3e6c6c6f57d414fbf42e798e5482d72ad0c68b458509838acf5b"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "15828d58ecd48af8d5de230e1987112f9bbcc17e45e23fe5686dafc10d744f22",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "COMMUNITY PRESERVATION COMMITTEE - Hybrid",
         "date": "2026-11-18",
@@ -124,16 +161,21 @@
       },
       "doc": {
         "id": "15682",
-        "sha256": "215fda90c97c2156f6ecc7d7b2ddf38488fd5480e97612554ab990a835303ae6",
-        "file": "15682.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15682"
+        "sha256": "215fda90c97c2156f6ecc7d7b2ddf38488fd5480e97612554ab990a835303ae6"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "38285f29df955597060de7db39e54231013c1fdccc091a2ce9098f1cbf083de6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board - LEGAL NOTICE (HYBRID)",
         "date": "2026-11-17",
@@ -141,16 +183,21 @@
       },
       "doc": {
         "id": "15660",
-        "sha256": "e261d5f07a102f783b913ad30223f35c0c18be6e24664af82b9d4d988261ec55",
-        "file": "15660.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15660"
+        "sha256": "e261d5f07a102f783b913ad30223f35c0c18be6e24664af82b9d4d988261ec55"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "26af1ba19d46f228aff5e18aa961ed0b48e780e767feb692c7debb022fe232e2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
         "date": "2026-11-17",
@@ -158,16 +205,21 @@
       },
       "doc": {
         "id": "15652",
-        "sha256": "effd0931bef949604941283563e9de46e35a4b1bd3d3729798bfda17646c24e8",
-        "file": "15652.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15652"
+        "sha256": "effd0931bef949604941283563e9de46e35a4b1bd3d3729798bfda17646c24e8"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ee343db2c9266a09bb2ead0469dbf3cd0739baedb58c4c0f4cb5bbab0294c9db",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Design Review Board",
         "date": "2026-11-16",
@@ -175,16 +227,21 @@
       },
       "doc": {
         "id": "15649",
-        "sha256": "458e6109622e9fa04162de14ee4772116b0a1b6bfdb5495024c7f2e412cbb481",
-        "file": "15649.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15649"
+        "sha256": "458e6109622e9fa04162de14ee4772116b0a1b6bfdb5495024c7f2e412cbb481"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "f8029af6fa60c85451cec30c7167afe7f41989302a1e94d7571bf276c6664a58",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Needham Historical Commission - Hybrid",
         "date": "2026-11-16",
@@ -192,16 +249,21 @@
       },
       "doc": {
         "id": "15634",
-        "sha256": "65bc80dba735584b2b144c2e14199fa4994a7a5b44a122d28a650fa6fd02dab2",
-        "file": "15634.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15634"
+        "sha256": "65bc80dba735584b2b144c2e14199fa4994a7a5b44a122d28a650fa6fd02dab2"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "c8ed9b7d1d1c2c7fb3073817d338f9338e7d244b63a526bc88ca0e9a24a83ac5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "PARK AND RECREATION COMMISSION - HYBRID - Revised Agenda11/13/26",
         "date": "2026-11-16",
@@ -209,16 +271,21 @@
       },
       "doc": {
         "id": "15691",
-        "sha256": "242f717e04819b37d2840b0ede42cc5460a4ddb4e69bd30de7b4c2ef444eddc5",
-        "file": "15691.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15691"
+        "sha256": "242f717e04819b37d2840b0ede42cc5460a4ddb4e69bd30de7b4c2ef444eddc5"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0454a51517fcc1446e8f02274bd05563046325c5c5f7a2a9b4dba4b78308b43c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Subcommittee to Study the Minuteman School",
         "date": "2026-11-16",
@@ -226,16 +293,21 @@
       },
       "doc": {
         "id": "15655",
-        "sha256": "3f3618d56642337ea22c766b98ff287be336b0497dd786ac9ab319c132e9bf18",
-        "file": "15655.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15655"
+        "sha256": "3f3618d56642337ea22c766b98ff287be336b0497dd786ac9ab319c132e9bf18"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "39e0e145ea8b6451398a528ac832468eebe9e92c79807eaca9d4af8d0151c306",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "SELECT BOARD AGENDA - Special Meeting",
         "date": "2026-11-14",
@@ -243,16 +315,21 @@
       },
       "doc": {
         "id": "15642",
-        "sha256": "15f61a98d10f380a794ec2457e667e6e648c9d67604bc4e2cb2926d4d7e1327a",
-        "file": "15642.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15642"
+        "sha256": "15f61a98d10f380a794ec2457e667e6e648c9d67604bc4e2cb2926d4d7e1327a"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "395c784d428d048f42aae116cfe93121a04b04cffc1859226f1be838eaf27f09",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors Posting and Agenda - Hybrid",
         "date": "2026-11-13",
@@ -260,16 +337,21 @@
       },
       "doc": {
         "id": "15628",
-        "sha256": "2908945635ae051f587a81c2bb7ca242307f194b1ca08560ca641698b38e12f4",
-        "file": "15628.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15628"
+        "sha256": "2908945635ae051f587a81c2bb7ca242307f194b1ca08560ca641698b38e12f4"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "74307dcbffc9c2fa7d512e533be4497b5004399e0a148e5e1bafaf85de8c4267",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Council on Aging Board of Director\u2019s Meeting - Hybrid",
         "date": "2026-11-12",
@@ -277,16 +359,21 @@
       },
       "doc": {
         "id": "15638",
-        "sha256": "2419de2ea1866e29c95ce1fd8c5d41d5430422fbdb8e8e56e730fa2d5a2d3e2d",
-        "file": "15638.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15638"
+        "sha256": "2419de2ea1866e29c95ce1fd8c5d41d5430422fbdb8e8e56e730fa2d5a2d3e2d"
       }
     },
     {
-      "custom_id": "doc-16",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "da26a51f45fe8c62dbc68ac959f567eac0e122ccb72b4882d95463e61a676560",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Transportation Safety Committee - (Hybrid)",
         "date": "2026-11-12",
@@ -294,16 +381,21 @@
       },
       "doc": {
         "id": "15657",
-        "sha256": "4bb14f45e1a127093ff7117267c1899ed8f7ecb165e07b9ec742bb1d39589dc7",
-        "file": "15657.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15657"
+        "sha256": "4bb14f45e1a127093ff7117267c1899ed8f7ecb165e07b9ec742bb1d39589dc7"
       }
     },
     {
-      "custom_id": "doc-17",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "30ff820b698fa8ba2a9d5521e2bd6fb027acb84e071dc2ab8d5f717502fc998c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historic District Commission",
         "date": "2026-11-10",
@@ -311,16 +403,21 @@
       },
       "doc": {
         "id": "15631",
-        "sha256": "903ef00dffe149f163fb6aea57e9798560b6621ac89976b15a96b156fc1c1d5d",
-        "file": "15631.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15631"
+        "sha256": "903ef00dffe149f163fb6aea57e9798560b6621ac89976b15a96b156fc1c1d5d"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6f33341c7d2a91e378b4ee71ee685638acd7b65e447b15ba2734f675af97e63c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board - Hybrid",
         "date": "2026-11-10",
@@ -328,16 +425,21 @@
       },
       "doc": {
         "id": "15637",
-        "sha256": "146599c2b7ce52b6674eb4426b0068d446fc0b595b804cc2724bd912c6b605a2",
-        "file": "15637.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15637"
+        "sha256": "146599c2b7ce52b6674eb4426b0068d446fc0b595b804cc2724bd912c6b605a2"
       }
     },
     {
-      "custom_id": "doc-19",
+      "custom_id": "tr-19",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0f9587559d76744a2e2a5f6c76237e9ad9ceb2bf4e579be0a9516cee1f73af55",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "REVISED SELECT BOARD - AGENDA - Hybrid",
         "date": "2026-11-10",
@@ -345,16 +447,21 @@
       },
       "doc": {
         "id": "15646",
-        "sha256": "a804a9b62b8b6836fa74fc614060947456c30f31e8bfa31c9930a42e1a371f68",
-        "file": "15646.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15646"
+        "sha256": "a804a9b62b8b6836fa74fc614060947456c30f31e8bfa31c9930a42e1a371f68"
       }
     },
     {
-      "custom_id": "doc-20",
+      "custom_id": "tr-20",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "5e7b786facc808379471f38d73046e554c0fdcbe421a380d5d89308e7f886a15",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Revised MOBILITY PLANNING & COORDINATION COMMITTEE",
         "date": "2026-11-09",
@@ -362,16 +469,21 @@
       },
       "doc": {
         "id": "15644",
-        "sha256": "09560fcb52cddc47a1a9ec3aaaa6fb27e054dd9d8bdf663f87362d20366b28fe",
-        "file": "15644.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15644"
+        "sha256": "09560fcb52cddc47a1a9ec3aaaa6fb27e054dd9d8bdf663f87362d20366b28fe"
       }
     },
     {
-      "custom_id": "doc-21",
+      "custom_id": "tr-21",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fb72883c4e474017d3f6ae5eb840b3b67b79f40f5b02c54ac6bce7b0de842b5a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Town-Financed Community Housing Oversight Committee - Hybrid",
         "date": "2026-11-09",
@@ -379,16 +491,21 @@
       },
       "doc": {
         "id": "15641",
-        "sha256": "05216950abf2e2564ea014dedb42bcc554849339fe63b766c9e3cab155f00f0a",
-        "file": "15641.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15641"
+        "sha256": "05216950abf2e2564ea014dedb42bcc554849339fe63b766c9e3cab155f00f0a"
       }
     },
     {
-      "custom_id": "doc-22",
+      "custom_id": "tr-22",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "7aa63bfbdae778f4a97a77259ee69563e4b9d889e5529024b5c28f223f11e492",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board - Legal Notice",
         "date": "2026-11-04",
@@ -396,16 +513,21 @@
       },
       "doc": {
         "id": "15620",
-        "sha256": "8de4db66eec56684d3c3f7ae0fbb110358e6df4c6a00214a46ca132b6619ca2d",
-        "file": "15620.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15620"
+        "sha256": "8de4db66eec56684d3c3f7ae0fbb110358e6df4c6a00214a46ca132b6619ca2d"
       }
     },
     {
-      "custom_id": "doc-23",
+      "custom_id": "tr-23",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "d1cdf3fd2104cfd083f6596781624e4948d9714f5e085574aedc6beff9dacb51",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Climate Action Committee",
         "date": "2026-11-02",
@@ -413,16 +535,21 @@
       },
       "doc": {
         "id": "15616",
-        "sha256": "08e2eb7987232892d8e0f3602ee6d47cb57f3c376803d488743b1447f62c71c6",
-        "file": "15616.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15616"
+        "sha256": "08e2eb7987232892d8e0f3602ee6d47cb57f3c376803d488743b1447f62c71c6"
       }
     },
     {
-      "custom_id": "doc-24",
+      "custom_id": "tr-24",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "9521b0bc1d4e0cce87ebe4acab9776b1010044219ac3c77bf83b55bbbcaaa27a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-10-30",
@@ -430,16 +557,21 @@
       },
       "doc": {
         "id": "15588",
-        "sha256": "e255b3021cf8dbf7ff971cb43c223e2b2e7b9a971ada3b256443ca6ef946e2f9",
-        "file": "15588.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15588"
+        "sha256": "e255b3021cf8dbf7ff971cb43c223e2b2e7b9a971ada3b256443ca6ef946e2f9"
       }
     },
     {
-      "custom_id": "doc-25",
+      "custom_id": "tr-25",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "45c26902bba327fd5038d5a376e92eb8fdcdb5ee95e529524f5f4ec7c789c384",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-10-29",
@@ -447,16 +579,21 @@
       },
       "doc": {
         "id": "15667",
-        "sha256": "850c94b65b5f5ed7c683808a63183e618666acc6289f41b005ff782e36bebf0d",
-        "file": "15667.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15667"
+        "sha256": "850c94b65b5f5ed7c683808a63183e618666acc6289f41b005ff782e36bebf0d"
       }
     },
     {
-      "custom_id": "doc-26",
+      "custom_id": "tr-26",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "4a3a4a589d4f7311051f87c671ba6db03f3434b7e034455a7b47bfbc7a8a55d0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-10-27",
@@ -464,16 +601,21 @@
       },
       "doc": {
         "id": "15603",
-        "sha256": "d8ae42b42ce164844c63cfcfbfbe8d912c33ebb6d93ba9f4e07a2f6a5755422d",
-        "file": "15603.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15603"
+        "sha256": "d8ae42b42ce164844c63cfcfbfbe8d912c33ebb6d93ba9f4e07a2f6a5755422d"
       }
     },
     {
-      "custom_id": "doc-27",
+      "custom_id": "tr-27",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "f3b046f7ad1ce3865d983933c8ec9f7932afff45c5a423ff34f5da9ae5a5a643",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Design Review Board",
         "date": "2026-10-26",
@@ -481,16 +623,21 @@
       },
       "doc": {
         "id": "15600",
-        "sha256": "1f3a907b8d376a73ba8ca245d8e9969438c1fcf29a3e0a29c64b451414988fc8",
-        "file": "15600.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15600"
+        "sha256": "1f3a907b8d376a73ba8ca245d8e9969438c1fcf29a3e0a29c64b451414988fc8"
       }
     },
     {
-      "custom_id": "doc-28",
+      "custom_id": "tr-28",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "05ec922a4f3b628c44ad91891c9f118788b3fb0854e3d1811c40896f12bd3583",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health",
         "date": "2026-10-23",
@@ -498,16 +645,21 @@
       },
       "doc": {
         "id": "15595",
-        "sha256": "b33004cab3d7938a9bb512ced5567781a566110935c7886a6fdffb6278cbec02",
-        "file": "15595.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15595"
+        "sha256": "b33004cab3d7938a9bb512ced5567781a566110935c7886a6fdffb6278cbec02"
       }
     },
     {
-      "custom_id": "doc-29",
+      "custom_id": "tr-29",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8e4fb23b31f143c721bc040ada1865d46e3287b78ad8ff68a89e840999ac14f9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-10-22",
@@ -515,16 +667,21 @@
       },
       "doc": {
         "id": "15597",
-        "sha256": "dd661f54b12c6b69086aae1e8fbad6e7283822186206ac5949b92da93ece61d3",
-        "file": "15597.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15597"
+        "sha256": "dd661f54b12c6b69086aae1e8fbad6e7283822186206ac5949b92da93ece61d3"
       }
     },
     {
-      "custom_id": "doc-30",
+      "custom_id": "tr-30",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "48bbed029b6fe63ce43a381255b03999f9db10ece60e856459b20ac606b194bc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-10-21",
@@ -532,16 +689,21 @@
       },
       "doc": {
         "id": "15555",
-        "sha256": "0d5325c7dddd5971f47953000501b2e395fff43a81f1e577119788802992919e",
-        "file": "15555.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15555"
+        "sha256": "0d5325c7dddd5971f47953000501b2e395fff43a81f1e577119788802992919e"
       }
     },
     {
-      "custom_id": "doc-31",
+      "custom_id": "tr-31",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "5e2b7e9e0607c94e8ae44dd104316f33dcd464ac2d63720a6bf5a47a33a79f86",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board",
         "date": "2026-10-20",
@@ -549,16 +711,21 @@
       },
       "doc": {
         "id": "15586",
-        "sha256": "79dd0e82bf19aa62d43e8cae527352b2b05237f7d7637a50ade1176164fae079",
-        "file": "15586.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15586"
+        "sha256": "79dd0e82bf19aa62d43e8cae527352b2b05237f7d7637a50ade1176164fae079"
       }
     },
     {
-      "custom_id": "doc-32",
+      "custom_id": "tr-32",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fae04312db737a548a8ac3528a234d208d679022cf9c7fef65f02c9d8a6a13c7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board",
         "date": "2026-10-19",
@@ -566,16 +733,21 @@
       },
       "doc": {
         "id": "15587",
-        "sha256": "13551b34295888beebb011cf32ab0010af8cd455cc176e0d9ba0a48cc6080939",
-        "file": "15587.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15587"
+        "sha256": "13551b34295888beebb011cf32ab0010af8cd455cc176e0d9ba0a48cc6080939"
       }
     },
     {
-      "custom_id": "doc-33",
+      "custom_id": "tr-33",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a1228e2ad939d86819ad571a108e0920f460905f358265292d6d025253341d02",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-10-19",
@@ -583,16 +755,21 @@
       },
       "doc": {
         "id": "15554",
-        "sha256": "c4cc411dbd8f1918850d12fd130001b9b565223e38050a1aff5f377c637a6167",
-        "file": "15554.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15554"
+        "sha256": "c4cc411dbd8f1918850d12fd130001b9b565223e38050a1aff5f377c637a6167"
       }
     },
     {
-      "custom_id": "doc-34",
+      "custom_id": "tr-34",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "4eff4c1d01ac50507ba96c38e7824ffe484d3346472184f4146bd41dfce9b9c2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors",
         "date": "2026-10-16",
@@ -600,16 +777,21 @@
       },
       "doc": {
         "id": "15564",
-        "sha256": "d169cabe22c58143f9f980dccac3695f6e0aa93a95cb6446d87b3cd777ec8bd3",
-        "file": "15564.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15564"
+        "sha256": "d169cabe22c58143f9f980dccac3695f6e0aa93a95cb6446d87b3cd777ec8bd3"
       }
     },
     {
-      "custom_id": "doc-35",
+      "custom_id": "tr-35",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8836c25e46d2d68fc096eadfde604c0955cfa40d85f3e446152472e10ae52603",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historic District Commission",
         "date": "2026-10-13",
@@ -617,16 +799,21 @@
       },
       "doc": {
         "id": "15556",
-        "sha256": "cc791f27a914439855e3213e38b1ca0fe4a4e755458c19919b1d9f7f8a612d92",
-        "file": "15556.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15556"
+        "sha256": "cc791f27a914439855e3213e38b1ca0fe4a4e755458c19919b1d9f7f8a612d92"
       }
     },
     {
-      "custom_id": "doc-36",
+      "custom_id": "tr-36",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6ef995828f7535697f036ea9c8a83344c7998e581535594e218a01d9578fab4c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-10-13",
@@ -634,16 +821,21 @@
       },
       "doc": {
         "id": "15558",
-        "sha256": "e5cc38e732c8799a58eadc1ffe702d09e8f8c5ed24793271dd321dbd75b774dd",
-        "file": "15558.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15558"
+        "sha256": "e5cc38e732c8799a58eadc1ffe702d09e8f8c5ed24793271dd321dbd75b774dd"
       }
     },
     {
-      "custom_id": "doc-37",
+      "custom_id": "tr-37",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "9dd91188672cba3f38285a4a407b97a89a4eb76553a0e1f0a66d95f5a44fe6bb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-10-08",
@@ -651,16 +843,21 @@
       },
       "doc": {
         "id": "15553",
-        "sha256": "1fcf9e2c2656f0247494c39dc6dd3afbf129467ae5c519a2c8a9277b14aed8ee",
-        "file": "15553.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15553"
+        "sha256": "1fcf9e2c2656f0247494c39dc6dd3afbf129467ae5c519a2c8a9277b14aed8ee"
       }
     },
     {
-      "custom_id": "doc-38",
+      "custom_id": "tr-38",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ac7fdafcf8c6fbe59256fca3fb152a2dca507fd1e98285fe52ebf1d26dce5549",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Park & Recreation Commission",
         "date": "2026-10-07",
@@ -668,16 +865,21 @@
       },
       "doc": {
         "id": "15690",
-        "sha256": "355d16b91e99661d4a5abfd8de371a68a2a8d5b3b9c60331510944949c34787f",
-        "file": "15690.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15690"
+        "sha256": "355d16b91e99661d4a5abfd8de371a68a2a8d5b3b9c60331510944949c34787f"
       }
     },
     {
-      "custom_id": "doc-39",
+      "custom_id": "tr-39",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "d1b3dee1525b18b076914b2b8d517422a431b6cda4a5e1d9ec094296ef30ae2b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board",
         "date": "2026-10-06",
@@ -685,31 +887,7 @@
       },
       "doc": {
         "id": "15549",
-        "sha256": "786079cb0b8d7931510f3da2f5cb4f1536e611e2dc00311cb8e6416432b77086",
-        "file": "15549.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15549"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "d8f3cd48ae2d30d7125791f87d4ee0ba3daf8830c616acb276bca70b4aee8f86",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors",
-        "date": "2026-08-21",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "15528",
-        "sha256": "999d40b350912eb478ac61b23053bcd02e4ede47f188f9927153ca6572fd94c2"
+        "sha256": "786079cb0b8d7931510f3da2f5cb4f1536e611e2dc00311cb8e6416432b77086"
       }
     }
   ]
