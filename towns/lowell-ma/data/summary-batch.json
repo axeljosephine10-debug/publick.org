@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01KMPc2nWiawbFNmLYKa6zgJ",
-  "sent_at": "2026-12-02T09:30:49+00:00",
+  "id": "msgbatch_01TzqAiktrfFZT3niFHXv9PY",
+  "sent_at": "2026-12-02T09:35:41+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7e56a3645f8d00a5c8a140ffa181afbf35445301937cb5e014acaadf084bee37",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9ff53b772da9451aabd3ac77f5700333904e9897b9b39dc7b72872a0d04a67c8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Community Preservation Committee Meeting",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "aeb6206ba9e3c5e13651871ae10a14767b7cb0ebdb0ee796d59306450a11cd12",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "License Commission Meeting",
@@ -100,15 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bbd17198e6dd2cde15d25f0400c80f9832fa4963486675249ebe3bde67f14e3b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Hunger/Homeless Commission Meeting",
@@ -122,15 +122,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f2669f0d9c8d7f5fcb2758ccdf15b27f6ba2c935cf2695e4d2775daa52af4d9a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -144,15 +144,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "52f4468e46fb981d57ce5add8784a9038ebdcb7a02029859a692f5f474102f53",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -166,15 +166,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c5482f08e1fc0a40c4f88e9ea633297025c0e1f42a96a2f54bf152ca84680e1b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Election Commission Meeting",
@@ -188,15 +188,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4bd718d8b7e1faa33b4dfe102b61cb2e62c0eff31aeee4480b11da247cf8941b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -210,15 +210,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8b98ac4ba16fbdb9c101be09d57d828bc889947ed93eb571d653b304bf6083c3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Subcommittee Meeting",
@@ -236,11 +236,33 @@
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "84abc8426649bf5abb4607c2d82243ea63d744f9b527d5ce6eb77dfc33f857a7",
+      "source_hash": "67690af81b259b1bf014ef650a7058b864bb6dc480710325a2e1c93653598fc7",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-10",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-4090",
+        "sha256": "4b7d33cece8a18bf7d425de69db119dc133651f57d16c7e9056dea8e94bc065a"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "review",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "84abc8426649bf5abb4607c2d82243ea63d744f9b527d5ce6eb77dfc33f857a7",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
