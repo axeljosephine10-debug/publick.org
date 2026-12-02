@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01422WSXxzBUr9gSsH2YAYU1",
-  "sent_at": "2026-12-01T02:42:21+00:00",
+  "id": "msgbatch_01PC2V6HND4Djs1t4SV1MZH5",
+  "sent_at": "2026-12-02T09:14:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,61 +11,10 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "8ff68423d0f9a5c3cbe330365615f503d81b43bd51e96637d5c47eca479ee405",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Hamden Plains Cemetery Committee Regular Meeting",
-        "date": "2026-12-08",
-        "body": "Hamden Plains Cemetery Committee"
-      },
-      "doc": {
-        "id": "civicclerk-14415",
-        "sha256": "130e608bde3e04af43bb6ae2806860674c86c7acce5ac5330af5e139f6daa90f"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4f82f111536a9760532db529b6db5e4f97e98f4d11d5422d79b4a2b331df390d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Technology Commission Regular Meeting",
-        "date": "2026-12-03",
-        "body": "Technology Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14421",
-        "sha256": "48e67e43bf848f6795047de84b399ec5c4b9f7baa396f541ffa2c7e52e778651"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1d8545251a14fb58ba387155be8108061087153d725095b5a1e5b0f2304e3fd3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "Arts Commission Regular Meeting",
         "date": "2026-12-02",
@@ -73,21 +22,16 @@
       },
       "doc": {
         "id": "civicclerk-14422",
-        "sha256": "c370d762792a67bd01cd239000707ddc0a7847828ebc14897ea89303f8f5c0f2"
+        "sha256": "c370d762792a67bd01cd239000707ddc0a7847828ebc14897ea89303f8f5c0f2",
+        "file": "civicclerk-14422.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14422,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "2d43db6f78fcea62c150f615e073873921a2376dd018588ff078bc0cb4f21bbc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "Inland Wetlands Commission Regular Meeting",
         "date": "2026-12-02",
@@ -95,21 +39,33 @@
       },
       "doc": {
         "id": "civicclerk-14417",
-        "sha256": "e383562d0cb3b3488ca2cd45d6cfb6fda08131599e357cbe7f8e08252b14b642"
+        "sha256": "e383562d0cb3b3488ca2cd45d6cfb6fda08131599e357cbe7f8e08252b14b642",
+        "file": "civicclerk-14417.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14417,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-2",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "f4c0931caea0015dc848cc502a371da10039d928659344e56f8f68d7c0ade4a2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Audit Committee - December 2, 2026",
+        "date": "2026-12-02",
+        "body": "Legislative Council Audit Committee"
       },
+      "doc": {
+        "id": "civicclerk-14426",
+        "sha256": "c9bb90f203054b1f5d91bfafa3786f46498755a6a571af568f49555af8addae0",
+        "file": "civicclerk-14426.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14426,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "Newhall Foundations Repair Project Committee Special Meeting",
         "date": "2026-12-02",
@@ -117,29 +73,213 @@
       },
       "doc": {
         "id": "civicclerk-14418",
-        "sha256": "e3daec5822f6777377d9f2f1662d34b85182b0caa933081762ff7c46ab0f2fba"
+        "sha256": "e3daec5822f6777377d9f2f1662d34b85182b0caa933081762ff7c46ab0f2fba",
+        "file": "civicclerk-14418.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14418,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "7b100df65e4f6d009f8a466543c38e9a1997bab76b5dbd9139912ad24a4d748c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Parks & Recreation Commission Regular Meeting",
-        "date": "2026-10-13",
-        "body": "Parks & Recreation Commission"
+        "title": "Veterans Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Veterans Commission"
       },
       "doc": {
-        "id": "civicclerk-14416",
-        "sha256": "009194ae158d3f09561f5f424157af540c5b1612f2267a9d76ec6f81bc28a3d9"
+        "id": "civicclerk-14428",
+        "sha256": "040a8c4a9496c5ae21dd5cc49d11711b4cace571f70f3c52686c1c2ae5c639ca",
+        "file": "civicclerk-14428.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14428,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Finance Commission Regular Meeting",
+        "date": "2026-12-03",
+        "body": "Finance Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14409",
+        "sha256": "9e0aa497510ac266e2e3b29e00c766a3fafebf8a09fe80dcbcfc1386fd75f3cb",
+        "file": "civicclerk-14409.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14409,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Technology Commission Regular Meeting",
+        "date": "2026-12-03",
+        "body": "Technology Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14421",
+        "sha256": "48e67e43bf848f6795047de84b399ec5c4b9f7baa396f541ffa2c7e52e778651",
+        "file": "civicclerk-14421.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14421,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Hamden Plains Cemetery Committee Regular Meeting",
+        "date": "2026-12-08",
+        "body": "Hamden Plains Cemetery Committee"
+      },
+      "doc": {
+        "id": "civicclerk-14415",
+        "sha256": "130e608bde3e04af43bb6ae2806860674c86c7acce5ac5330af5e139f6daa90f",
+        "file": "civicclerk-14415.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14415,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
+        "date": "2026-11-30",
+        "body": "Legislative Council"
+      },
+      "doc": {
+        "id": "civicclerk-14423",
+        "sha256": "0f4ee33919abbdc39f5e3f2ad2b0d3b341f2b65f0aad810e47200c5c12ed93fc",
+        "file": "civicclerk-14423.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14423,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning & Zoning Commission Regular Meeting",
+        "date": "2026-11-24",
+        "body": "Planning & Zoning Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14424",
+        "sha256": "07579ad7e043cbe3b29a3593d64a8fea86da3465eaff70b91550d71eab6d6246",
+        "file": "civicclerk-14424.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14424,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Audit Committee",
+        "date": "2026-11-18",
+        "body": "Legislative Council Audit Committee"
+      },
+      "doc": {
+        "id": "civicclerk-14425",
+        "sha256": "46fcd5cce57813fbf6bf330fc334d4eeccd10671b8b055c3ab789ef79ef21c02",
+        "file": "civicclerk-14425.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14425,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Operations Committee Meeting",
+        "date": "2026-12-01",
+        "body": "Board of Education Operations Committee"
+      },
+      "doc": {
+        "id": "fd8a4939535d7220-8de5bced",
+        "sha256": "8de5bcedacea2bad2e7b4cf770443f853722e84eb58b3f79011e8851f7952a59",
+        "file": "fd8a4939535d7220-8de5bced.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/opsagenda_dec1_2026.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Farmington Canal Commission Regular Meeting",
+        "date": "2026-12-01",
+        "body": "Farmington Canal Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14407",
+        "sha256": "3c5b0d4bad8283952a98dc8cf03079c05333413cc2065a71491f169f0fb1ef60",
+        "file": "civicclerk-14407.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14407,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Personnel Committee Meeting",
+        "date": "2026-11-30",
+        "body": "Board of Education Personnel Committee"
+      },
+      "doc": {
+        "id": "8e6754ce0fc89394-b2418ac4",
+        "sha256": "b2418ac41172f37273929171c4417de96a6ca84b583ff605af7bd0a00a26556c",
+        "file": "8e6754ce0fc89394-b2418ac4.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/personnel_committee_agenda_for_11-24-26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
+        "date": "2026-11-30",
+        "body": "Legislative Council"
+      },
+      "doc": {
+        "id": "civicclerk-14412",
+        "sha256": "740a4902b72ff9d1fffc5985fe0887ad3718e4d895449384688b38086e28b9e6",
+        "file": "civicclerk-14412.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14412,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning & Zoning Commission Regular Meeting",
+        "date": "2026-11-24",
+        "body": "Planning & Zoning Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14311",
+        "sha256": "22438e66d2dd082fc209beb611b273350002fd144d39c2c77d6eec2ef95b3508",
+        "file": "civicclerk-14311.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14311,plainText=false)"
       }
     }
   ]
