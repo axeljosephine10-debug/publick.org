@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_012igRethEirHWzFG7pL51Sr",
-  "sent_at": "2026-12-02T13:44:50+00:00",
+  "id": "msgbatch_01MLYtabNo4Z8GExSeNap2ex",
+  "sent_at": "2026-12-02T13:47:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "c9bd0b1566bce3c73ffaf94008c7b0e84b04277620647f1a755321885cb33ccd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Town Council",
         "date": "2026-12-01",
-        "body": "Town Council",
-        "agendas": [
-          {
-            "sha256": "a9a3831e5d7583a4cb51497b66767f9a7964b23cb747e5847f543948dbf00bd0"
-          }
-        ]
+        "body": "Town Council"
       },
       "doc": {
         "id": "youtube-knrlrMKYk9I",
-        "sha256": "61d1b3a847d4f48f1de2d68e1ed5a1ac86b2eadd0f854d65128eef7e22acfe25",
-        "file": "youtube-knrlrMKYk9I.txt",
-        "source_url": "https://www.youtube.com/watch?v=knrlrMKYk9I"
+        "sha256": "61d1b3a847d4f48f1de2d68e1ed5a1ac86b2eadd0f854d65128eef7e22acfe25"
       }
     }
   ]
