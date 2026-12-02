@@ -1,46 +1,46 @@
 {
   "town": "nashua",
   "folder": "nashua-nh",
-  "started_at": "2026-12-01T02:16:51+00:00",
-  "finished_at": "2026-12-01T02:23:07+00:00",
-  "engine": "v1.117.0",
+  "started_at": "2026-12-02T09:15:09+00:00",
+  "finished_at": "2026-12-02T09:21:28+00:00",
+  "engine": "v1.119.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 109.7
+      "seconds": 81.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 189.1
+      "seconds": 192.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 41.4
+      "seconds": 42.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.6
+      "seconds": 60.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "nashua",
     "sources": "all",
-    "started_at": "2026-12-01T02:16:51+00:00",
+    "started_at": "2026-12-02T09:15:10+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.2,
+        "seconds": 58.2,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -79,10 +79,13 @@
       },
       {
         "name": "Fetch school board documents",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 18.6,
+        "error": "answered with a browser check: https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes; exited with status 1",
+        "seconds": 0.5,
+        "browser_check": [
+          "https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes"
+        ],
         "cadence": "continuous"
       },
       {
@@ -162,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.6,
+        "seconds": 17.9,
         "cadence": "continuous"
       },
       {
@@ -170,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.4,
         "cadence": "continuous"
       },
       {
@@ -180,32 +183,33 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 18 days ago; checked every 30 days"
+        "skipped": "checked 20 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -214,14 +218,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -229,7 +233,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -246,7 +250,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -254,7 +258,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -291,7 +295,7 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T21:16:51-05:00",
+      "updated_at": "2026-12-02T04:15:10-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -341,7 +345,7 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-11-24T04:11:32-05:00",
+      "updated_at": "2026-12-02T04:16:30-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -387,25 +391,25 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T17:31:47+00:00",
-  "full_fetch_at": "2026-12-01T02:23:07+00:00",
-  "data_bytes": 8669153,
-  "data_bytes_added": 4806,
+  "last_good_at": "2026-12-02T09:21:28+00:00",
+  "full_fetch_at": "2026-12-02T09:21:28+00:00",
+  "data_bytes": 8685357,
+  "data_bytes_added": 12938,
   "activity": {
     "boards": 72,
     "meetings_by_date": {
-      "2026-12-01": 6,
       "2026-12-02": 2,
       "2026-12-03": 4,
       "2026-12-07": 2,
       "2026-12-08": 4,
       "2026-12-09": 2,
-      "2026-12-11": 1
+      "2026-12-11": 1,
+      "2026-12-15": 2
     }
   },
   "fact_checks": {
-    "summaries": 320,
-    "ok": 287,
+    "summaries": 321,
+    "ok": 288,
     "failed": 20,
     "weak": 13,
     "unchecked": 0,
@@ -415,13 +419,13 @@
     "vote_counts_left_out": 120
   },
   "recordings": {
-    "since": "2026-11-23",
-    "until": "2026-11-29",
-    "held": 2,
+    "since": "2026-11-25",
+    "until": "2026-12-01",
+    "held": 0,
     "next_day": 0,
     "steps": {
       "summarized": 0,
-      "minutes": 2,
+      "minutes": 0,
       "transcribed": 0,
       "waiting": 0,
       "failed": 0,
@@ -433,10 +437,10 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-02",
-    "until": "2026-11-30",
-    "held": 156,
-    "boards": 54,
+    "since": "2026-09-03",
+    "until": "2026-12-01",
+    "held": 159,
+    "boards": 57,
     "counts": {
       "no_documents": 1,
       "no_minutes": 0,
@@ -461,8 +465,28 @@
     "waiting": {},
     "backlog": {}
   },
+  "agendas": {
+    "since": "2026-10-03",
+    "until": "2026-12-01",
+    "held": 105,
+    "with_agenda": 92,
+    "share": 0.876,
+    "boards_without_agendas": [
+      {
+        "board": "Business and Industrial Development Authority",
+        "meetings": 2
+      }
+    ],
+    "boards_without_agendas_count": 1,
+    "min_share": 0.7,
+    "governing_body": "Board of Aldermen",
+    "governing_body_without_agendas": false,
+    "checked": true,
+    "ok": true,
+    "problems": []
+  },
   "gemini": {
-    "at": "2026-11-30T12:29:04-05:00",
+    "at": "2026-12-02T02:24:18-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T04:24:09-05:00"
@@ -471,6 +495,34 @@
     "checked_at": "2026-11-28T05:21:11-05:00",
     "leads": []
   },
-  "published_at": "2026-12-01T17:31:47+00:00",
-  "published_engine": "v1.119.0"
+  "filed_by_title": null,
+  "agenda_actions": {
+    "agendas": 11,
+    "given": 33,
+    "taken_away": 6,
+    "grouped": 3,
+    "counted": 8,
+    "one_action": 0,
+    "shown": {
+      "vote": 6,
+      "hearing": 8,
+      "continued": 0,
+      "referred": 0,
+      "information": 3,
+      "unstated": 7
+    },
+    "mix": {
+      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 6,
+        "hearing": 8,
+        "continued": 0,
+        "referred": 0,
+        "information": 3,
+        "unstated": 7
+      }
+    },
+    "baseline": null
+  },
+  "count_errors": null
 }

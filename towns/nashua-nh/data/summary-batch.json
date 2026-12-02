@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019AbvJ6tLHSFoC9dhJVnfF5",
-  "sent_at": "2026-12-01T02:57:57+00:00",
+  "id": "msgbatch_01H3LnT6xH8c3kKGAbN3hsot",
+  "sent_at": "2026-12-02T09:16:26+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,44 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "15188443a6fc7ec068616b3ae25226487c301b3e64a5fbda40aec90ffdc93877",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Board of Fire Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Fire Commissioners"
       },
+      "doc": {
+        "id": "civicclerk-15150",
+        "sha256": "658ae593f203b5363ee26a803cd07945170b5fe213b967eb30dde482002294ae",
+        "file": "civicclerk-15150.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15150,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Finance Committee",
+        "date": "2026-12-02",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15168",
+        "sha256": "51a8d73c144240ba97490c9b748ae0fffa3e058389a1953573a7aa7b891868d5",
+        "file": "civicclerk-15168.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15168,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",
         "date": "2026-12-03",
@@ -29,7 +56,196 @@
       },
       "doc": {
         "id": "civicclerk-15161",
-        "sha256": "f491c933b174c82b3f2a42ae90898462add23fa7709e32a111082ecb237f15f2"
+        "sha256": "f491c933b174c82b3f2a42ae90898462add23fa7709e32a111082ecb237f15f2",
+        "file": "civicclerk-15161.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15161,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "civicclerk-15162",
+        "sha256": "ce3e2aec77de2d8becdca9b18996ca3050b664f43ed5e92565545fd383df3cbd",
+        "file": "civicclerk-15162.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15162,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-12-07",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "civicclerk-15140",
+        "sha256": "c129552517d859c050967c6a7d574f0916a736c65e5393823fbcc4afe68a3a20",
+        "file": "civicclerk-15140.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15140,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Adjustment",
+        "date": "2026-12-08",
+        "body": "Zoning Board of Adjustment"
+      },
+      "doc": {
+        "id": "civicclerk-15127",
+        "sha256": "44abb9eb666e04dc4224c9567bccc8c2cf0dbf29422f454b3cdb981fc6955cc6",
+        "file": "civicclerk-15127.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15127,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Health",
+        "date": "2026-11-18",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "civicclerk-15166",
+        "sha256": "36cffa104dca065c8c0d9167cd4c5f3fc1f453a87d713f0c35356a7ead6da9f1",
+        "file": "civicclerk-15166.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15166,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Committee on Infrastructure",
+        "date": "2026-12-01",
+        "body": "Committee on Infrastructure"
+      },
+      "doc": {
+        "id": "civicclerk-15123",
+        "sha256": "2841e3582405ac34692ea68c632c9a1ea22d27d9a70e3ceb56aeb3728bddbc90",
+        "file": "civicclerk-15123.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15123,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-01",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "civicclerk-15148",
+        "sha256": "65caeece9260ca0800c99d545ea4be2baed703071b4c94947f5269f5a28bcbb2",
+        "file": "civicclerk-15148.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15148,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Edgewood/Suburban Trustees",
+        "date": "2026-12-01",
+        "body": "Edgewood/Suburban Cemetery Trustees"
+      },
+      "doc": {
+        "id": "civicclerk-15158",
+        "sha256": "39bec8721b8124ff9c87a6c33c03f318ee256dae757a1edab6230ab90dce568f",
+        "file": "civicclerk-15158.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15158,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Committee on Infrastructure",
+        "date": "2026-11-25",
+        "body": "Committee on Infrastructure"
+      },
+      "doc": {
+        "id": "civicclerk-15112",
+        "sha256": "a124e7669c17902642ebfd96c2326b76b9d3807000e9166cebd532f7c1cc5e71",
+        "file": "civicclerk-15112.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15112,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Aldermen",
+        "date": "2026-11-24",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15108",
+        "sha256": "5e08650b8dd541bc374f7f66d1df48331db88ec6067b9d0da744b450e0b38068",
+        "file": "civicclerk-15108.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15108,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Special Board of Aldermen - School Finances - 11/24/26",
+        "date": "2026-11-24",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15100",
+        "sha256": "5357c496deab27e485d016cb94478e5ef3686ab31181c4fd479f5844d75306f9",
+        "file": "civicclerk-15100.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15100,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "Zoning Board of Adjustment",
+        "date": "2026-11-24",
+        "body": "Zoning Board of Adjustment"
+      },
+      "doc": {
+        "id": "civicclerk-14956",
+        "sha256": "1ddb86666e579cc62720eb82e21ea47076729ecb5fbb03460f966b95675f9291",
+        "file": "civicclerk-14956.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14956,plainText=false)"
       }
     }
   ]
