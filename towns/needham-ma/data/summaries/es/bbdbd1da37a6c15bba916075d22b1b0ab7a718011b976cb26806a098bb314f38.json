@@ -12,10 +12,16 @@
   "source_sha256": "bbdbd1da37a6c15bba916075d22b1b0ab7a718011b976cb26806a098bb314f38",
   "source_hash": "4d3f34c63efe416d28c25747e3bfff1922abd915e8429b308912423001219699",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"intake application\" is translated as \"solicitud de admisión\", which suggests admission to a program. An intake application for a historic commission is likely a preliminary application for review, so the meaning is probably changed. Also, \"propuesto\" before the noun is awkward but acceptable.; items 2: \"solicitud de admisión\" is a mistranslation of \"intake application\" (same issue as in the headline). It implies admission rather than an application being received for review.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-02T04:28:00-05:00"
+  "generated_at": "2026-12-02T04:40:57-05:00",
+  "reviewed": [
+    "20e837611de8905f",
+    "56307e760487d00c",
+    "5c2f356498130394",
+    "a24042dde68b0637"
+  ]
 }
