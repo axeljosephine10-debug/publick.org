@@ -1,8 +1,8 @@
 {
   "town": "central-falls",
   "folder": "central-falls-ri",
-  "started_at": "2026-12-02T09:11:00+00:00",
-  "finished_at": "2026-12-02T09:15:49+00:00",
+  "started_at": "2026-12-02T17:44:45+00:00",
+  "finished_at": "2026-12-02T17:47:16+00:00",
   "engine": "v1.119.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 234.9
+      "seconds": 108.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 17.7
+      "seconds": 16.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 24.3
+      "seconds": 21.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.0
+      "seconds": 2.6
     },
     {
       "name": "Check live site",
@@ -39,8 +39,8 @@
   ],
   "update": {
     "town": "central-falls",
-    "sources": "all",
-    "started_at": "2026-12-02T09:11:01+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-02T17:44:46+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -109,7 +109,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 162.7,
+        "seconds": 100.8,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.4,
+        "seconds": 3.8,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -188,15 +188,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.8,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -205,15 +206,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -242,13 +244,10 @@
       },
       {
         "name": "Check officials",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "answered with a browser check: https://centralfallsri.gov",
-        "seconds": 29.1,
-        "browser_check": [
-          "https://centralfallsri.gov"
-        ],
+        "error": null,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -258,33 +257,6 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] in the config"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -293,7 +265,7 @@
     {
       "label": "Meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-02T04:11:02-05:00",
+      "updated_at": "2026-12-02T12:44:47-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -370,10 +342,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T09:38:36+00:00",
+  "last_good_at": "2026-12-02T17:47:16+00:00",
   "full_fetch_at": "2026-12-02T09:15:49+00:00",
-  "data_bytes": 892486,
-  "data_bytes_added": 2605,
+  "data_bytes": 894404,
+  "data_bytes_added": 986,
   "activity": {
     "boards": 8,
     "meetings_by_date": {
@@ -382,8 +354,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 54,
-    "ok": 52,
+    "summaries": 55,
+    "ok": 53,
     "failed": 2,
     "weak": 0,
     "unchecked": 0,
@@ -444,10 +416,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T02:24:11-05:00",
+    "at": "2026-12-02T12:24:04-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-11-12T12:23:57-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-02T12:24:04-05:00"
   },
   "officials": {
     "checked_at": "2026-12-02T04:14:26-05:00",
@@ -468,34 +440,32 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 1,
-    "given": 4,
+    "agendas": 2,
+    "given": 6,
     "taken_away": 0,
-    "grouped": 0,
+    "grouped": 1,
     "counted": 1,
     "one_action": 0,
     "shown": {
-      "vote": 0,
+      "vote": 6,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
       "information": 0,
-      "unstated": 0
+      "unstated": 6
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 0,
+        "vote": 6,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
         "information": 0,
-        "unstated": 0
+        "unstated": 6
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:38:36+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
