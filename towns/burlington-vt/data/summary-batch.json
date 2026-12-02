@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01N8WP8baNbZXpDRwtH2eRh5",
-  "sent_at": "2026-12-02T09:37:07+00:00",
+  "id": "msgbatch_0124b85m9KdkLFwc2kQChsQC",
+  "sent_at": "2026-12-02T09:44:35+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2bf35956ff7af852c8eaee2768169258dabcd264ad3b439b436c889649e6770e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Fletcher Free Library Commission",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "101444a51d0916987702323f85efb4ee76ef9d8f8e6fe4b42e71456c35eedacd",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Development Review Board Meeting",
@@ -60,209 +60,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "bfeb92a752dc29f09da7475c4d5c060a184a972f240e270e64fe91c9de00f50b",
+      "source_hash": "7f9cfb3428bed2a21efd31a64ba83f8a99509ed85fbb18902d205aa46b041ace",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Burlington Electric Commission",
-        "date": "2026-12-09",
-        "body": "Burlington Electric Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21809",
-        "sha256": "651dee08f6767e23da6a53434e1bceb4430bdd9405024982e10a17f76af3011b"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "20834755c31f41cca9b7417fbfab13c47de30b3920e37d03278e8762ca8b27ba",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council - Ordinance Committee Meeting",
-        "date": "2026-12-04",
-        "body": "City Council Ordinance Committee"
-      },
-      "doc": {
-        "id": "civicclerk-21787",
-        "sha256": "eccebc2b8c5e8be1e503a23af9d9402d0f527fa7af0102bb613b9a4abd0d74c1"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bf7d19efe84f6459c016190fe32f1155970115d211bb8b98eb230934eb2d174e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Ad Hoc Committee on Community Safety",
-        "date": "2026-12-03",
-        "body": "Ad Hoc Committee on Community Safety"
-      },
-      "doc": {
-        "id": "civicclerk-21805",
-        "sha256": "00a726f46d9cb19ae421f22bce48ec8329ca94dabf41605f82f13dcfe228e4a5"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5aeb5085badef336fc8c732aeda31417eceaa8f3ee819632cbc9432b0dc754f3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Charter Change Committee Meeting",
-        "date": "2026-12-03",
-        "body": "City Council Charter Change Committee"
-      },
-      "doc": {
-        "id": "civicclerk-21807",
-        "sha256": "040520dd881b584d0a1682da0d596b5f83791765b6ddaadf151f2dd6d0b0cfbc"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e580072bfffb364e2e229e3f20c361f90e16ae2fdad1cd07017be481d028829c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Airport Commission",
-        "date": "2026-12-02",
-        "body": "Airport Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21772",
-        "sha256": "bf7bb267af32c31d745837f7529a83e4a23c3034363c4537a17f4b8b85e7c9c9"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ab621ef294b56069b079e6f16e987a15966f9d7fa213962bc15beee7a93def58",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Burlington Walk Bike Council",
-        "date": "2026-12-02",
-        "body": "Burlington Walk Bike Council"
-      },
-      "doc": {
-        "id": "civicclerk-21751",
-        "sha256": "cb15b20ea5ff06842ad8b4b4b6d3c574f2662e780b80a69c3d9eb40b7eeb5a5a"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "31840f2e3aa0836c27a3961d70bc486cdeafde077798c152ab0db0ef430a6220",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Tax Fairness Ad Hoc Committee",
-        "date": "2026-12-02",
-        "body": "Tax Fairness Ad Hoc Committee"
-      },
-      "doc": {
-        "id": "civicclerk-21781",
-        "sha256": "ba3ed4337ce06da8f06c8662bafc9099adce6ee05ddf09771c455620dd4b2f1b"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5011a247a07a05d51b4c5d1d3b2d05c9d2c2849fb2bbce8d85faff8ee4dbd393",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board for Registration of Voters Meeting",
-        "date": "2026-12-01",
-        "body": "Board for Registration of Voters"
-      },
-      "doc": {
-        "id": "civicclerk-21765",
-        "sha256": "ddca53dd5766f3ea2ecd709208ca39f90c371a36502e044a8015e288e5bd7a63"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3fdc73dc3ad37c53c4269d41075bd59f386849a8667800bcc59381f184e82fd9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council - Parks, Arts and Culture Committee Meeting",
-        "date": "2026-12-01",
-        "body": "City Council Parks, Arts and Culture Committee"
-      },
-      "doc": {
-        "id": "civicclerk-21775",
-        "sha256": "daa322d5a5979977cc4458ecda1af2f9ad1fa51fc7cd7cbbe605417336d2b83c"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7f9cfb3428bed2a21efd31a64ba83f8a99509ed85fbb18902d205aa46b041ace",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
@@ -275,38 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3a11bc1773650749742bd7131efc54548e3ce7a02b8c0734400344bdcacd151e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Board Finance and Facilities Committee Meeting",
-        "date": "2026-12-01",
-        "body": "School Board Finance and Facilities Committee"
-      },
-      "doc": {
-        "id": "diligent-17680-8deac154",
-        "sha256": "8deac154d024c153ef2a67f8e57e90da423b30280c01e1ddb4ea394ac119bce1"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "893ec258835be0371dec9396dcd8cdadd1f3419a463d360ba8aadfeda10d82f0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "BPOA Step II Grievance Hearing",
@@ -316,50 +96,6 @@
       "doc": {
         "id": "civicclerk-21768",
         "sha256": "2b37b95308bf42136d99cfa60a2dd3b7f2d1e92de0973e05228a35b89755e6e4"
-      }
-    },
-    {
-      "custom_id": "tr-14",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3d1f4030b1697d02df7d4ee1358324ccb27c00b2e8a99413171042d7b710d0ee",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Development Review Board Meeting",
-        "date": "2026-12-01",
-        "body": "Development Review Board"
-      },
-      "doc": {
-        "id": "civicclerk-21675",
-        "sha256": "d0a815e57671dd18c594e7dc8cc37ae6cf266e695d2af86c55f7d7af2884564c"
-      }
-    },
-    {
-      "custom_id": "tr-15",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "88bdd15f3bcbf27dd2eeacc148e1f1e2770c24ccff7e1fc6672f3335608c116b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Design Advisory Board Meeting",
-        "date": "2026-11-24",
-        "body": "Design Advisory Board"
-      },
-      "doc": {
-        "id": "civicclerk-21652",
-        "sha256": "cdf63caf51f0f3deefcb9feb655330b30d454bba688272b15d29724746f680b7"
       }
     }
   ]

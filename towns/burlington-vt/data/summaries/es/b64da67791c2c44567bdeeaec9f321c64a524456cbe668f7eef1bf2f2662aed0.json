@@ -10,10 +10,13 @@
   "source_sha256": "b64da67791c2c44567bdeeaec9f321c64a524456cbe668f7eef1bf2f2662aed0",
   "source_hash": "2bf35956ff7af852c8eaee2768169258dabcd264ad3b439b436c889649e6770e",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"exhibiciones de arte y de exhibición\" is a mistranslation: \"art exhibit and display policy\" means exhibiciones y muestras de arte, not \"de exhibición\" (which repeats the word and has no clear meaning, as if there were exhibits of exhibition).; summary: \"exhibiciones de arte y de exhibición\" is garbled: \"art exhibits and displays\" should be exhibiciones de arte y muestras (or exposiciones); \"de exhibición\" repeats the idea and is meaningless.; items 1: \"exhibiciones de arte y de exhibición\" is a mistranslation of \"art exhibit and display\"; the policy should cover exhibiciones de arte y muestras.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-02T04:36:54-05:00"
+  "generated_at": "2026-12-02T04:44:22-05:00",
+  "reviewed": [
+    "b721d117112de617"
+  ]
 }
