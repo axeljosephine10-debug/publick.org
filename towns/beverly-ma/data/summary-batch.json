@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GpnRGDSQR5NxWYLJfHzso1",
-  "sent_at": "2026-12-02T09:20:27+00:00",
+  "id": "msgbatch_01Pe61DYFpgiiHJAQ1F7Uyxv",
+  "sent_at": "2026-12-02T09:39:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,95 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "South Essex Sewerage District Meeting",
-        "date": "2026-12-02",
-        "body": "South Essex Sewerage Board"
+      "source_hash": "da669043fcd47e8c3e21c4a7bc14d0fb670347ed7eecddc11e87433a4779e0c9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "3019-202611251433",
-        "sha256": "bb9eb7e2b1dd986c11b8c25b66234816703373eda9e2f91825ce401242f39697",
-        "file": "3019-202611251433.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12022026-3019"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Waste Reduction Committee Meeting",
-        "date": "2026-12-03",
-        "body": "Beverly Waste Reduction Committee"
-      },
-      "doc": {
-        "id": "3022-202612010837",
-        "sha256": "1f0da274ba866c5355c424f2b675f8a0ee4e81cd480e8d79c76700c57a3ddfa7",
-        "file": "3022-202612010837.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3022"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Beverly License Board Meeting",
-        "date": "2026-12-03",
-        "body": "Licensing Board"
-      },
-      "doc": {
-        "id": "3021-202611301154",
-        "sha256": "a81ff9d40bc4091adcdfcc05a6e208a17f18e6a30d96774bc4d8c1040a8ff168",
-        "file": "3021-202611301154.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3021"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Parks and Recreation Commission Meeting",
-        "date": "2026-12-03",
-        "body": "Parks & Recreation Commission"
-      },
-      "doc": {
-        "id": "3017-202611241211",
-        "sha256": "433585125ef2180ecc75a52c880aff891695fd78ccbeba8a3ce8ff6851c8da96",
-        "file": "3017-202611241211.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3017"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Legal Affairs / Committee of the Whole Meeting",
-        "date": "2026-12-07",
-        "body": "City Council Legal Affairs Committee"
-      },
-      "doc": {
-        "id": "3020-202611251605",
-        "sha256": "5b5d47ad8764ac7a260721b38e8066ebe1c2dc801d1cc459baa8828921df4f6d",
-        "file": "3020-202611251605.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12072026-3020"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Financial Forecast Committee Meeting",
         "date": "2026-12-10",
@@ -107,16 +29,131 @@
       },
       "doc": {
         "id": "2998-202611061229",
-        "sha256": "2273d4714743ea74f224c072881a0d231666abd685b3f6e4a4231b351e97535e",
-        "file": "2998-202611061229.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-2998"
+        "sha256": "2273d4714743ea74f224c072881a0d231666abd685b3f6e4a4231b351e97535e"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0ecb7d10d6fe38f0653887e52e3f601fcea07b62c9d27fc28cb2959f087af3ec",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Legal Affairs / Committee of the Whole Meeting",
+        "date": "2026-12-07",
+        "body": "City Council Legal Affairs Committee"
+      },
+      "doc": {
+        "id": "3020-202611251605",
+        "sha256": "5b5d47ad8764ac7a260721b38e8066ebe1c2dc801d1cc459baa8828921df4f6d"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f2260df04f691bedb2d0ddf15edacfae2b3d758c11d6338b4ac3b76b012f4758",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Waste Reduction Committee Meeting",
+        "date": "2026-12-03",
+        "body": "Beverly Waste Reduction Committee"
+      },
+      "doc": {
+        "id": "3022-202612010837",
+        "sha256": "1f0da274ba866c5355c424f2b675f8a0ee4e81cd480e8d79c76700c57a3ddfa7"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "69cbeebdb4f29742dc4cb0fae9b3663e10c2f53abf34f068fb8c3c3f3db44fa5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Beverly License Board Meeting",
+        "date": "2026-12-03",
+        "body": "Licensing Board"
+      },
+      "doc": {
+        "id": "3021-202611301154",
+        "sha256": "a81ff9d40bc4091adcdfcc05a6e208a17f18e6a30d96774bc4d8c1040a8ff168"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "65d42310c3fc6fc154c39a51a696834bf38c9aaf752deeeeb7789e80e78f140f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Parks and Recreation Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Parks & Recreation Commission"
+      },
+      "doc": {
+        "id": "3017-202611241211",
+        "sha256": "433585125ef2180ecc75a52c880aff891695fd78ccbeba8a3ce8ff6851c8da96"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "549c748a8b091fb7a7d184f7a9f4707c4e74c13403cb1b2cd7156ec1f5000eed",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "South Essex Sewerage District Meeting",
+        "date": "2026-12-02",
+        "body": "South Essex Sewerage Board"
+      },
+      "doc": {
+        "id": "3019-202611251433",
+        "sha256": "bb9eb7e2b1dd986c11b8c25b66234816703373eda9e2f91825ce401242f39697"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "3822ba370d121f0ad1a070194a49c845796df9dfa33dddc66d4295c680d64ece",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Parking & Traffic Commission Meeting",
         "date": "2026-12-01",
@@ -124,16 +161,21 @@
       },
       "doc": {
         "id": "3018-202611241501",
-        "sha256": "71ca1f9397cdda07467e8d1c2deac0db29f694cbee488f5d3b33d82d7b8b2a45",
-        "file": "3018-202611241501.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12012026-3018"
+        "sha256": "71ca1f9397cdda07467e8d1c2deac0db29f694cbee488f5d3b33d82d7b8b2a45"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "f6933f2d45e73e8fbd877ba1432366217b480623c5668dcc552697c214be9abe",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Financial Forecast Committee Meeting",
         "date": "2026-11-30",
@@ -141,16 +183,21 @@
       },
       "doc": {
         "id": "2996-202611061229",
-        "sha256": "7f19da2602ce7da918cf0daf9733a780a5bac69520aa5197de27316173106546",
-        "file": "2996-202611061229.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11302026-2996"
+        "sha256": "7f19da2602ce7da918cf0daf9733a780a5bac69520aa5197de27316173106546"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "258f5e830ad92829f9541acc38400537c6c32e79ab56585caa978914d3c6a14a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
         "date": "2026-11-24",
@@ -158,9 +205,7 @@
       },
       "doc": {
         "id": "3015-202611171304",
-        "sha256": "5dc8b3235c9e8261e98f5bbddd115c7cd6d4d4905526131666d86aa317101ed5",
-        "file": "3015-202611171304.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11242026-3015"
+        "sha256": "5dc8b3235c9e8261e98f5bbddd115c7cd6d4d4905526131666d86aa317101ed5"
       }
     }
   ]
