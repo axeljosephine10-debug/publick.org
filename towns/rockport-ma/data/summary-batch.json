@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01JGJUP1cxcExYPqgjjds6gw",
-  "sent_at": "2026-12-01T02:56:32+00:00",
+  "id": "msgbatch_01Ng3GTvUMtQWGTpzntj5fsB",
+  "sent_at": "2026-12-02T09:39:37+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,10 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "8f907fccf1439a993ec85da37204cc3a51843a074a426bea9284238b5f21fbc1",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
         "date": "2026-12-02",
@@ -29,20 +22,328 @@
       },
       "doc": {
         "id": "laserfiche-372804-df87e84e",
-        "sha256": "df87e84e9b0fe186b36d04094516a6c868096115fba0d7ea44cbe1009e7c2dc8"
+        "sha256": "df87e84e9b0fe186b36d04094516a6c868096115fba0d7ea44cbe1009e7c2dc8",
+        "file": "laserfiche-372804-df87e84e.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6508/Board-of-Fire-Engineers-Agenda-12-02-2026-630pm-PDF"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "laserfiche-373223-f5c9181d",
+        "sha256": "f5c9181d89181f1103c334c4e81d8dd5b403597a8fabdec9bd4d552fd27cbec4",
+        "file": "laserfiche-373223-f5c9181d.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6512/Conservation-Commission-Agenda-12-2-2026-630PM-AMENDED-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Tri-Board: Joint Meeting of the Select Board, School Committee, Finance Committee",
+        "date": "2026-12-02",
+        "body": "Joint Tri-Board"
+      },
+      "doc": {
+        "id": "laserfiche-372527-fc0eda84",
+        "sha256": "fc0eda8474a64f61d1a1b3e4858bd03583eaad0545acec809a5ce240a7788008",
+        "file": "laserfiche-372527-fc0eda84.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6501/Tri-Board-Agenda-12-2-26-730pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Millbrook Meadow Meeting",
+        "date": "2026-12-02",
+        "body": "Millbrook Meadow Committee"
+      },
+      "doc": {
+        "id": "laserfiche-372395-abaddc59",
+        "sha256": "abaddc59cb338ef54e07a4140fcb00339dd8e5820fd2e7e2d058f69325a4641c",
+        "file": "laserfiche-372395-abaddc59.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6496/Millbrook-Meadow-Committee-Agenda-12-02-2026-7-PM-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "laserfiche-372525-87308303",
+        "sha256": "8730830306ce3aff5db209338b6e428a5888d650b08ac323ac741a5835bd6158",
+        "file": "laserfiche-372525-87308303.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6500/Historical-Commission-Agenda-12-03-26-4pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "laserfiche-372539-e9f77d99",
+        "sha256": "e9f77d99e267d2b4fb9c8cede5f6ba424b131779178f735f267d91d5f943df4c",
+        "file": "laserfiche-372539-e9f77d99.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6505/Planning-Board-Agenda-12-3-2026-630pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Affordable Housing Trust Meeting",
+        "date": "2026-12-05",
+        "body": "Affordable Housing Trust"
+      },
+      "doc": {
+        "id": "laserfiche-372532-4b8181a0",
+        "sha256": "4b8181a00ddd10d3ae9f8d59e967eb6691f7724d1291418b4a547479bd1746fb",
+        "file": "laserfiche-372532-4b8181a0.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6504/Affordable-Housing-Trust-Agenda-12-5-26-1030am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-06",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "laserfiche-364671-2284a896",
+        "sha256": "2284a89660a002c3ff3fd25846c3bed87ff3782317e471221eb74c2d39fdcacb",
+        "file": "laserfiche-364671-2284a896.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6344/Rockport-Cultural-Council-Agenda-12-6-26-9am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-21",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "e53d98374a152309-a4e658a3",
+        "sha256": "a4e658a34c7d4b100692aa1a3e2dc6aa9cbb75d6fcc85e29f764352e84562113",
+        "file": "e53d98374a152309-a4e658a3.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/12981/2_minutes_10_21_26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "c14e59e27c5046f0-28ddb42a",
+        "sha256": "28ddb42a5703aeeec892a601e487cab2cd99e71dd6b12ae6cb2aefbb92b3a53f",
+        "file": "c14e59e27c5046f0-28ddb42a.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/12981/2_minutes_10_7_26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-12-01",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-372528-39e85747",
+        "sha256": "39e85747d8ec0564aa75e664b6129e45befd903b9ba471eb7dea83932731c106",
+        "file": "laserfiche-372528-39e85747.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6502/Select-Board-Agenda-12-1-26-6pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Library Trustees",
+        "date": "2026-11-30",
+        "body": "Board of Library Trustees"
+      },
+      "doc": {
+        "id": "laserfiche-372396-7abf6806",
+        "sha256": "7abf6806cbc0e4c3e7d47cff4daade80e83565e0e9b686e414aae1dee9c82e16",
+        "file": "laserfiche-372396-7abf6806.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6497/Board-of-Library-Trustees-Agenda-11-30-26-6pm-REVISED-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Town Art Committee Meeting",
+        "date": "2026-11-24",
+        "body": "Town Art Committee"
+      },
+      "doc": {
+        "id": "laserfiche-367752-1e033c56",
+        "sha256": "1e033c56a8a84896c6771f905927462e87ef174f1956c62b08e5f7914c6cd3cf",
+        "file": "laserfiche-367752-1e033c56.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6389/Town-Art-Committee-Agenda-11-24-26-11am-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-09-16",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "a4be31ce6acad088-3ae4216a",
+        "sha256": "3ae4216afeda69be9847648e15f8784882752d0fd50e91586bdb6518496a3854",
+        "file": "a4be31ce6acad088-3ae4216a.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/12981/minutes_9_16_26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-09-02",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "b6dbff4c6eba0874-10c8dcbb",
+        "sha256": "10c8dcbbaff5a0e4ef89ffc3762bd66a4077a5420e62fe7e97e4a69a92edf71a",
+        "file": "b6dbff4c6eba0874-10c8dcbb.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/12981/2_minutes_9_2_26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-08-19",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "d5ca7a41c1d84b56-7a5ca5c8",
+        "sha256": "7a5ca5c8e43a6d6c8b621ed7b12d644eef1c60fefaad6381f7c8814cfbf3ec0b",
+        "file": "d5ca7a41c1d84b56-7a5ca5c8.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/12981/2_minutes_8_19_26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-09-16",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "laserfiche-357530-86e5c221",
+        "sha256": "86e5c221f76ebe163bca503b5925e50ea94247f1caff7c6d4c2befd08868927f",
+        "file": "laserfiche-357530-86e5c221.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6202/School-Committee-Posting-9-16-26--730pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-08-19",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "laserfiche-352098-ab53935e",
+        "sha256": "ab53935e7b3e745432f8391332a656539b3f8c36dcdb438df916b6b970e27146",
+        "file": "laserfiche-352098-ab53935e.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6106/School-Committee-Posting--8-19-26-7pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "agenda",
+      "version": 9,
+      "older": true,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-08-17",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "laserfiche-351174-f08474ab",
+        "sha256": "f08474ab5ef0910826537824a06d88d1c945d27b22c662d2746cffbea833a0d1",
+        "file": "laserfiche-351174-f08474ab.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6081/School-Committee-Posting-9am-8-17-26-PDF"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "c14833fed6a18868a355ff5db7f6004e031380c472d43a3570a4d5ad6151c8bb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Rockport School Committee Meeting",
