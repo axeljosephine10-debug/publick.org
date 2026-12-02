@@ -12,10 +12,15 @@
   "source_sha256": "1721d7a8bc24b6e482369305d60d46508bf2e930380db5dc0e5b34aa4f40b0d7",
   "source_hash": "01ed938a69672f3e09bb458f92d822a0f5dfeaa6a95ed65592afd7c90bc15b1b",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"building commissioner\" was translated as \"la oficina de edificios\", which names an office instead of the commissioner who would approve the changes. The English also does not say the Zoning Board chair is a person, so \"la presidencia\" is fine. The mistranslation is \"oficina de edificios\" for the commissioner (the official), and it could mislead readers about who approves. It should say something like \"la comisión de edificios\" or \"la inspección de edificios\" (the person in charge).",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-02T04:25:31-05:00"
+  "generated_at": "2026-12-02T04:54:30-05:00",
+  "reviewed": [
+    "12ee3fde8baf0327",
+    "98962f8d9a5ac6ca",
+    "e8292b7eb17284d6"
+  ]
 }
