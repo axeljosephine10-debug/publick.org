@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0111StYhsstzFa8gcxWtpEEG",
-  "sent_at": "2026-12-02T09:17:32+00:00",
+  "id": "msgbatch_013GUYhqrQwfHMurcZbez8sy",
+  "sent_at": "2026-12-02T09:43:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,112 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Board of Public Education Policy Committee Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Public Education Policy Committee"
+      "source_hash": "2f32a8deb63a8ef53eb63c7ab0c5bcc1c9a490db43dc800bef0c44f42a1829b3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "diligent-24540-b8021937",
-        "sha256": "b80219371a0d1e3605925bf3a5b2c1097a62671dd4e6e941821496a630b135c0",
-        "file": "diligent-24540-b8021937.pdf",
-        "source_url": "https://portlandschools.community.highbond.com/document/24540/?printPdf=true"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "CDBG Allocation Committee Meeting",
-        "date": "2026-12-02",
-        "body": "CDBG Allocation Committee"
-      },
-      "doc": {
-        "id": "civicclerk-20706",
-        "sha256": "2f46e671ab49d39fa47578a0094fe77682ae396994676bfc29aac499856df989",
-        "file": "civicclerk-20706.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20706,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Hybrid Historic Preservation Board Meeting 12-2-2026",
-        "date": "2026-12-02",
-        "body": "Historic Preservation Board"
-      },
-      "doc": {
-        "id": "civicclerk-20719",
-        "sha256": "18e49cf592f1442081911f2b9bc9790ddf860ab057db090a35b7d16175645642",
-        "file": "civicclerk-20719.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20719,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Parks Commission",
-        "date": "2026-12-03",
-        "body": "Parks Commission"
-      },
-      "doc": {
-        "id": "civicclerk-20724",
-        "sha256": "03db44ec8f02888953cdba78d54d329c0fd7842150c841ed6254764e53692611",
-        "file": "civicclerk-20724.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20724,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Special Portland Fish Pier Authority Board Meeting",
-        "date": "2026-12-03",
-        "body": "Portland Fish Pier Authority"
-      },
-      "doc": {
-        "id": "civicclerk-20726",
-        "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e",
-        "file": "civicclerk-20726.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20726,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Hybrid Zoning Board of Appeals Meeting",
-        "date": "2026-12-03",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "civicclerk-20711",
-        "sha256": "f7347a5c00315a479cb1db83c621a9cfcc636e15491c827c515d97bc3139ef89",
-        "file": "civicclerk-20711.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20711,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Civilian Police Review Board",
         "date": "2026-12-09",
@@ -124,16 +29,153 @@
       },
       "doc": {
         "id": "civicclerk-20728",
-        "sha256": "a6e5a5ab07b884c04e26aaf225baa744c40816ba4613ddf5df758c2510d33990",
-        "file": "civicclerk-20728.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20728,plainText=false)"
+        "sha256": "a6e5a5ab07b884c04e26aaf225baa744c40816ba4613ddf5df758c2510d33990"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "9b0f4dcbaf6d13ae53a462025faee1106a4515c74516e5d39af02c8c0e3f43fc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Parks Commission",
+        "date": "2026-12-03",
+        "body": "Parks Commission"
+      },
+      "doc": {
+        "id": "civicclerk-20724",
+        "sha256": "03db44ec8f02888953cdba78d54d329c0fd7842150c841ed6254764e53692611"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "572def9f5a7313170bbd8ffbde103893da8292567502f23149e88d1700d06ce0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Special Portland Fish Pier Authority Board Meeting",
+        "date": "2026-12-03",
+        "body": "Portland Fish Pier Authority"
+      },
+      "doc": {
+        "id": "civicclerk-20726",
+        "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e83c2d489540899cee002cac2895e78ab9c5e52baae03399e887bb2c0ca7e923",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Hybrid Zoning Board of Appeals Meeting",
+        "date": "2026-12-03",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "civicclerk-20711",
+        "sha256": "f7347a5c00315a479cb1db83c621a9cfcc636e15491c827c515d97bc3139ef89"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0153a7f6714940190d8f457657d5226fa0dfc8096cd03fd882c6e727d0f5ea36",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Public Education Policy Committee Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Public Education Policy Committee"
+      },
+      "doc": {
+        "id": "diligent-24540-b8021937",
+        "sha256": "b80219371a0d1e3605925bf3a5b2c1097a62671dd4e6e941821496a630b135c0"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7acb8b1920fd8fa33a7e268e95aa17a7d8f53cc079045db6af84e55a856f20ba",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "CDBG Allocation Committee Meeting",
+        "date": "2026-12-02",
+        "body": "CDBG Allocation Committee"
+      },
+      "doc": {
+        "id": "civicclerk-20706",
+        "sha256": "2f46e671ab49d39fa47578a0094fe77682ae396994676bfc29aac499856df989"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "37a824e5bf82e91339c5f79f10bdd97bf6b8aeee924dfbd1b3cc9f12238047e2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Hybrid Historic Preservation Board Meeting 12-2-2026",
+        "date": "2026-12-02",
+        "body": "Historic Preservation Board"
+      },
+      "doc": {
+        "id": "civicclerk-20719",
+        "sha256": "18e49cf592f1442081911f2b9bc9790ddf860ab057db090a35b7d16175645642"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "b33ad5883b3e61f7995fb00305562978cf67a0786e06be9a4c784abff21b1ba9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Public Education Meeting",
         "date": "2026-12-01",
@@ -141,16 +183,21 @@
       },
       "doc": {
         "id": "diligent-24567-caa7da9f",
-        "sha256": "caa7da9ff7070db7644f9820db17c8f282f096282a0cf6dd9f34ef18b45be3ae",
-        "file": "diligent-24567-caa7da9f.pdf",
-        "source_url": "https://portlandschools.community.highbond.com/document/24567/?printPdf=true"
+        "sha256": "caa7da9ff7070db7644f9820db17c8f282f096282a0cf6dd9f34ef18b45be3ae"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fd4820de542f892c298aa162127c9ff7774dbd475e63b8d31acc2ff85c148f97",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Civilian Police Review Board - Subcommittee Meeting",
         "date": "2026-11-25",
@@ -158,16 +205,21 @@
       },
       "doc": {
         "id": "civicclerk-20715",
-        "sha256": "89ee7cc8e952d81a6deef325577e693ee65f575d0eba67f4fcc2dbf1add3c7d1",
-        "file": "civicclerk-20715.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20715,plainText=false)"
+        "sha256": "89ee7cc8e952d81a6deef325577e693ee65f575d0eba67f4fcc2dbf1add3c7d1"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "484b9ac15712c714c1c66694692b29cb387e6ccac3302facbc3a156d0b1af0a8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Public Education Meeting",
         "date": "2026-11-24",
@@ -175,9 +227,7 @@
       },
       "doc": {
         "id": "diligent-24473-9ea72700",
-        "sha256": "9ea72700cee4322cf11589a70664a2b15a790780957798c9469060dafbf5d323",
-        "file": "diligent-24473-9ea72700.pdf",
-        "source_url": "https://portlandschools.community.highbond.com/document/24473/?printPdf=true"
+        "sha256": "9ea72700cee4322cf11589a70664a2b15a790780957798c9469060dafbf5d323"
       }
     }
   ]
