@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BVQVvDiow4jP62Yagg3bZA",
-  "sent_at": "2026-12-01T02:47:51+00:00",
+  "id": "msgbatch_01KjAGq7MC5qRTgaytvY7GAV",
+  "sent_at": "2026-12-02T09:24:26+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,39 +11,10 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "3e9b357d892c26e963d6c0f1bb6faff7ff0eae80b7096c211e28a510ffec621f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Winooski Memorial Library Committee Meeting",
-        "date": "2026-12-03",
-        "body": "Winooski Memorial Library Committee"
-      },
-      "doc": {
-        "id": "1733",
-        "sha256": "25afa6d34b4aad552a2e03fcbf412d4750244fe51ff9a0faba05f690d5d7461f"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "2496517b3a48b2b0180a7ba406661a341de9ee097fd1bd4200d3021b6e2b8ebb",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "School Board Special Meeting",
         "date": "2026-12-02",
@@ -51,29 +22,111 @@
       },
       "doc": {
         "id": "1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c-b8d70cff",
-        "sha256": "b8d70cffa9701ae8bca2bb8577d201cdd14a5920490dcb99836f59566d270e14"
+        "sha256": "b8d70cffa9701ae8bca2bb8577d201cdd14a5920490dcb99836f59566d270e14",
+        "file": "1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c-b8d70cff.pdf",
+        "source_url": "https://docs.google.com/document/d/1saZBpvO6GJnfNQ8QIFiwlYEeIfohzX6K4Ru5LvI7w3c/preview"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "82b8aa2f287c78e7f12d2fe99829c1c68e4ccd71a048c870bdc4569eb094c3e4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Winooski Memorial Library Committee Meeting",
+        "date": "2026-12-03",
+        "body": "Winooski Memorial Library Committee"
       },
+      "doc": {
+        "id": "1733",
+        "sha256": "25afa6d34b4aad552a2e03fcbf412d4750244fe51ff9a0faba05f690d5d7461f",
+        "file": "1733.pdf",
+        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12032026-1733"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-10",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "1726",
+        "sha256": "8a85c995c51b4a0202b27807be1467cff681194d0ef398f20fbd72b8bfdde2c0",
+        "file": "1726.pdf",
+        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12102026-1726"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-11",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "1732",
+        "sha256": "afaffc93db100e3e63998c63860d00033865012bad05acf573f1e38c8ed7a2d8",
+        "file": "1732.pdf",
+        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12112026-1732"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Inclusion and Belonging Commission Meeting",
+        "date": "2026-11-30",
+        "body": "Inclusion and Belonging Commission"
+      },
+      "doc": {
+        "id": "1731",
+        "sha256": "b3602ac2e4f809bb2fe026b8fe9eda46c35518c3a35cbb7cbe40802196d2e4a1",
+        "file": "1731.pdf",
+        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_11302026-1731"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "City Council Special Meeting",
         "date": "2026-11-25",
         "body": "City Council"
       },
       "doc": {
-        "id": "agendacenter-1730",
-        "sha256": "8f91b60f0a119ce2dd0f5c819ce27638452738b34b41bc133b4e31149627a0ba"
+        "id": "1730",
+        "sha256": "c2479d1fff16ff32da7ee487c273425fddd38fa6eeed2712d54bdbe6b3a179e1",
+        "file": "1730.pdf",
+        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_11252026-1730"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Housing Commission Meeting",
+        "date": "2026-11-24",
+        "body": "Housing Commission"
+      },
+      "doc": {
+        "id": "1729",
+        "sha256": "ef825f374933f478d1276b616e081b6284882603040efde51dde9e6daa07e5b9",
+        "file": "1729.pdf",
+        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_11242026-1729"
       }
     }
   ]
