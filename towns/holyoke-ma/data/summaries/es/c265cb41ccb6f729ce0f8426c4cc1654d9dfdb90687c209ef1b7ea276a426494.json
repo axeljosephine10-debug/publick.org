@@ -15,16 +15,18 @@
   "source_sha256": "c265cb41ccb6f729ce0f8426c4cc1654d9dfdb90687c209ef1b7ea276a426494",
   "source_hash": "5934eb4bd8b81460a312536907a5355857bb3e172c386b748a1ef2d52db8ffa9",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The terms CPA and CDBG appear without the required Spanish names. The glossary says to write \"Ley de Preservación Comunitaria (CPA)\" and \"Subvención en Bloque para el Desarrollo Comunitario (CDBG)\". The summary leaves both as bare acronyms, so the Spanish term is missing for the reader. The English parenthetical is only needed the first time in a text, and the headline is a separate text.; items 1: \"C.P.A.\" is rendered as bare \"CPA\" without the required Spanish name \"Ley de Preservación Comunitaria (CPA)\".; items 4: \"CPA\" is left as a bare acronym without the required Spanish name \"Ley de Preservación Comunitaria (CPA)\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-02T04:25:45-05:00",
+  "generated_at": "2026-12-02T04:30:54-05:00",
   "reviewed": [
     "723ebae61667389f",
     "790ee2e183eaac24",
+    "83e42c683511b98c",
     "8e4be3b5a6b6acfc",
-    "dec8dbcc0997880d"
+    "dec8dbcc0997880d",
+    "e18d515ffb77eabc"
   ]
 }
