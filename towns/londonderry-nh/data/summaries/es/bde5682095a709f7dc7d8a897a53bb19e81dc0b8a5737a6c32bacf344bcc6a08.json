@@ -21,10 +21,25 @@
   "source_sha256": "bde5682095a709f7dc7d8a897a53bb19e81dc0b8a5737a6c32bacf344bcc6a08",
   "source_hash": "58addf3887a7325fd5c7715cc0a0feb0bb6f8eb19265a9951d2128946d2264b0",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 3: \"Trustee\" is translated as \"administrador\", which is wrong: a library trustee is an integrante del consejo de fideicomisarios (fideicomisario/a). \"Administrador\" also gives a gender and means a different role.; items 12: \"Children's Room\" is left in English inside a Spanish sentence. It is a room name, not a proper name, and should be translated (la sala infantil / Sala de Niños).",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-02T04:41:36-05:00"
+  "generated_at": "2026-12-02T04:49:56-05:00",
+  "reviewed": [
+    "2a2e1478452eeaef",
+    "3dd6e119c66a10a4",
+    "46aaafd0869025fd",
+    "5dd93cee04f171e0",
+    "6f25be514952fb16",
+    "b1f42643d8d78f22",
+    "c36f620b09fac4bb",
+    "cdca77b60291c9db",
+    "d1b9d9a39523dd31",
+    "e026f9c7d7656eaa",
+    "f2d9e79486b9f095",
+    "fcdf4ce29e4b2662",
+    "ffc91e7d934ac0f8"
+  ]
 }
