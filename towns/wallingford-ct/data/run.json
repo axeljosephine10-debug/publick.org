@@ -1,46 +1,46 @@
 {
   "town": "wallingford",
   "folder": "wallingford-ct",
-  "started_at": "2026-12-01T02:20:58+00:00",
-  "finished_at": "2026-12-01T02:24:27+00:00",
-  "engine": "v1.117.0",
+  "started_at": "2026-12-02T09:13:34+00:00",
+  "finished_at": "2026-12-02T09:17:06+00:00",
+  "engine": "v1.119.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 109.5
+      "seconds": 111.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 51.6
+      "seconds": 51.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 32.9
+      "seconds": 36.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 12.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "wallingford",
     "sources": "all",
-    "started_at": "2026-12-01T02:20:59+00:00",
+    "started_at": "2026-12-02T09:13:34+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.2,
+        "seconds": 24.5,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -70,10 +70,13 @@
       },
       {
         "name": "Fetch school board meetings",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 46.5,
+        "error": "answered with a browser check: https://www.wallingford.k12.ct.us/board-of-education/board-of-education-meetings; exited with status 1",
+        "seconds": 41.9,
+        "browser_check": [
+          "https://www.wallingford.k12.ct.us/board-of-education/board-of-education-meetings"
+        ],
         "cadence": "continuous"
       },
       {
@@ -162,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.4,
+        "seconds": 14.1,
         "cadence": "continuous"
       },
       {
@@ -170,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -180,7 +183,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 27 days ago; checked every 30 days"
+        "skipped": "checked 28 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,15 +192,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 35.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -206,23 +210,22 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 27.2,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -230,7 +233,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -247,7 +250,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -255,7 +258,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -287,12 +290,12 @@
       }
     ]
   },
-  "stale": false,
+  "stale": true,
   "sources": [
     {
       "label": "Meetings (town website)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T21:20:59-05:00",
+      "updated_at": "2026-12-02T04:13:35-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -322,10 +325,10 @@
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
-      "stale": false,
+      "stale": true,
       "latest": "Fiscal year 2026 adopted budget; Fiscal year 2027 mill rate",
       "next": "Fiscal year 2027 adopted budget usually by October 1, 2026; Fiscal year 2028 mill rate usually by October 1, 2027",
-      "behind": null
+      "behind": "Fiscal year 2027 adopted budget is later than usual (usually by October 1, 2026)"
     },
     {
       "label": "School figures (EdSight)",
@@ -354,13 +357,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-24T04:17:02-05:00",
+      "updated_at": "2026-12-02T04:14:57-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; September 2026 building permits; ACS 2024 5-year estimates",
-      "next": "2026 building permits usually by June 1, 2027; October 2026 building permits usually by December 1, 2026; ACS 2025 5-year estimates usually by December 15, 2026",
+      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates",
+      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
       "behind": null
     },
     {
@@ -389,38 +392,38 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-01T17:31:47+00:00",
-  "full_fetch_at": "2026-12-01T02:24:27+00:00",
-  "data_bytes": 2779059,
-  "data_bytes_added": 4271,
+  "full_fetch_at": "2026-12-02T09:17:06+00:00",
+  "data_bytes": 2840602,
+  "data_bytes_added": 10017,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
-      "2026-12-01": 2,
       "2026-12-02": 2,
       "2026-12-07": 1,
       "2026-12-08": 1,
       "2026-12-10": 1,
-      "2026-12-14": 3
+      "2026-12-14": 3,
+      "2026-12-15": 1
     }
   },
   "fact_checks": {
-    "summaries": 171,
-    "ok": 155,
+    "summaries": 174,
+    "ok": 158,
     "failed": 14,
     "weak": 2,
     "unchecked": 0,
     "not_yet": 0,
     "held_back": 14,
     "entries_not_shown": 39,
-    "vote_counts_left_out": 140
+    "vote_counts_left_out": 143
   },
   "recordings": {
-    "since": "2026-11-23",
-    "until": "2026-11-29",
-    "held": 3,
-    "next_day": 2,
+    "since": "2026-11-25",
+    "until": "2026-12-01",
+    "held": 1,
+    "next_day": 0,
     "steps": {
-      "summarized": 2,
+      "summarized": 0,
       "minutes": 1,
       "transcribed": 0,
       "waiting": 0,
@@ -433,10 +436,10 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-02",
-    "until": "2026-11-30",
-    "held": 72,
-    "boards": 24,
+    "since": "2026-09-03",
+    "until": "2026-12-01",
+    "held": 71,
+    "boards": 23,
     "counts": {
       "no_documents": 0,
       "no_minutes": 0,
@@ -450,8 +453,23 @@
     "waiting": {},
     "backlog": {}
   },
+  "agendas": {
+    "since": "2026-10-03",
+    "until": "2026-12-01",
+    "held": 49,
+    "with_agenda": 49,
+    "share": 1.0,
+    "boards_without_agendas": [],
+    "boards_without_agendas_count": 0,
+    "min_share": 0.7,
+    "governing_body": "Town Council",
+    "governing_body_without_agendas": false,
+    "checked": true,
+    "ok": true,
+    "problems": []
+  },
   "gemini": {
-    "at": "2026-11-30T12:29:12-05:00",
+    "at": "2026-12-02T02:24:26-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T08:24:03-05:00"
@@ -460,6 +478,34 @@
     "checked_at": "2026-11-29T04:20:26-05:00",
     "leads": []
   },
-  "published_at": "2026-12-01T17:31:47+00:00",
-  "published_engine": "v1.119.0"
+  "filed_by_title": null,
+  "agenda_actions": {
+    "agendas": 5,
+    "given": 14,
+    "taken_away": 0,
+    "grouped": 2,
+    "counted": 3,
+    "one_action": 0,
+    "shown": {
+      "vote": 13,
+      "hearing": 0,
+      "continued": 0,
+      "referred": 0,
+      "information": 0,
+      "unstated": 4
+    },
+    "mix": {
+      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 13,
+        "hearing": 0,
+        "continued": 0,
+        "referred": 0,
+        "information": 0,
+        "unstated": 4
+      }
+    },
+    "baseline": null
+  },
+  "count_errors": null
 }

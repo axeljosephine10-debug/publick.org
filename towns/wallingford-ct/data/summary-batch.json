@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01RKs4j1hDDxsRu6aigXmLjC",
-  "sent_at": "2026-12-01T02:40:08+00:00",
+  "id": "msgbatch_01RzzxUqbkeCr1YGbUbv3Kxm",
+  "sent_at": "2026-12-02T09:14:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,44 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "e1cc446ad44e774cd0abcc15a0bf13ac1b5136e9ee1167b799d892f5dc989d5f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Health"
       },
+      "doc": {
+        "id": "filelist-12274",
+        "sha256": "b8b0825df697b1bd9d855f9946755fd2fa6c9ec56d1f2bd38aabc9552f4cdcad",
+        "file": "filelist-12274.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12274"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Inland Wetlands & Watercourses Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands & Watercourses Commission"
+      },
+      "doc": {
+        "id": "filelist-12288",
+        "sha256": "635dcd30f1bed37dfdd1260aedd9f0eb695071449ba32e73807d62db80de241d",
+        "file": "filelist-12288.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12288"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "Ordinance Committee Meeting",
         "date": "2026-12-01",
@@ -29,20 +56,73 @@
       },
       "doc": {
         "id": "filelist-12287",
-        "sha256": "1acaf4b2eca396fee6efb385669ae27bf142faf777ee662e1c33de33c94e6f95"
+        "sha256": "1acaf4b2eca396fee6efb385669ae27bf142faf777ee662e1c33de33c94e6f95",
+        "file": "filelist-12287.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12287"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Public Utilities Commission Meeting",
+        "date": "2026-12-01",
+        "body": "Public Utilities Commission"
+      },
+      "doc": {
+        "id": "filelist-12284",
+        "sha256": "d3a2c41da41e019943f124e0cdcbb9e3b6e6659a01124615ff3ef373dec59bb3",
+        "file": "filelist-12284.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12284"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Special Meeting",
+        "date": "2026-11-25",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "1A3TaM-Rw8m6vYzVm98RlyXPJDdW0TaEEAQJjpBgBmYg-c3b8ff41",
+        "sha256": "c3b8ff41404c4d69ab5f6b98d8291673fd22165b7b9ab2987a70911c5bafdf2f",
+        "file": "1A3TaM-Rw8m6vYzVm98RlyXPJDdW0TaEEAQJjpBgBmYg-c3b8ff41.pdf",
+        "source_url": "https://docs.google.com/document/d/1A3TaM-Rw8m6vYzVm98RlyXPJDdW0TaEEAQJjpBgBmYg/edit?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-11-24",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12269",
+        "sha256": "2dd40d454add35025913b5c914acd35324ae702e6bf1281f42ac66293157c6c0",
+        "file": "filelist-12269.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12269"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "5be87fa0d36405134fb46481185936bbaba0ca032c7bb0ac9ce01c6896db1e60",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Education Special Meeting",
@@ -55,16 +135,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "121691e95bb5ee87688fa39eda92dcba85a959f6a23d37b695f0ae11a3d7d5fc",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Education Meeting",
