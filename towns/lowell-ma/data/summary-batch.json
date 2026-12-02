@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QgHta41CvU4mzye2idFtF6",
-  "sent_at": "2026-12-01T02:39:07+00:00",
+  "id": "msgbatch_01LcyESJ5nksGHq7SWr2RJuP",
+  "sent_at": "2026-12-02T09:13:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,10 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "b72b76aabf02ac66df7014a72827a37b764217a2d3ea7d400b36ecf97c3fe3ca",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-12-02",
@@ -29,21 +22,33 @@
       },
       "doc": {
         "id": "4094-202611301620",
-        "sha256": "04234ebcd143c26bc493e65d6ea7f0d3dd9cb8698ae716347aa0e6934b19c705"
+        "sha256": "04234ebcd143c26bc493e65d6ea7f0d3dd9cb8698ae716347aa0e6934b19c705",
+        "file": "4094-202611301620.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12022026-4094"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "3335472b24083a9a98d239a4f3e68901bffee573cf328e89612a4a77c21b704d",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Hunger/Homeless Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Hunger/Homeless Commission"
       },
+      "doc": {
+        "id": "4112-202611301351",
+        "sha256": "b9e5031bba5fad8f919aab9c6bff917a38259720a84b2480782a0ec702abbbef",
+        "file": "4112-202611301351.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12022026-4112"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-02",
@@ -51,7 +56,162 @@
       },
       "doc": {
         "id": "4111-202611301143",
-        "sha256": "d07fca600b218a774bd8573fe7f446d5e5c64b1c034c56f92e4ca57f551b33d1"
+        "sha256": "d07fca600b218a774bd8573fe7f446d5e5c64b1c034c56f92e4ca57f551b33d1",
+        "file": "4111-202611301143.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12022026-4111"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Community Preservation Committee Meeting",
+        "date": "2026-12-03",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "4110-202611231119",
+        "sha256": "ebce067e754c6e2e95312bb0d23e4a2add2cb0f01d8ba981d68deb5f8a090a03",
+        "file": "4110-202611231119.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12032026-4110"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-12-03",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "4105-202612011126",
+        "sha256": "43f752ac053354b9e6ae6aaab8a7295ae5619d41286cea14662271e8fa448d7a",
+        "file": "4105-202612011126.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12032026-4105"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-07",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "4113-202611301607",
+        "sha256": "d8c71e252f491426ac5dabcc61ad7dfe42ec9abba5d1bb4309c171a19124502e",
+        "file": "4113-202611301607.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12072026-4113"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-17",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-4098",
+        "sha256": "e833f670f81b813888bcac461ec331985df8739a0f731d23549fff31951d097c",
+        "file": "agendacenter-4098.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11172026-4098"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Finance Subcommittee Meeting",
+        "date": "2026-11-17",
+        "body": "City Council Finance Subcommittee"
+      },
+      "doc": {
+        "id": "agendacenter-4093",
+        "sha256": "5f904ebace6ff7a4ac5d7bde8b1d72dd72ef2f38f8b2244e5ab283d517b4596f",
+        "file": "agendacenter-4093.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11172026-4093"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-10",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-4090",
+        "sha256": "4b7d33cece8a18bf7d425de69db119dc133651f57d16c7e9056dea8e94bc065a",
+        "file": "agendacenter-4090.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11102026-4090"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-03",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-4079",
+        "sha256": "4c32350732679b6a0943dbe5528bdf057b825d9f95cc1da608e8dc8f9ccd1e45",
+        "file": "agendacenter-4079.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11032026-4079"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "4102-202611201152",
+        "sha256": "97541e7159713af89648cf8dbfb2ab9bcd79931db1aab78dfbaf326d77d8b779",
+        "file": "4102-202611201152.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_11242026-4102"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Election Commission Meeting",
+        "date": "2026-11-24",
+        "body": "Election Commission"
+      },
+      "doc": {
+        "id": "4108-202611191533",
+        "sha256": "f301fb70a769f13eaf0fcb5afb21745a00326b239f6c648e19aeb1ed19fd9527",
+        "file": "4108-202611191533.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_11242026-4108"
       }
     }
   ]
