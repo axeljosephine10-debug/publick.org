@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BCKzAQCy3AM1iQsLdFaN4x",
-  "sent_at": "2026-12-02T17:45:39+00:00",
+  "id": "msgbatch_018pK79xUSEfmQ3uDVhR8iMg",
+  "sent_at": "2026-12-02T17:51:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "City Council Ordinance and Intergovernmental Relations Committee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Ordinance and Intergovernmental Relations Committee"
+      "source_hash": "8715d76853b477482999a287fc7802d073746a26d35b0a3b7004d69226b23573",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "2026-202612021236",
-        "sha256": "a1f1c882895775dd413cd08441e61813914df445415f58ce1a940252e28a4ced",
-        "file": "2026-202612021236.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12082026-2026"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "City Council Budget and Finance Committee Meeting",
-        "date": "2026-12-09",
-        "body": "City Council Budget and Finance Committee"
-      },
-      "doc": {
-        "id": "2027-202612021239",
-        "sha256": "a276a8441daf20396a3c82a9c8c2edd57d0c6c4805ebe8f36a5462f7aa2eacf6",
-        "file": "2027-202612021239.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2027"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "City Council Personnel and Administration Committee Meeting",
         "date": "2026-12-10",
@@ -56,34 +29,29 @@
       },
       "doc": {
         "id": "2028-202612021241",
-        "sha256": "4aaf2de669c5d8acec9b0ad0fe579f780ae017e2d4fb4be36ea086d2f071dc60",
-        "file": "2028-202612021241.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12102026-2028"
+        "sha256": "4aaf2de669c5d8acec9b0ad0fe579f780ae017e2d4fb4be36ea086d2f071dc60"
       }
     },
     {
-      "custom_id": "doc-3",
-      "kind": "recording",
-      "version": 5,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "2000ed6fe32601b4d4a1aeb401cfc57f62049804ec4e54b5a43d9350457b60fa",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "City Council Regular Meeting",
-        "date": "2026-12-01",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "4ce93337668799514d3a68b4e43bcc56a05520f07e1ce11ecc48b6ed539dd989"
-          },
-          {
-            "sha256": "95cd50a57155c6bc6eeb7e453d586f2db23f9ebfc0920cd8cec1439c434805bb"
-          }
-        ]
+        "title": "City Council Budget and Finance Committee Meeting",
+        "date": "2026-12-09",
+        "body": "City Council Budget and Finance Committee"
       },
       "doc": {
-        "id": "youtube-nygs2niuYlM",
-        "sha256": "8b049abd91e188f62bc6c2b9423d04a494636be26f63abbd63a61cdbb82242e1",
-        "file": "youtube-nygs2niuYlM.txt",
-        "source_url": "https://www.youtube.com/watch?v=nygs2niuYlM"
+        "id": "2027-202612021239",
+        "sha256": "a276a8441daf20396a3c82a9c8c2edd57d0c6c4805ebe8f36a5462f7aa2eacf6"
       }
     }
   ]
