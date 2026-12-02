@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0124b85m9KdkLFwc2kQChsQC",
-  "sent_at": "2026-12-02T09:44:35+00:00",
+  "id": "msgbatch_012EyGGLKPCzWsVcpxT6Gywj",
+  "sent_at": "2026-12-02T13:50:18+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,44 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Development Review Board Meeting",
+        "date": "2026-12-01",
+        "body": "Development Review Board",
+        "agendas": [
+          {
+            "sha256": "8013d670d3d7a147f3cff6d6907be47d82e29b6b6da09574199ea8f86daee3ab"
+          },
+          {
+            "sha256": "b1df2cda02fa6285b1cdac896157eb5f047a51d6963c1981631cbe6edb6848f5"
+          },
+          {
+            "sha256": "d0a815e57671dd18c594e7dc8cc37ae6cf266e695d2af86c55f7d7af2884564c"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-e5lul2WyT6o",
+        "sha256": "820b852049b1f3cce790ac022e71a426805d6111c2e2cd1482d67756fad35be2",
+        "file": "youtube-e5lul2WyT6o.txt",
+        "source_url": "https://www.youtube.com/watch?v=e5lul2WyT6o"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2bf35956ff7af852c8eaee2768169258dabcd264ad3b439b436c889649e6770e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Fletcher Free Library Commission",
@@ -34,15 +62,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "101444a51d0916987702323f85efb4ee76ef9d8f8e6fe4b42e71456c35eedacd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Development Review Board Meeting",
@@ -56,15 +84,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7f9cfb3428bed2a21efd31a64ba83f8a99509ed85fbb18902d205aa46b041ace",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
@@ -78,15 +106,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "893ec258835be0371dec9396dcd8cdadd1f3419a463d360ba8aadfeda10d82f0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "BPOA Step II Grievance Hearing",
