@@ -1,46 +1,46 @@
 {
   "town": "beverly",
   "folder": "beverly-ma",
-  "started_at": "2026-12-01T02:27:46+00:00",
-  "finished_at": "2026-12-01T02:31:38+00:00",
-  "engine": "v1.117.0",
+  "started_at": "2026-12-02T09:19:30+00:00",
+  "finished_at": "2026-12-02T09:24:34+00:00",
+  "engine": "v1.119.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 64.1
+      "seconds": 86.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 138.0
+      "seconds": 141.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 34.2
+      "seconds": 39.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.9
+      "seconds": 36.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "beverly",
     "sources": "all",
-    "started_at": "2026-12-01T02:27:46+00:00",
+    "started_at": "2026-12-02T09:19:30+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 40.8,
+        "seconds": 45.1,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 19.6,
+        "seconds": 12.8,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -179,8 +179,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,39 +190,40 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 24.7,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -229,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -246,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -254,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -291,7 +293,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T21:27:46-05:00",
+      "updated_at": "2026-12-02T04:19:30-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -346,13 +348,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-25T04:08:35-05:00",
+      "updated_at": "2026-12-02T04:20:30-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; September 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
-      "next": "2026 building permits usually by June 1, 2027; October 2026 building permits usually by December 1, 2026; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
+      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
+      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
       "behind": null
     },
     {
@@ -380,25 +382,25 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T17:20:05+00:00",
-  "full_fetch_at": "2026-12-01T02:31:38+00:00",
-  "data_bytes": 4499790,
-  "data_bytes_added": 2984,
+  "last_good_at": "2026-12-02T09:24:34+00:00",
+  "full_fetch_at": "2026-12-02T09:24:34+00:00",
+  "data_bytes": 4514753,
+  "data_bytes_added": 12003,
   "activity": {
     "boards": 56,
     "meetings_by_date": {
-      "2026-12-01": 1,
       "2026-12-02": 1,
       "2026-12-03": 3,
       "2026-12-07": 3,
       "2026-12-08": 1,
       "2026-12-09": 1,
-      "2026-12-10": 2
+      "2026-12-10": 2,
+      "2026-12-15": 1
     }
   },
   "fact_checks": {
-    "summaries": 232,
-    "ok": 222,
+    "summaries": 233,
+    "ok": 223,
     "failed": 4,
     "weak": 5,
     "unchecked": 1,
@@ -408,9 +410,9 @@
     "vote_counts_left_out": 12
   },
   "recordings": {
-    "since": "2026-11-23",
-    "until": "2026-11-29",
-    "held": 2,
+    "since": "2026-11-25",
+    "until": "2026-12-01",
+    "held": 0,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -418,33 +420,21 @@
       "transcribed": 0,
       "waiting": 0,
       "failed": 0,
-      "unmatched": 1,
-      "not_found": 1,
+      "unmatched": 0,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-11-23",
-        "board": "City Council",
-        "step": "unmatched",
-        "detail": "youtube-8UNrJ6qQFcY"
-      },
-      {
-        "date": "2026-11-24",
-        "board": "Zoning Board of Appeals",
-        "step": "not_found"
-      }
-    ]
+    "misses": []
   },
   "documents": {
-    "since": "2026-09-02",
-    "until": "2026-11-30",
+    "since": "2026-09-03",
+    "until": "2026-12-01",
     "held": 137,
     "boards": 48,
     "counts": {
       "no_documents": 4,
-      "no_minutes": 11,
+      "no_minutes": 10,
       "pairs": 1,
       "beside": 0
     },
@@ -496,10 +486,6 @@
         "meetings": 2
       },
       {
-        "board": "Open Space & Recreation Committee",
-        "meetings": 2
-      },
-      {
         "board": "Parking & Traffic Commission",
         "meetings": 2
       },
@@ -523,8 +509,23 @@
     "waiting": {},
     "backlog": {}
   },
+  "agendas": {
+    "since": "2026-10-03",
+    "until": "2026-12-01",
+    "held": 77,
+    "with_agenda": 75,
+    "share": 0.974,
+    "boards_without_agendas": [],
+    "boards_without_agendas_count": 0,
+    "min_share": 0.7,
+    "governing_body": "City Council",
+    "governing_body_without_agendas": false,
+    "checked": true,
+    "ok": true,
+    "problems": []
+  },
   "gemini": {
-    "at": "2026-11-30T12:24:20-05:00",
+    "at": "2026-12-02T02:24:32-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T12:30:00-05:00"
@@ -533,6 +534,45 @@
     "checked_at": "2026-11-30T04:30:07-05:00",
     "leads": []
   },
-  "published_at": "2026-12-01T17:20:05+00:00",
-  "published_engine": "v1.119.0"
+  "filed_by_title": {
+    "Agenda Center": {
+      "count": 3,
+      "listed": 406,
+      "baseline": 3,
+      "rows": [
+        "agendacenter-2943 (2026-10-13): Airport Commission Subcommittee -> Beverly Regional Airport Commission Subcommittee on Mission",
+        "agendacenter-2974 (2026-10-27): Airport Commission Subcommittee -> Beverly Regional Airport Commission Meeting Subcommittee on Access and Badging",
+        "agendacenter-2978 (2026-11-09): City Council -> City Council Budget Analyst Screening Committee"
+      ]
+    }
+  },
+  "agenda_actions": {
+    "agendas": 8,
+    "given": 19,
+    "taken_away": 1,
+    "grouped": 3,
+    "counted": 6,
+    "one_action": 1,
+    "shown": {
+      "vote": 2,
+      "hearing": 9,
+      "continued": 0,
+      "referred": 0,
+      "information": 4,
+      "unstated": 4
+    },
+    "mix": {
+      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 2,
+        "hearing": 9,
+        "continued": 0,
+        "referred": 0,
+        "information": 4,
+        "unstated": 4
+      }
+    },
+    "baseline": null
+  },
+  "count_errors": null
 }
