@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018XUP3veneDeAG3updiC3Pc",
-  "sent_at": "2026-12-02T09:27:44+00:00",
+  "id": "msgbatch_01MEWB5zDoeveJDzRRiyux1j",
+  "sent_at": "2026-12-02T09:35:12+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,59 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6b08256c184fe551a0b6a4afeb43101a185b7f022f222af82f17f1f2721b2476",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "boardbook-774093-agenda-261d6ca3",
-        "sha256": "261d6ca304026b63e63cdfc7230130dd904a17954b51615900126b01128a5699"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8265038a08b85b35888a65e1646233fb5b52eb6b5b569f6186fcc7a6fc7e742d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Special Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "boardbook-780270-agenda-5570b771",
-        "sha256": "5570b771dfeb0851935fcdba5f2b5f47cc38dbb54d7ab64971aa9028e49cebe9"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b99627a823fcfc92943bac5ab1e547d2364453408f05c0b192bebd9b1991f630",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Education School Safety Committee Meeting",
@@ -77,16 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "eabd9bffa0e7152f84ed051bc7150ea90676e827b9f90941b6131e9d699a1e95",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Code Enforcement Committee",
@@ -99,38 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "fd673a0ba98a51dfd85b8ccd2f310c4043226215d0936a7364369bc0b9f92823",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals",
-        "date": "2026-12-01",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "civicclerk-13977",
-        "sha256": "7df1623aa1e3694f75f19a9b43b0597cb765ff8b9a69f58e19827218a280bd4e"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e8d5440a77773e14c89dd889890a0ab3b9d32e5db11d5ff21b5e2c41cd35f8fe",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Finance",
@@ -140,28 +74,6 @@
       "doc": {
         "id": "civicclerk-13988",
         "sha256": "8bd66ec3120bf4a706bc5d36c1d4e5903a32fd32c49dcaef9c71ed958e08474e"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "059ab60c241abcb528089584498e0506af0d4544e2376a6f6c3fbfc355a460df",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Diversity Council",
-        "date": "2026-11-24",
-        "body": "Diversity Council"
-      },
-      "doc": {
-        "id": "civicclerk-13996",
-        "sha256": "fd7296e9f024105e0a6e7b9652726112762c178f2ba080f0c04d656582f7b1c3"
       }
     }
   ]
