@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01WXrea1YRyBq27M7DMw5aNd",
-  "sent_at": "2026-12-02T09:23:48+00:00",
+  "id": "msgbatch_01G8H3JCVkJDmpLkRfXxNhSU",
+  "sent_at": "2026-12-02T09:32:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f0e30bb9c5a766a41d807609820f83af04ec2368f33c98e8cfef3e6025b21fe1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3aab90fa659b5e5d71d51f757d9cdd6524ddaeec8419733d1321b35ee7933b33",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Inland Wetlands & Watercourses Commission Meeting",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c22580553503234ef408add03afa4a47bff513d150b231b85094e42a6325d284",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Ordinance Committee Meeting",
@@ -78,15 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3f0f9805fb93234ee11a8a4c192722ed0de045ed8178c99374fb1f617bdc3e84",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Public Utilities Commission Meeting",
@@ -100,15 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "89352885407e7100e1e61a3f2bd133c9e310e2b879f0830e0e000702c16695a5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education Special Meeting",
@@ -122,28 +122,6 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "5be87fa0d36405134fb46481185936bbaba0ca032c7bb0ac9ce01c6896db1e60",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Special Meeting",
-        "date": "2026-11-25",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik-0ad5a376",
-        "sha256": "0ad5a376d0cba89bc3eabd4de8e881f1623c0fe77ddc95c898d51e94a308dda4"
-      }
-    },
-    {
-      "custom_id": "tr-6",
       "type": "translation",
       "lang": "es",
       "kind": "agenda",
@@ -162,28 +140,6 @@
       "doc": {
         "id": "filelist-12269",
         "sha256": "2dd40d454add35025913b5c914acd35324ae702e6bf1281f42ac66293157c6c0"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "121691e95bb5ee87688fa39eda92dcba85a959f6a23d37b695f0ae11a3d7d5fc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Meeting",
-        "date": "2026-11-23",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "1d3iyAEWTETsRIhDauQv74O_lWD2K4iNZt2tJlTSCWdA-f8831d79",
-        "sha256": "f8831d79ee2010704d4d3d7c296a56b1bef5480bfc39f3a514bb21256cf7d87b"
       }
     }
   ]
