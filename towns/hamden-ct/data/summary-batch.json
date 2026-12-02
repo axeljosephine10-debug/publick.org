@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01W1Q6ERLoa4WosSsprN9AJ2",
-  "sent_at": "2026-12-02T09:36:00+00:00",
+  "id": "msgbatch_01Bgc7941zj339qeR2CKnJS1",
+  "sent_at": "2026-12-02T09:42:31+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "48b1b99cbc39ad4703284fb5a955a454d42b62965846c0fdbf38cfafe2738030",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Hamden Plains Cemetery Committee Regular Meeting",
@@ -34,81 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9db3cf5ef1b4a3ac08dfe7c167e0b10fe02b3e95fd60810a562114ed662582c0",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Commission Regular Meeting",
-        "date": "2026-12-03",
-        "body": "Finance Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14409",
-        "sha256": "9e0aa497510ac266e2e3b29e00c766a3fafebf8a09fe80dcbcfc1386fd75f3cb"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "d3d1f3c0d52c6468e49e2ea4d394cfda638f45a719eaae6380716dbd4a6ac147",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Technology Commission Regular Meeting",
-        "date": "2026-12-03",
-        "body": "Technology Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14421",
-        "sha256": "48e67e43bf848f6795047de84b399ec5c4b9f7baa396f541ffa2c7e52e778651"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "dd9f3587d0d7cdd2b8e786a655d4569ce4e713c3d0f2078deedd982df451e34f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Arts Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Arts Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14422",
-        "sha256": "c370d762792a67bd01cd239000707ddc0a7847828ebc14897ea89303f8f5c0f2"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b75137e952383def82080780f4aadcc0745261f2040e216592f5c3da9388e5b6",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Inland Wetlands Commission Regular Meeting",
@@ -121,104 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e4adda254cec59efe1d0d0a00f16d7f3d2acf5fa5d9d019a5317b0dc2a12782e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Audit Committee - December 2, 2026",
-        "date": "2026-12-02",
-        "body": "Legislative Council Audit Committee"
-      },
-      "doc": {
-        "id": "civicclerk-14426",
-        "sha256": "c9bb90f203054b1f5d91bfafa3786f46498755a6a571af568f49555af8addae0"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5fcdc08cab232541db823ef982e2bf30ca258b088093fe0997b426133798cce3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Newhall Foundations Repair Project Committee Special Meeting",
-        "date": "2026-12-02",
-        "body": "Newhall Foundations Repair Project Committee Special"
-      },
-      "doc": {
-        "id": "civicclerk-14418",
-        "sha256": "e3daec5822f6777377d9f2f1662d34b85182b0caa933081762ff7c46ab0f2fba"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "fd30428803e50aae2783564c62d0dabeeff7b1c97e250b98abfb90e97f955ad8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Veterans Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Veterans Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14428",
-        "sha256": "040a8c4a9496c5ae21dd5cc49d11711b4cace571f70f3c52686c1c2ae5c639ca"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5f698145cb09484b4d6535f711ee334e611d6c7665fc12165209841b2d488570",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Operations Committee Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Education Operations Committee"
-      },
-      "doc": {
-        "id": "fd8a4939535d7220-8de5bced",
-        "sha256": "8de5bcedacea2bad2e7b4cf770443f853722e84eb58b3f79011e8851f7952a59"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c42de584218b4a4d696eec2f3c2dc99d6543783e01542e30226ab692605af450",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Farmington Canal Commission Regular Meeting",
@@ -231,38 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-10",
+      "custom_id": "tr-3",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "613f9da02e6b002db42ec07e762b18a2cb9014fd013ac1c636b490a6dff3b3d9",
+      "source_hash": "1e9a84e418515064f73093823b018f039231483b6699978f71c82617d4d218da",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Personnel Committee Meeting",
-        "date": "2026-11-30",
-        "body": "Board of Education Personnel Committee"
-      },
-      "doc": {
-        "id": "8e6754ce0fc89394-b2418ac4",
-        "sha256": "b2418ac41172f37273929171c4417de96a6ca84b583ff605af7bd0a00a26556c"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1e9a84e418515064f73093823b018f039231483b6699978f71c82617d4d218da",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Legislative Council with Committees Regular Meeting - Nov 30",
@@ -275,60 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
+      "custom_id": "tr-4",
       "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "df38ef1083ef095620d051e089144814c7a0e408b965c16d3854d844437cc34a",
+      "source_hash": "b48a74d7de290a2ef23516ac12d6e31d982c6a61fd3c004cfbe44992d382fcde",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
-        "date": "2026-11-30",
-        "body": "Legislative Council"
-      },
-      "doc": {
-        "id": "civicclerk-14423",
-        "sha256": "0f4ee33919abbdc39f5e3f2ad2b0d3b341f2b65f0aad810e47200c5c12ed93fc"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "26e62ba5c7f9490dff75f486c1f40246a4227411b3d7399859e0743b33eb2158",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning & Zoning Commission Regular Meeting",
-        "date": "2026-11-24",
-        "body": "Planning & Zoning Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14311",
-        "sha256": "22438e66d2dd082fc209beb611b273350002fd144d39c2c77d6eec2ef95b3508"
-      }
-    },
-    {
-      "custom_id": "tr-14",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "b48a74d7de290a2ef23516ac12d6e31d982c6a61fd3c004cfbe44992d382fcde",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning & Zoning Commission Regular Meeting",
@@ -338,28 +118,6 @@
       "doc": {
         "id": "civicclerk-14424",
         "sha256": "07579ad7e043cbe3b29a3593d64a8fea86da3465eaff70b91550d71eab6d6246"
-      }
-    },
-    {
-      "custom_id": "tr-15",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "f442e0486bb2fd69c632a246ab0e65cdbb3b7dc57105d34b051e3b1b8ec56c63",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Audit Committee",
-        "date": "2026-11-18",
-        "body": "Legislative Council Audit Committee"
-      },
-      "doc": {
-        "id": "civicclerk-14425",
-        "sha256": "46fcd5cce57813fbf6bf330fc334d4eeccd10671b8b055c3ab789ef79ef21c02"
       }
     }
   ]
