@@ -1,8 +1,8 @@
 {
   "town": "derry",
   "folder": "derry-nh",
-  "started_at": "2026-12-02T09:11:06+00:00",
-  "finished_at": "2026-12-02T09:13:18+00:00",
+  "started_at": "2026-12-02T13:44:04+00:00",
+  "finished_at": "2026-12-02T13:46:19+00:00",
   "engine": "v1.119.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 50.0
+      "seconds": 50.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 38.9
+      "seconds": 42.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 23.2
+      "seconds": 37.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 3.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "derry",
-    "sources": "all",
-    "started_at": "2026-12-02T09:11:07+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-02T13:44:05+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 35.9,
+        "seconds": 36.1,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.8,
+        "seconds": 0.9,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.1,
+        "seconds": 8.9,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -216,14 +216,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -231,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -248,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -256,35 +256,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] in the config"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -293,14 +266,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T04:11:07-05:00",
+      "updated_at": "2026-12-02T08:44:05-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-02T04:11:43-05:00",
+      "updated_at": "2026-12-02T08:44:42-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -389,10 +362,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T09:41:10+00:00",
+  "last_good_at": "2026-12-02T13:46:19+00:00",
   "full_fetch_at": "2026-12-02T09:13:18+00:00",
-  "data_bytes": 1925334,
-  "data_bytes_added": 2688,
+  "data_bytes": 1926120,
+  "data_bytes_added": -149,
   "activity": {
     "boards": 16,
     "meetings_by_date": {
@@ -422,8 +395,8 @@
     "steps": {
       "summarized": 0,
       "minutes": 0,
-      "transcribed": 0,
-      "waiting": 1,
+      "transcribed": 1,
+      "waiting": 0,
       "failed": 0,
       "unmatched": 0,
       "not_found": 0,
@@ -434,8 +407,8 @@
       {
         "date": "2026-12-01",
         "board": "Town Council",
-        "step": "waiting",
-        "detail": "1 recording(s) found"
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
   },
@@ -478,10 +451,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T02:24:12-05:00",
+    "at": "2026-12-02T08:25:55-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-11-20T08:24:00-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-02T08:25:55-05:00"
   },
   "officials": {
     "checked_at": "2026-11-29T04:33:02-05:00",
@@ -497,33 +470,31 @@
   },
   "agenda_actions": {
     "agendas": 4,
-    "given": 10,
+    "given": 11,
     "taken_away": 0,
-    "grouped": 2,
+    "grouped": 1,
     "counted": 3,
-    "one_action": 0,
+    "one_action": 1,
     "shown": {
       "vote": 0,
-      "hearing": 9,
+      "hearing": 5,
       "continued": 0,
       "referred": 0,
-      "information": 0,
-      "unstated": 4
+      "information": 1,
+      "unstated": 2
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
         "vote": 0,
-        "hearing": 9,
+        "hearing": 5,
         "continued": 0,
         "referred": 0,
-        "information": 0,
-        "unstated": 4
+        "information": 1,
+        "unstated": 2
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:41:10+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
