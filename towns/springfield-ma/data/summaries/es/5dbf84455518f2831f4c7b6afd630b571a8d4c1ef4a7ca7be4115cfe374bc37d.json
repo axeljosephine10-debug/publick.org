@@ -1,40 +1,30 @@
 {
-  "headline": "Nueve peticiones de tránsito, incluidas medidas para calmar el tránsito en East Forest Park, cambios de estacionamiento prohibido en Abbott Street y una señal de alto en Dwight Road.",
-  "summary": "Se listan solicitudes de cruce peatonal para la Springfield Commonwealth Academy y el D'Amour Cancer Center. Otros piden señales de alto, cambios de estacionamiento y medidas para calmar el tránsito.",
+  "headline": "Peticiones para reducir la velocidad del tráfico en East Forest Park, señales de alto, cruces peatonales y zonas sin estacionamiento en varias calles.",
+  "summary": "La agenda incluye nueve peticiones, entre ellas solicitudes cerca de Springfield Commonwealth Academy, Milton Bradley Elementary y D'Amour Cancer Center.",
   "items": [
-    "26-32 Petición para calmar el tránsito, East Forest Park",
-    "26-41 Estacionamiento prohibido, Abbott Street desde Plumtree Rd. hasta Sumner Ave.",
+    "26-32 Petición para reducir la velocidad del tráfico, East Forest Park",
+    "26-41 Prohibido estacionar en Abbott Street, desde Plumtree Rd. hasta Sumner Ave.",
     "26-44 Señales de alto en Slater Road y Grayson Drive",
     "26-46 Cruce peatonal para Springfield Commonwealth Academy en Maple Street",
-    "26-47 Estacionamiento prohibido, Union Street en la entrada de Milton Bradley Elementary",
-    "26-48 Quitar el estacionamiento prohibido, lado oeste de Wilbraham Ave.",
-    "26-49 Señal de alto en cuatro direcciones en Dwight Road y Bennington Street",
-    "26-50 Mejora del cruce peatonal, D'Amour Cancer Center / Birnie Avenue",
-    "26-40 Estacionamiento prohibido, Wait Street"
+    "26-47 Prohibido estacionar en Union Street, en la entrada de Milton Bradley Elementary",
+    "26-48 Eliminar la prohibición de estacionar en el lado oeste de Wilbraham Ave.",
+    "26-49 Señal de alto de cuatro vías en Dwight Road y Bennington Street",
+    "26-50 Mejora del cruce peatonal en D'Amour Cancer Center / Birnie Avenue",
+    "26-40 Prohibido estacionar en Wait Street"
   ],
   "language": "es",
   "kind": "agenda",
   "source_sha256": "5dbf84455518f2831f4c7b6afd630b571a8d4c1ef4a7ca7be4115cfe374bc37d",
-  "source_hash": "0289cf58fc626bd40aa8abd6182bade0a18ea33b6278e407492c3ad8141f77c0",
-  "check": "summary: Crosswalk not in the translation",
-  "review": "ok",
-  "attempts": 2,
+  "source_hash": "ba9ca9158d77c7fa6b43178b24e8512b5151604a258fad5e43010b8557de2a26",
+  "check": "ok",
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-01T04:22:28-05:00",
+  "generated_at": "2026-12-02T04:47:13-05:00",
   "reviewed": [
-    "0d5e413c68b8846c",
-    "5204f75d7cc5056b",
-    "56769de7e122609c",
     "5fddd4f9b8411972",
-    "738458aca3b4db77",
-    "7abb31be16cfe241",
-    "b7a6d6fd066797ef",
-    "c071bdbfaf019c85",
-    "c35fc622a2a6a474",
-    "e485cdd2ea85adf1",
-    "fb0646c8e0391dfa"
-  ],
-  "review_retries": 1
+    "e485cdd2ea85adf1"
+  ]
 }

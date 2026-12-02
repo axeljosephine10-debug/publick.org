@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VKj12yuu2bWdhoFYZVPaMY",
-  "sent_at": "2026-12-01T13:37:00+00:00",
+  "id": "msgbatch_01MDt3TcsHuADtJZTev3vkwe",
+  "sent_at": "2026-12-02T09:47:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,67 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "() Historical Commission",
+        "date": "2026-12-03",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25824",
+        "sha256": "5eedc6a85dd4da807c22e6bc2787cfd661c14754f7e2b6ef26efafd5b4ee5999",
+        "file": "civicclerk-25824.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25824,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Springfield School Committee - SEZP Student Reps. & Regular Meeting",
+        "date": "2026-12-03",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25827",
+        "sha256": "fca2d90cd741c8631f44f7030b2194d96237efd37d00cd4d157dca16a09c0ab1",
+        "file": "civicclerk-25827.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25827,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Springfield School Committee - Special Meeting",
+        "date": "2026-12-03",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25826",
+        "sha256": "c3b0d26c481b06ab26b8c342389e4aa768f1c8ef38b5dd6d0fe8dab935dbd44d",
+        "file": "civicclerk-25826.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25826,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bc77a248775a009d0408ff38d26f667bfeaf153d63f87b1ca4deb0d94722a716",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -34,15 +85,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fc7503cf57b3c97defe7af3ed92118fe2f45386cdc8667e40b27acb84249d549",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
@@ -56,15 +107,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2b985da4eb5f9d66f5cd1371778ec7198c7debb18c218d73a2508985fb467a6f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -78,15 +129,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "76702dde8b7d679a60377f3dece6646552f9c682be9280553b64a45df4d20662",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -100,15 +151,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9da144fb03cd0da540a76e522d63d8b28b0184137105d52dfbdc87d3ce5ce0d5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Residency Commission Meeting - December 3, 2026",
@@ -122,15 +173,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d98136fc0a8b70ad51376e9e38e62df737f9842672f6aff6f91fafb056ac5868",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Sustainability & Environment Subcommittee",
@@ -144,15 +195,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9176fae27b193b466c47a91a8fdad1b49e502ccdc75520ea2515b9ebc180e129",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting 12/2/2026",
@@ -166,15 +217,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "44deb010beacb14537c5d448634c1eda0996880a85a0827b4d9e7673301fdea0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Library Commissioners",
@@ -188,15 +239,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "887b0c47e28552c80d5840f76f4054f846473011856ff7d014454dcb08ea1e2b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board",
@@ -210,15 +261,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ba9ca9158d77c7fa6b43178b24e8512b5151604a258fad5e43010b8557de2a26",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Traffic Commission Meeting",
@@ -232,28 +283,6 @@
     },
     {
       "custom_id": "tr-10",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "386c14a3231af26743f7ee1f457eaa6bbb8422c22c55ac23f34a4214deb52de1",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Board of Public Works Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Public Works"
-      },
-      "doc": {
-        "id": "civicclerk-24802",
-        "sha256": "412168f29abcb6dc010bd0a00f779598a1a476d3eb7a6ac50d44f4d340cefa8e"
-      }
-    },
-    {
-      "custom_id": "tr-11",
       "type": "translation",
       "lang": "es",
       "kind": "agenda",
@@ -275,16 +304,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "translation",
+      "custom_id": "tr-11",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "912f82b125b0b70e1b760acd6e3513ab1f9db0d98f32127ccb985d3c3f79282b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Springfield School Committee - Special Meeting",
@@ -297,7 +326,7 @@
       }
     },
     {
-      "custom_id": "tr-13",
+      "custom_id": "tr-12",
       "type": "translation",
       "lang": "es",
       "kind": "recording",
@@ -319,16 +348,16 @@
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "translation",
+      "custom_id": "tr-13",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "717418f5489c079354f8f5e3365a5333bcfc8295a97ee1079e5ff42d6c811e0e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Meeting - Setting the FY27 Tax Rate",
@@ -341,16 +370,16 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "translation",
+      "custom_id": "tr-14",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4a7b96e24a00e59b4b14005c5ee23e6387c734715a4025faf23abf6da094caaf",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "License Commission Hearing - November 25th, 2026",
@@ -363,16 +392,16 @@
       }
     },
     {
-      "custom_id": "tr-16",
-      "type": "translation",
+      "custom_id": "tr-15",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9cd9282fbfe123d5e96f9b968bd8f3648d39a02e45548618dab9533d17e89b2d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Meeting - Setting the FY27 Tax Rate",
@@ -385,16 +414,38 @@
       }
     },
     {
+      "custom_id": "tr-16",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "386c14a3231af26743f7ee1f457eaa6bbb8422c22c55ac23f34a4214deb52de1",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Board of Public Works Meeting",
+        "date": "2026-12-01",
+        "body": "Board of Public Works"
+      },
+      "doc": {
+        "id": "civicclerk-24802",
+        "sha256": "412168f29abcb6dc010bd0a00f779598a1a476d3eb7a6ac50d44f4d340cefa8e"
+      }
+    },
+    {
       "custom_id": "tr-17",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "487acda76d24b3275c542420565283acccf5b204b94d5d42fd7231ed32bbe288",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -408,15 +459,15 @@
     },
     {
       "custom_id": "tr-18",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fce007a6a1d3c70bcb6387d24f655effb882286411a531ea8fe890b0f27f1666",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Public Hearing /Tax Rate",
