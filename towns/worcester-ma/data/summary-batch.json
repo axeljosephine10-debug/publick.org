@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01G8pg51umZRTFk2pdJdu3kG",
-  "sent_at": "2026-12-02T06:04:38+00:00",
+  "id": "msgbatch_014H2hbecTdqKUo3HXJu6aZK",
+  "sent_at": "2026-12-02T06:12:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,61 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "License Commission",
-        "date": "2026-12-03",
-        "body": "License Commission"
+      "source_hash": "24650705f4509a506dc1d90d5cb319dfb375205e4d566ea1487ef9ba8659a016",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "primegov-22833-20261125131636",
-        "sha256": "53f757d6d7568ec0a09ba16d4f96ddee3ca4b63fa7f503d430f0a2c889864523",
-        "file": "primegov-22833-20261125131636.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77627&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee",
-        "date": "2026-12-03",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1mP2KzLZZDphHGjm4vSWFNbWLzgGHt052-22e9a769",
-        "sha256": "22e9a769242e3503980f89939be4c50c206227417a76d5c05b6149981be8c2dd",
-        "file": "1mP2KzLZZDphHGjm4vSWFNbWLzgGHt052-22e9a769.pdf",
-        "source_url": "https://drive.google.com/file/d/1mP2KzLZZDphHGjm4vSWFNbWLzgGHt052/view?usp=sharing"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Standing Committee on Public Health and Human Services",
-        "date": "2026-12-07",
-        "body": "Standing Committee on Public Health and Human Services"
-      },
-      "doc": {
-        "id": "primegov-22816-20261123190242",
-        "sha256": "df3f34e4fbc0ff8d4856ed38a6a514974e7de31c74d3292bfd8a8c05dbb5be2a",
-        "file": "primegov-22816-20261123190242.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77576&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Standing Committee on Public Works",
         "date": "2026-12-15",
@@ -73,38 +29,87 @@
       },
       "doc": {
         "id": "primegov-22829-20261124202719",
-        "sha256": "82ce6e7ff748a9270c2e2b229ab0413442f19b75d3c88f364491eb24100f11e9",
-        "file": "primegov-22829-20261124202719.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77612&compileOutputType=1"
+        "sha256": "82ce6e7ff748a9270c2e2b229ab0413442f19b75d3c88f364491eb24100f11e9"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "recording",
-      "version": 5,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "a835a1a6696fcfaafeaa8104ab5c26656def8ff1c501e7193eced4851486f1bd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "Affordable Housing Trust Fund Board of Trustees",
-        "date": "2026-11-18",
-        "body": "Affordable Housing Trust Fund Board of Trustees",
-        "agendas": [
-          {
-            "sha256": "2db395d8f1e54e978aa2fd5b8c97a594321992c813157a0e3f25010f60405c91"
-          }
-        ]
+        "title": "Standing Committee on Public Health and Human Services",
+        "date": "2026-12-07",
+        "body": "Standing Committee on Public Health and Human Services"
       },
       "doc": {
-        "id": "youtube-AQiEcKUN4_Y",
-        "sha256": "5caac546b6bd1bd0c0ea317df0198ef1144ffda6dde79a5e5b24b763b04bd123",
-        "file": "youtube-AQiEcKUN4_Y.txt",
-        "source_url": "https://www.youtube.com/watch?v=AQiEcKUN4_Y"
+        "id": "primegov-22816-20261123190242",
+        "sha256": "df3f34e4fbc0ff8d4856ed38a6a514974e7de31c74d3292bfd8a8c05dbb5be2a"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "5cd35a90153b0784c90ec798dea88b9493f1a1f767ffe291ef920f95c1696634",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "License Commission",
+        "date": "2026-12-03",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "primegov-22833-20261125131636",
+        "sha256": "53f757d6d7568ec0a09ba16d4f96ddee3ca4b63fa7f503d430f0a2c889864523"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e953c6c31131e9b92c4ee4b88cea2195e0ab6e2c84d5f0ef96246000f2761d2f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee",
+        "date": "2026-12-03",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1mP2KzLZZDphHGjm4vSWFNbWLzgGHt052-22e9a769",
+        "sha256": "22e9a769242e3503980f89939be4c50c206227417a76d5c05b6149981be8c2dd"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d56017402035b9c3e18f938a87cdd97d6b2039a0512c86a45b102c44777be24b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Public Schools Standing Committee on OPERATIONS and GOVERNANCE",
         "date": "2026-11-30",
@@ -112,16 +117,21 @@
       },
       "doc": {
         "id": "primegov-22827-20261124192634",
-        "sha256": "de5bb96de6accab36d5446b682e0e17d409eb0e525425a1bd26f96a5fab49839",
-        "file": "primegov-22827-20261124192634.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77620&compileOutputType=1"
+        "sha256": "de5bb96de6accab36d5446b682e0e17d409eb0e525425a1bd26f96a5fab49839"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ff21a29cf3e25cf1c8cb0ccc18a5e81506838da1a649e0675d2dc14687eb86bc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-11-30",
@@ -129,26 +139,29 @@
       },
       "doc": {
         "id": "primegov-22832-20261124215345",
-        "sha256": "337c936c8bc3ab361d1f10cb5f7fbaaaf7edb72440deff89a7975a66b57e932d",
-        "file": "primegov-22832-20261124215345.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77405&compileOutputType=1"
+        "sha256": "337c936c8bc3ab361d1f10cb5f7fbaaaf7edb72440deff89a7975a66b57e932d"
       }
     },
     {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 9,
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
       "older": false,
+      "source_hash": "1cc9df502e6e373870a99a39216ad4296b1a910aa026ca479bea14404e3dad51",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "City Council",
-        "date": "2026-11-24",
-        "body": "City Council"
+        "title": "Affordable Housing Trust Fund Board of Trustees",
+        "date": "2026-11-18",
+        "body": "Affordable Housing Trust Fund Board of Trustees"
       },
       "doc": {
-        "id": "primegov-22810-20261120215925",
-        "sha256": "1d920c04fdccedee28a3caee6fce701100ac0bfa2e34eef75d0002acb235e44c",
-        "file": "primegov-22810-20261120215925.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77560&compileOutputType=1"
+        "id": "youtube-AQiEcKUN4_Y",
+        "sha256": "5caac546b6bd1bd0c0ea317df0198ef1144ffda6dde79a5e5b24b763b04bd123"
       }
     }
   ]
