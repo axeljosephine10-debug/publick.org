@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01X9veTVCKKHJDYTwDB67Jik",
-  "sent_at": "2026-12-02T09:14:02+00:00",
+  "id": "msgbatch_0159onxmqonRZrdjj2jxHwbL",
+  "sent_at": "2026-12-02T09:21:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,61 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Leach Library Trustees Meeting",
-        "date": "2026-12-02",
-        "body": "Leach Library Trustees"
+      "source_hash": "b3a8ab491d765096e527ee3ef077a027f154f8d50e462a8ca8c2c74fbe427085",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "1355",
-        "sha256": "bde5682095a709f7dc7d8a897a53bb19e81dc0b8a5737a6c32bacf344bcc6a08",
-        "file": "1355.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1355"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-12-02",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "1348",
-        "sha256": "feec08a69f57301468e70fa32e3055e6360fcc3cd9786e455e489381c12283a9",
-        "file": "1348.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1348"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Traffic Safety Committee Meeting",
-        "date": "2027-01-11",
-        "body": "Traffic Safety Committee"
-      },
-      "doc": {
-        "id": "1325",
-        "sha256": "f1aaf7a870b62c7c97659cba3ceb6c66dac851f6a90c338ce55887eee1b49bed",
-        "file": "1325.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01112027-1325"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Supervisors of the Checklist Meeting",
         "date": "2027-01-19",
@@ -73,67 +29,87 @@
       },
       "doc": {
         "id": "1321",
-        "sha256": "d5d22e0bbd4fb20a4932226f8c18ba2a889a57f6dcdba8fc2affb017e32bce2b",
-        "file": "1321.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01192027-1321"
+        "sha256": "d5d22e0bbd4fb20a4932226f8c18ba2a889a57f6dcdba8fc2affb017e32bce2b"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-11-24",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "agendacenter-1346",
-        "sha256": "4066eb0109767c50b6eaba93ebeb4386b4e74fabadcc5e9491a81e5f02f93147",
-        "file": "agendacenter-1346.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11242026-1346"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Heritage / Historic District Commission Meeting",
-        "date": "2026-11-19",
-        "body": "Heritage / Historic District Commission"
-      },
-      "doc": {
-        "id": "agendacenter-1338",
-        "sha256": "0bb6e262b0defa8cb6a5f12789f37aca46afe6f9b98600076722e8220fc54748",
-        "file": "agendacenter-1338.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11192026-1338"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Utilities Committee Meeting",
-        "date": "2026-10-06",
-        "body": "Utilities Committee"
-      },
-      "doc": {
-        "id": "agendacenter-1311",
-        "sha256": "7f9e828b039933a608cb09fdaaa46eebc6a7e50bc81e0e14e847ef06f0923c67",
-        "file": "agendacenter-1311.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_10062026-1311"
-      }
-    },
-    {
-      "custom_id": "doc-7",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "25a0742043ac14a6ed137f4b7224bc3b28d7883647babdf77db6c67ea0219ee9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Traffic Safety Committee Meeting",
+        "date": "2027-01-11",
+        "body": "Traffic Safety Committee"
+      },
+      "doc": {
+        "id": "1325",
+        "sha256": "f1aaf7a870b62c7c97659cba3ceb6c66dac851f6a90c338ce55887eee1b49bed"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "58addf3887a7325fd5c7715cc0a0feb0bb6f8eb19265a9951d2128946d2264b0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Leach Library Trustees Meeting",
+        "date": "2026-12-02",
+        "body": "Leach Library Trustees"
+      },
+      "doc": {
+        "id": "1355",
+        "sha256": "bde5682095a709f7dc7d8a897a53bb19e81dc0b8a5737a6c32bacf344bcc6a08"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ccea7d8de7f335c810cf0897a6add79a79f6ef79e44789043e6323efd2f22edf",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-02",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "1348",
+        "sha256": "feec08a69f57301468e70fa32e3055e6360fcc3cd9786e455e489381c12283a9"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "852ef666ad416ce7e45a7f6ce3cfb9595cf44e10f77dc72029c97e8eda264de3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Budget Committee Meeting - Budget Workshop",
         "date": "2026-12-01",
@@ -141,16 +117,21 @@
       },
       "doc": {
         "id": "1343",
-        "sha256": "9aedcca724536e2113ea5961b4c0a2c95ba2ba68fbe44e349e5f881fcbc22407",
-        "file": "1343.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12012026-1343"
+        "sha256": "9aedcca724536e2113ea5961b4c0a2c95ba2ba68fbe44e349e5f881fcbc22407"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a03a0abb8cf95c3b7453a06381360fdc2224ed1a5bd3d261bf17d6515f6998d2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Utilities Committee Meeting",
         "date": "2026-12-01",
@@ -158,16 +139,21 @@
       },
       "doc": {
         "id": "1353",
-        "sha256": "fd84a6f190702224ce50ca4a630f62a67b2b7193a75fc3e902c153ef10ef4f9c",
-        "file": "1353.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12012026-1353"
+        "sha256": "fd84a6f190702224ce50ca4a630f62a67b2b7193a75fc3e902c153ef10ef4f9c"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a06b1c86938775db5edb4f5c2f96dfd63f8fc5718128b8e25da2e49646453e9b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Town Council Meeting / Budget Workshop",
         "date": "2026-11-30",
@@ -175,16 +161,21 @@
       },
       "doc": {
         "id": "1347",
-        "sha256": "2b0e17fbbdfc3ab82cfa4c53c5a930c5c0194ae60f376fdadabd3b34240f4486",
-        "file": "1347.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11302026-1347"
+        "sha256": "2b0e17fbbdfc3ab82cfa4c53c5a930c5c0194ae60f376fdadabd3b34240f4486"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "5374873db77c17679af1e705ecc99e2ef3658b6c2967ac38e6184e2b00ea31d5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-11-24",
@@ -192,9 +183,73 @@
       },
       "doc": {
         "id": "1346",
-        "sha256": "bb098127099f4edd82288b79637c42c498a9a0c77b8195579dd85df1a592b07f",
-        "file": "1346.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11242026-1346"
+        "sha256": "bb098127099f4edd82288b79637c42c498a9a0c77b8195579dd85df1a592b07f"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "c97fa13ac8214bc2f8873ec13a7f9fe1da0fd5d0d09023e125394a73c3f70a2a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-11-24",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-1346",
+        "sha256": "4066eb0109767c50b6eaba93ebeb4386b4e74fabadcc5e9491a81e5f02f93147"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "ba7c7884fe4fb00c70fc650316cd385292278b4b44e1710c29f5c896728f622f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Heritage / Historic District Commission Meeting",
+        "date": "2026-11-19",
+        "body": "Heritage / Historic District Commission"
+      },
+      "doc": {
+        "id": "agendacenter-1338",
+        "sha256": "0bb6e262b0defa8cb6a5f12789f37aca46afe6f9b98600076722e8220fc54748"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "d99dfcfc924cc3fa8dc7056ef53e4164b0b3e27908381105aa232f02a88a2cd5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Utilities Committee Meeting",
+        "date": "2026-10-06",
+        "body": "Utilities Committee"
+      },
+      "doc": {
+        "id": "agendacenter-1311",
+        "sha256": "7f9e828b039933a608cb09fdaaa46eebc6a7e50bc81e0e14e847ef06f0923c67"
       }
     }
   ]
