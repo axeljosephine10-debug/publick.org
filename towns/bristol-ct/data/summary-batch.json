@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GKxvZwAWHKav8ywNMW4QCa",
-  "sent_at": "2026-12-02T09:12:51+00:00",
+  "id": "msgbatch_01K7UZNMZGukmCw2aUBjdP6U",
+  "sent_at": "2026-12-02T09:21:22+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6b08256c184fe551a0b6a4afeb43101a185b7f022f222af82f17f1f2721b2476",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Meeting",
         "date": "2026-12-02",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "boardbook-774093-agenda-261d6ca3",
-        "sha256": "261d6ca304026b63e63cdfc7230130dd904a17954b51615900126b01128a5699",
-        "file": "boardbook-774093-agenda-261d6ca3.pdf",
-        "source_url": "https://meetings.boardbook.org/Public/Agenda/bristol?meeting=774093"
+        "sha256": "261d6ca304026b63e63cdfc7230130dd904a17954b51615900126b01128a5699"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8265038a08b85b35888a65e1646233fb5b52eb6b5b569f6186fcc7a6fc7e742d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Special Meeting",
         "date": "2026-12-02",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "boardbook-780270-agenda-5570b771",
-        "sha256": "5570b771dfeb0851935fcdba5f2b5f47cc38dbb54d7ab64971aa9028e49cebe9",
-        "file": "boardbook-780270-agenda-5570b771.pdf",
-        "source_url": "https://meetings.boardbook.org/Public/Agenda/bristol?meeting=780270"
+        "sha256": "5570b771dfeb0851935fcdba5f2b5f47cc38dbb54d7ab64971aa9028e49cebe9"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "b99627a823fcfc92943bac5ab1e547d2364453408f05c0b192bebd9b1991f630",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education School Safety Committee Meeting",
         "date": "2026-12-02",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "boardbook-774090-agenda-6e218b5d",
-        "sha256": "6e218b5df6c8abd593c5c70220c0d86f0974b5c541ebfdb9460a9b6778ba8994",
-        "file": "boardbook-774090-agenda-6e218b5d.pdf",
-        "source_url": "https://meetings.boardbook.org/Public/Agenda/bristol?meeting=774090"
+        "sha256": "6e218b5df6c8abd593c5c70220c0d86f0974b5c541ebfdb9460a9b6778ba8994"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "eabd9bffa0e7152f84ed051bc7150ea90676e827b9f90941b6131e9d699a1e95",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Code Enforcement Committee",
         "date": "2026-12-02",
@@ -73,16 +95,21 @@
       },
       "doc": {
         "id": "civicclerk-13956",
-        "sha256": "375ea9b70f56c74b98b5ead6e72dd77a6702442f2b7f6aab00189a990718c0bf",
-        "file": "civicclerk-13956.pdf",
-        "source_url": "https://bristolct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13956,plainText=false)"
+        "sha256": "375ea9b70f56c74b98b5ead6e72dd77a6702442f2b7f6aab00189a990718c0bf"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fd673a0ba98a51dfd85b8ccd2f310c4043226215d0936a7364369bc0b9f92823",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-12-01",
@@ -90,16 +117,21 @@
       },
       "doc": {
         "id": "civicclerk-13977",
-        "sha256": "7df1623aa1e3694f75f19a9b43b0597cb765ff8b9a69f58e19827218a280bd4e",
-        "file": "civicclerk-13977.pdf",
-        "source_url": "https://bristolct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13977,plainText=false)"
+        "sha256": "7df1623aa1e3694f75f19a9b43b0597cb765ff8b9a69f58e19827218a280bd4e"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "e8d5440a77773e14c89dd889890a0ab3b9d32e5db11d5ff21b5e2c41cd35f8fe",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Finance",
         "date": "2026-11-24",
@@ -107,16 +139,21 @@
       },
       "doc": {
         "id": "civicclerk-13988",
-        "sha256": "8bd66ec3120bf4a706bc5d36c1d4e5903a32fd32c49dcaef9c71ed958e08474e",
-        "file": "civicclerk-13988.pdf",
-        "source_url": "https://bristolct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13988,plainText=false)"
+        "sha256": "8bd66ec3120bf4a706bc5d36c1d4e5903a32fd32c49dcaef9c71ed958e08474e"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "059ab60c241abcb528089584498e0506af0d4544e2376a6f6c3fbfc355a460df",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Diversity Council",
         "date": "2026-11-24",
@@ -124,9 +161,7 @@
       },
       "doc": {
         "id": "civicclerk-13996",
-        "sha256": "fd7296e9f024105e0a6e7b9652726112762c178f2ba080f0c04d656582f7b1c3",
-        "file": "civicclerk-13996.pdf",
-        "source_url": "https://bristolct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13996,plainText=false)"
+        "sha256": "fd7296e9f024105e0a6e7b9652726112762c178f2ba080f0c04d656582f7b1c3"
       }
     }
   ]
