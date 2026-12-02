@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01SmzBtqzLR6CGkUsjRHmUgM",
-  "sent_at": "2026-12-02T09:15:03+00:00",
+  "id": "msgbatch_01ShdHn86euVD1Yy51t9o4HT",
+  "sent_at": "2026-12-02T09:29:49+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,78 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Emergency Management Meeting",
-        "date": "2026-12-02",
-        "body": "Emergency Management Team"
+      "source_hash": "09e753dcc3928ed3664029a028b54592719eb8e970cda742ad5910ef2715b084",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "4540-202611191128",
-        "sha256": "bb6599775bc63c5e3b8f11399828467a58acdce4036f1e02a5ef07d19c77c813",
-        "file": "4540-202611191128.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12022026-4540"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Municipal Building Committee Meeting",
-        "date": "2026-12-03",
-        "body": "Municipal Building Committee - Malden River Works"
-      },
-      "doc": {
-        "id": "4547-202612011139",
-        "sha256": "531de77750b049c98fb0c8f78730744f90e36a119b5811b7d96f58c1ebe82814",
-        "file": "4547-202612011139.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12032026-4547"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Subcommittee Meeting",
-        "date": "2026-12-09",
-        "body": "School Committee Subcommittee"
-      },
-      "doc": {
-        "id": "4543",
-        "sha256": "f9b1aaaa4d86745cac8c04042573491cf4638ba8b021ef4307232f10f0a33174",
-        "file": "4543.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12092026-4543"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Malden Housing Authority",
-        "date": "2026-12-15",
-        "body": "Malden Housing Authority"
-      },
-      "doc": {
-        "id": "4529-202611101744",
-        "sha256": "fa18ff063f91f430b77e3dbcda229eee832fb814deac3b5c1cbf2c6d4be2e2de",
-        "file": "4529-202611101744.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4529"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of Appeal Public Meeting",
         "date": "2026-12-16",
@@ -90,67 +29,109 @@
       },
       "doc": {
         "id": "4548-202612011310",
-        "sha256": "e7a8033c1a89db0d5638be2f8723fdd340bac4a5432ccad68cab4a4cc6177916",
-        "file": "4548-202612011310.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12162026-4548"
+        "sha256": "e7a8033c1a89db0d5638be2f8723fdd340bac4a5432ccad68cab4a4cc6177916"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "FY27 Residential Factor Public Hearing",
-        "date": "2026-11-10",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4513",
-        "sha256": "6ff090fb5ba640883ebe233821818055535b1d19bf37ccfa1431c9d03430f3fd",
-        "file": "agendacenter-4513.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_11102026-4513"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "FY27 Residential Factor Public Hearing",
-        "date": "2026-10-27",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4499",
-        "sha256": "c5091cbd05c739393e91b39fb9d0c55d4009437b6040b9e5f4f68f2541d810cf",
-        "file": "agendacenter-4499.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_10272026-4499"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-10-20",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4488",
-        "sha256": "b150e1a483f5d4377f89084e42e47e1bf7c54ba66ee0decb8ca79aaa7bbff0b8",
-        "file": "agendacenter-4488.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_10202026-4488"
-      }
-    },
-    {
-      "custom_id": "doc-8",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "9fd2aadb17b75940d0c71b7cdd70e96f62245bcbaad6c0c4f71eaaa190074136",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Malden Housing Authority",
+        "date": "2026-12-15",
+        "body": "Malden Housing Authority"
+      },
+      "doc": {
+        "id": "4529-202611101744",
+        "sha256": "fa18ff063f91f430b77e3dbcda229eee832fb814deac3b5c1cbf2c6d4be2e2de"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "20091a4508d93c30275f3a5ffef5b220a60ca7115b2f0b3cbefd11d83eb0a331",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Subcommittee Meeting",
+        "date": "2026-12-09",
+        "body": "School Committee Subcommittee"
+      },
+      "doc": {
+        "id": "4543",
+        "sha256": "f9b1aaaa4d86745cac8c04042573491cf4638ba8b021ef4307232f10f0a33174"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "21d8f20264cf48fc0bb0ee4f103d5e966a5da4c35b960eb9ee3cf216894ceee3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Municipal Building Committee Meeting",
+        "date": "2026-12-03",
+        "body": "Municipal Building Committee - Malden River Works"
+      },
+      "doc": {
+        "id": "4547-202612011139",
+        "sha256": "531de77750b049c98fb0c8f78730744f90e36a119b5811b7d96f58c1ebe82814"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "bf91edf3809292caef2bf6ef5fb1f89c6a203a34f80ceb309d78cfb37450ad88",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Emergency Management Meeting",
+        "date": "2026-12-02",
+        "body": "Emergency Management Team"
+      },
+      "doc": {
+        "id": "4540-202611191128",
+        "sha256": "bb6599775bc63c5e3b8f11399828467a58acdce4036f1e02a5ef07d19c77c813"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7a8ead30c1a580cb78221b01802caada2a03338129a0f68f51c133c615d460b6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "License Committee Meeting",
         "date": "2026-12-01",
@@ -158,16 +139,21 @@
       },
       "doc": {
         "id": "4545-202611251209",
-        "sha256": "5be3980148e8c573d9dd72a7757727ca3c5fd017d195952feda42f0f53a955e6",
-        "file": "4545-202611251209.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12012026-4545"
+        "sha256": "5be3980148e8c573d9dd72a7757727ca3c5fd017d195952feda42f0f53a955e6"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "b992ada3326c75a749c0d4186c9895e193b45facdf479af155466d386c975161",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Rules & Ordinance Committee Meeting (Revised)",
         "date": "2026-12-01",
@@ -175,16 +161,21 @@
       },
       "doc": {
         "id": "4546-202611251210",
-        "sha256": "16ce0d0d91caf70e9b6e00d0f3738a8de21872ff03eecf5ab7f99b72f4f7a953",
-        "file": "4546-202611251210.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12012026-4546"
+        "sha256": "16ce0d0d91caf70e9b6e00d0f3738a8de21872ff03eecf5ab7f99b72f4f7a953"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0a85398fc0d78aaf6f9ee7dcc6fbab91ea73bf1250d479cd1e97300d2c9e678a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Malden Redevelopment Authority Board Meeting",
         "date": "2026-12-01",
@@ -192,16 +183,21 @@
       },
       "doc": {
         "id": "4544-202611250954",
-        "sha256": "4330a7ad8c6f4ea3e1b0270afd4358a5e8d92c8fbb486cc216eda7779c11c615",
-        "file": "4544-202611250954.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12012026-4544"
+        "sha256": "4330a7ad8c6f4ea3e1b0270afd4358a5e8d92c8fbb486cc216eda7779c11c615"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a6fbddc319c56e101772155daea9dc52df7f0546772369edaa05a857e3c1d67e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-11-24",
@@ -209,16 +205,21 @@
       },
       "doc": {
         "id": "4542-202611191557",
-        "sha256": "ecf93684cabb0f4c0319ccf0c8d31c3af34583e6376924fa2315e3379c5fdb01",
-        "file": "4542-202611191557.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_11242026-4542"
+        "sha256": "ecf93684cabb0f4c0319ccf0c8d31c3af34583e6376924fa2315e3379c5fdb01"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "99bf33607c3254c47ee72e0ffa94e79dde95750f12c0926d1ab86e32b277e424",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee Meeting",
         "date": "2026-11-24",
@@ -226,16 +227,21 @@
       },
       "doc": {
         "id": "4539-202611191124",
-        "sha256": "a1186846b0be95adeb96788de7e685be75998b5e1b1e2ade5a64bc5be9632757",
-        "file": "4539-202611191124.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_11242026-4539"
+        "sha256": "a1186846b0be95adeb96788de7e685be75998b5e1b1e2ade5a64bc5be9632757"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "704fbda2d07296fa64c9de1b664c8dffcb8945b340a3ad734b2e49aefde93c81",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Public Property Committee",
         "date": "2026-11-24",
@@ -243,16 +249,65 @@
       },
       "doc": {
         "id": "4541-202611191157",
-        "sha256": "b8206a87a29d275fbeab89af46e1745617eaad9ad0274ba1ce3d37b4568ead64",
-        "file": "4541-202611191157.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_11242026-4541"
+        "sha256": "b8206a87a29d275fbeab89af46e1745617eaad9ad0274ba1ce3d37b4568ead64"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "b747829d4bc3007c1dca074c8b85cf1f9b67f6544060cb95dd99ca5868838bea",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "FY27 Residential Factor Public Hearing",
+        "date": "2026-11-10",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-4513",
+        "sha256": "6ff090fb5ba640883ebe233821818055535b1d19bf37ccfa1431c9d03430f3fd"
+      }
+    },
+    {
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "3079202418a52a1af65ba67962a5b52e9f92376cd85b9b86a6af00f230dced84",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "FY27 Residential Factor Public Hearing",
+        "date": "2026-10-27",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "agendacenter-4499",
+        "sha256": "c5091cbd05c739393e91b39fb9d0c55d4009437b6040b9e5f4f68f2541d810cf"
+      }
+    },
+    {
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "f15d39319fc77bc078cb9daa7cce1f6dd350afd6d5e94a2279a38e7975679ad1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Malden Housing Authority Meeting",
         "date": "2026-11-24",
@@ -260,16 +315,21 @@
       },
       "doc": {
         "id": "4505-202611020856",
-        "sha256": "0961ac14fc88c1a664a32a5fd259f0a1f0b7f6521c0c996c88f6612065ef22ac",
-        "file": "4505-202611020856.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_11242026-4505"
+        "sha256": "0961ac14fc88c1a664a32a5fd259f0a1f0b7f6521c0c996c88f6612065ef22ac"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "d1dfde0ac8e300489a60d34d479f1900921f11690bf5d8e04b7060ada6a4e6f7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Site Plan Review Committee for ADU's and Educational, Religious, and Childcare Facility Uses",
         "date": "2026-11-24",
@@ -277,53 +337,7 @@
       },
       "doc": {
         "id": "4521-202611091637",
-        "sha256": "67a2567b8ee466eb94cb9aec4a1558c0e2a653cfb1a02c0674007a0e23067802",
-        "file": "4521-202611091637.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_11242026-4521"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "6ecaf3f172a70f9e533cde9aa7dccba0ab88e471cc5fe7d29b3102149b07e224",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-10-26",
-        "body": "Cultural Council"
-      },
-      "doc": {
-        "id": "agendacenter-4434",
-        "sha256": "ef87628b59dfca6e9bdf5ac787f468aed4d07d55a71411b3a27ad7e436e1b254"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "2805de0e1e43bab647af44d4b22447cf6e6aa7b9a2e8885c7850ab39fa43658f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Rowe's Quarry Site Plan Review Committee- Public Project Review Meeting",
-        "date": "2026-11-23",
-        "body": "Rowe\u2019s Quarry / Overlook Ridge Committees"
-      },
-      "doc": {
-        "id": "4519-202611091231",
-        "sha256": "e2098e737b66a20d82fcac1a6ebc27b9d510f8f296eaeadccfd2c50c082213cb"
+        "sha256": "67a2567b8ee466eb94cb9aec4a1558c0e2a653cfb1a02c0674007a0e23067802"
       }
     }
   ]
