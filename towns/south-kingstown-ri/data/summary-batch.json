@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GXPhjQ6NPmY3hTzKDmTWg7",
-  "sent_at": "2026-12-02T09:38:16+00:00",
+  "id": "msgbatch_01KMQfFUpZsVtSQxhDiSCiu9",
+  "sent_at": "2026-12-02T09:44:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "809705d02c51a91720a1cc6207d04b980b29cf8be32b9a46119d4807413343a3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Building Committee - Regular Meeting",
-        "date": "2026-12-03",
-        "body": "School Building Committee"
-      },
-      "doc": {
-        "id": "civicclerk-8441",
-        "sha256": "5da650c6dd2aaa5915a0f26490455b772258fdd1cb78f51c5371a7627288424c"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e8bc03e2ba1b58387ff4591d3130b3dd35d781b11ed14cda9156b7a423d213e3",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Waterfront Advisory Commission",
@@ -52,116 +30,6 @@
       "doc": {
         "id": "civicclerk-8443",
         "sha256": "ac1e12284a7afd675c5ecdfacf2348bf43a4920a0764d485dd570b51d3555755"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ca81c920f0912290481d5a49b1ea02054b5defde07be803f85f397e4b45d0ebb",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Economic Development Committee",
-        "date": "2026-12-02",
-        "body": "Economic Development Committee"
-      },
-      "doc": {
-        "id": "civicclerk-8437",
-        "sha256": "933f2ce196357e5f2534deaa7c390a3cd2dc38d1beac7dcb3aaa4f2f50a6ce29"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f53195fb9fd63062489631bdefb3d44ac4dd008c78fe3d7f5612b9594311ac91",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Town Council",
-        "date": "2026-11-30",
-        "body": "Town Council"
-      },
-      "doc": {
-        "id": "civicclerk-8430",
-        "sha256": "29db1a83fff8c0f52c515e33e27f4906dd67a75f5902936795754f3e417d32ca"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0d2fff6cc836c3af123d0d57104ebe361ac3c87be04de10b9413df6aa45d99b4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Canvassing Authority",
-        "date": "2026-11-25",
-        "body": "Canvassing Authority"
-      },
-      "doc": {
-        "id": "civicclerk-8426",
-        "sha256": "704f0442fe92566af906c620eba42339ece42e00685e401b8203bfac9e7446c0"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4863740f9f2650ed3987b632e040ad0164b07104626dc028d55b61a8b15c0b7d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board - Regular Session",
-        "date": "2026-11-24",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "civicclerk-8422",
-        "sha256": "012b3629199c7c82d177e76ae1b9f0f8ebbdfb1c6f9a7e37127a84bae42320b6"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b2f085f51673b898f747217cec5c2e0d5b6a0d34504072bef36936fc51158f22",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-24",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "opengov-572147-6c746959",
-        "sha256": "6c746959a41f389fefcde3a701c77deb6b7ac787631d4c197453868745ff1e2c"
       }
     }
   ]
