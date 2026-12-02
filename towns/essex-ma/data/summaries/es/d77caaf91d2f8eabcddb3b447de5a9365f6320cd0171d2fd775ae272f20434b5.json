@@ -1,37 +1,30 @@
 {
-  "headline": "Preparación de la flota, invierno, servicios médicos de emergencia y capacitación.",
-  "summary": "Una revisión estacional aborda el riesgo de congelamiento y los sistemas de combustible. También aparecen políticas administrativas, horarios y proyectos en curso, junto con una actualización sobre la jefatura a tiempo completo.",
+  "headline": "Mantenimiento de vehículos de bomberos y preparativos para el invierno, además de operaciones de servicios médicos de emergencia (EMS) y capacitación.",
+  "summary": "El mantenimiento de vehículos y la preparación para el invierno, incluidos el riesgo de congelación y los sistemas de combustible, ocupan gran parte de la agenda. También se incluyen actualizaciones administrativas, proyectos en curso y operaciones generales.",
   "items": [
-    "Resumen semanal de la preparación y el mantenimiento de la flota",
-    "Revisión de condiciones de temporada (riesgo de congelamiento, sistemas de combustible, preparación para el invierno)",
-    "Actualizaciones administrativas (políticas, comunicaciones, horarios)",
+    "Resumen semanal del estado y mantenimiento de la flota",
+    "Revisión de condiciones ambientales y de temporada, incluidos el riesgo de congelación, los sistemas de combustible y los preparativos para el invierno",
+    "Actualizaciones administrativas sobre políticas, comunicaciones y horarios",
     "Resumen de proyectos en curso o próximos",
-    "Discusión general sobre operaciones",
-    "Operaciones de servicios médicos de emergencia",
+    "Discusión sobre operaciones generales",
+    "Operaciones de EMS",
     "Capacitación",
-    "Actualización sobre la jefatura a tiempo completo",
-    "Asuntos que no se pudieron prever razonablemente antes de la fecha límite de publicación"
+    "Actualización de la jefatura de FT",
+    "Cualquier asunto que no se pudo prever razonablemente antes de la fecha límite de publicación"
   ],
   "language": "es",
   "kind": "agenda",
   "source_sha256": "d77caaf91d2f8eabcddb3b447de5a9365f6320cd0171d2fd775ae272f20434b5",
-  "source_hash": "b923dec98b8b8e6dace6397957d4dac18b530a831ac1f865cf63a9c082eb7d39",
+  "source_hash": "aaa0259d45f172b78d8f85169b0bb4cf4e99404d5c50aaf04d5b6f9342efcf85",
   "check": "ok",
-  "review": "summary: \"FT Chief\" is rendered as \"jefatura a tiempo completo\" (full-time chief position). The English abbreviation FT is ambiguous and could mean something else, so the translation adds a specific meaning that the English does not clearly give.; items 8: \"FT Chief update\" is rendered as \"Actualización sobre la jefatura a tiempo completo\". \"FT\" is expanded to \"full-time\" without support in the English, so the translation may mislead readers about the meaning.",
-  "attempts": 2,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-11-28T23:52:13-05:00",
+  "generated_at": "2026-12-02T04:39:17-05:00",
   "reviewed": [
-    "0008163154ac6a19",
-    "00971a3f19c2757a",
     "34049f12d3a01620",
-    "4ae4a51c4eecc333",
-    "5fa99bea2bb68c71",
-    "87785ecaa5642d7a",
-    "b18fc2b721ee93d5",
-    "b194b0270ba52323",
-    "fdd7825b59d23224"
+    "5fa99bea2bb68c71"
   ]
 }
