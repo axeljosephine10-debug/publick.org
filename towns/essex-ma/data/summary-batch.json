@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Lu4tMFkUipDEzi9iVNHHh1",
-  "sent_at": "2026-12-01T03:07:32+00:00",
+  "id": "msgbatch_01R7XUDEQ41NuBLZKuVByVDn",
+  "sent_at": "2026-12-02T09:19:47+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,83 +11,61 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "ea6cece1d1b5699e173cb04509a17d551fe692dfded4843fc017a2b993a09eb7",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
       "meeting": {
-        "title": "Safety Committee",
-        "date": "2026-12-17",
-        "body": "Safety Committee"
+        "title": "Board of Fire Engineers Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Fire Engineers"
       },
       "doc": {
-        "id": "2106",
-        "sha256": "54d03ff6c9a3800e10fe453a71dfc0d2c0670df75bca3139732c76da03d94c1e"
+        "id": "2094",
+        "sha256": "d77caaf91d2f8eabcddb3b447de5a9365f6320cd0171d2fd775ae272f20434b5",
+        "file": "2094.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2094"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "8be924e9b4e51fe24a22d8b5953b195e148e64e033c55c5d628618461d176c64",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
       "meeting": {
-        "title": "Board of Selectmen",
-        "date": "2026-12-09",
-        "body": "Board of Selectmen"
+        "title": "Conservation Commission",
+        "date": "2026-12-02",
+        "body": "Conservation Commission"
       },
       "doc": {
-        "id": "2107",
-        "sha256": "d645bec420cb345764766cb96b4b59882aac9cbf72495e3022d2431368e84d00"
+        "id": "2101",
+        "sha256": "55c1bf5540b1715e7e24396bd71254435ee682eaab58e144db79e01843f15a64",
+        "file": "2101.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2101"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-2",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "7271e8acfde5f045687f2644c383dbf2e620a530c3dd0b1c50c12bc3d643bcc7",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
       "meeting": {
-        "title": "Finance Committee Public Hearing",
-        "date": "2026-12-09",
-        "body": "Finance Committee"
+        "title": "Preliminary Screening Committee",
+        "date": "2026-12-02",
+        "body": "Fire Chief Preliminary Screening Committee"
       },
       "doc": {
-        "id": "2108",
-        "sha256": "f0b684150bc6938963d0016224fd2e640a7c8c14baf9e2a52ceee4e3b2e5b685"
+        "id": "2104",
+        "sha256": "ec4be948f3fe00ecda1c549a39537e03292b7133c30e7157aba1c57971d42a33",
+        "file": "2104.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2104"
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-3",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "4b7389c110524cff025ecfdac4720d06f32aefcef0608751029af4828d67454a",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-12-02",
@@ -95,20 +73,226 @@
       },
       "doc": {
         "id": "2109",
-        "sha256": "ddff884e1397df65f9197cb8f2e0d0f24d930bff66202617d4f8bc10749703c8"
+        "sha256": "ddff884e1397df65f9197cb8f2e0d0f24d930bff66202617d4f8bc10749703c8",
+        "file": "2109.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12022026-2109"
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-12-03",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "2110",
+        "sha256": "aa4283eb99ba014b1f7ae92a264b04b4f03e0631ce30cb05bb8f129a440c487c",
+        "file": "2110.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12032026-2110"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Fire Engineers Meeting",
+        "date": "2026-12-09",
+        "body": "Board of Fire Engineers"
+      },
+      "doc": {
+        "id": "2095",
+        "sha256": "93b852aa9b8fc3f87e94a03bc5153a459cd0056bb72dfcada20e8c9c82d9a284",
+        "file": "2095.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12092026-2095"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Selectmen",
+        "date": "2026-12-09",
+        "body": "Board of Selectmen"
+      },
+      "doc": {
+        "id": "2107",
+        "sha256": "d645bec420cb345764766cb96b4b59882aac9cbf72495e3022d2431368e84d00",
+        "file": "2107.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12092026-2107"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Finance Committee Public Hearing",
+        "date": "2026-12-09",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "2108",
+        "sha256": "f0b684150bc6938963d0016224fd2e640a7c8c14baf9e2a52ceee4e3b2e5b685",
+        "file": "2108.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12092026-2108"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Selectmen",
+        "date": "2026-12-14",
+        "body": "Board of Selectmen"
+      },
+      "doc": {
+        "id": "2103",
+        "sha256": "f0d4a900e8ab96676eb3bbdad9fdaea94fd685c53aebe655bcd5fdd76ad1bd75",
+        "file": "2103.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12142026-2103"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Cape Ann Joint Cable Advisory Committee",
+        "date": "2026-12-14",
+        "body": "Cape Ann Regional Cable Advisory Committee"
+      },
+      "doc": {
+        "id": "2102",
+        "sha256": "ff3db0bd03a5195bebe77e500fe51552aab902f057ae7fcb9dbb8801f91245c3",
+        "file": "2102.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12142026-2102"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Fire Engineers Meeting",
+        "date": "2026-12-16",
+        "body": "Board of Fire Engineers"
+      },
+      "doc": {
+        "id": "2096",
+        "sha256": "e4fc1dd4bae3c75d0bdfea94153f6dbcf5ee2b559d031b7c8444fd70b01e11a0",
+        "file": "2096.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12162026-2096"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Safety Committee",
+        "date": "2026-12-17",
+        "body": "Safety Committee"
+      },
+      "doc": {
+        "id": "2106",
+        "sha256": "54d03ff6c9a3800e10fe453a71dfc0d2c0670df75bca3139732c76da03d94c1e",
+        "file": "2106.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12172026-2106"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-12-01",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "2105",
+        "sha256": "e4304059c0cb1bfe706a8beda1fbf6081f42892f57584ed57782b8cb9f90d2f0",
+        "file": "2105.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12012026-2105"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-01",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "6a85c9c4404dc2fa-4f50e64a",
+        "sha256": "4f50e64a6c84a6a7249b8bd593a0b29ed94ead585d90e0db3eb5790ecb3d7df3",
+        "file": "6a85c9c4404dc2fa-4f50e64a.pdf",
+        "source_url": "https://resources.finalsite.net/images/v1795615769/mersdorg/n6crnnddikqxret6fl9g/SCAgenda121261.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Finance Subcommittee Meeting",
+        "date": "2026-12-01",
+        "body": "School Committee Finance Subcommittee"
+      },
+      "doc": {
+        "id": "11af276969790268-4098d52b",
+        "sha256": "4098d52b1a1ff80a79c76bc075fcbef03aa94e01ba9018b820a679e52e17b297",
+        "file": "11af276969790268-4098d52b.pdf",
+        "source_url": "https://resources.finalsite.net/images/v1795615727/mersdorg/rket0bey6lpihwlzi3l2/12126FinanceSubcommitteeAgenda1.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Essex Cultural Council",
+        "date": "2026-11-30",
+        "body": "Essex Cultural Council"
+      },
+      "doc": {
+        "id": "2097",
+        "sha256": "de87b60b36f08f64e18f65bc7e4b18df424e4e0bbb7c63df4ca6e552404cd808",
+        "file": "2097.pdf",
+        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_11302026-2097"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "576802fad39ccafe9a6605dba86cf2f79862935010f0eb25f428ce79850bc2f0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
