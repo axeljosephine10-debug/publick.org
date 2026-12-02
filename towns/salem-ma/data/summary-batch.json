@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019wsPGm7ztDbBD7sWM8xFWZ",
-  "sent_at": "2026-12-01T02:49:42+00:00",
+  "id": "msgbatch_01GMMWQW1cErkLZHL4hWT3wn",
+  "sent_at": "2026-12-02T09:25:52+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,248 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "ef8347d76f5cd8732bdbbc4e224a6158aeed427e5b2713a6f5760451a8d55418",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Bicycling and Shared Path Advisory Committee",
+        "date": "2026-12-02",
+        "body": "Bicycling and Shared Path Advisory Committee"
       },
+      "doc": {
+        "id": "8536-202611251142",
+        "sha256": "fd890d3633710a06389ec6935c06bcffe6de5cec2198ee5449308dbaa67b2719",
+        "file": "8536-202611251142.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12022026-8536"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs co-posted with the Committee of the Whole December 2, 2026",
+        "date": "2026-12-02",
+        "body": "City Council Committee on Ordinances, Licenses and Legal Affairs"
+      },
+      "doc": {
+        "id": "8538-202611271043",
+        "sha256": "d74beb7aeb2af23e569a158cfd577add57d0c8089cff1fe8a8df2ac56b11390d",
+        "file": "8538-202611271043.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12022026-8538"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission meeting",
+        "date": "2026-12-02",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "8530-202611231024",
+        "sha256": "9f883faa7e2a2f908dfa6fe1cfd938559c87de0fcbe8b459422391919fbefe77",
+        "file": "8530-202611231024.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12022026-8530"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors Meeting 12-03-2026",
+        "date": "2026-12-03",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "8545",
+        "sha256": "c6f58a5cac8fbbc761789b6bc9e2e8bfe541794f9b25b8fd1ecb87e5f163d735",
+        "file": "8545.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8545"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Regular Meeting December 3, 2026",
+        "date": "2026-12-03",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-1198",
+        "sha256": "8cfbf82c2062c292f98ccd793d704d7dbee71bee64cc752e387f348d33e005c1",
+        "file": "civicclerk-1198.pdf",
+        "source_url": "https://salemma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1198,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Community and Economic Development",
+        "date": "2026-12-03",
+        "body": "City Council Committee on Community and Economic Development"
+      },
+      "doc": {
+        "id": "8541-202612010905",
+        "sha256": "7531e460a2b0013f3971de117e41c9122a9e37135f6a5f7b441329a4a371e53d",
+        "file": "8541-202612010905.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8541"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Government Services December 3, 2026",
+        "date": "2026-12-03",
+        "body": "City Council Committee on Government Services"
+      },
+      "doc": {
+        "id": "8542-202612010951",
+        "sha256": "2a5da8d204d1f68ea5563bf9de80591a658cec0106f2b51a40655f7f34134a57",
+        "file": "8542-202612010951.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8542"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs December 3, 2026",
+        "date": "2026-12-03",
+        "body": "City Council Committee on Ordinances, Licenses and Legal Affairs"
+      },
+      "doc": {
+        "id": "8533",
+        "sha256": "ded5b594fa9bccd2c7eaaaef294c5af0c5f68460385d99d4de290e09e87a0a7f",
+        "file": "8533.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8533"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Public Health, Safety and the Environment December 3, 2026",
+        "date": "2026-12-03",
+        "body": "City Council Committee on Public Health, Safety and Environment"
+      },
+      "doc": {
+        "id": "8543-202612010957",
+        "sha256": "04423d1e563f8f595a6dbc7a8d7171706f8639ec1e6616cc160b2298f95f367d",
+        "file": "8543-202612010957.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8543"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting, December 3, 2026",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "8534-202611251043",
+        "sha256": "5a8631f5ffb75c8524bdf0bb5191a3c3918e02958406a6c233cd57a75217d126",
+        "file": "8534-202611251043.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8534"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee of the Whole December 3, 2026",
+        "date": "2026-12-03",
+        "body": "Salem City Council Committee of the Whole"
+      },
+      "doc": {
+        "id": "8544-202612011000",
+        "sha256": "5663e9d4ddbab3a7132d9a70fc6f89e6202f8f357be0bd53b25a71fd2122c85a",
+        "file": "8544-202612011000.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8544"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Adminstration and Finance Co-posted with the Committee of the Whole",
+        "date": "2026-12-03",
+        "body": "City Council Committee on Administration and Finance"
+      },
+      "doc": {
+        "id": "8479",
+        "sha256": "75fc6e5f4e4071a254659dfc9e20b1f719b9be7b2c8aa8d6ff60393246c7ecd2",
+        "file": "8479.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8479"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem Harbor Port Authority Meeting",
+        "date": "2026-12-03",
+        "body": "Salem Harbor Port Authority"
+      },
+      "doc": {
+        "id": "8529-202611231019",
+        "sha256": "52f59ecf6921688ce1653e77f1293193d4f0e0f95878329179247f0d23136a4b",
+        "file": "8529-202611231019.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12032026-8529"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem Cultural Council Meeting",
+        "date": "2026-12-07",
+        "body": "Salem Cultural Council"
+      },
+      "doc": {
+        "id": "8527-202611191259",
+        "sha256": "fb2bfe4a741d902a8a66c43917e75bab94c26b962ca7ad48f8085e146d22af8d",
+        "file": "8527-202611191259.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12072026-8527"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "Zoning Board of Appeals Special Meeting",
         "date": "2026-12-07",
@@ -29,20 +260,124 @@
       },
       "doc": {
         "id": "8540-202611301324",
-        "sha256": "a0fd836a89a128dd975d51cbf4e68c85c8590afa41b68512a6a056f0b1791376"
+        "sha256": "a0fd836a89a128dd975d51cbf4e68c85c8590afa41b68512a6a056f0b1791376",
+        "file": "8540-202611301324.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12072026-8540"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Neighborhood Improvement Advisory Council Meeting - Wednesday, December 9, 2026",
+        "date": "2026-12-09",
+        "body": "Neighborhood Improvement Advisory Council"
+      },
+      "doc": {
+        "id": "8535-202611251045",
+        "sha256": "25325dc6f28f67bbf270afa16032edc31576e1b979bb31c1f07bef9f0eb85de8",
+        "file": "8535-202611251045.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12092026-8535"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem Redevelopment Authority Meeting",
+        "date": "2026-12-09",
+        "body": "Salem Redevelopment Authority"
+      },
+      "doc": {
+        "id": "8546-202612011249",
+        "sha256": "1e60e704abb1bb7359c3d97e91bfa73785ddffd81ccdf3430ecbf2aefcd41607",
+        "file": "8546-202612011249.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12092026-8546"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem Human Rights Coalition Meeting",
+        "date": "2026-12-01",
+        "body": "Salem Human Rights Coalition"
+      },
+      "doc": {
+        "id": "8537-202611251608",
+        "sha256": "712b9c283cfc4ac243721ae48cc21a723dc7d27e162af1fb11eaf05e5b147746",
+        "file": "8537-202611251608.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12012026-8537"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Zero Waste Salem December Committee Meeting",
+        "date": "2026-12-01",
+        "body": "Zero Waste Salem"
+      },
+      "doc": {
+        "id": "8539-202611271059",
+        "sha256": "d2e919c00d1f241ea70197d1b55e995de924c4a6a742ae5f623fd057717fa613",
+        "file": "8539-202611271059.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12012026-8539"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem School Committee - Curriculum Subcommittee Meeting",
+        "date": "2026-11-30",
+        "body": "School Committee Curriculum Subcommittee"
+      },
+      "doc": {
+        "id": "8532",
+        "sha256": "7eed0022d697927944c06f1474e5072d2602dae4274414286ea0e6ac46a57b43",
+        "file": "8532.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_11302026-8532"
+      }
+    },
+    {
+      "custom_id": "doc-20",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Licensing Board Meeting",
+        "date": "2026-11-27",
+        "body": "Licensing Board"
+      },
+      "doc": {
+        "id": "8531-202611241041",
+        "sha256": "24b2a7f97877a9475215617c7554bacd83d83be020be357e3b4943096bfc1e37",
+        "file": "8531-202611241041.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_11272026-8531"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e3c25b5c85695c0d457eb065f8f2ae9a0179f06973980f6c70e4c32bf8e465ec",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
@@ -55,16 +390,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "01ed938a69672f3e09bb458f92d822a0f5dfeaa6a95ed65592afd7c90bc15b1b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs co-posted with the Committee of the Whole November16, 2026",
@@ -77,7 +412,7 @@
       }
     },
     {
-      "custom_id": "tr-3",
+      "custom_id": "tr-2",
       "type": "translation",
       "lang": "es",
       "kind": "minutes",
@@ -99,16 +434,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "de998e79f9f8a5c8e8b586eb04415cee4d75b36c9b6c4672661c6e2c71dc0616",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council",
@@ -121,16 +456,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "b6541345abcb9ec5937629950629c2c7905d6f605380843205c65c844a45b253",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
@@ -143,16 +478,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-5",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "0d5a9b53044c0e50adee8679a9c5e337e50d26ab497613ab521a96a1fd37bd38",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
@@ -165,16 +500,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e6bf55f1e1a3cee962ad16ef7a9f65daf093ff5e5c50e651bb7af7ece57e9aa6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",

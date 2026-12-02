@@ -1,46 +1,46 @@
 {
   "town": "salem",
   "folder": "salem-ma",
-  "started_at": "2026-12-01T02:28:29+00:00",
-  "finished_at": "2026-12-01T02:34:09+00:00",
-  "engine": "v1.117.0",
+  "started_at": "2026-12-02T09:23:18+00:00",
+  "finished_at": "2026-12-02T09:41:31+00:00",
+  "engine": "v1.119.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 133.5
+      "seconds": 867.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 116.7
+      "seconds": 115.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 68.3
+      "seconds": 64.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.0
+      "seconds": 44.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.1
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "salem",
     "sources": "all",
-    "started_at": "2026-12-01T02:28:29+00:00",
+    "started_at": "2026-12-02T09:23:18+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 51.4,
+        "seconds": 131.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 31.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 32.6,
+        "seconds": 23.9,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -179,8 +179,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "skipped": "checked 14 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,23 +208,22 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "skipped": "checked 14 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 24.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -264,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.2,
+        "seconds": 681.8,
         "cadence": "continuous"
       },
       {
@@ -281,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 3.3,
+        "seconds": 2.7,
         "cadence": "continuous"
       }
     ]
@@ -291,21 +291,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-11-30T21:28:30-05:00",
+      "updated_at": "2026-12-02T04:23:19-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-11-30T21:30:29-05:00",
+      "updated_at": "2026-12-02T04:26:22-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-11-30T21:30:39-05:00",
+      "updated_at": "2026-12-02T04:37:44-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -360,13 +360,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-25T04:11:30-05:00",
+      "updated_at": "2026-12-02T04:25:56-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; September 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
-      "next": "2026 building permits usually by June 1, 2027; October 2026 building permits usually by December 1, 2026; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
+      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
+      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
       "behind": null
     },
     {
@@ -394,37 +394,37 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-01T17:30:09+00:00",
-  "full_fetch_at": "2026-12-01T02:34:09+00:00",
-  "data_bytes": 13545656,
-  "data_bytes_added": 9065899,
+  "last_good_at": "2026-12-02T09:41:31+00:00",
+  "full_fetch_at": "2026-12-02T09:41:31+00:00",
+  "data_bytes": 13895679,
+  "data_bytes_added": 9146291,
   "activity": {
     "boards": 54,
     "meetings_by_date": {
-      "2026-12-01": 2,
       "2026-12-02": 3,
-      "2026-12-03": 6,
+      "2026-12-03": 11,
       "2026-12-07": 2,
       "2026-12-08": 3,
       "2026-12-09": 3,
-      "2026-12-10": 1
+      "2026-12-10": 1,
+      "2026-12-15": 4
     }
   },
   "fact_checks": {
-    "summaries": 198,
-    "ok": 180,
-    "failed": 17,
+    "summaries": 206,
+    "ok": 184,
+    "failed": 21,
     "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 17,
-    "entries_not_shown": 18,
+    "held_back": 21,
+    "entries_not_shown": 23,
     "vote_counts_left_out": 49
   },
   "recordings": {
-    "since": "2026-11-23",
-    "until": "2026-11-29",
-    "held": 1,
+    "since": "2026-11-25",
+    "until": "2026-12-01",
+    "held": 0,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -433,22 +433,16 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-11-23",
-        "board": "School Committee",
-        "step": "not_found"
-      }
-    ]
+    "misses": []
   },
   "documents": {
-    "since": "2026-09-02",
-    "until": "2026-11-30",
-    "held": 135,
+    "since": "2026-09-03",
+    "until": "2026-12-01",
+    "held": 134,
     "boards": 46,
     "counts": {
       "no_documents": 0,
@@ -486,11 +480,65 @@
     "waiting": {},
     "backlog": {}
   },
+  "agendas": {
+    "since": "2026-10-03",
+    "until": "2026-12-01",
+    "held": 89,
+    "with_agenda": 86,
+    "share": 0.966,
+    "boards_without_agendas": [],
+    "boards_without_agendas_count": 0,
+    "min_share": 0.7,
+    "governing_body": "City Council",
+    "governing_body_without_agendas": false,
+    "checked": true,
+    "ok": true,
+    "problems": []
+  },
   "gemini": null,
   "officials": {
     "checked_at": "2026-11-29T04:25:57-05:00",
     "leads": []
   },
-  "published_at": "2026-12-01T17:30:09+00:00",
-  "published_engine": "v1.119.0"
+  "filed_by_title": {
+    "Agenda Center": {
+      "count": 3,
+      "listed": 558,
+      "baseline": 3,
+      "rows": [
+        "agendacenter-8477 (2026-11-09): City Council -> Salem City Council Committee of the Whole",
+        "agendacenter-8543 (2026-12-03): City Council -> City Council Committee on Public Health, Safety and Environment",
+        "agendacenter-8544 (2026-12-03): City Council -> Salem City Council Committee of the Whole"
+      ]
+    }
+  },
+  "agenda_actions": {
+    "agendas": 14,
+    "given": 8,
+    "taken_away": 3,
+    "grouped": 2,
+    "counted": 6,
+    "one_action": 0,
+    "shown": {
+      "vote": 0,
+      "hearing": 2,
+      "continued": 0,
+      "referred": 0,
+      "information": 1,
+      "unstated": 2
+    },
+    "mix": {
+      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 0,
+        "hearing": 2,
+        "continued": 0,
+        "referred": 0,
+        "information": 1,
+        "unstated": 2
+      }
+    },
+    "baseline": null
+  },
+  "count_errors": null
 }
