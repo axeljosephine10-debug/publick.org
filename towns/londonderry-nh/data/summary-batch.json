@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Gzs7Nr4ecw6fek4zR8E3jr",
-  "sent_at": "2026-12-02T09:50:06+00:00",
+  "id": "msgbatch_01SjTBGLihUhYZCZXQw1dH2k",
+  "sent_at": "2026-12-02T09:59:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "58addf3887a7325fd5c7715cc0a0feb0bb6f8eb19265a9951d2128946d2264b0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Leach Library Trustees Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "852ef666ad416ce7e45a7f6ce3cfb9595cf44e10f77dc72029c97e8eda264de3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Budget Committee Meeting - Budget Workshop",
