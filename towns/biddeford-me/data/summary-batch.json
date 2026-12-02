@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01G1VNmCne4p6CcaXAP3W18P",
-  "sent_at": "2026-12-01T17:41:54+00:00",
+  "id": "msgbatch_01HC7PTSewL5dE3PocXZJqGt",
+  "sent_at": "2026-12-02T06:07:57+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,66 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting (Live)",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "32b185bea8fa68bcb3c6ae7b5d93990aeaee256e738a41bdd4960ef7a94d6430"
+          },
+          {
+            "sha256": "03e19d00a1d2362bd10f527becfe0f668d9d6b3ccc1d32999bac828701ef512b"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-4741",
+        "sha256": "5eb09eea2d8e1259bd059c97d26d19f5b3698cddfa78196baa94336fbaedcc6e",
+        "file": "civicclerk-video-4741.txt",
+        "source_url": "https://biddefordme.portal.civicclerk.com/event/4741/media"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Finance Committee Meeting (Live)",
+        "date": "2026-12-01",
+        "body": "Finance Committee",
+        "agendas": [
+          {
+            "sha256": "f0a1f0743ad7c1757991a1284c0f5f5ed3dfcfd47e16620447b4ed5fb954d8a3"
+          },
+          {
+            "sha256": "9d10f5b8ca2010a6bdb37162ea29dc369f5d7530beb86114d7a8ea88f371ccec"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-4777",
+        "sha256": "8a7c1263cac6a95640022cc405d049e0d0aa5574db6b50092b8bb87a0ad81e23",
+        "file": "civicclerk-video-4777.txt",
+        "source_url": "https://biddefordme.portal.civicclerk.com/event/4777/media"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a384253877b6c69b40837c9e4b31335aeaf12725c3048aa996cca40c4fa8eb5f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic Preservation Commission Meeting",
@@ -34,15 +84,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1ebc67162a5e2293c2c30816894a8beb3277ee5bcd9a34f820c1abaead391bde",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Sustainability Commission Meeting",
@@ -56,15 +106,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c54e4737b90b35e6ea21690a3f9c93e27ab64d442938597d6f5ae65239569e65",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting (Live)",
@@ -78,15 +128,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "157d64fc8a5a799d5789e239bc86c0d90bdffc86e5f6175b9421911d82e82fb5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting (Live)",
@@ -100,15 +150,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1d4acc4848e2c508fe633d0324ac776962b6e90475962dd6c8efbb843684af2e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee Meeting (Live)",
@@ -122,15 +172,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "54d0e873b67782820b96ea1b49e812480d135cecb550d99bd0f13bd8ecec7cfd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Charter Revision Commission Meeting (Live)",
@@ -144,15 +194,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "36971e5b5c573759c8a5e5d124ac5b6f72f31a39db9b8d85e2006ac4bce48b1e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Charter Revision Commission Meeting (Live)",
@@ -166,15 +216,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b77acf52e439cbb5c9ecc40d515606e2f29007007ed07069aa9c754e2334ce1e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Traffic Committee Meeting (Live)",
@@ -188,15 +238,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "629abb52c0183e53899d94961fa6ad87b1397ac9d6baae8cf7da28e4d3d17e94",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Veterans Committee Meeting",
