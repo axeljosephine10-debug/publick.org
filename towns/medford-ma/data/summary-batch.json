@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01WejqGQ39DnUTJqsczraA98",
-  "sent_at": "2026-12-02T09:32:54+00:00",
+  "id": "msgbatch_01PrNvTm6YhDYQhZmf7QtCKd",
+  "sent_at": "2026-12-02T09:47:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "2bbe6d547d48c6e8ebf11032b4d61d1a5a185aa0631aa675f0e117849233675c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Facilities & Capital Planning Subcommittee Meeting",
         "date": "2026-12-04",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "9d4eff31e9bcfa35-51a06db9",
-        "sha256": "51a06db9b74bd47c82ae51c1e57371f074aea7b9e0428dc37a146bd1e7bc82b7",
-        "file": "9d4eff31e9bcfa35-51a06db9.pdf",
-        "source_url": "https://www.mps02155.org/fs/resource-manager/view/848ed5b6-511d-4347-ad14-d98c52bf4e00"
+        "sha256": "51a06db9b74bd47c82ae51c1e57371f074aea7b9e0428dc37a146bd1e7bc82b7"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "2f6ed9f356bc636c73aaab5d97a14f88b2f5a53976da2f758b53df67534cb249",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Regular Meeting",
         "date": "2026-12-01",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "civicclerk-1043",
-        "sha256": "21be61fdf61e11f3c179962bcc5ddcf169570de87bbd95fcc2849174806f9e11",
-        "file": "civicclerk-1043.pdf",
-        "source_url": "https://medfordma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1043,plainText=false)"
+        "sha256": "21be61fdf61e11f3c179962bcc5ddcf169570de87bbd95fcc2849174806f9e11"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0aecdd2b8484392b9a205ef20876d644afe782c45982e12522bf6668d2b467ea",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Joint Meeting of the Medford City Council and the Medford School Committee",
         "date": "2026-11-30",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "civicclerk-1037",
-        "sha256": "04afc96d17feff1bfa1e3611abdf32555ac6f302acd09312497569a6fb24ece8",
-        "file": "civicclerk-1037.pdf",
-        "source_url": "https://medfordma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1037,plainText=false)"
+        "sha256": "04afc96d17feff1bfa1e3611abdf32555ac6f302acd09312497569a6fb24ece8"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fe9adfdf53db945efb026af5a3c7ba2499ca4c28627224d5a17316fb73154549",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-11-30",
@@ -73,9 +95,7 @@
       },
       "doc": {
         "id": "c01a44b404a4be31-61491e26",
-        "sha256": "61491e26a12c40fa564ffad42bd0ea0f7e28b493b6dcd60e7fc7fc36d164c8d1",
-        "file": "c01a44b404a4be31-61491e26.pdf",
-        "source_url": "https://www.mps02155.org/fs/resource-manager/view/dfcd508b-a63b-4eb3-ba0d-ee6d30ddc343"
+        "sha256": "61491e26a12c40fa564ffad42bd0ea0f7e28b493b6dcd60e7fc7fc36d164c8d1"
       }
     }
   ]
