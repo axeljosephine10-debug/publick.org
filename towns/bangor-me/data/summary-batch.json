@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019sF3fujQxAhGos4ATYT6NH",
-  "sent_at": "2026-12-02T09:46:28+00:00",
+  "id": "msgbatch_01D8UfNkhoUao2bG5tH7akpR",
+  "sent_at": "2026-12-02T13:46:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,60 +11,38 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-12-01",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "82ee6374c67f7d778ffbfee75b1df7b7ad18720f8b8e6590c498b4e3be3033aa"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-vtKFh7R5Wvc",
+        "sha256": "35a500201cd7eb812afbc3d018c627129875d318e81595fc83ed62a2c79f5b6e",
+        "file": "youtube-vtKFh7R5Wvc.txt",
+        "source_url": "https://www.youtube.com/watch?v=vtKFh7R5Wvc"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a134e8956e26520f60cbcd33045a06e1072b2e5e3df93bd76d6bb3beefc01f0e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Commission on Cultural Development",
-        "date": "2026-12-04",
-        "body": "Commission on Cultural Development"
-      },
-      "doc": {
-        "id": "992",
-        "sha256": "d6dceee2d22785ef573059257b29c4186483c4d8b9eb20fb0615342c0905da28"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ff19119990a0074208707c4ec1ab50ea71e4216420c3db4adead725398796c36",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Workshop Meeting",
-        "date": "2026-12-02",
-        "body": "City Council Workshop"
-      },
-      "doc": {
-        "id": "993",
-        "sha256": "a17c56e5c06f6925911062bff2c7dea1b8b37d4503cecc7515b2b0ded22be2b8"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d8da73f4085532e902fbc722487395270a39c6124749f30ab2e4e1c5e0251c80",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Planning Board",
