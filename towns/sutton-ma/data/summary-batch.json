@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MjRXZdNkwwc2wwsHuT89ap",
-  "sent_at": "2026-12-02T09:12:38+00:00",
+  "id": "msgbatch_01DyzComfzufNTt1xQcw8zMC",
+  "sent_at": "2026-12-02T09:18:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-12-02",
-        "body": "Conservation Commission"
+      "source_hash": "52d4175a1c0e53f2dffacf1482edbf448d936a39ffd0d455b58e49a845ed93a8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "502-202611301334",
-        "sha256": "2a88aa2e9e6b46755b5baebfbf5df6c47306b808af6364afb5d973fb0a272eb4",
-        "file": "502-202611301334.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_12022026-502"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Zoning Board of Appeals",
-        "date": "2026-12-03",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "499-202611231119",
-        "sha256": "97470ecf7492aec9c69d93f3d12c6241db5ff7dfec5fb5f077ee823ab39a218c",
-        "file": "499-202611231119.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_12032026-499"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Cultural Council",
         "date": "2026-12-07",
@@ -56,16 +29,65 @@
       },
       "doc": {
         "id": "501-202611300857",
-        "sha256": "99b5f7c06d37a9574359ec5ab1ffddb6f1504dc2afeb886b269b2e552a92bbd6",
-        "file": "501-202611300857.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_12072026-501"
+        "sha256": "99b5f7c06d37a9574359ec5ab1ffddb6f1504dc2afeb886b269b2e552a92bbd6"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "33c1a802e39efb46532b8fd082d0234508df441c9fa7408f034c415fb0f9061d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-12-03",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "499-202611231119",
+        "sha256": "97470ecf7492aec9c69d93f3d12c6241db5ff7dfec5fb5f077ee823ab39a218c"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7e45c043816927571819f523b6faa49e1480a1624922d1dd974e9bee80cde086",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-12-02",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "502-202611301334",
+        "sha256": "2a88aa2e9e6b46755b5baebfbf5df6c47306b808af6364afb5d973fb0a272eb4"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d2f2863edb2a5b239f40e1bc737313db4cce2091a3500bf8180cffe58a373408",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors",
         "date": "2026-12-01",
@@ -73,16 +95,21 @@
       },
       "doc": {
         "id": "500-202611251111",
-        "sha256": "982222a6620dc35106db4211726d8c613b0d670b3bc9ffd3ec6a4620509069fb",
-        "file": "500-202611251111.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-500"
+        "sha256": "982222a6620dc35106db4211726d8c613b0d670b3bc9ffd3ec6a4620509069fb"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "aa7fd730a037890ccd643e8ed899d1745bb7f316f2cc2c992a0ec47fca5eec78",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors",
         "date": "2026-11-24",
@@ -90,16 +117,21 @@
       },
       "doc": {
         "id": "496-202611180934",
-        "sha256": "7527bf28317cbdb902ad05f0f7d9ea93df36444795a11ae12ddd9f56823752ae",
-        "file": "496-202611180934.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_11242026-496"
+        "sha256": "7527bf28317cbdb902ad05f0f7d9ea93df36444795a11ae12ddd9f56823752ae"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "77d71fdffd557f7eaa78ec28af655a11cae3a5df8a76ba59a8e4bee97a3e6e93",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health",
         "date": "2026-11-24",
@@ -107,16 +139,21 @@
       },
       "doc": {
         "id": "497-202611240942",
-        "sha256": "57458478eabbecb7ab17085c790a6a964b0822a25fdcbf107fe0c92247891f04",
-        "file": "497-202611240942.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_11242026-497"
+        "sha256": "57458478eabbecb7ab17085c790a6a964b0822a25fdcbf107fe0c92247891f04"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8eebf47d6d21a7f8506dbc10585bad9f71cfc797db7117bd6e4d769ccd440830",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-11-24",
@@ -124,9 +161,7 @@
       },
       "doc": {
         "id": "498-202611191317",
-        "sha256": "3b77c529edd1ea30e8b721131e80f6043cbd9ce6a93f90e568099f977c0dfe5e",
-        "file": "498-202611191317.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_11242026-498"
+        "sha256": "3b77c529edd1ea30e8b721131e80f6043cbd9ce6a93f90e568099f977c0dfe5e"
       }
     }
   ]
