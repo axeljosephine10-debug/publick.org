@@ -14,10 +14,18 @@
   "source_sha256": "98cc2dfdb07281ee0ec4d175e352ccb43b75a800b5cc77927adcd8e1fa88b1ec",
   "source_hash": "222f6d47c36e9dbbb1038c1a7d535f9f6edc4f710c19b6750359fd3af78fc4c2",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: Se agregó la palabra \"continuos\" (\"problemas mecánicos continuos\"), pero el inglés dice solamente \"mechanical issues\" en el resumen. Además, \"Main Street esté cerrada\" asigna género a una calle en inglés y no es un error, pero \"passports\" se dejó en inglés dentro de la oración en español.; items 3: \"passports\" quedó en inglés dentro de una oración en español; es el nombre de un tipo de vehículo, pero no se explicó ni se tradujo (por ejemplo, \"vehículos Passport\" como nombre de modelo).",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-02T04:18:45-05:00"
+  "generated_at": "2026-12-02T04:28:04-05:00",
+  "reviewed": [
+    "1e13d7bccc3d46e2",
+    "35a1e955273b00ed",
+    "41c0c453946f8642",
+    "475ee8c5a8bdf05b",
+    "602cfc89a7c3bb22",
+    "d7e3236ad0c285fe"
+  ]
 }
