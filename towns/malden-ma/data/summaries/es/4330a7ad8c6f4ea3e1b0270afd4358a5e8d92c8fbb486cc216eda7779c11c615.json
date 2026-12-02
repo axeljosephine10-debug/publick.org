@@ -7,10 +7,13 @@
   "source_sha256": "4330a7ad8c6f4ea3e1b0270afd4358a5e8d92c8fbb486cc216eda7779c11c615",
   "source_hash": "0a85398fc0d78aaf6f9ee7dcc6fbab91ea73bf1250d479cd1e97300d2c9e678a",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The English tells readers to check the city's posted agenda for the full list of business, because the scanned file could not be read. The Spanish says the full list is in the city's posted agenda, which states it as fact and drops the instruction. That is misleading, since the posted agenda is the very file that was blank.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-02T04:39:31-05:00"
+  "generated_at": "2026-12-02T04:46:40-05:00",
+  "reviewed": [
+    "274bf69dd514e5ec"
+  ]
 }
