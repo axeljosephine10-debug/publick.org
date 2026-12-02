@@ -23,12 +23,12 @@
   "source_sha256": "25ea663cca71bfe9b6e4bb5c59c2c668bee2216bd91fed3e91dc149afbf38e2e",
   "source_hash": "c14833fed6a18868a355ff5db7f6004e031380c472d43a3570a4d5ad6151c8bb",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "discussion 3: \"drop block schedule\" is a specific schedule name; the translation \"horario de bloques rotativos\" renames it as a rotating block schedule, which may mislead. Also \"quitaba\" (imperfect, was cutting) changes \"cut\" (past), minor. The main issue is the schedule name being changed.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-02T04:39:12-05:00",
+  "generated_at": "2026-12-02T04:59:09-05:00",
   "reviewed": [
     "06e79afaee9ae22c",
     "196d0b294f6df671",
@@ -38,6 +38,7 @@
     "8938b65dd2172d69",
     "a5bf4e76133959a3",
     "c58cb5d2e20a7a55",
+    "d6a62ee20d5f9fb5",
     "db7f4d7764a9501b",
     "e12d3e1a7cc880a3",
     "f45c738954cf4180"
