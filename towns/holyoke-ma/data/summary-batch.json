@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GPDT8Jkq4t7xN15uYQGMGM",
-  "sent_at": "2026-12-02T09:11:28+00:00",
+  "id": "msgbatch_01MqwDszJ8vyZFCkWHnBhEn2",
+  "sent_at": "2026-12-02T09:22:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "City Council Charter and Rules Committee Meeting",
-        "date": "2026-12-02",
-        "body": "City Council Charter and Rules Committee"
+      "source_hash": "42533aa4969e07d82ca1ca6490a27d7bb9b8bca492c5aa881ddaf47c5f13512f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "proudcity-50161-4a48a996",
-        "sha256": "4a48a99602ace7940c21638d7b122703be84cf2c5c2b77dd0afc91eb0292dd1d",
-        "file": "proudcity-50161-4a48a996.pdf",
-        "source_url": "https://www.holyoke.org/meetings/charter-and-rules-committee-meeting-december-2-2026/"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "License Board Meeting",
-        "date": "2026-12-02",
-        "body": "License Board"
-      },
-      "doc": {
-        "id": "proudcity-51412-ce25d40e",
-        "sha256": "ce25d40e117426d45a6a94bd09367d128fae85a396cf89584c982eb45e019696",
-        "file": "proudcity-51412-ce25d40e.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/11/nov-4-stamped-agenda-991cedf3.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-12-03",
@@ -56,16 +29,21 @@
       },
       "doc": {
         "id": "proudcity-51429-37975853",
-        "sha256": "37975853b36adf95f10f88ae000f355be2a90b9e77563f944779c9bd49631be0",
-        "file": "proudcity-51429-37975853.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/12/12-3-26-agenda.docx-90d512a1.pdf"
+        "sha256": "37975853b36adf95f10f88ae000f355be2a90b9e77563f944779c9bd49631be0"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "186db7095f9a8ea2c728a5bbe0a0a2ab10f9583207fbc20c5278d81ebf721972",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Development and Governmental Relations Committee Meeting",
         "date": "2026-12-03",
@@ -73,16 +51,21 @@
       },
       "doc": {
         "id": "proudcity-50969-1aa8ada1",
-        "sha256": "1aa8ada1ad3281c449b1197c4e15eafef2d4cd36b05fd9da7c14245625910e4a",
-        "file": "proudcity-50969-1aa8ada1.pdf",
-        "source_url": "https://www.holyoke.org/meetings/development-and-governmental-relations-committee-meeting-december-3-2026/"
+        "sha256": "1aa8ada1ad3281c449b1197c4e15eafef2d4cd36b05fd9da7c14245625910e4a"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fdd03cb45b21dbc4005883598c930f53f3d275fc0c1dc4287b91d2774cfdf59a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historical Commission Meeting",
         "date": "2026-12-03",
@@ -90,16 +73,43 @@
       },
       "doc": {
         "id": "proudcity-51405-9483d2d9",
-        "sha256": "9483d2d9fd77f7473e54c14741360c2c83095a45927c4e55f76c4c6ca0abed1b",
-        "file": "proudcity-51405-9483d2d9.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/11/holyoke-historical-commission-agenda-12.3.26-amended-stamped-fce62a36.pdf"
+        "sha256": "9483d2d9fd77f7473e54c14741360c2c83095a45927c4e55f76c4c6ca0abed1b"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "19bd02a5e2afe0ee6ccc4f1ac70ae5139552228efce5db6faabc2aa289559552",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Charter and Rules Committee Meeting",
+        "date": "2026-12-02",
+        "body": "City Council Charter and Rules Committee"
+      },
+      "doc": {
+        "id": "proudcity-50161-4a48a996",
+        "sha256": "4a48a99602ace7940c21638d7b122703be84cf2c5c2b77dd0afc91eb0292dd1d"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "44f34198a907fb217c0174e83798219569d3fb332d95e35c7a67b1ebd85422c0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-01",
@@ -107,16 +117,21 @@
       },
       "doc": {
         "id": "proudcity-49976-3c5a0a24",
-        "sha256": "3c5a0a2461339eb99e59f503b43f5c79be66fd5ea01177edb852b8b6f6d15e38",
-        "file": "proudcity-49976-3c5a0a24.pdf",
-        "source_url": "https://www.holyoke.org/meetings/holyoke-city-council-meeting-december-1-2026/"
+        "sha256": "3c5a0a2461339eb99e59f503b43f5c79be66fd5ea01177edb852b8b6f6d15e38"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "35f32b60a0a3c5376a57692151c083702805bd9365a7c846d5b1c384a3f3faae",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-12-01",
@@ -124,16 +139,21 @@
       },
       "doc": {
         "id": "proudcity-51350-c30f197a",
-        "sha256": "c30f197a4e07c048613bfd8ebd101b3cf57befede17de796a8cfc712bfa66014",
-        "file": "proudcity-51350-c30f197a.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/11/scan_brianna-tejada_2026-11-19-37e362f8.pdf"
+        "sha256": "c30f197a4e07c048613bfd8ebd101b3cf57befede17de796a8cfc712bfa66014"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "461d8a53607757319ad939648b45c32ff065575516263caead0807ec92f7e495",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Ordinance Committee Meeting",
         "date": "2026-11-30",
@@ -141,16 +161,21 @@
       },
       "doc": {
         "id": "proudcity-50021-d60d30f9",
-        "sha256": "d60d30f914b42e813812334bedf21a18efacd7ca720f950db1d9f3c8c2ed50c3",
-        "file": "proudcity-50021-d60d30f9.pdf",
-        "source_url": "https://www.holyoke.org/meetings/ordinance-committee-meeting-november-30-2026/"
+        "sha256": "d60d30f914b42e813812334bedf21a18efacd7ca720f950db1d9f3c8c2ed50c3"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ce09a4f00db9a0e0777e798d0331f7f9c3791cc30ccb4fda526c8c5fd2bcfce3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-11-24",
@@ -158,16 +183,21 @@
       },
       "doc": {
         "id": "proudcity-51376-566be352",
-        "sha256": "566be35225925a030650ffa3f81247154d5a1d7cb98b76c1e7fd0d2894aba530",
-        "file": "proudcity-51376-566be352.pdf",
-        "source_url": "https://www.holyoke.org/meetings/board-of-assessors-tax-classification-hearing-november-24-2026/"
+        "sha256": "566be35225925a030650ffa3f81247154d5a1d7cb98b76c1e7fd0d2894aba530"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6105ef5f63290e6444db061625d507a6356131150d201b9f5254b0cd7e7b3830",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
         "date": "2026-11-24",
@@ -175,16 +205,21 @@
       },
       "doc": {
         "id": "proudcity-49997-46aba650",
-        "sha256": "46aba6509dc733a8348ff980ccb1d5e9e1fb90109cf0439e73ca59c084f93d18",
-        "file": "proudcity-49997-46aba650.pdf",
-        "source_url": "https://www.holyoke.org/meetings/finance-committee-meeting-november-24-2026/"
+        "sha256": "46aba6509dc733a8348ff980ccb1d5e9e1fb90109cf0439e73ca59c084f93d18"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "5934eb4bd8b81460a312536907a5355857bb3e172c386b748a1ef2d52db8ffa9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Parks & Recreation Commission Meeting",
         "date": "2026-11-24",
@@ -192,9 +227,29 @@
       },
       "doc": {
         "id": "proudcity-51269-c265cb41",
-        "sha256": "c265cb41ccb6f729ce0f8426c4cc1654d9dfdb90687c209ef1b7ea276a426494",
-        "file": "proudcity-51269-c265cb41.pdf",
-        "source_url": "https://www.holyoke.org/meetings/holyoke-parks-recreation-commission-meeting-november-24-2026/"
+        "sha256": "c265cb41ccb6f729ce0f8426c4cc1654d9dfdb90687c209ef1b7ea276a426494"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ab9b601da41b287170b2ab63dc6a3e46db31196cfd3e43ae752fdca573560ecc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "License Board Meeting",
+        "date": "2026-11-04",
+        "body": "License Board"
+      },
+      "doc": {
+        "id": "proudcity-50957-ce25d40e",
+        "sha256": "ce25d40e117426d45a6a94bd09367d128fae85a396cf89584c982eb45e019696"
       }
     }
   ]
