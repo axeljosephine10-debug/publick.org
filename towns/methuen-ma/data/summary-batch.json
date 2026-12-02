@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018QDW8NbQ4w8PcrQ5ZCEYpW",
-  "sent_at": "2026-12-02T09:35:39+00:00",
+  "id": "msgbatch_01PeQ3hCr9qLULZtaFVif8fc",
+  "sent_at": "2026-12-02T09:52:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,95 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Methuen Lawrence Public Health Partnership Meeting",
-        "date": "2026-12-02",
-        "body": "Methuen Lawrence Public Health Partnership"
+      "source_hash": "b23cec58a2ae4a7f3b4364fac1ea6ce18a3a60944d379cf8d7500679f5e1431a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "1189",
-        "sha256": "01f992cefccdb6ab1ba43b99908dd437e04a7df1b4295187d8ba681e389e986a",
-        "file": "1189.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12022026-1189"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Assessors Meeting",
-        "date": "2026-12-03",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "1190",
-        "sha256": "ebefa9a91d4c3f60f4271dfc765994de456ee121962804e5d842561ece51e0fd",
-        "file": "1190.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1190"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Commission on Disability Meeting",
-        "date": "2026-12-03",
-        "body": "Commission on Disability"
-      },
-      "doc": {
-        "id": "1188",
-        "sha256": "32ae2c52713857f9fdf18ae7f34b4c3a97a25a6ecc3400960015881079d7eb30",
-        "file": "1188.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1188"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-03",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "1192",
-        "sha256": "ba2a93e85146a3198b6b54ce594e3f36ee66baad3817cee6928e8d134f68b343",
-        "file": "1192.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1192"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-03",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "1191",
-        "sha256": "2cd6b5bfaf00a0fb90fd8757e514ea8d19261eab3dc4c08dfb9d17696061a436",
-        "file": "1191.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12032026-1191"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "City Council Public Hearing",
         "date": "2026-12-07",
@@ -107,9 +29,117 @@
       },
       "doc": {
         "id": "1186",
-        "sha256": "5391acd3761900318af9f16e7655e483c7740bc30c2e863eb2e57552da7647ad",
-        "file": "1186.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12072026-1186"
+        "sha256": "5391acd3761900318af9f16e7655e483c7740bc30c2e863eb2e57552da7647ad"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "191544a37d9029529dfe7f23422845a3cc0d8dea9c813d0ac052fdc14dab1688",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-12-03",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "1190",
+        "sha256": "ebefa9a91d4c3f60f4271dfc765994de456ee121962804e5d842561ece51e0fd"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7229c1a192d55681679e73e27e9b02886a34235d4f1af734fc25d56fda933681",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Commission on Disability Meeting",
+        "date": "2026-12-03",
+        "body": "Commission on Disability"
+      },
+      "doc": {
+        "id": "1188",
+        "sha256": "32ae2c52713857f9fdf18ae7f34b4c3a97a25a6ecc3400960015881079d7eb30"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f6db3e7491ffc3f60faf7f8bd01e00944668a5a23b359cfaee3260d17ef427fa",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "1192",
+        "sha256": "ba2a93e85146a3198b6b54ce594e3f36ee66baad3817cee6928e8d134f68b343"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2fd696dcb6031578f54b677f67bba74b25c8ef29dc3898a2c6436d377bfe6bff",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "1191",
+        "sha256": "2cd6b5bfaf00a0fb90fd8757e514ea8d19261eab3dc4c08dfb9d17696061a436"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0648c703ac281d5a44b6cf9f6c3ccc2bbcfc210af274bb977378962002fc97d0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Methuen Lawrence Public Health Partnership Meeting",
+        "date": "2026-12-02",
+        "body": "Methuen Lawrence Public Health Partnership"
+      },
+      "doc": {
+        "id": "1189",
+        "sha256": "01f992cefccdb6ab1ba43b99908dd437e04a7df1b4295187d8ba681e389e986a"
       }
     }
   ]
