@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01La7krjzxedSC8N8pb4NShP",
-  "sent_at": "2026-12-02T09:25:20+00:00",
+  "id": "msgbatch_01EsZn7v4sCtheStBrVQ2DyZ",
+  "sent_at": "2026-12-02T09:44:25+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,59 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a384253877b6c69b40837c9e4b31335aeaf12725c3048aa996cca40c4fa8eb5f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic Preservation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Historic Preservation Commission"
-      },
-      "doc": {
-        "id": "civicclerk-10140",
-        "sha256": "6267fa6691a48caa940f0200fc9e5f87daee718bac6c519c6b600a1465cecee4"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "157d64fc8a5a799d5789e239bc86c0d90bdffc86e5f6175b9421911d82e82fb5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting (Live)",
-        "date": "2026-12-01",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "civicclerk-10136",
-        "sha256": "03e19d00a1d2362bd10f527becfe0f668d9d6b3ccc1d32999bac828701ef512b"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "015cc1507b04d123fcd0980531ac7677eebb2adf22f525025899d6b63ea18b7f",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Meeting (Live)",
@@ -74,50 +30,6 @@
       "doc": {
         "id": "civicclerk-video-4741",
         "sha256": "5eb09eea2d8e1259bd059c97d26d19f5b3698cddfa78196baa94336fbaedcc6e"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "5bc10ac5d9d2d672cc276581bd41c8231d0ccdac25ae87c5d86509dc32ac73ca",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee Meeting (Live)",
-        "date": "2026-12-01",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "civicclerk-video-4777",
-        "sha256": "8a7c1263cac6a95640022cc405d049e0d0aa5574db6b50092b8bb87a0ad81e23"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "629abb52c0183e53899d94961fa6ad87b1397ac9d6baae8cf7da28e4d3d17e94",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Veterans Committee Meeting",
-        "date": "2026-11-23",
-        "body": "Veterans Committee"
-      },
-      "doc": {
-        "id": "civicclerk-video-4974",
-        "sha256": "17b2f4e79c7255a148f8171e852a0d3847caa7b640d25d7497d50ddb9f9b141c"
       }
     }
   ]

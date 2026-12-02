@@ -31,10 +31,30 @@
   "source_sha256": "5eb09eea2d8e1259bd059c97d26d19f5b3698cddfa78196baa94336fbaedcc6e",
   "source_hash": "015cc1507b04d123fcd0980531ac7677eebb2adf22f525025899d6b63ea18b7f",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decision_titles 4: The English title is \"Housing Trust Fund agreement\", but the translation says \"Fondo de Vivienda Asequible\" (Affordable Housing Trust Fund). This adds a word that is not in the English title.; summary: \"Council\" is translated as \"El Concejo Municipal\", which is acceptable. However, \"Opportunity Zone\" is left in English in a Spanish sentence, and it is a program or designation that is not a name. It should be translated, for example \"Zona de Oportunidad\".; discussion 3: \"Opportunity Zone\" is left in English as the label and in the sentence. It should be translated as \"Zona de Oportunidad\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "22cce8937292d052",
-  "generated_at": "2026-12-02T04:25:13-05:00"
+  "generated_at": "2026-12-02T04:44:19-05:00",
+  "reviewed": [
+    "01eac1eb54b34a27",
+    "101ffe04cf1a3d3b",
+    "286952c5320c9e48",
+    "2a90fa60795c1516",
+    "2a9bb69356804983",
+    "3c20b31f56447d67",
+    "57a4bb8eb1c4bc3b",
+    "5c33dc99436a971d",
+    "6d421f675e77d811",
+    "854832c9aa8aec30",
+    "8b97872c2d946092",
+    "a5021a6db028ecb7",
+    "b42a4d0e6e0f9e5c",
+    "b788c2c4789068c5",
+    "b814999236fdbeb3",
+    "c2a064b89350d9fa",
+    "df2f2daf5166b3e4",
+    "f3379f6dc3216ab2"
+  ]
 }
