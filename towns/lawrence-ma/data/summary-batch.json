@@ -1,0 +1,99 @@
+{
+  "id": "msgbatch_01NUvq8HBLejsZb7QRodBBSn",
+  "sent_at": "2026-12-02T09:12:27+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Licensing Board Meeting",
+        "date": "2026-12-02",
+        "body": "Licensing Board"
+      },
+      "doc": {
+        "id": "2019-202611181811",
+        "sha256": "a7d98310ea4eb4be9b9e0309c99443fe6c1388162b6e264846e947babb959ee8",
+        "file": "2019-202611181811.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12022026-2019"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Lawrence Planning Board",
+        "date": "2026-12-02",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "2020-202611191220",
+        "sha256": "c89245c4a88481043d632f4dab9dd79a69d7558c64bc48fee343424eabd1eb6c",
+        "file": "2020-202611191220.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12022026-2020"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Lawrence School Committee - Regular Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "2024-202611301612",
+        "sha256": "6268b028b30629d9698bd32a728ec4d77a7dfd825f96e23097d5df492a139e07",
+        "file": "2024-202611301612.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12022026-2024"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Lawrence Housing Authority [LHA] - Public Hearing",
+        "date": "2027-01-12",
+        "body": "Lawrence Housing Authority"
+      },
+      "doc": {
+        "id": "2017-202611181808",
+        "sha256": "072a04d22c04b57a3edc39369cad69f1765de643d6706e793f792730d64f95e6",
+        "file": "2017-202611181808.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_01122027-2017"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-12-01",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "2023-202611301127",
+        "sha256": "95cd50a57155c6bc6eeb7e453d586f2db23f9ebfc0920cd8cec1439c434805bb",
+        "file": "2023-202611301127.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12012026-2023"
+      }
+    }
+  ]
+}
