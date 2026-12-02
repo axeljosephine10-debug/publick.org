@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01SuiVF8Ei39dpzdXQxADuUe",
-  "sent_at": "2026-12-02T09:13:50+00:00",
+  "id": "msgbatch_01Y6TkmeQVwKPQaxKDgnHxH9",
+  "sent_at": "2026-12-02T09:19:26+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "School Building Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Building Committee"
+      "source_hash": "4465847a27c6b00fae6a2f31a63efbd7afc355f064bd0533c1067674926763eb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "opengov-572275-ac2c50ed",
-        "sha256": "ac2c50ed0c070d1d0f5e4ad2b9df8d9dcd82a7aa733b687c04ba45ed9fa74328",
-        "file": "opengov-572275-ac2c50ed.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C8609%5C2026%5C572275.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of Canvassers Meeting",
         "date": "2026-12-03",
@@ -39,9 +29,29 @@
       },
       "doc": {
         "id": "opengov-572701-e15bdf73",
-        "sha256": "e15bdf7385fa04fb9c14b8f806ae4c8951691d215ea80480caf68953ea79593a",
-        "file": "opengov-572701-e15bdf73.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4049%5C2026%5C572701.pdf"
+        "sha256": "e15bdf7385fa04fb9c14b8f806ae4c8951691d215ea80480caf68953ea79593a"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0ad5178349efeec62b82787045dda4354defdc2def2d6f58c5849d14d92ffd66",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Building Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Building Committee"
+      },
+      "doc": {
+        "id": "opengov-572275-ac2c50ed",
+        "sha256": "ac2c50ed0c070d1d0f5e4ad2b9df8d9dcd82a7aa733b687c04ba45ed9fa74328"
       }
     }
   ]
