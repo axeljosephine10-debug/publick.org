@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Y6TkmeQVwKPQaxKDgnHxH9",
-  "sent_at": "2026-12-02T09:19:26+00:00",
+  "id": "msgbatch_01WuHFJGaC887bYLMvQwD1ih",
+  "sent_at": "2026-12-02T09:25:21+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4465847a27c6b00fae6a2f31a63efbd7afc355f064bd0533c1067674926763eb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Canvassers Meeting",
