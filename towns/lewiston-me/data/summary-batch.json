@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Win2NAvCsnNH8CKbsLgkvF",
-  "sent_at": "2026-12-02T06:05:46+00:00",
+  "id": "msgbatch_01K3YGFKMwRcU2HbZ9APYruH",
+  "sent_at": "2026-12-02T06:08:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,32 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 5,
-      "older": false,
-      "meeting": {
-        "title": "City Council Workshop & Meeting",
-        "date": "2026-12-01",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "cec4c440df4717bd55e8605a58e9c252f4bf254743b5dd1466a2515583a6a14d"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-3MMlaGpNlw4",
-        "sha256": "b1b38c3042475baaed0c892d1a1fa4b7b7fff8d8e490e5f0b593affbf80e5411",
-        "file": "youtube-3MMlaGpNlw4.txt",
-        "source_url": "https://www.youtube.com/watch?v=3MMlaGpNlw4"
-      }
-    },
-    {
-      "custom_id": "doc-1",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "3ce6f0f13ae3df15e1e5c8b823d38578944859534000da4b79332f526ffa3663",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Workshop & Meeting",
         "date": "2026-12-01",
@@ -44,16 +29,43 @@
       },
       "doc": {
         "id": "7045",
-        "sha256": "cec4c440df4717bd55e8605a58e9c252f4bf254743b5dd1466a2515583a6a14d",
-        "file": "7045.pdf",
-        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=7045"
+        "sha256": "cec4c440df4717bd55e8605a58e9c252f4bf254743b5dd1466a2515583a6a14d"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
       "older": false,
+      "source_hash": "608e7563a0d77fea5502c7d7655f90631d384ab652b672ff43ec9af98b4fce73",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Workshop & Meeting",
+        "date": "2026-12-01",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "youtube-3MMlaGpNlw4",
+        "sha256": "b1b38c3042475baaed0c892d1a1fa4b7b7fff8d8e490e5f0b593affbf80e5411"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0a4d4517aa775af5b22ae71ee499cf7909074ead7f75311901adb61280523bf8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Special Meeting",
         "date": "2026-11-24",
@@ -61,9 +73,7 @@
       },
       "doc": {
         "id": "7040",
-        "sha256": "c79fe1fbae47874dee2027b910c630155b98aa25549d7fedbbe0c56906d66a1b",
-        "file": "7040.pdf",
-        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=7040"
+        "sha256": "c79fe1fbae47874dee2027b910c630155b98aa25549d7fedbbe0c56906d66a1b"
       }
     }
   ]
