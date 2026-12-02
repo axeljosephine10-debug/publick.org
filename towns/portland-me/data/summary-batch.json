@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01ESqduNyTuYCtxW7Awx7vdy",
-  "sent_at": "2026-12-02T17:46:21+00:00",
+  "id": "msgbatch_01CSCHkV9KrrTTuif8Z1sEVn",
+  "sent_at": "2026-12-02T17:51:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,119 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "6e2db53551eaf633d584724b81318fba0cb2be446376e23ee1e5bf0466f8a799",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Public Education Meeting",
         "date": "2026-12-01",
-        "body": "Board of Public Education",
-        "agendas": [
-          {
-            "sha256": "8fd1950f06872aae65524aeaeab7ef7da5d297e5b54f69b5a32cb779964481ff"
-          },
-          {
-            "sha256": "8586fb8bca4312fccef024642eb4971cbe5b6a9dc9b1551ab66acdfeeb22cd3c"
-          },
-          {
-            "sha256": "caa7da9ff7070db7644f9820db17c8f282f096282a0cf6dd9f34ef18b45be3ae"
-          }
-        ]
+        "body": "Board of Public Education"
       },
       "doc": {
         "id": "youtube-rQSdFztZh7o",
-        "sha256": "a4d65ed7db6d7d8c5b9866df610fdf5d98d2197196fb430a9e0b76bf7e4e9b7d",
-        "file": "youtube-rQSdFztZh7o.txt",
-        "source_url": "https://www.youtube.com/watch?v=rQSdFztZh7o"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "572def9f5a7313170bbd8ffbde103893da8292567502f23149e88d1700d06ce0",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Portland Fish Pier Authority Board Meeting",
-        "date": "2026-12-03",
-        "body": "Portland Fish Pier Authority"
-      },
-      "doc": {
-        "id": "civicclerk-20726",
-        "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0153a7f6714940190d8f457657d5226fa0dfc8096cd03fd882c6e727d0f5ea36",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Public Education Policy Committee Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Public Education Policy Committee"
-      },
-      "doc": {
-        "id": "diligent-24540-b8021937",
-        "sha256": "b80219371a0d1e3605925bf3a5b2c1097a62671dd4e6e941821496a630b135c0"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b33ad5883b3e61f7995fb00305562978cf67a0786e06be9a4c784abff21b1ba9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Public Education Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Public Education"
-      },
-      "doc": {
-        "id": "diligent-24567-caa7da9f",
-        "sha256": "caa7da9ff7070db7644f9820db17c8f282f096282a0cf6dd9f34ef18b45be3ae"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "484b9ac15712c714c1c66694692b29cb387e6ccac3302facbc3a156d0b1af0a8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Public Education Meeting",
-        "date": "2026-11-24",
-        "body": "Board of Public Education"
-      },
-      "doc": {
-        "id": "diligent-24473-9ea72700",
-        "sha256": "9ea72700cee4322cf11589a70664a2b15a790780957798c9469060dafbf5d323"
+        "sha256": "a4d65ed7db6d7d8c5b9866df610fdf5d98d2197196fb430a9e0b76bf7e4e9b7d"
       }
     }
   ]
