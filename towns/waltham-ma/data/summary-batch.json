@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_014csrUKz95vPQhaQSJujPiW",
-  "sent_at": "2026-12-01T02:41:53+00:00",
+  "id": "msgbatch_01DkJAEh4SZxNhfkHwhApeQa",
+  "sent_at": "2026-12-02T09:16:56+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,67 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Survey & Planning Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Survey and Planning"
+      },
+      "doc": {
+        "id": "786",
+        "sha256": "be737190cfc405968c15b6358b2f66937f568ea42373eb614a71da1bd0147c35",
+        "file": "786.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12022026-786"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Waltham School Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "16NFI6fI7iQSrIqjoAIjFy7EoQvATVMcs-d1b8d971",
+        "sha256": "d1b8d9713cc55eb0304fa1485b26801ab9d742b570c9c2387284fcab48cfda5c",
+        "file": "16NFI6fI7iQSrIqjoAIjFy7EoQvATVMcs-d1b8d971.pdf",
+        "source_url": "https://drive.google.com/file/d/16NFI6fI7iQSrIqjoAIjFy7EoQvATVMcs/view?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-03",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "787",
+        "sha256": "cc0200ca39dbc659abb52286f7cb4e899a1e2a7d15c1cbb7f811a7c181160409",
+        "file": "787.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12032026-787"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a7a4bb98a461b5316ce3f7bbe1efe3237063e265041499126258ea23f6795656",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Waltham City Council Meeting",
