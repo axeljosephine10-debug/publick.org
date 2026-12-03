@@ -11,10 +11,14 @@
   "source_sha256": "8aafb58a3dfb1eb96870cf1621b11c4a84cf56f95115e189a60656b9268cb589",
   "source_hash": "51a5caa8ce8ab7558aa6fd8536c447441f472fcd4997527353bb71ecaafdf522",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"Principal\" means a school principal; \"directores de escuela\" gives the principals a gender (masculine plural). Gender-neutral wording such as \"la dirección de las escuelas\" or \"quienes dirigen las escuelas\" is needed. The same applies in the summary and items 1.; summary: \"los directores de escuela\" is masculine, though the English doesn't give the principals' gender. Also, \"Dr. Chmiel\" has no article, and \"de Dr. Chmiel\" leaves the title bare. The English gives no gender, so a neutral wording is needed, such as \"Chmiel, a cargo de ...\" or \"los puntos de referencia presentados por Dr. Chmiel\".; items 1: \"directores de escuela\" gives the principals a masculine gender that the English doesn't give.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "dfe3e38189624f78",
-  "generated_at": "2026-12-03T04:15:27-05:00"
+  "generated_at": "2026-12-03T04:22:43-05:00",
+  "reviewed": [
+    "54e2949310e54757",
+    "78f3ec3e2a24db62"
+  ]
 }

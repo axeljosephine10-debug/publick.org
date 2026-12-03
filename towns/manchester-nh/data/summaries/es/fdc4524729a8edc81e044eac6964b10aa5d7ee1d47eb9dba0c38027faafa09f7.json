@@ -29,10 +29,30 @@
   "source_sha256": "fdc4524729a8edc81e044eac6964b10aa5d7ee1d47eb9dba0c38027faafa09f7",
   "source_hash": "74d030264f293b02bdd47a63f70a0640b82ad16d1a8ddaf0ade4385f1a37bdaf",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decisions 1: The English amount \"17,000 five hundred sixty four dollars and thirty five cents\" is garbled. The translation keeps the garbled form (\"17,000 quinientos sesenta y cuatro dólares\") and doesn't give a clear figure, so it could mislead readers. It should be written as a single amount, such as $17,564.35, or flagged as unclear.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "dfe3e38189624f78",
-  "generated_at": "2026-12-03T04:15:27-05:00"
+  "generated_at": "2026-12-03T04:22:43-05:00",
+  "reviewed": [
+    "06858dd099267b89",
+    "08f03ec3ee75ca00",
+    "1f921517c171b5dd",
+    "217574a778838f20",
+    "26f877daa8caeb65",
+    "392a28608643090f",
+    "42bd6d4f5f4b783d",
+    "4fc0247da48217fb",
+    "59e39ee2b045cb86",
+    "6114907596be472d",
+    "66e8500e5b1e945b",
+    "7bf9749b8913c039",
+    "80c6c8ebf56334a9",
+    "853ca1d6a658e8ca",
+    "9f75a7eeec811429",
+    "a9c9af9645ce8554",
+    "d821ab8880c01ee0",
+    "dde27b958a4e0059"
+  ]
 }
