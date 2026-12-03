@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013WbCdHnwt6CUseHgcKUU9X",
-  "sent_at": "2026-12-02T13:49:23+00:00",
+  "id": "msgbatch_01CoDotAG8AFp8fdRkDkZf32",
+  "sent_at": "2026-12-03T09:30:27+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,33 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 6,
       "older": false,
-      "source_hash": "d8da73f4085532e902fbc722487395270a39c6124749f30ab2e4e1c5e0251c80",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "Planning Board",
-        "date": "2026-12-01",
+        "date": "2026-11-17",
         "body": "Planning Board"
       },
       "doc": {
-        "id": "991",
-        "sha256": "82ee6374c67f7d778ffbfee75b1df7b7ad18720f8b8e6590c498b4e3be3033aa"
+        "id": "agendacenter-985",
+        "sha256": "9c5067bb8efa975a303e572e7c641f955d959809b9311a6021bbb1cab4a5cee1",
+        "file": "agendacenter-985.pdf",
+        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Minutes/_11172026-985"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2e4439b9fa9f2fafc4cc5a7a00ea4de13962a5894ca760879440357ae63a5988",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board",

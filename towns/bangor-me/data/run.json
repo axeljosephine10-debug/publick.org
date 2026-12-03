@@ -1,46 +1,46 @@
 {
   "town": "bangor",
   "folder": "bangor-me",
-  "started_at": "2026-12-02T13:44:18+00:00",
-  "finished_at": "2026-12-02T13:48:26+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-03T09:28:34+00:00",
+  "finished_at": "2026-12-03T09:33:28+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 135.0
+      "seconds": 127.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 69.9
+      "seconds": 72.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 36.6
+      "seconds": 48.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.9
+      "seconds": 44.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "bangor",
-    "sources": "meetings",
-    "started_at": "2026-12-02T13:44:19+00:00",
+    "sources": "all",
+    "started_at": "2026-12-03T09:28:35+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 95.8,
+        "seconds": 100.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.9,
+        "seconds": 11.1,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 27 days ago; checked every 30 days"
+        "skipped": "checked 28 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,15 +207,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -257,6 +258,31 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 8.7,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 1.1,
+        "cadence": "continuous"
       }
     ]
   },
@@ -265,21 +291,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T08:44:19-05:00",
+      "updated_at": "2026-12-03T04:28:35-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-02T04:22:27-05:00",
+      "updated_at": "2026-12-03T04:30:32-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-02T04:22:35-05:00",
+      "updated_at": "2026-12-03T04:30:41-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -356,14 +382,13 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T13:51:18+00:00",
-  "full_fetch_at": "2026-12-02T09:25:08+00:00",
-  "data_bytes": 4632507,
-  "data_bytes_added": 1945880,
+  "last_good_at": "2026-12-03T09:33:28+00:00",
+  "full_fetch_at": "2026-12-03T09:33:28+00:00",
+  "data_bytes": 4643474,
+  "data_bytes_added": 1954368,
   "activity": {
     "boards": 37,
     "meetings_by_date": {
-      "2026-12-02": 3,
       "2026-12-04": 1,
       "2026-12-07": 4,
       "2026-12-08": 2,
@@ -375,25 +400,25 @@
     }
   },
   "fact_checks": {
-    "summaries": 95,
-    "ok": 75,
+    "summaries": 96,
+    "ok": 76,
     "failed": 18,
     "weak": 2,
     "unchecked": 0,
     "not_yet": 0,
     "held_back": 18,
     "entries_not_shown": 42,
-    "vote_counts_left_out": 42
+    "vote_counts_left_out": 44
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
+    "since": "2026-11-26",
+    "until": "2026-12-02",
     "held": 1,
-    "next_day": 0,
+    "next_day": 1,
     "steps": {
-      "summarized": 0,
+      "summarized": 1,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -401,23 +426,16 @@
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-12-01",
-        "board": "Planning Board",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      }
-    ]
+    "misses": []
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 83,
-    "boards": 27,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 86,
+    "boards": 29,
     "counts": {
       "no_documents": 2,
-      "no_minutes": 8,
+      "no_minutes": 9,
       "pairs": 0,
       "beside": 0
     },
@@ -434,6 +452,10 @@
     "no_minutes": [
       {
         "board": "City Council Workshop",
+        "meetings": 5
+      },
+      {
+        "board": "City Council Finance Committee",
         "meetings": 4
       },
       {
@@ -441,7 +463,7 @@
         "meetings": 3
       },
       {
-        "board": "City Council Finance Committee",
+        "board": "City Council Government Operations Committee",
         "meetings": 3
       },
       {
@@ -453,7 +475,7 @@
         "meetings": 2
       },
       {
-        "board": "City Council Government Operations Committee",
+        "board": "City Council Infrastructure Committee",
         "meetings": 2
       },
       {
@@ -471,11 +493,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 52,
-    "with_agenda": 48,
-    "share": 0.923,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 55,
+    "with_agenda": 49,
+    "share": 0.891,
     "boards_without_agendas": [
       {
         "board": "Bangor Water District Board of Trustees",
@@ -491,9 +513,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T08:24:01-05:00",
+    "at": "2026-12-03T04:24:03-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-02T08:24:01-05:00"
   },
   "officials": {
@@ -548,7 +570,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T13:51:18+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
