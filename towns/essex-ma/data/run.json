@@ -1,8 +1,8 @@
 {
   "town": "essex",
   "folder": "essex-ma",
-  "started_at": "2026-12-02T09:18:28+00:00",
-  "finished_at": "2026-12-02T09:21:38+00:00",
+  "started_at": "2026-12-03T09:11:04+00:00",
+  "finished_at": "2026-12-03T09:14:39+00:00",
   "engine": "v1.119.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 84.5
+      "seconds": 85.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 43.4
+      "seconds": 43.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 33.3
+      "seconds": 38.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.5
+      "seconds": 45.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "essex",
     "sources": "all",
-    "started_at": "2026-12-02T09:18:28+00:00",
+    "started_at": "2026-12-03T09:11:04+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 60.8,
+        "seconds": 55.9,
         "cadence": "continuous"
       },
       {
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.1,
+        "seconds": 21.9,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -184,7 +184,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -292,12 +292,12 @@
       }
     ]
   },
-  "stale": false,
+  "stale": true,
   "sources": [
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T04:18:28-05:00",
+      "updated_at": "2026-12-03T04:11:04-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -306,7 +306,7 @@
       "file": "meetings/page_status.json",
       "updated_at": "2026-11-30T21:41:45-05:00",
       "max_days": 2,
-      "stale": false
+      "stale": true
     },
     {
       "label": "Average tax bill (Mass. DLS)",
@@ -394,25 +394,25 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:40:53+00:00",
-  "full_fetch_at": "2026-12-02T09:21:38+00:00",
-  "data_bytes": 1471817,
-  "data_bytes_added": 20031,
+  "full_fetch_at": "2026-12-03T09:14:39+00:00",
+  "data_bytes": 1473907,
+  "data_bytes_added": -4792,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
-      "2026-12-02": 4,
       "2026-12-03": 1,
       "2026-12-07": 1,
       "2026-12-08": 2,
       "2026-12-09": 3,
       "2026-12-10": 2,
       "2026-12-11": 1,
-      "2026-12-14": 2
+      "2026-12-14": 2,
+      "2026-12-16": 2
     }
   },
   "fact_checks": {
-    "summaries": 57,
-    "ok": 53,
+    "summaries": 58,
+    "ok": 54,
     "failed": 3,
     "weak": 1,
     "unchecked": 0,
@@ -422,9 +422,9 @@
     "vote_counts_left_out": 4
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
-    "held": 1,
+    "since": "2026-11-26",
+    "until": "2026-12-02",
+    "held": 2,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -433,7 +433,7 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 2,
       "no_source": 0,
       "no_recordings": 0
     },
@@ -442,17 +442,22 @@
         "date": "2026-12-01",
         "board": "School Committee",
         "step": "not_found"
+      },
+      {
+        "date": "2026-12-02",
+        "board": "Planning Board",
+        "step": "not_found"
       }
     ]
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 88,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 92,
     "boards": 23,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 3,
+      "no_minutes": 4,
       "pairs": 0,
       "beside": 0
     },
@@ -460,7 +465,11 @@
     "no_minutes": [
       {
         "board": "Finance Committee",
-        "meetings": 3
+        "meetings": 4
+      },
+      {
+        "board": "Board of Public Works",
+        "meetings": 2
       },
       {
         "board": "Conservation Commission",
@@ -477,11 +486,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 64,
-    "with_agenda": 58,
-    "share": 0.906,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 68,
+    "with_agenda": 62,
+    "share": 0.912,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -492,7 +501,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T02:24:13-05:00",
+    "at": "2026-12-03T02:24:04-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-29T00:24:00-05:00"
@@ -510,34 +519,32 @@
     }
   },
   "agenda_actions": {
-    "agendas": 17,
-    "given": 16,
+    "agendas": 18,
+    "given": 12,
     "taken_away": 2,
-    "grouped": 1,
-    "counted": 8,
+    "grouped": 0,
+    "counted": 9,
     "one_action": 0,
     "shown": {
       "vote": 0,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
-      "information": 3,
-      "unstated": 3
+      "information": 0,
+      "unstated": 0
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
         "vote": 0,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 3,
-        "unstated": 3
+        "information": 0,
+        "unstated": 0
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:40:53+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
