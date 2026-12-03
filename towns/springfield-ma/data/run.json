@@ -1,46 +1,46 @@
 {
   "town": "springfield",
   "folder": "springfield-ma",
-  "started_at": "2026-12-02T09:46:13+00:00",
-  "finished_at": "2026-12-02T09:49:51+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-03T09:27:31+00:00",
+  "finished_at": "2026-12-03T09:31:26+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 81.5
+      "seconds": 90.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 55.1
+      "seconds": 56.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.5
+      "seconds": 46.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 5.1
+      "seconds": 40.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "springfield",
     "sources": "all",
-    "started_at": "2026-12-02T09:46:14+00:00",
+    "started_at": "2026-12-03T09:27:31+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 52.2,
+        "seconds": 69.9,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 19.8,
+        "seconds": 11.1,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -187,8 +187,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.8,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -213,9 +214,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -292,14 +292,14 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T04:46:14-05:00",
+      "updated_at": "2026-12-03T04:27:32-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee minutes (school district website)",
       "file": "meetings/sharpschool_status.json",
-      "updated_at": "2026-12-02T04:47:07-05:00",
+      "updated_at": "2026-12-03T04:28:42-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -388,26 +388,26 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T10:09:55+00:00",
-  "full_fetch_at": "2026-12-02T09:49:51+00:00",
-  "data_bytes": 2340886,
-  "data_bytes_added": 6631,
+  "last_good_at": "2026-12-03T09:31:26+00:00",
+  "full_fetch_at": "2026-12-03T09:31:26+00:00",
+  "data_bytes": 2367708,
+  "data_bytes_added": 25318,
   "activity": {
     "boards": 47,
     "meetings_by_date": {
-      "2026-12-02": 4,
-      "2026-12-03": 5,
-      "2026-12-07": 1,
-      "2026-12-08": 2,
+      "2026-12-03": 4,
+      "2026-12-07": 4,
+      "2026-12-08": 3,
       "2026-12-09": 3,
       "2026-12-10": 1,
       "2026-12-14": 1,
-      "2026-12-15": 1
+      "2026-12-15": 1,
+      "2026-12-16": 2
     }
   },
   "fact_checks": {
-    "summaries": 153,
-    "ok": 134,
+    "summaries": 156,
+    "ok": 137,
     "failed": 18,
     "weak": 1,
     "unchecked": 0,
@@ -417,9 +417,9 @@
     "vote_counts_left_out": 192
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
-    "held": 1,
+    "since": "2026-11-26",
+    "until": "2026-12-02",
+    "held": 2,
     "next_day": 1,
     "steps": {
       "summarized": 1,
@@ -428,16 +428,22 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 0,
+      "not_found": 1,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": []
+    "misses": [
+      {
+        "date": "2026-12-02",
+        "board": "Planning Board",
+        "step": "not_found"
+      }
+    ]
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 144,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 146,
     "boards": 42,
     "counts": {
       "no_documents": 1,
@@ -491,11 +497,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 97,
-    "with_agenda": 89,
-    "share": 0.918,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 101,
+    "with_agenda": 93,
+    "share": 0.921,
     "boards_without_agendas": [
       {
         "board": "Public Health Council",
@@ -511,7 +517,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T04:24:29-05:00",
+    "at": "2026-12-03T04:24:06-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-01T08:24:03-05:00"
@@ -522,12 +528,12 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 18,
-    "given": 18,
-    "taken_away": 7,
+    "agendas": 21,
+    "given": 42,
+    "taken_away": 8,
     "grouped": 2,
-    "counted": 6,
-    "one_action": 0,
+    "counted": 8,
+    "one_action": 1,
     "shown": {
       "vote": 3,
       "hearing": 2,
@@ -549,7 +555,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T10:09:55+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }

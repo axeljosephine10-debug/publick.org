@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018NFLyB8nwt8gX3z1bVtbnY",
-  "sent_at": "2026-12-02T10:08:02+00:00",
+  "id": "msgbatch_011xxpiobhhDhtoc6PSZBeiX",
+  "sent_at": "2026-12-03T09:28:56+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,101 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-12-07",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-25830",
+        "sha256": "f9f63a204b4e172263a7582cee88c757f0699d34c370cc58c2d8e89a8153881d",
+        "file": "civicclerk-25830.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25830,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Finance Committee Meeting",
+        "date": "2026-12-07",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25832",
+        "sha256": "05ad8e166791f917ef19e0f825afc2b12040cfd7a6813a9fb2547739de56d71e",
+        "file": "civicclerk-25832.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25832,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "General Government Subcommittee",
+        "date": "2026-12-07",
+        "body": "General Government Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25829",
+        "sha256": "05d6eaabf48b2d605dc9f3af5a7b0f77f67973661a36e65224ab1d1284a286db",
+        "file": "civicclerk-25829.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25829,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Joint HHS & Public Safety Subcommittee",
+        "date": "2026-12-07",
+        "body": "Public Safety Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25828",
+        "sha256": "cff1efc5267b5af725861926692143581eebf7363c0531c289f717ae22ae16da",
+        "file": "civicclerk-25828.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25828,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-12-08",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "civicclerk-25835",
+        "sha256": "230b03ea65b472c10fce7376dcdbc340a10fb9dc82d11459ab6fb48303cc0402",
+        "file": "civicclerk-25835.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25835,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bc77a248775a009d0408ff38d26f667bfeaf153d63f87b1ca4deb0d94722a716",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -34,15 +119,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "26363edd40841c08f533c9bfaf3e81cbd5d7851cb699a3316d0cac16c19e4728",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "() Historical Commission",
@@ -56,15 +141,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ad8a9c3530498664f9eb7ae94fc6b1babc589a8faa9581df53e8cf05c516ef5d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Springfield School Committee - SEZP Student Reps. & Regular Meeting",
@@ -78,15 +163,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "89ca61e71124893343d01d5d38d8b176f8899ef9e67833a5324872d76891a174",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Springfield School Committee - Special Meeting",
