@@ -24,10 +24,24 @@
   "source_sha256": "217a8c1ff36e8f09fbbe53ba821cb1598c6a7392c28e2a37a95373c9aaf1cba8",
   "source_hash": "dce6aa503de6efcec815773454c98e07b696e0600f7e476b091bfe0fd4fcb164",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decisions 3: The English says 'Police Department agreement' in the summary and 'Hamden Police Department' here, so 'Hamden' is fine. But the translation puts '(tabled)' in parentheses again after it already appeared in the summary; per the rules the English term should appear only the first time, then the Spanish alone.; decisions 1: '(consent agenda)' is repeated even though it already appeared in the summary; after the first time only the Spanish should be used.; decision_titles 3: The English title says 'Police Department' without 'Hamden'; the translation adds 'de Hamden'.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-03T04:23:11-05:00"
+  "generated_at": "2026-12-03T04:31:52-05:00",
+  "reviewed": [
+    "02bb415ff28dbaa9",
+    "10b176e2cb4a9662",
+    "18d73318a2f3a64e",
+    "2433517728353ecc",
+    "64c5313fe86f5955",
+    "6f6cdd03a519893a",
+    "705a15fcd9ec2c8c",
+    "79fa9944162cbed8",
+    "84de89328d05f256",
+    "a7c3ead47bbf1ac9",
+    "eebbb1bb7c9abac3",
+    "ff8ac9caceb3d7e8"
+  ]
 }
