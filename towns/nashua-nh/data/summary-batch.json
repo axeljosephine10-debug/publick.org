@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GW7LGXkupiHxf3Wsi7Ck1X",
-  "sent_at": "2026-12-02T09:53:35+00:00",
+  "id": "msgbatch_01W9MyGydRy6NA4H62tuRMSj",
+  "sent_at": "2026-12-03T09:22:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,84 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Greater Nashua Revolving Loan Fund",
+        "date": "2026-12-07",
+        "body": "Greater Nashua Revolving Loan Fund"
+      },
+      "doc": {
+        "id": "civicclerk-15188",
+        "sha256": "12e0e2e1e60ff5ef6640db2789731e477f1e3882b705b221b56ba751c0d0b79d",
+        "file": "civicclerk-15188.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15188,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Mine Falls Advisory Committee",
+        "date": "2026-12-07",
+        "body": "Mine Falls Park Advisory Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15177",
+        "sha256": "9f62e9208d7360d016351b18fd20cb922e3e77e1518629e91227846ee579d234",
+        "file": "civicclerk-15177.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15177,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Committee on Infrastructure",
+        "date": "2026-12-01",
+        "body": "Committee on Infrastructure"
+      },
+      "doc": {
+        "id": "civicclerk-15173",
+        "sha256": "dd0a4e4e1d8cd66631992e442bf119cfb05520fbbc74a15985e45a1721820457",
+        "file": "civicclerk-15173.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15173,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Nashua Housing and Redevelopment Authority",
+        "date": "2026-10-16",
+        "body": "Nashua Housing and Redevelopment Authority"
+      },
+      "doc": {
+        "id": "civicclerk-15171",
+        "sha256": "eb9f54626871ebb71b31026e99dc49bf71109bae940d01e1c3571996d279fbb1",
+        "file": "civicclerk-15171.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15171,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d3415b0960e1e741373afa14ea6889ef6b4175f1e16383a9ec655c922b8f4efb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",
@@ -34,15 +102,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4430e3e7a2de11beda01f25ade1613ee44d536241cd6722464b8064c418d4e44",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health",
