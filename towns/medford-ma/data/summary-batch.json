@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01FHeTw36PF7QQ2K9ztavcP3",
-  "sent_at": "2026-12-03T09:36:36+00:00",
+  "id": "msgbatch_01XHVopfgqfhJVgdogVw9e8D",
+  "sent_at": "2026-12-03T09:42:46+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7e81079c0c55e8211c6ab20cee9e3758c8d351cea293e5dd5fa696d1c0fa3e56",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Regular Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "248d89e3d0b05094149381ed33fe9a77a84033a255cbf72486c999322a4f6dd8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council Resident Services & Public Engagement Committee Meeting",
