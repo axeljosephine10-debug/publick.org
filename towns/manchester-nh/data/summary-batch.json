@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01V89U4ggBGH3XpWEWAjXo58",
-  "sent_at": "2026-12-03T06:03:05+00:00",
+  "id": "msgbatch_01HNJyEwDrwGjhH6eerNmuLt",
+  "sent_at": "2026-12-03T06:10:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,78 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Planning Board Public Hearings",
-        "date": "2026-12-03",
-        "body": "Planning Board"
+      "source_hash": "367e00e9ec66eca14b0a70eb8a2a7339c80d72a9f80fe2e714b19544784dca80",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "dnn-bb118052201d9a90",
-        "sha256": "344a19a768af7a857c2d73714cc97402b7838a7c9b8aeaa861e4056658ed95b2",
-        "file": "dnn-bb118052201d9a90.pdf",
-        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/pcd/BoardsCommissions/PlanningBoard/Agendas2/2026-12-03_PB_AGENDA_REV._12.2.26.PDF?ver=2026-12-02-111744-000"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
-        "date": "2026-12-08",
-        "body": "School Committee Strategic Plan Ad Hoc Committee"
-      },
-      "doc": {
-        "id": "78176ab2f1e187c8-8aafb58a",
-        "sha256": "8aafb58a3dfb1eb96870cf1621b11c4a84cf56f95115e189a60656b9268cb589",
-        "file": "78176ab2f1e187c8-8aafb58a.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/7d0814f1-174a-40fe-8df7-cda57ad8d635/2026-12-8-Strategic-Plan-Ad-Hoc-Committee-Agenda.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Special Committee on Athletics Meeting",
-        "date": "2026-12-09",
-        "body": "Special Committee on Athletics"
-      },
-      "doc": {
-        "id": "527f8846a3c21709-4a467f1a",
-        "sha256": "4a467f1a0417fe04f11b0e4151aa4dff506cc362c6ccb63616e8295d2bfba998",
-        "file": "527f8846a3c21709-4a467f1a.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/b8083fa5-8bde-4e76-902a-4b8bcd46e492/2026-12-9-Athletics-Agenda.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Special Committee on Education Legislation Meeting",
-        "date": "2026-12-09",
-        "body": "Special Committee on Education Legislation"
-      },
-      "doc": {
-        "id": "a58252014f3cd001-466f723d",
-        "sha256": "466f723d9745b4b5e266fa38666a53afc04c22bac3fed95f0a3859cce67e4aec",
-        "file": "a58252014f3cd001-466f723d.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/f687b114-8722-4743-9547-eb1d3dc4c9a7/2026-12-9-Education-Legislation-Agenda.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "ZBA Public Hearing",
         "date": "2026-12-10",
@@ -90,151 +29,108 @@
       },
       "doc": {
         "id": "dnn-9c2bd034aab786bb",
-        "sha256": "ac8fc7cc4c7f89b0d01369c6735c598a87b972c715d28b6e75ed3fb5ad9bb8b9",
-        "file": "dnn-9c2bd034aab786bb.pdf",
-        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/pcd/PCDshare/2026-12-10 ZBA Agenda.pdf?ver=2026-12-02-110928-183"
+        "sha256": "ac8fc7cc4c7f89b0d01369c6735c598a87b972c715d28b6e75ed3fb5ad9bb8b9"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "recording",
-      "version": 5,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "Board of Mayor and Aldermen",
-        "date": "2026-12-01",
-        "body": "Board of Mayor and Aldermen",
-        "agendas": [
-          {
-            "sha256": "9319d8c809af8dfba69cec26352f552be292e436f182027b0c5e73e96e4e21f0"
-          }
-        ]
+      "source_hash": "07d19299c2a7204a33a15c1409a51f216938aa627735994d1adc033a20c27ca8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "castus-6b109ce1f4dfda0002e07c7f",
-        "sha256": "a0c072f4c24e1c9b2a094fe390598e710541643643563f5abfe3d41f9a3d8448",
-        "file": "castus-6b109ce1f4dfda0002e07c7f.txt",
-        "source_url": "https://cloud.castus.tv/vod/#/manchestertv/video/6b109ce1f4dfda0002e07c7f"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "recording",
-      "version": 5,
-      "older": false,
-      "meeting": {
-        "title": "Committee on Community Improvement",
-        "date": "2026-12-01",
-        "body": "Committee on Community Improvement",
-        "agendas": [
-          {
-            "sha256": "5deac588cd0693ca61049f9c91943fee13287293fe0cb3004006899047bfd8c6"
-          }
-        ]
-      },
-      "doc": {
-        "id": "castus-6b1090f78f05d000027a390a",
-        "sha256": "fdc4524729a8edc81e044eac6964b10aa5d7ee1d47eb9dba0c38027faafa09f7",
-        "file": "castus-6b1090f78f05d000027a390a.txt",
-        "source_url": "https://cloud.castus.tv/vod/#/manchestertv/video/6b1090f78f05d000027a390a"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Board of Mayor and Aldermen",
-        "date": "2026-11-17",
-        "body": "Board of Mayor and Aldermen"
-      },
-      "doc": {
-        "id": "civicclerk-5450",
-        "sha256": "c299c848c6fd0ece2803ac09afad3802cc7925ce202f456f1d93bd8dc34edb62",
-        "file": "civicclerk-5450.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5450,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
       "meeting": {
         "title": "Special Committee on Athletics Meeting",
-        "date": "2026-11-12",
+        "date": "2026-12-09",
         "body": "Special Committee on Athletics"
       },
       "doc": {
-        "id": "ff3206621ced37c4-6db7f2c6",
-        "sha256": "6db7f2c60b448b3b9f2241c251fabe5cedaaab5bc723283776d83b8dfa2afbb0",
-        "file": "ff3206621ced37c4-6db7f2c6.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/44c9a2af-a809-4c89-b3b3-ae1cd8ddd4aa/2026-11-12-Sp-Athletics-Minutes.pdf?disposition=inline"
+        "id": "527f8846a3c21709-4a467f1a",
+        "sha256": "4a467f1a0417fe04f11b0e4151aa4dff506cc362c6ccb63616e8295d2bfba998"
       }
     },
     {
-      "custom_id": "doc-9",
-      "kind": "minutes",
-      "version": 6,
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "meeting": {
-        "title": "School Committee Finance and Facilities Committee Meeting",
-        "date": "2026-11-10",
-        "body": "School Committee Finance and Facilities Committee"
+      "source_hash": "c153b40cacccb8f1d2f76502ef75929249c057b07d6952d59f47328109323057",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "2cbd1d983ef88b85-7dacfe52",
-        "sha256": "7dacfe524e259450fb753fb1e423a08fbb5688144692487145be88ab5cd492fb",
-        "file": "2cbd1d983ef88b85-7dacfe52.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/d6190264-fcd3-4e51-adb4-ede0d07511ab/2026-11-10-Finance-and-Facilities-Minutes.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
       "meeting": {
         "title": "Special Committee on Education Legislation Meeting",
-        "date": "2026-11-10",
+        "date": "2026-12-09",
         "body": "Special Committee on Education Legislation"
       },
       "doc": {
-        "id": "dd8b9baaf39d53dc-fb4c2157",
-        "sha256": "fb4c21572d7b03aa2d78d934871946642c4fa54809e93d8cd667798f518468d4",
-        "file": "dd8b9baaf39d53dc-fb4c2157.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/17af1b2e-7ebf-42d5-a63a-2a837a31732d/2026-11-10-Education-Legislation-Minutes.pdf?disposition=inline"
+        "id": "a58252014f3cd001-466f723d",
+        "sha256": "466f723d9745b4b5e266fa38666a53afc04c22bac3fed95f0a3859cce67e4aec"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "51a5caa8ce8ab7558aa6fd8536c447441f472fcd4997527353bb71ecaafdf522",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
-        "date": "2026-11-24",
+        "date": "2026-12-08",
         "body": "School Committee Strategic Plan Ad Hoc Committee"
       },
       "doc": {
-        "id": "d2c85ef60a035d54-1dc3c704",
-        "sha256": "1dc3c704eb1e630956b9b757f31d8d9624f008411050383ccbbe2b6ea58b0761",
-        "file": "d2c85ef60a035d54-1dc3c704.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/96e34f58-4114-445f-ae8b-33561f75f9bd/2026-11-24-Strategic-Plan-Agenda.pdf?disposition=inline"
+        "id": "78176ab2f1e187c8-8aafb58a",
+        "sha256": "8aafb58a3dfb1eb96870cf1621b11c4a84cf56f95115e189a60656b9268cb589"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "61befef86342321831203d7293777c08f03ae6b300e54dc961b924ed3deb7a7b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Planning Board Public Hearings",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "dnn-bb118052201d9a90",
+        "sha256": "344a19a768af7a857c2d73714cc97402b7838a7c9b8aeaa861e4056658ed95b2"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a352014b94d9b637077b1895694a56dbd7a00ccea4bfa626655fd255d2c0add0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Mayor and Aldermen",
@@ -247,38 +143,38 @@
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "eb7f490957a70d12f4cbb9cd556e4aad139368722ec411f0b1831763684031fa",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "229b56c21a5797cf5857c56dea3fdd7222a2f46e3f1e475582b732e003085329",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Committee on Bills on Second Reading",
+        "title": "Board of Mayor and Aldermen",
         "date": "2026-12-01",
-        "body": "Committee on Bills on Second Reading"
+        "body": "Board of Mayor and Aldermen"
       },
       "doc": {
-        "id": "civicclerk-5424",
-        "sha256": "04dbc20f520e5e1384a30e056215538740b9aebca39fb73472b09bef2c0c6b0b"
+        "id": "castus-6b109ce1f4dfda0002e07c7f",
+        "sha256": "a0c072f4c24e1c9b2a094fe390598e710541643643563f5abfe3d41f9a3d8448"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "6da8c3ddd66dc8de08473c54657d4533330b5fa550f8e0303e0a0ed8a932a672",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "74d030264f293b02bdd47a63f70a0640b82ad16d1a8ddaf0ade4385f1a37bdaf",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Committee on Community Improvement",
@@ -286,21 +182,21 @@
         "body": "Committee on Community Improvement"
       },
       "doc": {
-        "id": "civicclerk-5427",
-        "sha256": "5deac588cd0693ca61049f9c91943fee13287293fe0cb3004006899047bfd8c6"
+        "id": "castus-6b1090f78f05d000027a390a",
+        "sha256": "fdc4524729a8edc81e044eac6964b10aa5d7ee1d47eb9dba0c38027faafa09f7"
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9e52ca73c50f65733b5c744c8e2b6c372b5284481e461a9bf471c8bc6afdd282",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Committee on Finance",
@@ -313,91 +209,113 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-9",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "fefb8a711f52e20402cab7c3dc32f910252b6ca54ed5bedae05b357ecb9e5b5a",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "2ef334a71025dfcd194c5d7d4be3a35861a19ed758e7c73323c27cb511d0df01",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Committee on Human Resources/Insurance",
-        "date": "2026-12-01",
-        "body": "Committee on Human Resources/Insurance"
-      },
-      "doc": {
-        "id": "civicclerk-5430",
-        "sha256": "6ad63bd5625857a622b3e0e4c8a3876ec5f9a1f2199be14d2197c91137f3f14b"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "20bbe79be777da1b6d43f7f7b16296d3a2031c6a4de37254ac689a6c333242dc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee on Public Safety, Health & Traffic",
-        "date": "2026-12-01",
-        "body": "Committee on Public Safety, Health & Traffic"
-      },
-      "doc": {
-        "id": "civicclerk-5436",
-        "sha256": "2c0223d211a441bb7b044ef949236ffc0038d4ef9ab8b975e3bb2d3bce5df1ad"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "477563bf0f294eeae54772e0df0a234cee6f3e8d05fc70e1ca778a089bc02038",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Committee on Energy Contracts & Related Activities",
-        "date": "2026-12-01",
-        "body": "Special Committee on Energy Contracts & Related Activities"
-      },
-      "doc": {
-        "id": "civicclerk-5439",
-        "sha256": "2dbf171d5d5c55e085b1d4252f815c9fbddf414d09a026881e26276ea7253fd3"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "422d653cb4ea0f5e6bd9edf96af400497920cc4f98d1739eb72c437a38843a88",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Heritage Commission",
+        "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
         "date": "2026-11-24",
-        "body": "Heritage Commission"
+        "body": "School Committee Strategic Plan Ad Hoc Committee"
       },
       "doc": {
-        "id": "dnn-1378c5dc4a35e615",
-        "sha256": "1cdb61e4c5e7b0fe97d1672a238ea5ea3035f14999e463e40a1284d745cbced4"
+        "id": "d2c85ef60a035d54-1dc3c704",
+        "sha256": "1dc3c704eb1e630956b9b757f31d8d9624f008411050383ccbbe2b6ea58b0761"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "ac8bea22e8089e97cf8236df3aeea70bb6c036a4b75a0cd15f874433fcfa37ab",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Mayor and Aldermen",
+        "date": "2026-11-17",
+        "body": "Board of Mayor and Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-5450",
+        "sha256": "c299c848c6fd0ece2803ac09afad3802cc7925ce202f456f1d93bd8dc34edb62"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "483725e21c625fdade896b72e663d76a82563658ccf191bbd5c0faed17b47bef",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Special Committee on Athletics Meeting",
+        "date": "2026-11-12",
+        "body": "Special Committee on Athletics"
+      },
+      "doc": {
+        "id": "ff3206621ced37c4-6db7f2c6",
+        "sha256": "6db7f2c60b448b3b9f2241c251fabe5cedaaab5bc723283776d83b8dfa2afbb0"
+      }
+    },
+    {
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "51bfb7b83e8cf6953711cd1573ccd6be65a4e6d7e104eb95a21e3464d732494c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Finance and Facilities Committee Meeting",
+        "date": "2026-11-10",
+        "body": "School Committee Finance and Facilities Committee"
+      },
+      "doc": {
+        "id": "2cbd1d983ef88b85-7dacfe52",
+        "sha256": "7dacfe524e259450fb753fb1e423a08fbb5688144692487145be88ab5cd492fb"
+      }
+    },
+    {
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "5d3081b08ce2dcc12e7f40a55787dfe5a66b00551406d1fe282f0dc67d4ffcfd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Special Committee on Education Legislation Meeting",
+        "date": "2026-11-10",
+        "body": "Special Committee on Education Legislation"
+      },
+      "doc": {
+        "id": "dd8b9baaf39d53dc-fb4c2157",
+        "sha256": "fb4c21572d7b03aa2d78d934871946642c4fa54809e93d8cd667798f518468d4"
       }
     }
   ]
