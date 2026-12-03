@@ -14,10 +14,20 @@
   "source_sha256": "a36a8da5ca95e6fdf22c901c2442c5c023819763feaaa93df383134dfd89d194",
   "source_hash": "ebf46552ccd04ce3f10c8edddf0736e33d8b32fcb3a429a512b3615a4998efa7",
   "check": "items 5: Advisors not in the translation",
-  "review": "not reviewed: the check failed",
+  "review": "items 3: 'Off Charles River Street' means the subdivision is located off that street. 'Con acceso desde Charles River Street' says it has access from the street, which adds a meaning not in the English.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-01T07:17:56-05:00"
+  "generated_at": "2026-12-03T04:30:26-05:00",
+  "review_retries": 1,
+  "reviewed": [
+    "22a3de7affe75a41",
+    "4927987a2b0a4e4e",
+    "925771459323ba6c",
+    "94f2d41a717751fb",
+    "a78932d498057401",
+    "d00cc784c3b44390",
+    "d01f2b7f55175ff6"
+  ]
 }

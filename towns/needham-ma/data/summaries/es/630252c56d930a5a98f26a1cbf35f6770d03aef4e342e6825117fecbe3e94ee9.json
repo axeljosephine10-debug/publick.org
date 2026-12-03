@@ -13,10 +13,16 @@
   "source_sha256": "630252c56d930a5a98f26a1cbf35f6770d03aef4e342e6825117fecbe3e94ee9",
   "source_hash": "8af20ff3d7a468baa76cc4400312e92cc29ebd778e6c457a9663651d6fbab0f8",
   "check": "items 4: Advisors not in the translation",
-  "review": "not reviewed: the check failed",
+  "review": "items 4: Se añadió «de la Junta de Planificación»: el inglés dice solo «Board members» (integrantes de la Junta), sin nombrar la Junta de Planificación.; items 1: «Major Project Site Plan Review» se tradujo de forma confusa como «Revisión Mayor del Plan del Proyecto de Sitio»; el nombre correcto es «Revisión del Plan del Sitio de un Proyecto Mayor». El orden de las palabras cambia el sentido.; items 3: «Inclusionary Zoning» se dejó en inglés dentro de una oración en español, cuando existe traducción: «zonificación inclusiva».; summary: «Large House Review» se dejó en inglés sin traducir; debería traducirse (p. ej., «Revisión de Casas Grandes»). Lo mismo ocurre en items 2.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-01T07:17:56-05:00"
+  "generated_at": "2026-12-03T04:30:26-05:00",
+  "review_retries": 1,
+  "reviewed": [
+    "6154b5482f814aaa",
+    "94f2d41a717751fb",
+    "d96514b7e18dd373"
+  ]
 }
