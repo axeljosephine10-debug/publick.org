@@ -1,46 +1,46 @@
 {
   "town": "gloucester",
   "folder": "gloucester-ma",
-  "started_at": "2026-12-02T09:29:21+00:00",
-  "finished_at": "2026-12-02T09:37:40+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-03T09:20:43+00:00",
+  "finished_at": "2026-12-03T09:27:29+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 177.2
+      "seconds": 221.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 109.7
+      "seconds": 107.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 42.1
+      "seconds": 36.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 24.8
+      "seconds": 38.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.1
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "gloucester",
     "sources": "all",
-    "started_at": "2026-12-02T09:29:21+00:00",
+    "started_at": "2026-12-03T09:20:43+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 115.0,
+        "seconds": 130.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.1,
+        "seconds": 1.3,
         "cadence": "continuous"
       },
       {
@@ -64,7 +64,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 20.0,
+        "seconds": 19.9,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.4,
+        "seconds": 29.5,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -178,17 +178,17 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -206,16 +206,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 24.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -238,7 +237,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 3.6,
         "cadence": "continuous"
       },
       {
@@ -246,7 +245,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -262,7 +261,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.9,
+        "seconds": 8.7,
         "cadence": "continuous"
       },
       {
@@ -279,7 +278,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.8,
+        "seconds": 1.2,
         "cadence": "continuous"
       }
     ]
@@ -289,42 +288,42 @@
     {
       "label": "Meetings calendar",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T04:29:21-05:00",
+      "updated_at": "2026-12-03T04:20:44-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-02T04:32:07-05:00",
+      "updated_at": "2026-12-03T04:24:15-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-02T04:32:16-05:00",
+      "updated_at": "2026-12-03T04:24:24-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Building permits (city Data Hub)",
       "file": "permits/permits.json",
-      "updated_at": "2026-11-26T04:19:28-05:00",
+      "updated_at": "2026-12-03T04:24:11-05:00",
       "max_days": 15,
       "stale": false
     },
     {
       "label": "School Committee documents (Google Drive)",
       "file": "meetings/drive_status.json",
-      "updated_at": "2026-12-02T04:31:21-05:00",
+      "updated_at": "2026-12-03T04:22:55-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-26T04:19:04-05:00",
+      "updated_at": "2026-12-03T04:23:46-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -372,7 +371,7 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-26T04:19:05-05:00",
+      "updated_at": "2026-12-03T04:23:46-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -406,25 +405,26 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T09:52:44+00:00",
-  "full_fetch_at": "2026-12-02T09:37:40+00:00",
-  "data_bytes": 11775393,
-  "data_bytes_added": 6758589,
+  "last_good_at": "2026-12-03T09:27:29+00:00",
+  "full_fetch_at": "2026-12-03T09:27:29+00:00",
+  "data_bytes": 11813932,
+  "data_bytes_added": 6732190,
   "activity": {
     "boards": 53,
     "meetings_by_date": {
-      "2026-12-02": 3,
       "2026-12-03": 3,
       "2026-12-07": 1,
       "2026-12-08": 4,
       "2026-12-09": 2,
       "2026-12-10": 3,
-      "2026-12-14": 2
+      "2026-12-14": 2,
+      "2026-12-15": 1,
+      "2026-12-16": 2
     }
   },
   "fact_checks": {
-    "summaries": 226,
-    "ok": 203,
+    "summaries": 231,
+    "ok": 208,
     "failed": 12,
     "weak": 4,
     "unchecked": 6,
@@ -434,9 +434,9 @@
     "vote_counts_left_out": 84
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
-    "held": 0,
+    "since": "2026-11-26",
+    "until": "2026-12-02",
+    "held": 1,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -445,17 +445,23 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 0,
+      "not_found": 1,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": []
+    "misses": [
+      {
+        "date": "2026-12-02",
+        "board": "School Committee",
+        "step": "not_found"
+      }
+    ]
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
+    "since": "2026-09-04",
+    "until": "2026-12-02",
     "held": 124,
-    "boards": 49,
+    "boards": 48,
     "counts": {
       "no_documents": 0,
       "no_minutes": 1,
@@ -491,11 +497,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 88,
-    "with_agenda": 81,
-    "share": 0.92,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 90,
+    "with_agenda": 83,
+    "share": 0.922,
     "boards_without_agendas": [
       {
         "board": "Sawyer Free Library Board",
@@ -511,7 +517,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T04:24:09-05:00",
+    "at": "2026-12-03T04:11:12-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-20T18:11:01-05:00"
@@ -522,44 +528,42 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 18,
-    "given": 75,
-    "taken_away": 7,
+    "agendas": 22,
+    "given": 88,
+    "taken_away": 13,
     "grouped": 5,
-    "counted": 14,
+    "counted": 15,
     "one_action": 0,
     "shown": {
-      "vote": 24,
+      "vote": 16,
       "hearing": 0,
-      "continued": 4,
+      "continued": 6,
       "referred": 16,
-      "information": 12,
-      "unstated": 16
+      "information": 10,
+      "unstated": 11
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 24,
+        "vote": 16,
         "hearing": 0,
-        "continued": 2,
+        "continued": 4,
         "referred": 16,
-        "information": 12,
-        "unstated": 14
+        "information": 10,
+        "unstated": 9
       }
     },
     "baseline": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 24,
+        "vote": 16,
         "hearing": 0,
-        "continued": 2,
+        "continued": 4,
         "referred": 16,
-        "information": 12,
-        "unstated": 14
+        "information": 10,
+        "unstated": 9
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:52:44+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
