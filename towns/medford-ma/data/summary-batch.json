@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PrNvTm6YhDYQhZmf7QtCKd",
-  "sent_at": "2026-12-02T09:47:10+00:00",
+  "id": "msgbatch_015iFmVtAjEbW6z7wyJ3T21W",
+  "sent_at": "2026-12-03T06:00:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,106 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "21be61fdf61e11f3c179962bcc5ddcf169570de87bbd95fcc2849174806f9e11"
+          }
+        ]
+      },
+      "doc": {
+        "id": "castus-6b107c05f94864000262e2fb",
+        "sha256": "60a87332b7c7dd1c189de6bfd1e8f0a21ecbfbb9fe805b2affafab9cecf943c4",
+        "file": "castus-6b107c05f94864000262e2fb.txt",
+        "source_url": "https://cloud.castus.tv/vod/#/medford/video/6b107c05f94864000262e2fb"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Council Public Works & Facilities Committee Meeting",
+        "date": "2026-11-18",
+        "body": "Council Public Works & Facilities Committee"
+      },
+      "doc": {
+        "id": "civicclerk-1058",
+        "sha256": "cf138ca45708770209bf57228fba3f2688d2ad19730fd0028817faa320ff9645",
+        "file": "civicclerk-1058.pdf",
+        "source_url": "https://medfordma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1058,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-11-17",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-1059",
+        "sha256": "c113727e3023d40a5f8ec48b84c83a0d8c4a6cc4e318d944b11c16d025f84742",
+        "file": "civicclerk-1059.pdf",
+        "source_url": "https://medfordma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1059,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-11-10",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-1060",
+        "sha256": "65ccd62360976399cd1293a4f6b7dfdf6215cb22397c09b676b5d2740c2a3a4c",
+        "file": "civicclerk-1060.pdf",
+        "source_url": "https://medfordma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1060,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Council Resident Services & Public Engagement Committee Meeting",
+        "date": "2026-11-04",
+        "body": "City Council Resident Services and Public Engagement Committee"
+      },
+      "doc": {
+        "id": "civicclerk-1056",
+        "sha256": "c16944e3902173153b5e1a35d7db75f144274e442fd8b2219fead81ab16698a6",
+        "file": "civicclerk-1056.pdf",
+        "source_url": "https://medfordma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1056,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2bbe6d547d48c6e8ebf11032b4d61d1a5a185aa0631aa675f0e117849233675c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Facilities & Capital Planning Subcommittee Meeting",
@@ -34,15 +124,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2f6ed9f356bc636c73aaab5d97a14f88b2f5a53976da2f758b53df67534cb249",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Regular Meeting",
@@ -56,15 +146,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0aecdd2b8484392b9a205ef20876d644afe782c45982e12522bf6668d2b467ea",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Joint Meeting of the Medford City Council and the Medford School Committee",
@@ -78,15 +168,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fe9adfdf53db945efb026af5a3c7ba2499ca4c28627224d5a17316fb73154549",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
