@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GAxHwBxHvk7vG1nuFTZND1",
-  "sent_at": "2026-12-03T09:31:51+00:00",
+  "id": "msgbatch_013DLoneUV7eEP1zUhCYMoQt",
+  "sent_at": "2026-12-03T09:38:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ac44e12a8868f4abff67101ecea724f82e3215ae26227c28d7ea34e13d7552e4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Water Supply Board Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "18b9e3c5e02ee955732ed6476a588d9ad3a2d74d9d372c949cc5febd0db64b69",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "26b98c8f8e2b93f549c0dc8db859202243b861583936b1673d8e15ff6d46d9d9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
@@ -82,33 +82,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "f23773bb2878e7d9f90244a4ef3d69a6448eecf50589a01f1ae15941466b5cc6",
+      "source_hash": "0b1334091080d37464ac4d9b70dc3d7773ad848c61290b150955082112bc9422",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of License Commissioners Meeting",
-        "date": "2026-11-24",
-        "body": "Board of License Commissioners"
-      },
-      "doc": {
-        "id": "opengov-572028-b4f81f23",
-        "sha256": "b4f81f2376242e92e5f9c3fab1ab34e54b4039ab8456f187374884ba4f7e5471"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0b1334091080d37464ac4d9b70dc3d7773ad848c61290b150955082112bc9422",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -121,16 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f8ba61d5befcfb60c7c670511c5eaa2467ce615414ee0b70b1844fcbbcfde935",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Canvassers Meeting",
@@ -143,16 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-5",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "45db4c58d04360a7fb84d4479af47843e7b716d86ea2f7090538c08fba1df85a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Canvassers Meeting",
@@ -165,16 +143,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2a40a3bdb8d0705e7c3e03263191042c28dda8bd4dbc574ad000a53148483330",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Canvassers Meeting",
@@ -187,16 +165,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b0a25d290cbbdb36e13e594b6d512c97b76e52ea6f6cff245452975fa5d02a36",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Advisory Commission on Arts and Culture Meeting",
