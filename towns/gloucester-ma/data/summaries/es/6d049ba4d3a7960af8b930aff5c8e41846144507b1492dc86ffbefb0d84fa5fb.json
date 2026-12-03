@@ -16,10 +16,20 @@
   "source_sha256": "6d049ba4d3a7960af8b930aff5c8e41846144507b1492dc86ffbefb0d84fa5fb",
   "source_hash": "641353d6a1ee3b74c93b29dd82fddf8a9b953a655f0db714578e4db094c8138b",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The translation turns \"EDIC\" into \"Corporación de Desarrollo Económico e Industrial\", which expands the acronym and is not in the English. EDIC is the name of the agency (Economic Development and Industrial Corporation), and this expansion is an addition to the source. Also \"el presentador\" gives the presenter a male gender, but the English doesn't give Tristan Cottarel's gender.; items 6: \"EDIC\" is expanded to \"Corporación de Desarrollo Económico e Industrial\", which adds a name the English does not give. The organization's name should stay as \"EDIC\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-03T04:23:16-05:00"
+  "generated_at": "2026-12-03T04:39:03-05:00",
+  "reviewed": [
+    "0e031a0445115af9",
+    "6335aec28153eec3",
+    "8902ca7100efa817",
+    "952a36f7ddcdaa58",
+    "b2eff56f5347004e",
+    "c090d4b2e40b58ff",
+    "d9d52d348fb2307a",
+    "ef43f82322a2cfd9"
+  ]
 }

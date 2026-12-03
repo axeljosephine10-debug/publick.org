@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01XeCccSg7VYaDvEr89d95BR",
-  "sent_at": "2026-12-03T09:23:43+00:00",
+  "id": "msgbatch_01SFyY7mght5SsEn9od1sCq5",
+  "sent_at": "2026-12-03T09:39:32+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,78 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Licensing Board Special Meeting",
-        "date": "2026-12-07",
-        "body": "Licensing Board"
+      "source_hash": "9b119a15be0ed5af049d3996e23e97fa257467caf510c1fa74f7c9cd835010b4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "20333",
-        "sha256": "252649f3354e528b38808ece6ce03f224d6490c51e7c2c2715ba6ba87762768f",
-        "file": "20333.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20333"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Cape Ann Public Health Alliance PHE Advisory Board Meeting",
-        "date": "2026-12-10",
-        "body": "Cape Ann Public Health Alliance PHE Advisory Board"
-      },
-      "doc": {
-        "id": "20280-8570dd01",
-        "sha256": "8570dd01a284c6328d7c1c9852e5761a23dc6a793ee267e6839402a41ac815b2",
-        "file": "20280-8570dd01.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20280"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-12-10",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "20334",
-        "sha256": "9c14d2cb092752aa1cacda973f82fac515bcb7fd01c5967143d8f67c74df6429",
-        "file": "20334.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20334"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "SFL Corporate Communications Committee",
-        "date": "2026-12-15",
-        "body": "SFL Corporate Communications Committee"
-      },
-      "doc": {
-        "id": "20335",
-        "sha256": "892220f7b47baf71006c2de826c981761b2a459840d0a7b62cc935e7fc99907d",
-        "file": "20335.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20335"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Traffic Commission Meeting",
         "date": "2026-12-17",
@@ -90,44 +29,86 @@
       },
       "doc": {
         "id": "20332",
-        "sha256": "4782ac4c4b26817be457c3e1413d0aad082745c5cbfb94fbe415a29d8d771774",
-        "file": "20332.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20332"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0e92f861055dd19a3c8b5a05cd3bfe9ca65bbeb96a8e23fb099beaffd5470371",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cape Ann Regional Cable Advisory Committee",
-        "date": "2026-12-14",
-        "body": "Cape Ann Regional Cable Advisory Committee"
-      },
-      "doc": {
-        "id": "20302",
-        "sha256": "ab3d8bbbcdc939530cb52da476a4b2e44f0849198fa255fa1435e1d334a72047"
+        "sha256": "4782ac4c4b26817be457c3e1413d0aad082745c5cbfb94fbe415a29d8d771774"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "dfedbfca48a4016492303adc98f0d46053cf25668b9cfa43e0bc1103054511d0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "SFL Corporate Communications Committee",
+        "date": "2026-12-15",
+        "body": "SFL Corporate Communications Committee"
+      },
+      "doc": {
+        "id": "20335",
+        "sha256": "892220f7b47baf71006c2de826c981761b2a459840d0a7b62cc935e7fc99907d"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "801d1803409f074eb06014e1a09c0aeca169e01d54b24aa12d6316d1d76ba068",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Cape Ann Public Health Alliance PHE Advisory Board Meeting",
+        "date": "2026-12-10",
+        "body": "Cape Ann Public Health Alliance PHE Advisory Board"
+      },
+      "doc": {
+        "id": "20280-8570dd01",
+        "sha256": "8570dd01a284c6328d7c1c9852e5761a23dc6a793ee267e6839402a41ac815b2"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1b5e9a39aa4c6e812982a277ae9a1986aa68f5ecb3acda44b69b8c3e95236957",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-12-10",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "20334",
+        "sha256": "9c14d2cb092752aa1cacda973f82fac515bcb7fd01c5967143d8f67c74df6429"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "17a637135d459772536f5ac8fd4691d1b8827a72f795dc812ea5e1d6ece6624e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Council on Aging Board Meeting",
@@ -140,16 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3ab8259ac9db51e076930e4e418a0a2ebc65fe6364d0d95b1c5647b0b74eb8b4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Assessors",
@@ -162,16 +143,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "641353d6a1ee3b74c93b29dd82fddf8a9b953a655f0db714578e4db094c8138b",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "EDIC Board Meeting",
@@ -184,60 +165,38 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "7f3cae64b3d4f1a1f59c246731ee23d3e22214eb781ba314a4c9e867e3a42cd0",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "e5df1483c43c2921e4988e38397a4be6b7ef03eec5b2afd5fd3dbe5075de4c25",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Budget & Finance Meeting",
-        "date": "2026-12-03",
-        "body": "City Council Budget & Finance Committee"
+        "title": "Licensing Board Special Meeting",
+        "date": "2026-12-07",
+        "body": "Licensing Board"
       },
       "doc": {
-        "id": "20311",
-        "sha256": "e19a722c33de517e88ea7211e45b727af97cb40455ec77d56ed585df7843dce5"
+        "id": "20333",
+        "sha256": "252649f3354e528b38808ece6ce03f224d6490c51e7c2c2715ba6ba87762768f"
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a0f911d7630fe795c6c11c0cba4d14e696fa1ad2ffd717a09717ff43acf2ac36",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-12-03",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "20329",
-        "sha256": "7dcee34df8d17106bc53549c2948babb1ab29d2980aff41f6f63a6a8fd0186cc"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7dbb74cc5bc8bc7bc89e44ea12024c8960f6d23a009ab16addf3cf81b90ddfad",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Planning Board Subcommittee",
@@ -250,82 +209,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "734ed2bd0e48be721253e5a97e15b77d3be86599faf8b0e26b57ebd8805ec0ae",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning & Development Meeting",
-        "date": "2026-12-02",
-        "body": "City Council Planning & Development Committee"
-      },
-      "doc": {
-        "id": "20324-62785ac6",
-        "sha256": "62785ac646be218d7dea25576f419b6cf109fe5c21916f19c76c3e013ae9f5cc"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "fb39c6e332b60d1893a02de846dd79d71ca00af44351bac809fb6b654ddfaa2b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "20318-a876a90c",
-        "sha256": "a876a90ce5fe3cfd4ecb8d8a57b744bfde98d723f3f42fdbddb06396df28b054"
-      }
-    },
-    {
       "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e2f273d4e5307d92a52c678f83e65b1b78a7dc0a8d596b9d9c36eb643ff4a7c9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Gloucester School Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "20303-806ffb09",
-        "sha256": "806ffb09908d734993355a5e3ce4b1e6913c643c9ee1d75568f918d6ff301ef4"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b0f22013b84bce5f75f551983b68876e6633b06df1f6ad659d1c8ec740b73bb9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Waterways Board",
@@ -338,38 +231,16 @@
       }
     },
     {
-      "custom_id": "tr-11",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "84649872a1dd2ed216937f4f9dba13107c0104c0d8360b405653a2e8a7fe9c99",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Commissioners of Trust Funds",
-        "date": "2026-11-30",
-        "body": "Board of Commissioners of Trust Funds"
-      },
-      "doc": {
-        "id": "20298",
-        "sha256": "ecc1fc9d0ceca647e51fd25d511f486feb3180004fb612bea1a38ff0df756278"
-      }
-    },
-    {
-      "custom_id": "tr-12",
-      "type": "review",
+      "custom_id": "tr-10",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1755cef9803a1ac0cfd1b3caac7ba84777c692f237b7c0377380dee557549a98",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Ordinances & Administration Meeting",
@@ -382,16 +253,16 @@
       }
     },
     {
-      "custom_id": "tr-13",
-      "type": "review",
+      "custom_id": "tr-11",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b807ae548dc6f591f9e1b09284f7feeb5c0aa99eb4ae15500ef0c3fcd876a6be",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Historical Commission",
@@ -404,16 +275,16 @@
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "review",
+      "custom_id": "tr-12",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c8c56c1e4525656b8ba5a9b20a4df3b83854fa731488caf008ebbc07885225bf",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Gloucester Contributory Retirement System Board",
@@ -426,16 +297,16 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "translation",
+      "custom_id": "tr-13",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4c895053ae7c6a386dce41a1c0e7dbc59744008d188c2d09804bd1e64be8b46a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Special Meeting",
@@ -448,16 +319,16 @@
       }
     },
     {
-      "custom_id": "tr-16",
-      "type": "review",
+      "custom_id": "tr-14",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "df3aaa0c0bd1e1424b3884054673ca85aebf0f78a323b4f81c56df61f422efc1",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -467,50 +338,6 @@
       "doc": {
         "id": "20291-1a44917c",
         "sha256": "1a44917c239a0393fded00f14c6a48965b20541b014c68e7d481f4594f15e0b2"
-      }
-    },
-    {
-      "custom_id": "tr-17",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "62989437c453481dbb67ba40f9656da1f7752edc6255f39426eb7f6531612f2e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Waterways Finance Committee",
-        "date": "2026-11-24",
-        "body": "Waterways Finance Committee"
-      },
-      "doc": {
-        "id": "20293",
-        "sha256": "2e569ba5cc6d6db2a7c8166ab3e4ed4841fa79f6d6a0e993cbf5862cd2d77691"
-      }
-    },
-    {
-      "custom_id": "tr-18",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "f6fe0f941da1397c8e8f20417a44c7591bbf958f481456d6ea066af516212c79",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Gloucester Historical Commission",
-        "date": "2026-10-26",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "20331",
-        "sha256": "8b0bf022f87adf8e3a6e0c57c39ea77a845eaf6faaf11081470824eb2a7b1123"
       }
     }
   ]
