@@ -1,0 +1,104 @@
+{
+  "id": "msgbatch_01Sm1sqhpBG2v3zQMcWY59k1",
+  "sent_at": "2026-12-03T17:52:05+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1D1jlI2prUl6uMt5nkNc7j-JYpQDtftLt-e83b2b65",
+        "sha256": "e83b2b65a58e0608322ffcda73b68ffc1752269659a9637bd1e9827552e6adbb",
+        "file": "1D1jlI2prUl6uMt5nkNc7j-JYpQDtftLt-e83b2b65.pdf",
+        "source_url": "https://drive.google.com/file/d/1D1jlI2prUl6uMt5nkNc7j-JYpQDtftLt/view?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Board of Survey & Planning Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Survey and Planning",
+        "agendas": [
+          {
+            "sha256": "be737190cfc405968c15b6358b2f66937f568ea42373eb614a71da1bd0147c35"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071545",
+        "sha256": "d7ffdd2e27650acc98f8637599dc2273851191ad1ff6c6ca08e6c013b778dc50",
+        "file": "telvue-1071545.txt",
+        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071545",
+        "parts": [
+          {
+            "file": "telvue-1071545.txt",
+            "title": "Board of Survey & Planning 12-2-26 Part 1",
+            "url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071545"
+          },
+          {
+            "file": "telvue-1071546.txt",
+            "title": "Board of Survey & Planning 12-2-26 Part 2",
+            "url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071546"
+          }
+        ]
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Waltham School Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "d1b8d9713cc55eb0304fa1485b26801ab9d742b570c9c2387284fcab48cfda5c"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071547",
+        "sha256": "fe2c61619231690ac437e580061bcfe75efcc6bdbf8d838af047ec8d2468eec6",
+        "file": "telvue-1071547.txt",
+        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071547"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Waltham School Committee Meeting",
+        "date": "2026-11-18",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1PUk364EwHg_T505F72z9aVHTuYw1Jjcs-bb5ce9e6",
+        "sha256": "bb5ce9e67556d706671ea69ff0a8297013308753dac50216ce17fdf5062210e9",
+        "file": "1PUk364EwHg_T505F72z9aVHTuYw1Jjcs-bb5ce9e6.pdf",
+        "source_url": "https://drive.google.com/file/d/1PUk364EwHg_T505F72z9aVHTuYw1Jjcs/view?usp=sharing"
+      }
+    }
+  ]
+}
