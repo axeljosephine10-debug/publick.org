@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017cMYn6nzigFEqY1oTzuiuS",
-  "sent_at": "2026-12-03T09:40:36+00:00",
+  "id": "msgbatch_01AKxNr8rpenpJHVuqekgrzR",
+  "sent_at": "2026-12-03T17:57:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,89 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Bicycle & Pedestrian Committee",
+        "date": "2026-12-09",
+        "body": "Bicycle & Pedestrian Committee"
+      },
+      "doc": {
+        "id": "493",
+        "sha256": "1efe94f17c3863d0865d5427df785e7b5a51d8d4668674990d240098679d8bc1",
+        "file": "493.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12092026-493"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "School Board Meeting",
+        "date": "2026-12-02",
+        "body": "School Board",
+        "agendas": [
+          {
+            "sha256": "0e51495ca69ea37eb5987972bd095a75deeb48b4dbe81c6c40cfd1d8335478b8"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-daVTD9ZUqrk",
+        "sha256": "284dea2ec7d94f89deac418c94c1e51eda5949057201d50a6f782bba53a9f837",
+        "file": "youtube-daVTD9ZUqrk.txt",
+        "source_url": "https://www.youtube.com/watch?v=daVTD9ZUqrk"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Bicycle & Pedestrian Committee",
+        "date": "2026-11-18",
+        "body": "Bicycle & Pedestrian Committee"
+      },
+      "doc": {
+        "id": "agendacenter-488",
+        "sha256": "09cf825e748104d89cb35b8243e8499b824b089fbb6bf7eb7cc32616c7102dae",
+        "file": "agendacenter-488.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Minutes/_11182026-488"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Board Meeting",
+        "date": "2026-11-18",
+        "body": "School Board"
+      },
+      "doc": {
+        "id": "f4747c146ef730be-fac51693",
+        "sha256": "fac5169374707f1dc4ea8e385dbf0956e39dc24a4d092b50c1a50b4b6d5279db",
+        "file": "f4747c146ef730be-fac51693.pdf",
+        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4049/Sbsd/89fc9be5-1471-4f61-b37e-6a8e61b1f077/11-18-26-School-Board-Meeting-Minutes---Approved.pdf?disposition=inline"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0a79e818362a1ed2aa144b7ccc5621c38f9ccde775713fd58303ab8f32beb298",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Sextons Committee Meeting",
@@ -34,15 +107,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "38549db9a70fa3d1374217506f3973de6f819f9aaa06d319c375a169f1078f6c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Communications Meeting",
@@ -56,15 +129,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "81c2479366a720f5344a27b365a092177fa68ba093272623c16a306db3a055e7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Development Review Board Meeting",
@@ -78,15 +151,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "1572074bb43d4543f941b99f4e5b46e32b7c2adaac18be2aa14b19807b98335f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Development Review Board Meeting",

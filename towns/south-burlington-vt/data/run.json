@@ -1,8 +1,8 @@
 {
   "town": "south-burlington",
   "folder": "south-burlington-vt",
-  "started_at": "2026-12-03T09:25:07+00:00",
-  "finished_at": "2026-12-03T09:28:21+00:00",
+  "started_at": "2026-12-03T17:55:44+00:00",
+  "finished_at": "2026-12-03T17:58:24+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 100.6
+      "seconds": 93.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 40.0
+      "seconds": 37.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 24.4
+      "seconds": 24.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 29.9
+      "seconds": 3.8
     },
     {
       "name": "Check live site",
@@ -39,8 +39,8 @@
   ],
   "update": {
     "town": "south-burlington",
-    "sources": "all",
-    "started_at": "2026-12-03T09:25:07+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-03T17:55:45+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 75.7,
+        "seconds": 70.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.0,
+        "seconds": 1.4,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.8,
+        "seconds": 7.1,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.5,
+        "seconds": 11.0,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -258,33 +258,6 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] in the config"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -293,14 +266,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-03T04:25:08-05:00",
+      "updated_at": "2026-12-03T12:55:45-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-03T04:26:34-05:00",
+      "updated_at": "2026-12-03T12:56:57-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -389,10 +362,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-03T10:06:56+00:00",
+  "last_good_at": "2026-12-03T17:58:24+00:00",
   "full_fetch_at": "2026-12-03T09:28:21+00:00",
-  "data_bytes": 1948220,
-  "data_bytes_added": 7468,
+  "data_bytes": 2011546,
+  "data_bytes_added": 11405,
   "activity": {
     "boards": 24,
     "meetings_by_date": {
@@ -405,8 +378,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 108,
-    "ok": 84,
+    "summaries": 112,
+    "ok": 88,
     "failed": 21,
     "weak": 3,
     "unchecked": 0,
@@ -493,10 +466,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-03T04:13:57-05:00",
+    "at": "2026-12-03T12:30:35-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-02T12:26:37-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-03T12:30:35-05:00"
   },
   "officials": {
     "checked_at": "2026-11-30T21:22:01-05:00",
@@ -505,25 +478,25 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 210,
+      "listed": 211,
       "baseline": 0,
       "rows": []
     }
   },
   "agenda_actions": {
-    "agendas": 5,
-    "given": 14,
+    "agendas": 6,
+    "given": 18,
     "taken_away": 2,
-    "grouped": 2,
-    "counted": 4,
+    "grouped": 3,
+    "counted": 5,
     "one_action": 0,
     "shown": {
       "vote": 6,
       "hearing": 1,
       "continued": 0,
       "referred": 0,
-      "information": 4,
-      "unstated": 1
+      "information": 8,
+      "unstated": 2
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
@@ -532,13 +505,11 @@
         "hearing": 1,
         "continued": 0,
         "referred": 0,
-        "information": 4,
-        "unstated": 1
+        "information": 8,
+        "unstated": 2
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-03T10:06:56+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
