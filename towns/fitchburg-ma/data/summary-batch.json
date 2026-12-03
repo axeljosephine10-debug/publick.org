@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018tXQb5TnuBSSZPryQ44qhq",
-  "sent_at": "2026-12-02T09:44:43+00:00",
+  "id": "msgbatch_01WNXPZAGakUhLAsf1yzWZct",
+  "sent_at": "2026-12-03T05:59:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,47 +11,59 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "270fd0ce93d9b61071568dcc656e17420f4b62c419ef4fd503bcc8bc248223c5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Board of Park Commissioners Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Park Commissioners"
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-03",
+        "body": "Cultural Council"
       },
       "doc": {
-        "id": "5502-202611251300",
-        "sha256": "5ea6babd2e09da5f90bd843a78225d73cc6cc63a6fff435a9b17db1f5bed2d51"
+        "id": "5497",
+        "sha256": "8e07aeca26f46b29b9c12872b997071f5776784da6072cf63ffab00e4763a729",
+        "file": "5497.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12032026-5497"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "recording",
+      "version": 5,
       "older": false,
-      "source_hash": "453c2b39d5f66dfeadca39493a36b92497e799634e0f58cdbd4f75bb53ade8d2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Conservation Commission",
+        "agendas": [
+          {
+            "sha256": "18eb902686e99ab4c1761eabf6e90e43e11f058a950c1e2b638b500746365a08"
+          }
+        ]
       },
+      "doc": {
+        "id": "telvue-1071459",
+        "sha256": "ca61d1c1792757fd6141ee0d68b203df2d7ee0c547b5e3b26d90dfcbb951c9b9",
+        "file": "telvue-1071459.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071459"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
       "meeting": {
         "title": "City Council Meeting",
-        "date": "2026-12-01",
+        "date": "2026-11-17",
         "body": "City Council"
       },
       "doc": {
-        "id": "telvue-1070972",
-        "sha256": "af1fa85f514c3e67d9600f7b7a1c80badc5df82a9ec4a71218a5e98c4ebeb8a1"
+        "id": "agendacenter-5485",
+        "sha256": "4994f0dc3281f3d98f2ffa50da0e727851af72ca0abf8ac90d531d7151815de0",
+        "file": "agendacenter-5485.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_11172026-5485"
       }
     }
   ]
