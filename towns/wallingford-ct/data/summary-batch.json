@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QhGLVaG1q8iXU6okqHnCjX",
-  "sent_at": "2026-12-03T17:51:26+00:00",
+  "id": "msgbatch_01KXihNXuMqtwV4GCnf8xqSc",
+  "sent_at": "2026-12-03T17:56:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,47 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "d59fa328690830a79d69f7a4e288c2fc3b3cd607322b9bd7b793ca91707bbe60",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Inland Wetlands & Watercourses Commission Meeting",
         "date": "2026-12-02",
-        "body": "Inland Wetlands & Watercourses Commission",
-        "agendas": [
-          {
-            "sha256": "635dcd30f1bed37dfdd1260aedd9f0eb695071449ba32e73807d62db80de241d"
-          }
-        ]
+        "body": "Inland Wetlands & Watercourses Commission"
       },
       "doc": {
         "id": "youtube-IAunxnkIU1k",
-        "sha256": "5d821de9c651e5c1d5541fffcb3b23531abd8fae40de4ef778dc2faade306465",
-        "file": "youtube-IAunxnkIU1k.txt",
-        "source_url": "https://www.youtube.com/watch?v=IAunxnkIU1k"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "caeb71b55eecc561b16863f42b705511dbdff6cf11e46f7c85b839edcef43500",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Utilities Commission Meeting",
-        "date": "2026-11-17",
-        "body": "Public Utilities Commission"
-      },
-      "doc": {
-        "id": "filelist-12295",
-        "sha256": "4cd49bbd8ddca52233de9b296fc10cd7a61b781780a4f19fd7b7654dbd53cecd"
+        "sha256": "5d821de9c651e5c1d5541fffcb3b23531abd8fae40de4ef778dc2faade306465"
       }
     }
   ]
