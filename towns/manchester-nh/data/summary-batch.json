@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01McVfRbUHApmYCTtR1BXLqW",
-  "sent_at": "2026-12-03T09:22:59+00:00",
+  "id": "msgbatch_017BEH4AyBSAk55NFsDG7vX4",
+  "sent_at": "2026-12-03T09:28:25+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "51a5caa8ce8ab7558aa6fd8536c447441f472fcd4997527353bb71ecaafdf522",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "229b56c21a5797cf5857c56dea3fdd7222a2f46e3f1e475582b732e003085329",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Mayor and Aldermen",
@@ -56,37 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "74d030264f293b02bdd47a63f70a0640b82ad16d1a8ddaf0ade4385f1a37bdaf",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Committee on Community Improvement",
-        "date": "2026-12-01",
-        "body": "Committee on Community Improvement"
-      },
-      "doc": {
-        "id": "castus-6b1090f78f05d000027a390a",
-        "sha256": "fdc4524729a8edc81e044eac6964b10aa5d7ee1d47eb9dba0c38027faafa09f7"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "51bfb7b83e8cf6953711cd1573ccd6be65a4e6d7e104eb95a21e3464d732494c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Finance and Facilities Committee Meeting",
