@@ -1,10 +1,10 @@
 {
-  "headline": "Informe del Secretario y financiero, revisión de las quejas y posible sesión ejecutiva.",
-  "summary": "Los asuntos pendientes y los asuntos nuevos también aparecen en la lista, sin detalles. Una sesión ejecutiva solo se realizaría si el abogado de la ciudad la recomienda.",
+  "headline": "Informe de la secretaría y financiero, revisión del estado de las quejas y posible sesión ejecutiva.",
+  "summary": "Los asuntos pendientes y los asuntos nuevos también aparecen en la lista, sin detalles. Una sesión ejecutiva solo se realizaría si la asesoría jurídica municipal la recomienda.",
   "items": [
-    "Informe del Secretario y financiero",
+    "Informe de la secretaría y financiero",
     "Revisión de quejas y estado de las quejas",
-    "Sesión ejecutiva, si la recomienda el abogado de la ciudad",
+    "Sesión ejecutiva, si la recomienda la asesoría jurídica municipal",
     "Asuntos pendientes",
     "Asuntos nuevos"
   ],
@@ -13,12 +13,12 @@
   "source_sha256": "130e608bde3e04af43bb6ae2806860674c86c7acce5ac5330af5e139f6daa90f",
   "source_hash": "48b1b99cbc39ad4703284fb5a955a454d42b62965846c0fdbf38cfafe2738030",
   "check": "ok",
-  "review": "headline: \"Informe del Secretario\" da un género que el inglés no indica. Debe decir \"informe de la secretaría\". Además, \"revisión de las quejas\" omite \"estado\" (status): debe ser \"revisión del estado de las quejas\".; summary: \"el abogado de la ciudad\" da un género que el inglés no indica (town attorney). Debe usar algo como \"la asesoría jurídica del pueblo\" o \"si la recomienda quien ejerce como abogado municipal\". También \"town\" se tradujo como \"ciudad\".; items 1: \"Secretario\" da un género que el inglés no indica. Debe decir \"Informe de la secretaría y financiero\".; items 3: \"el abogado de la ciudad\" da un género que el inglés no indica. Debe usar la oficina, por ejemplo \"la asesoría jurídica municipal\".",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-02T04:41:13-05:00",
+  "generated_at": "2026-12-03T04:08:26-05:00",
   "reviewed": [
     "0e031a0445115af9",
     "28d4967d97a5339a",
