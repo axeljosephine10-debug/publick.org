@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013JqYc3nCxv6cunMCm6kGG2",
-  "sent_at": "2026-12-03T06:00:45+00:00",
+  "id": "msgbatch_01Wz5N3jusWc7i6A5JDLWorY",
+  "sent_at": "2026-12-03T06:04:57+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Parks Commission",
-        "date": "2026-12-03",
-        "body": "Parks Commission"
+      "source_hash": "a3251ad7e8c99ddb12416265e13d87dc1e22f322958d990ef6bcd66af66bcb83",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-20735",
-        "sha256": "fbe9ed19aeb1420cfdef03a4ea5c5753971dc455471c437cdb0151d2816d2d38",
-        "file": "civicclerk-20735.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20735,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Hybrid Planning Board Meeting 12-8-2026",
         "date": "2026-12-08",
@@ -39,53 +29,51 @@
       },
       "doc": {
         "id": "civicclerk-20732",
-        "sha256": "fc67c527d98df56abf8f1e40d94dadfad5eb57bf2d07622bb9e401856b6b56f2",
-        "file": "civicclerk-20732.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20732,plainText=false)"
+        "sha256": "fc67c527d98df56abf8f1e40d94dadfad5eb57bf2d07622bb9e401856b6b56f2"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "recording",
-      "version": 5,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "d006931d8a27d26720f44359ea92584d2ce60cafe457f74f3bbcd6a5d2daf7d5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
-        "title": "Hybrid Historic Preservation Board Meeting 12-2-2026",
-        "date": "2026-12-02",
-        "body": "Historic Preservation Board",
-        "agendas": [
-          {
-            "sha256": "18e49cf592f1442081911f2b9bc9790ddf860ab057db090a35b7d16175645642"
-          }
-        ]
+        "title": "Parks Commission",
+        "date": "2026-12-03",
+        "body": "Parks Commission"
       },
       "doc": {
-        "id": "civicclerk-video-8465",
-        "sha256": "dac0df81f8e8b394b8c464adbd1d11e33f5ae690b94c9d35467fbf3943d689e5",
-        "file": "civicclerk-video-8465.txt",
-        "source_url": "https://portlandme.portal.civicclerk.com/event/8465/media"
+        "id": "civicclerk-20735",
+        "sha256": "fbe9ed19aeb1420cfdef03a4ea5c5753971dc455471c437cdb0151d2816d2d38"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
-      "source_hash": "6e2db53551eaf633d584724b81318fba0cb2be446376e23ee1e5bf0466f8a799",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "c0ba5e141e0c5c29f347b1464364b21143d22b211412480dc5a7bd7b37c3a6cf",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Board of Public Education Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Public Education"
+        "title": "Hybrid Historic Preservation Board Meeting 12-2-2026",
+        "date": "2026-12-02",
+        "body": "Historic Preservation Board"
       },
       "doc": {
-        "id": "youtube-rQSdFztZh7o",
-        "sha256": "a4d65ed7db6d7d8c5b9866df610fdf5d98d2197196fb430a9e0b76bf7e4e9b7d"
+        "id": "civicclerk-video-8465",
+        "sha256": "dac0df81f8e8b394b8c464adbd1d11e33f5ae690b94c9d35467fbf3943d689e5"
       }
     }
   ]
