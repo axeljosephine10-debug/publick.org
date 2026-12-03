@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LVnufmxiYdCnrxRvQysq1G",
-  "sent_at": "2026-12-02T09:51:36+00:00",
+  "id": "msgbatch_01A3QqT4ZE3bdxDheG2papnz",
+  "sent_at": "2026-12-03T06:03:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,42 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "015cc1507b04d123fcd0980531ac7677eebb2adf22f525025899d6b63ea18b7f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "City Council Meeting (Live)",
-        "date": "2026-12-01",
-        "body": "City Council"
+        "title": "Historic Preservation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Historic Preservation Commission"
       },
       "doc": {
-        "id": "civicclerk-video-4741",
-        "sha256": "5eb09eea2d8e1259bd059c97d26d19f5b3698cddfa78196baa94336fbaedcc6e"
+        "id": "civicclerk-10145",
+        "sha256": "af510503532b4fa5a28eac468744921709065e406aba883170dfcb1645ed79f7",
+        "file": "civicclerk-10145.pdf",
+        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10145,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting (Live)",
+        "date": "2026-12-02",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "f600af9cf177e8c884f045307ca853ed43567bf6f5de17447a8ca6db7bbdf6b9"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-4717",
+        "sha256": "770a60628801059477b80d115882207793fed10031a0abc90c4b169a51bd23c2",
+        "file": "civicclerk-video-4717.txt",
+        "source_url": "https://biddefordme.portal.civicclerk.com/event/4717/media"
       }
     }
   ]
