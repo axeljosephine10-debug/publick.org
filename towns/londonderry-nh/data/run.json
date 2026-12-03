@@ -1,46 +1,46 @@
 {
   "town": "londonderry",
   "folder": "londonderry-nh",
-  "started_at": "2026-12-03T09:07:22+00:00",
-  "finished_at": "2026-12-03T09:10:26+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-03T17:50:50+00:00",
+  "finished_at": "2026-12-03T17:53:43+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 71.1
+      "seconds": 69.8
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 53.8
+      "seconds": 57.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 23.3
+      "seconds": 39.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 28.9
+      "seconds": 4.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "londonderry",
-    "sources": "all",
-    "started_at": "2026-12-03T09:07:23+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-03T17:50:51+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 55.8,
+        "seconds": 56.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.4,
+        "seconds": 7.6,
         "cadence": "continuous"
       },
       {
@@ -188,8 +188,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -216,7 +217,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -258,33 +259,6 @@
         "error": null,
         "seconds": 0.4,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] in the config"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -293,7 +267,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-03T04:07:23-05:00",
+      "updated_at": "2026-12-03T12:50:52-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -382,10 +356,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-03T10:01:19+00:00",
+  "last_good_at": "2026-12-03T17:53:43+00:00",
   "full_fetch_at": "2026-12-03T09:10:26+00:00",
-  "data_bytes": 1739170,
-  "data_bytes_added": 6613,
+  "data_bytes": 1740074,
+  "data_bytes_added": 1527,
   "activity": {
     "boards": 33,
     "meetings_by_date": {
@@ -468,10 +442,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-03T02:24:10-05:00",
+    "at": "2026-12-03T12:24:11-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-02T12:29:54-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-03T12:24:11-05:00"
   },
   "officials": {
     "checked_at": "2026-11-30T04:11:59-05:00",
@@ -515,7 +489,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-03T10:01:19+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
