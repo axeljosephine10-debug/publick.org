@@ -2,9 +2,9 @@
   "headline": "Aprobado el acuerdo de servidumbre en 3360 Whitney Avenue y una enmienda al presupuesto para Desarrollo Económico y Comunitario.",
   "summary": "Los puntos aprobados en la agenda de consentimiento (consent agenda) incluyeron fondos de subvención de la Oficina Estatal de Primera Infancia, fondos para un centro para calentarse y una transferencia de $18,798 para Obras Públicas. Una moción para posponer el acuerdo de servidumbre no prosperó, 3 a 9. El acuerdo de la policía con Daigle Law Group, LLC fue pospuesto (tabled) para la próxima reunión.",
   "decisions": [
-    "Aprobada en la agenda de consentimiento (consent agenda), 12 a favor, 0 en contra, 1 abstención, una subvención de la Oficina Estatal de Primera Infancia y un contrato para que lo firme la alcaldía, del 1 de julio al 31 de diciembre de 2026.",
+    "Aprobada en la agenda de consentimiento, 12 a favor, 0 en contra, 1 abstención, una subvención de la Oficina Estatal de Primera Infancia y un contrato para que lo firme la alcaldía, del 1 de julio al 31 de diciembre de 2026.",
     "Aprobada en la agenda de consentimiento, 12 a favor, 0 en contra, 1 abstención, la aceptación de fondos asignados por la legislatura para un centro para calentarse y los acuerdos que se van a firmar.",
-    "Pospuesto (tabled) hasta la próxima reunión el acuerdo del Departamento de Policía de Hamden con Daigle Law Group, LLC, 13 a favor, 1 en contra (Anthony).",
+    "Pospuesto hasta la próxima reunión el acuerdo del Departamento de Policía de Hamden con Daigle Law Group, LLC, 13 a favor, 1 en contra (Anthony).",
     "Aprobada en la agenda de consentimiento, 12 a favor, 0 en contra, 1 abstención, una transferencia de $18,798.00 para Obras Públicas de las partidas de Totes a las de Mantenimiento.",
     "Moción para posponer el acuerdo de servidumbre en 3360 Whitney Avenue no prosperó, 3 a favor y 9 en contra.",
     "Aprobado el acuerdo de servidumbre en 3360 Whitney Avenue, 12 a favor, 0 en contra, 0 abstenciones.",
@@ -13,7 +13,7 @@
   "decision_titles": [
     "Fondos de subvención de la Oficina Estatal de Primera Infancia y contrato",
     "Fondos asignados por la legislatura para un centro para calentarse",
-    "Acuerdo del Departamento de Policía de Hamden con Daigle Law Group, LLC",
+    "Acuerdo del Departamento de Policía con Daigle Law Group, LLC",
     "Transferencia de $18,798.00 para Obras Públicas, de Totes a Mantenimiento",
     "Acuerdo de servidumbre en 3360 Whitney Avenue",
     "Acuerdo de servidumbre en 3360 Whitney Avenue",
@@ -24,12 +24,12 @@
   "source_sha256": "217a8c1ff36e8f09fbbe53ba821cb1598c6a7392c28e2a37a95373c9aaf1cba8",
   "source_hash": "dce6aa503de6efcec815773454c98e07b696e0600f7e476b091bfe0fd4fcb164",
   "check": "ok",
-  "review": "decisions 3: The English says 'Police Department agreement' in the summary and 'Hamden Police Department' here, so 'Hamden' is fine. But the translation puts '(tabled)' in parentheses again after it already appeared in the summary; per the rules the English term should appear only the first time, then the Spanish alone.; decisions 1: '(consent agenda)' is repeated even though it already appeared in the summary; after the first time only the Spanish should be used.; decision_titles 3: The English title says 'Police Department' without 'Hamden'; the translation adds 'de Hamden'.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-03T04:31:52-05:00",
+  "generated_at": "2026-12-03T04:38:25-05:00",
   "reviewed": [
     "02bb415ff28dbaa9",
     "10b176e2cb4a9662",
@@ -41,6 +41,7 @@
     "79fa9944162cbed8",
     "84de89328d05f256",
     "a7c3ead47bbf1ac9",
+    "eebbb1bb7c9abac3",
     "eebbb1bb7c9abac3",
     "ff8ac9caceb3d7e8"
   ]
