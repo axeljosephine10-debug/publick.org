@@ -7,10 +7,13 @@
   "source_sha256": "5f904ebace6ff7a4ac5d7bde8b1d72dd72ef2f38f8b2244e5ab283d517b4596f",
   "source_hash": "8b98ac4ba16fbdb9c101be09d57d828bc889947ed93eb571d653b304bf6083c3",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The English doesn't give the gender of the councilor, but the translation says \"Un concejal\", which makes him male. It should be gender-neutral, for example \"Se pidió a la gerencia municipal...\" or \"Una persona con el cargo de concejal\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-02T04:35:29-05:00"
+  "generated_at": "2026-12-03T04:07:40-05:00",
+  "reviewed": [
+    "7a646aa2ea5bb21d"
+  ]
 }
