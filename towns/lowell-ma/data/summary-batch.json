@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HpWAxguhbF3iDhyD4bHKF6",
-  "sent_at": "2026-12-03T09:22:15+00:00",
+  "id": "msgbatch_016MWCibCLfro1DLfejPM6Hr",
+  "sent_at": "2026-12-03T09:28:37+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "010d47b524cbe04760ed1e73bd64d2cc827eb968a6b214bcf0a57037875263d6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
@@ -30,138 +30,6 @@
       "doc": {
         "id": "4117-202612021425",
         "sha256": "e2c796e1cff93dd917850aaf0f1e4b95ca6e6eae33cfad06fc3f4eeace6179cc"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "aeb6206ba9e3c5e13651871ae10a14767b7cb0ebdb0ee796d59306450a11cd12",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "License Commission Meeting",
-        "date": "2026-12-03",
-        "body": "License Commission"
-      },
-      "doc": {
-        "id": "4105-202612011126",
-        "sha256": "43f752ac053354b9e6ae6aaab8a7295ae5619d41286cea14662271e8fa448d7a"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bbd17198e6dd2cde15d25f0400c80f9832fa4963486675249ebe3bde67f14e3b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Hunger/Homeless Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Hunger/Homeless Commission"
-      },
-      "doc": {
-        "id": "4112-202611301351",
-        "sha256": "b9e5031bba5fad8f919aab9c6bff917a38259720a84b2480782a0ec702abbbef"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "52f4468e46fb981d57ce5add8784a9038ebdcb7a02029859a692f5f474102f53",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "4102-202611201152",
-        "sha256": "97541e7159713af89648cf8dbfb2ab9bcd79931db1aab78dfbaf326d77d8b779"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "4bd718d8b7e1faa33b4dfe102b61cb2e62c0eff31aeee4480b11da247cf8941b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-17",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4098",
-        "sha256": "e833f670f81b813888bcac461ec331985df8739a0f731d23549fff31951d097c"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "8b98ac4ba16fbdb9c101be09d57d828bc889947ed93eb571d653b304bf6083c3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Subcommittee Meeting",
-        "date": "2026-11-17",
-        "body": "City Council Finance Subcommittee"
-      },
-      "doc": {
-        "id": "agendacenter-4093",
-        "sha256": "5f904ebace6ff7a4ac5d7bde8b1d72dd72ef2f38f8b2244e5ab283d517b4596f"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "84abc8426649bf5abb4607c2d82243ea63d744f9b527d5ce6eb77dfc33f857a7",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-03",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4079",
-        "sha256": "4c32350732679b6a0943dbe5528bdf057b825d9f95cc1da608e8dc8f9ccd1e45"
       }
     }
   ]
