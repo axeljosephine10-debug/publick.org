@@ -41,7 +41,7 @@
   "decision_titles": [
     "Comunicación sobre participación remota y por Zoom",
     "Actas de la reunión del 3 de noviembre",
-    "Cancelar reuniones del 1 y 29 de diciembre de 2026",
+    "Cancelar reuniones del 1 de diciembre de 2026 y del 29 de diciembre de 2026 (12.1.26 y 12.29.26)",
     "Factor mínimo residencial del año fiscal 2027",
     "Reemplazo de tubería principal de gas en 61 Durant Street",
     "Tubería principal de gas en Old Ferry Road hasta Pawtucket Boulevard",
@@ -79,11 +79,11 @@
   "kind": "minutes",
   "source_sha256": "4b7d33cece8a18bf7d425de69db119dc133651f57d16c7e9056dea8e94bc065a",
   "source_hash": "67690af81b259b1bf014ef650a7058b864bb6dc480710325a2e1c93653598fc7",
-  "check": "decision_titles 3: 12, 26 not in the translation",
+  "check": "decision_titles 3: 1, 2026, 29 added in the translation",
   "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-03T04:07:40-05:00"
+  "generated_at": "2026-12-03T04:22:01-05:00"
 }
