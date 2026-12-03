@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01SDFa7qViCUsrXWuAQBDMBa",
-  "sent_at": "2026-12-03T09:25:28+00:00",
+  "id": "msgbatch_01SHMWwbAnD5MVeiQa3xJxEv",
+  "sent_at": "2026-12-03T09:34:27+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "81cd5b568cdd01a493f0a33810f7cf9c1448b45dc22b24300c7365e8511cdd4c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historical Commission meeting",
         "date": "2026-12-16",
@@ -22,66 +29,20 @@
       },
       "doc": {
         "id": "8550-202612021357",
-        "sha256": "ee684e970c18d99e1f6c2b34af970d07e721712b08cc687bb2ad6241afa8eedd",
-        "file": "8550-202612021357.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12162026-8550"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a922648d4bc130d18e1db2735eea85ca2dbc8799e30501a25478bcf0eee7ce25",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Community Preservation Committee Meeting",
-        "date": "2026-12-08",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "8548-202612020935",
-        "sha256": "c2c5e9afc36a5eaabb30b2903b2ce426eb6395aefa59a7918f32859b0dc27f86"
+        "sha256": "ee684e970c18d99e1f6c2b34af970d07e721712b08cc687bb2ad6241afa8eedd"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "d76cd28952bd0de9f8202ded71bd3673e7edfd2276eabd66d67f457917e4debb",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Salem Human Rights Coalition Meeting",
-        "date": "2026-12-08",
-        "body": "Salem Human Rights Coalition"
-      },
-      "doc": {
-        "id": "8549-202612021241",
-        "sha256": "adca59a62ba02971e680be582dd074be4495383279ec44b55033fa5281c2f0b6"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "af22311ad4f456729c8854afc4c317dd5cc93d05cf2ce8d63eab3fdef957ccbd",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Sustainability, Energy, Resiliency Committee - Regular Meeting",
