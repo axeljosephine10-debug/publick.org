@@ -16,10 +16,17 @@
   "source_sha256": "bd1d79502f2ba283045a3ac262f2f6119b4695fa1672d68b5a15ffaa01ffe0aa",
   "source_hash": "909a4def49c380875873a0d0206edc58e6ebb5d32ba485005f0da6d6f7ebbdea",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Town Meeting\" está como \"la asamblea municipal (town meeting)\", pero la regla pide el término en español con el inglés entre paréntesis la primera vez, y eso está bien. Sin embargo, \"override vote\" se tradujo como \"votación para exceder el límite de impuestos\", que es aceptable. El error es que \"Tree By-law\" y \"Pollard Middle School\" quedaron en inglés: \"Tree By-law\" es el nombre de una ordenanza y no un programa o nombre propio, así que debió traducirse (por ejemplo, \"ordenanza sobre árboles\"). Queda inglés en una oración en español.; decision_titles 1: \"CAC\" se tradujo como \"Comité de Acción Climática\" sin que el inglés lo diga; el texto en inglés solo dice \"CAC\", así que el nombre completo es una suposición añadida.; decision_titles 2: \"CAC\" se tradujo como \"Comité de Acción Climática\" sin que el inglés lo diga; el nombre completo es una suposición añadida.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-03T01:03:44-05:00"
+  "generated_at": "2026-12-03T04:15:07-05:00",
+  "reviewed": [
+    "026dc16948de947d",
+    "137b7b8b540d03c1",
+    "336e5105e1a1ca48",
+    "7827c19f0894427d",
+    "940537c0afe540fb"
+  ]
 }
