@@ -1,8 +1,8 @@
 {
   "town": "beverly",
   "folder": "beverly-ma",
-  "started_at": "2026-12-02T09:19:30+00:00",
-  "finished_at": "2026-12-02T09:24:34+00:00",
+  "started_at": "2026-12-03T09:16:07+00:00",
+  "finished_at": "2026-12-03T09:21:25+00:00",
   "engine": "v1.119.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 86.5
+      "seconds": 82.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 141.7
+      "seconds": 144.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.4
+      "seconds": 49.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.3
+      "seconds": 41.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "beverly",
     "sources": "all",
-    "started_at": "2026-12-02T09:19:30+00:00",
+    "started_at": "2026-12-03T09:16:07+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 45.1,
+        "seconds": 61.0,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 12.8,
+        "seconds": 16.6,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -190,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 2 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -208,15 +208,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 2 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.7,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -293,7 +294,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T04:19:30-05:00",
+      "updated_at": "2026-12-03T04:16:07-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -382,25 +383,26 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T09:50:08+00:00",
-  "full_fetch_at": "2026-12-02T09:24:34+00:00",
-  "data_bytes": 4514753,
-  "data_bytes_added": 12003,
+  "last_good_at": "2026-12-03T09:21:25+00:00",
+  "full_fetch_at": "2026-12-03T09:21:25+00:00",
+  "data_bytes": 4527486,
+  "data_bytes_added": 4942,
   "activity": {
     "boards": 56,
     "meetings_by_date": {
-      "2026-12-02": 1,
       "2026-12-03": 3,
       "2026-12-07": 3,
-      "2026-12-08": 1,
+      "2026-12-08": 3,
       "2026-12-09": 1,
       "2026-12-10": 2,
-      "2026-12-15": 1
+      "2026-12-14": 1,
+      "2026-12-15": 1,
+      "2026-12-16": 2
     }
   },
   "fact_checks": {
-    "summaries": 233,
-    "ok": 223,
+    "summaries": 234,
+    "ok": 224,
     "failed": 4,
     "weak": 5,
     "unchecked": 1,
@@ -410,8 +412,8 @@
     "vote_counts_left_out": 12
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
+    "since": "2026-11-26",
+    "until": "2026-12-02",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -428,13 +430,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 137,
-    "boards": 48,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 134,
+    "boards": 47,
     "counts": {
       "no_documents": 4,
-      "no_minutes": 10,
+      "no_minutes": 8,
       "pairs": 1,
       "beside": 0
     },
@@ -482,15 +484,7 @@
         "meetings": 2
       },
       {
-        "board": "Licensing Board",
-        "meetings": 2
-      },
-      {
         "board": "Parking & Traffic Commission",
-        "meetings": 2
-      },
-      {
-        "board": "Parks & Recreation Commission",
         "meetings": 2
       },
       {
@@ -510,10 +504,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 77,
-    "with_agenda": 75,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 78,
+    "with_agenda": 76,
     "share": 0.974,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -525,7 +519,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T02:24:32-05:00",
+    "at": "2026-12-03T04:11:32-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T12:30:00-05:00"
@@ -537,7 +531,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 3,
-      "listed": 406,
+      "listed": 411,
       "baseline": 3,
       "rows": [
         "agendacenter-2943 (2026-10-13): Airport Commission Subcommittee -> Beverly Regional Airport Commission Subcommittee on Mission",
@@ -547,8 +541,8 @@
     }
   },
   "agenda_actions": {
-    "agendas": 8,
-    "given": 19,
+    "agendas": 9,
+    "given": 25,
     "taken_away": 1,
     "grouped": 3,
     "counted": 6,
@@ -558,23 +552,21 @@
       "hearing": 9,
       "continued": 0,
       "referred": 0,
-      "information": 4,
-      "unstated": 4
+      "information": 10,
+      "unstated": 2
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
         "vote": 2,
         "hearing": 9,
         "continued": 0,
         "referred": 0,
-        "information": 4,
-        "unstated": 4
+        "information": 10,
+        "unstated": 2
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:50:08+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
