@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01WsMJyLm3kkLX8oPaD9y4AH",
-  "sent_at": "2026-12-02T13:55:40+00:00",
+  "id": "msgbatch_01LqqshPZGS8VgvaqtHTXVkD",
+  "sent_at": "2026-12-03T09:11:43+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,67 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Board",
+        "date": "2026-12-07",
+        "body": "Conservation Board"
+      },
+      "doc": {
+        "id": "civicclerk-21810",
+        "sha256": "3584944d1a8d964d3ffba539cc47dde7c43af30868f643d3f0b9fee867f8c91e",
+        "file": "civicclerk-21810.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21810,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Tax Appeals Hearings",
+        "date": "2026-11-19",
+        "body": "Board of Tax Appeals"
+      },
+      "doc": {
+        "id": "civicclerk-21812",
+        "sha256": "b4dfc7aef839b5690c1a4012254b926c5b78868bab5de2597b78b500442fe981",
+        "file": "civicclerk-21812.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21812,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Burlington Electric Commission",
+        "date": "2026-11-10",
+        "body": "Burlington Electric Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21815",
+        "sha256": "8769d59b13b60039af41bfb0ee3d90d4966f479c0cf54499eb1a8344a98aaaa5",
+        "file": "civicclerk-21815.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21815,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "0dd8c7249ff3066d77979a2df194f36b1fe88f7588979e20588fe070cec5ecd3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Development Review Board Meeting",
