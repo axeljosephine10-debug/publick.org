@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QmQcbpkDSVr2AeQqxvjeRJ",
-  "sent_at": "2026-12-03T06:00:42+00:00",
+  "id": "msgbatch_01TJMaLWRDx2S5Q7ojBYFPYW",
+  "sent_at": "2026-12-03T06:03:06+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a29b733c3da44e462382e48f394ee201817081e5140adb4f8ce74109e3598505",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Recreation Board Meeting",
         "date": "2026-12-09",
@@ -22,27 +29,29 @@
       },
       "doc": {
         "id": "788",
-        "sha256": "d8196f3ff2458950780164678940dbe5a298d59b81579ed71165759d59951fdf",
-        "file": "788.pdf",
-        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12092026-788"
+        "sha256": "d8196f3ff2458950780164678940dbe5a298d59b81579ed71165759d59951fdf"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "c19cc344ef06eb6fb5ae3181c7a118d2ff71a92ad0698e4145b99d0a214185ce",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Public Meeting",
         "date": "2026-12-01",
-        "body": "Zoning Board of Appeals",
-        "agendas": []
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "telvue-1071204",
-        "sha256": "bf732567b42fce4ab50eef52ab9315e73d3a5b507a306aaa82c07f98bb0f7103",
-        "file": "telvue-1071204.txt",
-        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071204"
+        "sha256": "bf732567b42fce4ab50eef52ab9315e73d3a5b507a306aaa82c07f98bb0f7103"
       }
     }
   ]
