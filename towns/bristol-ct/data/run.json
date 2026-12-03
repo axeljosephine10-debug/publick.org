@@ -1,8 +1,8 @@
 {
   "town": "bristol",
   "folder": "bristol-ct",
-  "started_at": "2026-12-02T09:11:03+00:00",
-  "finished_at": "2026-12-02T09:17:15+00:00",
+  "started_at": "2026-12-03T09:15:54+00:00",
+  "finished_at": "2026-12-03T09:21:04+00:00",
   "engine": "v1.119.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 156.9
+      "seconds": 100.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 123.1
+      "seconds": 122.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 40.7
+      "seconds": 41.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.5
+      "seconds": 43.6
     },
     {
       "name": "Check live site",
@@ -40,15 +40,15 @@
   "update": {
     "town": "bristol",
     "sources": "all",
-    "started_at": "2026-12-02T09:11:03+00:00",
+    "started_at": "2026-12-03T09:15:54+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 86.4,
+        "error": "exited with status 1",
+        "seconds": 85.8,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.9,
+        "seconds": 0.8,
         "cadence": "continuous"
       },
       {
@@ -99,7 +99,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.4,
+        "seconds": 0.9,
         "cadence": "continuous"
       },
       {
@@ -161,7 +161,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.0,
+        "seconds": 9.4,
         "cadence": "continuous"
       },
       {
@@ -179,7 +179,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 2 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -188,15 +188,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 43.5,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -205,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -214,7 +215,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -298,14 +299,14 @@
     {
       "label": "Board of Education meetings (BoardBook)",
       "file": "meetings/boardbook_status.json",
-      "updated_at": "2026-12-02T04:12:31-05:00",
+      "updated_at": "2026-12-03T04:17:22-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Board of Education minutes (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-02T04:12:30-05:00",
+      "updated_at": "2026-12-03T04:17:21-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -395,20 +396,20 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-01T17:24:28+00:00",
-  "full_fetch_at": "2026-12-02T09:17:15+00:00",
-  "data_bytes": 3762278,
-  "data_bytes_added": 5047,
+  "full_fetch_at": "2026-12-03T09:21:04+00:00",
+  "data_bytes": 3762259,
+  "data_bytes_added": 1279,
   "activity": {
     "boards": 59,
     "meetings_by_date": {
-      "2026-12-02": 6,
       "2026-12-03": 1,
       "2026-12-07": 4,
       "2026-12-08": 2,
       "2026-12-09": 2,
       "2026-12-10": 1,
       "2026-12-14": 1,
-      "2026-12-15": 3
+      "2026-12-15": 3,
+      "2026-12-16": 3
     }
   },
   "fact_checks": {
@@ -423,9 +424,9 @@
     "vote_counts_left_out": 111
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
-    "held": 0,
+    "since": "2026-11-26",
+    "until": "2026-12-02",
+    "held": 1,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -434,17 +435,23 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 0,
+      "not_found": 1,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": []
+    "misses": [
+      {
+        "date": "2026-12-02",
+        "board": "Board of Education",
+        "step": "not_found"
+      }
+    ]
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 134,
-    "boards": 47,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 137,
+    "boards": 46,
     "counts": {
       "no_documents": 0,
       "no_minutes": 6,
@@ -484,11 +491,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 88,
-    "with_agenda": 87,
-    "share": 0.989,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 94,
+    "with_agenda": 91,
+    "share": 0.968,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -499,7 +506,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T02:24:53-05:00",
+    "at": "2026-12-03T04:11:24-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T12:26:34-05:00"
@@ -511,33 +518,31 @@
   "filed_by_title": null,
   "agenda_actions": {
     "agendas": 7,
-    "given": 26,
+    "given": 28,
     "taken_away": 0,
     "grouped": 2,
     "counted": 5,
     "one_action": 1,
     "shown": {
-      "vote": 18,
+      "vote": 21,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
       "information": 1,
-      "unstated": 14
+      "unstated": 13
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 18,
+        "vote": 21,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
         "information": 1,
-        "unstated": 14
+        "unstated": 13
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:44:38+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
