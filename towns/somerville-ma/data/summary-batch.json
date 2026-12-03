@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TZ3UJ8WSbWxxbYhJyyiB76",
-  "sent_at": "2026-12-03T09:15:59+00:00",
+  "id": "msgbatch_01WjrC8Hq6Yd9DAGpd6wNUyh",
+  "sent_at": "2026-12-03T09:30:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "b68b95cc9606ce536b1a4b8e25d830f275e2fb7c9c554f11cbe2e5fe4c9571d6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee",
         "date": "2026-12-08",
@@ -22,9 +29,7 @@
       },
       "doc": {
         "id": "legistar-4118-agenda-20261202121212",
-        "sha256": "c932d75fcfff43787df4d3c55a9ee5028cebcca63d6cb3d59a346248c025850e",
-        "file": "legistar-4118-agenda-20261202121212.pdf",
-        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/12/4118_A_Finance_Committee_26-12-08_Regular_Meeting_Agenda.pdf"
+        "sha256": "c932d75fcfff43787df4d3c55a9ee5028cebcca63d6cb3d59a346248c025850e"
       }
     }
   ]
