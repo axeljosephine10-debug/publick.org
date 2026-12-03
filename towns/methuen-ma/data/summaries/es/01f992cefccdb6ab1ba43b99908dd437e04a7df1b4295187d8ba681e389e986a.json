@@ -12,13 +12,16 @@
   "source_sha256": "01f992cefccdb6ab1ba43b99908dd437e04a7df1b4295187d8ba681e389e986a",
   "source_hash": "0648c703ac281d5a44b6cf9f6c3ccc2bbcfc210af274bb977378962002fc97d0",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"Term 1\" is translated as \"Término 1\", which is a literal rendering that could mislead. In a school or program setting it means the first term or trimester (e.g., \"primer trimestre\" or \"primer período\"). \"Término\" does not convey that meaning to a Spanish reader.; items 2: \"Term 1\" is translated as \"Término 1\", which is a literal rendering that could mislead. It should be the first term or period (\"primer período\"), not \"término\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-03T04:27:59-05:00",
+  "generated_at": "2026-12-03T04:49:09-05:00",
   "reviewed": [
+    "6fb4c492e82675a0",
+    "82a1c13b6053d410",
+    "cea81c4083362a03",
     "f802b8a9761e1496"
   ]
 }
