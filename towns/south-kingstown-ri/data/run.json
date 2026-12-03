@@ -1,46 +1,46 @@
 {
   "town": "south-kingstown",
   "folder": "south-kingstown-ri",
-  "started_at": "2026-12-02T09:17:18+00:00",
-  "finished_at": "2026-12-02T09:21:04+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-03T09:26:46+00:00",
+  "finished_at": "2026-12-03T09:30:40+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 88.3
+      "seconds": 94.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 58.8
+      "seconds": 58.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.4
+      "seconds": 38.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.1
+      "seconds": 41.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 1.1
     }
   ],
   "update": {
     "town": "south-kingstown",
     "sources": "all",
-    "started_at": "2026-12-02T09:17:18+00:00",
+    "started_at": "2026-12-03T09:26:47+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 43.2,
+        "seconds": 49.0,
         "cadence": "continuous"
       },
       {
@@ -109,7 +109,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 20.2,
+        "seconds": 23.1,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.8,
+        "seconds": 9.2,
         "cadence": "continuous"
       },
       {
@@ -178,7 +178,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -186,8 +186,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -196,15 +197,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 19 days ago; checked every 30 days"
+        "skipped": "checked 20 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -213,7 +215,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -261,7 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.2,
+        "seconds": 8.3,
         "cadence": "continuous"
       },
       {
@@ -288,28 +290,28 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T04:17:19-05:00",
+      "updated_at": "2026-12-03T04:26:47-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-02T04:18:02-05:00",
+      "updated_at": "2026-12-03T04:27:36-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-02T04:18:38-05:00",
+      "updated_at": "2026-12-03T04:28:12-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-02T04:18:46-05:00",
+      "updated_at": "2026-12-03T04:28:20-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -386,24 +388,26 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T09:46:38+00:00",
-  "full_fetch_at": "2026-12-02T09:21:04+00:00",
-  "data_bytes": 2491070,
-  "data_bytes_added": 388820,
+  "last_good_at": "2026-12-03T09:30:40+00:00",
+  "full_fetch_at": "2026-12-03T09:30:40+00:00",
+  "data_bytes": 2507298,
+  "data_bytes_added": 392908,
   "activity": {
     "boards": 21,
     "meetings_by_date": {
-      "2026-12-02": 1,
       "2026-12-03": 2,
+      "2026-12-04": 1,
+      "2026-12-07": 1,
       "2026-12-08": 2,
       "2026-12-09": 1,
       "2026-12-10": 1,
-      "2026-12-14": 3
+      "2026-12-14": 3,
+      "2026-12-16": 3
     }
   },
   "fact_checks": {
-    "summaries": 99,
-    "ok": 94,
+    "summaries": 100,
+    "ok": 95,
     "failed": 4,
     "weak": 1,
     "unchecked": 0,
@@ -413,8 +417,8 @@
     "vote_counts_left_out": 6
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
+    "since": "2026-11-26",
+    "until": "2026-12-02",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -437,9 +441,9 @@
     ]
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 68,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 69,
     "boards": 18,
     "counts": {
       "no_documents": 0,
@@ -464,10 +468,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 45,
-    "with_agenda": 44,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 46,
+    "with_agenda": 45,
     "share": 0.978,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -479,7 +483,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T02:24:23-05:00",
+    "at": "2026-12-03T04:24:05-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-10T12:23:56-05:00"
@@ -498,34 +502,32 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 6,
-    "given": 21,
-    "taken_away": 0,
-    "grouped": 4,
+    "agendas": 7,
+    "given": 17,
+    "taken_away": 1,
+    "grouped": 3,
     "counted": 5,
     "one_action": 0,
     "shown": {
-      "vote": 8,
+      "vote": 7,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
-      "information": 10,
-      "unstated": 3
+      "information": 6,
+      "unstated": 4
     },
     "mix": {
-      "made_by": "prompt 8 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 8,
+        "vote": 7,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 10,
-        "unstated": 3
+        "information": 6,
+        "unstated": 4
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T09:46:38+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
