@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01JaK3FoUbnG9jRbTfWEDHWn",
-  "sent_at": "2026-12-02T09:50:08+00:00",
+  "id": "msgbatch_01TZ3UJ8WSbWxxbYhJyyiB76",
+  "sent_at": "2026-12-03T09:15:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "a026485f07df74d54cdc64e7d7da025f275470baa2116aacbb6a419057f95f30",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Confirmation of Appointments and Personnel Matters Committee",
+        "title": "Finance Committee",
         "date": "2026-12-08",
-        "body": "Confirmation of Appointments and Personnel Matters Committee"
+        "body": "Finance Committee"
       },
       "doc": {
-        "id": "legistar-4111-agenda-20261201134559",
-        "sha256": "05cef6b263d7489b97147d9197fbd7a8386ab1a16f42640f875c8c098ccf3e80"
+        "id": "legistar-4118-agenda-20261202121212",
+        "sha256": "c932d75fcfff43787df4d3c55a9ee5028cebcca63d6cb3d59a346248c025850e",
+        "file": "legistar-4118-agenda-20261202121212.pdf",
+        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/12/4118_A_Finance_Committee_26-12-08_Regular_Meeting_Agenda.pdf"
       }
     }
   ]
