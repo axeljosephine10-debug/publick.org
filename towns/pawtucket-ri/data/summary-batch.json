@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GJhC6VuGgxgrJGqszfjtUK",
-  "sent_at": "2026-12-03T09:19:16+00:00",
+  "id": "msgbatch_01GAxHwBxHvk7vG1nuFTZND1",
+  "sent_at": "2026-12-03T09:31:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "ac44e12a8868f4abff67101ecea724f82e3215ae26227c28d7ea34e13d7552e4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Water Supply Board Meeting",
         "date": "2026-12-08",
@@ -22,95 +29,20 @@
       },
       "doc": {
         "id": "opengov-572786-e389d48d",
-        "sha256": "e389d48d052b63bcb4fd67da2b29bb5245a93554d2e336933a61b6fd7ba9da13",
-        "file": "opengov-572786-e389d48d.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4020%5C2026%5C572786.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Board of Canvassers Meeting",
-        "date": "2026-11-20",
-        "body": "Board of Canvassers"
-      },
-      "doc": {
-        "id": "opengov-572843-c402efe5",
-        "sha256": "c402efe55a5ec01c83eb5feed1592f618e005afe00b1493c719cb0a6574a45f9",
-        "file": "opengov-572843-c402efe5.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4010%5C2026%5C572843.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Board of Canvassers Meeting",
-        "date": "2026-11-04",
-        "body": "Board of Canvassers"
-      },
-      "doc": {
-        "id": "opengov-572845-6bbac233",
-        "sha256": "6bbac233c714f2a6a3f77efb97265bc2a8040508eda87563a6f495a956a90a0f",
-        "file": "opengov-572845-6bbac233.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4010%5C2026%5C572845.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Board of Canvassers Meeting",
-        "date": "2026-11-03",
-        "body": "Board of Canvassers"
-      },
-      "doc": {
-        "id": "opengov-572846-ca6fc032",
-        "sha256": "ca6fc03299650a2a1e86b2e97ec597424b6a475d82bcd1a29f7b36468ccb152c",
-        "file": "opengov-572846-ca6fc032.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4010%5C2026%5C572846.pdf"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "17a3ec79cda0eca8d40f8abade3f67b91d3d0d7338c37f6e9a40d07af04ec0b9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "opengov-572569-3016bc40",
-        "sha256": "3016bc408371ba556b08e68cb4388de2ae0fbca5b35e07c9ff9e1fd94da01a04"
+        "sha256": "e389d48d052b63bcb4fd67da2b29bb5245a93554d2e336933a61b6fd7ba9da13"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "18b9e3c5e02ee955732ed6476a588d9ad3a2d74d9d372c949cc5febd0db64b69",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -124,59 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4b68de8a97ba175820ee5b8df13d775f4b066b0eaa2b45c1e4b58211a4088f0f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Canvassers Meeting",
-        "date": "2026-12-01",
-        "body": "Board of Canvassers"
-      },
-      "doc": {
-        "id": "opengov-572425-55cea191",
-        "sha256": "55cea1912342b76303af762cceeccceb6304fd004c9ad8fea08ab0741984d405"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "70169084fe1c1b4fdc0b7edf7b39d317d94f4deb9c1b0a74e5e18bad4ffce269",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-11-30",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "opengov-572747-657cda46",
-        "sha256": "657cda4653e6e90e10bb7c6fb0aea8caaf2b02374575df2a707c1d28b4a05598"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "26b98c8f8e2b93f549c0dc8db859202243b861583936b1673d8e15ff6d46d9d9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
@@ -189,38 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "d69ba76eb3d8186b8aa5e3578a0dadb6e5a2ce68efa890652f5e91f5bf33aa52",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-11-30",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "opengov-572748-65e708cd",
-        "sha256": "65e708cd94fb6a4ffbfca380c9833222411b820a380d7c1c8720f6fce48ca963"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f23773bb2878e7d9f90244a4ef3d69a6448eecf50589a01f1ae15941466b5cc6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of License Commissioners Meeting",
@@ -233,16 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0b1334091080d37464ac4d9b70dc3d7773ad848c61290b150955082112bc9422",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -255,148 +121,82 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "68f92a644527f1f08787bf34d1b2df2c39621a00b420292b9d740e3fe363db38",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Committee of the Whole Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Committee of the Whole"
-      },
-      "doc": {
-        "id": "opengov-572037-fe9be96d",
-        "sha256": "fe9be96d5520ffe3c5ff5ffabbe98c9777492d3c82e755e34c519e9635b209b5"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7bb5534a2e109443d1e9147abcc937708af06b9eb13ff5c7dbae8c12fe5717e0",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "opengov-572035-16122f0f",
-        "sha256": "16122f0f6b0449e0531a3146a37a901b8a1e5369453b0cd50f7fa632eced319c"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0c89290a2486691c6f854d7fe7a1c405b098e747954b8f070ac9675e0e6a494d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "opengov-572036-c1e82e6a",
-        "sha256": "c1e82e6a02ee87d0b85c068dce6ba57e324e7f7997a98085cd440acf67096402"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bffe949d88e17e8743fe25038c2ab7d1396164cb0cd7c8c764aeb62a82d10518",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Pawtucket Redevelopment Agency Meeting",
-        "date": "2026-11-24",
-        "body": "Pawtucket Redevelopment Agency"
-      },
-      "doc": {
-        "id": "opengov-572025-4ef066ca",
-        "sha256": "4ef066ca6e7e40eb4f329fd96a7ab06fc57b2e4456d11cfeb4209be1274efb23"
-      }
-    },
-    {
-      "custom_id": "tr-12",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "643b085368d951a726640cc034fc256708b35bfce65eedfdbb0c720049edc856",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "f8ba61d5befcfb60c7c670511c5eaa2467ce615414ee0b70b1844fcbbcfde935",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Planning Commission Meeting",
-        "date": "2026-11-17",
-        "body": "Planning Commission"
+        "title": "Board of Canvassers Meeting",
+        "date": "2026-11-20",
+        "body": "Board of Canvassers"
       },
       "doc": {
-        "id": "opengov-572673-534d0dd8",
-        "sha256": "534d0dd8a43a3070de2f600f788b3291df5ad9721c281bccbb14f54ad16ac4d1"
+        "id": "opengov-572843-c402efe5",
+        "sha256": "c402efe55a5ec01c83eb5feed1592f618e005afe00b1493c719cb0a6574a45f9"
       }
     },
     {
-      "custom_id": "tr-13",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "09cf40195f004039f73d136ef2938c32121d155ed17dbbabe57167781dbc633c",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "45db4c58d04360a7fb84d4479af47843e7b716d86ea2f7090538c08fba1df85a",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-11-30",
-        "body": "Zoning Board of Appeals"
+        "title": "Board of Canvassers Meeting",
+        "date": "2026-11-04",
+        "body": "Board of Canvassers"
       },
       "doc": {
-        "id": "opengov-570695-3092be56",
-        "sha256": "3092be5638fc97d8638dfd082590cfed2ea0a41221cd319612c2464284a8fbbf"
+        "id": "opengov-572845-6bbac233",
+        "sha256": "6bbac233c714f2a6a3f77efb97265bc2a8040508eda87563a6f495a956a90a0f"
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "2a40a3bdb8d0705e7c3e03263191042c28dda8bd4dbc574ad000a53148483330",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Canvassers Meeting",
+        "date": "2026-11-03",
+        "body": "Board of Canvassers"
+      },
+      "doc": {
+        "id": "opengov-572846-ca6fc032",
+        "sha256": "ca6fc03299650a2a1e86b2e97ec597424b6a475d82bcd1a29f7b36468ccb152c"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b0a25d290cbbdb36e13e594b6d512c97b76e52ea6f6cff245452975fa5d02a36",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Advisory Commission on Arts and Culture Meeting",
