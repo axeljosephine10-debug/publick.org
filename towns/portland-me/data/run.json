@@ -1,8 +1,8 @@
 {
   "town": "portland",
   "folder": "portland-me",
-  "started_at": "2026-12-02T17:44:55+00:00",
-  "finished_at": "2026-12-02T17:49:05+00:00",
+  "started_at": "2026-12-03T05:59:17+00:00",
+  "finished_at": "2026-12-03T06:03:42+00:00",
   "engine": "v1.119.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 91.1
+      "seconds": 91.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 67.6
+      "seconds": 65.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 80.8
+      "seconds": 66.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 6.0
+      "seconds": 40.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "portland",
     "sources": "meetings",
-    "started_at": "2026-12-02T17:44:55+00:00",
+    "started_at": "2026-12-03T05:59:18+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 34.3,
+        "seconds": 40.0,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.3,
+        "seconds": 9.4,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.3,
         "cadence": "continuous"
       },
       {
@@ -265,14 +265,14 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-02T12:44:56-05:00",
+      "updated_at": "2026-12-03T00:59:18-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Board of Public Education meetings (Diligent Community)",
       "file": "meetings/diligent_status.json",
-      "updated_at": "2026-12-02T12:45:30-05:00",
+      "updated_at": "2026-12-03T00:59:58-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -363,26 +363,26 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-02T17:54:32+00:00",
+  "last_good_at": "2026-12-03T06:03:42+00:00",
   "full_fetch_at": "2026-12-02T09:21:17+00:00",
-  "data_bytes": 13799845,
-  "data_bytes_added": 11272217,
+  "data_bytes": 13809943,
+  "data_bytes_added": 11280674,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
-      "2026-12-02": 3,
       "2026-12-03": 4,
       "2026-12-07": 2,
       "2026-12-08": 1,
       "2026-12-09": 2,
       "2026-12-10": 1,
       "2026-12-14": 2,
-      "2026-12-15": 1
+      "2026-12-15": 1,
+      "2026-12-16": 1
     }
   },
   "fact_checks": {
-    "summaries": 199,
-    "ok": 174,
+    "summaries": 200,
+    "ok": 175,
     "failed": 24,
     "weak": 1,
     "unchecked": 0,
@@ -392,8 +392,8 @@
     "vote_counts_left_out": 61
   },
   "recordings": {
-    "since": "2026-11-25",
-    "until": "2026-12-01",
+    "since": "2026-11-26",
+    "until": "2026-12-02",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -410,28 +410,28 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-03",
-    "until": "2026-12-01",
-    "held": 121,
-    "boards": 34,
+    "since": "2026-09-04",
+    "until": "2026-12-02",
+    "held": 120,
+    "boards": 35,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 14,
+      "no_minutes": 12,
       "pairs": 0,
       "beside": 1
     },
     "no_documents": [],
     "no_minutes": [
       {
+        "board": "Board of Public Education Curriculum and Student Success Committee",
+        "meetings": 4
+      },
+      {
         "board": "Board of Public Education",
         "meetings": 3
       },
       {
-        "board": "Board of Public Education Curriculum and Student Success Committee",
-        "meetings": 3
-      },
-      {
-        "board": "Portland Development Corporation",
+        "board": "Board of Public Education Public and Legislative Affairs Committee",
         "meetings": 3
       },
       {
@@ -440,10 +440,6 @@
       },
       {
         "board": "Board of Public Education Policy Committee",
-        "meetings": 2
-      },
-      {
-        "board": "Board of Public Education Public and Legislative Affairs Committee",
         "meetings": 2
       },
       {
@@ -463,19 +459,15 @@
         "meetings": 2
       },
       {
-        "board": "Parks Commission",
-        "meetings": 2
-      },
-      {
         "board": "Planning Board",
         "meetings": 2
       },
       {
-        "board": "Portland Fish Pier Authority",
+        "board": "Portland Development Corporation",
         "meetings": 2
       },
       {
-        "board": "Public Art Committee",
+        "board": "Portland Fish Pier Authority",
         "meetings": 2
       }
     ],
@@ -491,10 +483,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-03",
-    "until": "2026-12-01",
-    "held": 75,
-    "with_agenda": 74,
+    "since": "2026-10-04",
+    "until": "2026-12-02",
+    "held": 78,
+    "with_agenda": 77,
     "share": 0.987,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -506,9 +498,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-02T12:30:06-05:00",
+    "at": "2026-12-03T00:26:53-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-02T12:30:06-05:00"
   },
   "officials": {
@@ -544,7 +536,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-02T17:54:32+00:00",
-  "published_engine": "v1.119.0"
+  "count_errors": null
 }
