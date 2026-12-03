@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Caj678QwiNUSDdfJBtedLp",
-  "sent_at": "2026-12-03T09:30:51+00:00",
+  "id": "msgbatch_01S6g7zCgqt2Lwoj6koi7qAN",
+  "sent_at": "2026-12-03T09:37:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "28fb8921ce32516d6d56e2e46ad76ffad8b6e48586108215cba1fe93b15fa1a5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee - Hybrid",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "080d7c8b9705aedb00e542adfb957677648deb1a6368b3c0dad4a4079521bf27",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board - Hybrid",
@@ -58,57 +58,13 @@
       "custom_id": "tr-2",
       "type": "review",
       "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "909a4def49c380875873a0d0206edc58e6ebb5d32ba485005f0da6d6f7ebbdea",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Climate Action Committee",
-        "date": "2026-09-03",
-        "body": "Climate Action Committee"
-      },
-      "doc": {
-        "id": "15707",
-        "sha256": "bd1d79502f2ba283045a3ac262f2f6119b4695fa1672d68b5a15ffaa01ffe0aa"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9936b61f14e9c69caefc7ea26df86c77f55e27c7e3898cdd7d25b7029ff5da1a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-08-25",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15370",
-        "sha256": "fc5c3a05dca751671514063cc8c322037ee8a795ee5fefa1be1a82ed56893061"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "translation",
-      "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3e8c1244f06b6007e72f7893ab9f5adb8f6111a940795a4b23690db496321850",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors",
@@ -121,16 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9bf0f903c3348cb3967408b9a11123e2fc6f003384360d99da737527f5bf1fa3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
@@ -143,38 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "381615aa42bb164adf69f12ae886694b29d5c627ee181a589d2af519db3e1ad6",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Town-Financed Community Housing Oversight Committee",
-        "date": "2026-08-17",
-        "body": "Town-Financed Community Housing Oversight Committee"
-      },
-      "doc": {
-        "id": "15362",
-        "sha256": "a5dce059a8c951c514483dd63349eb8ea83ebe5597a191f51d936d74b019d95e"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "3b3d993dae540a4a26c54cf7dc40371ffc47711d65ba4b78f213ac9480b6392f",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Select Board",
@@ -187,47 +121,91 @@
       }
     },
     {
+      "custom_id": "tr-5",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "07339f2299ef68a9c467f35ced922be467a8338a4f103e40021f36dbcac842d3",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Mobility Planning & Coordination Committee",
+        "date": "2026-08-10",
+        "body": "Mobility Planning & Coordination Committee"
+      },
+      "doc": {
+        "id": "15455",
+        "sha256": "c5475fa5b18dff5ad68e74887b8af628b27614ce20fb0d4478a518a084a981ff"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "072fd7b0d591b9fce9c229429e751498fd6a647c409c84bdd6d3d939cb4070ac",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Permanent Public Building Committee",
+        "date": "2026-08-10",
+        "body": "Permanent Public Building Committee"
+      },
+      "doc": {
+        "id": "15426",
+        "sha256": "21875bafb4fe418671b7476ce732bcc6156bbb51f527d5fec18c812dad3aef34"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f57e49ee81028bffd918d3d02f4cba406bbdbb4ddb9ae863f6370d3c1677d489",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Historic District Commission",
+        "date": "2026-08-06",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "15333",
+        "sha256": "3e6efbb3df4ea0d99cb63e54f15e980ab905ef3797589ff37d5a960aaf90cd4d"
+      }
+    },
+    {
       "custom_id": "tr-8",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "367e316471fe0ca40074462fed2854438a42fa9f048cb343ba42fd1eb47c6abc",
+      "source_hash": "cc332a1e1b3a4b5711e121dfe275eaa72e33ad3e721aab5f32cf22f836f18575",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
       },
       "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-08-13",
-        "body": "Conservation Commission"
+        "title": "Planning Board",
+        "date": "2026-08-04",
+        "body": "Planning Board"
       },
       "doc": {
-        "id": "15355",
-        "sha256": "a053d9930f8709b79369292afae927dd692e3b37cacfb32dd6da7df4c4d2e325"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "85084ba6f3b5429794b672f6db93c337bd535569631c60cf64bdb29e88170a1f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Library Board of Trustees",
-        "date": "2026-08-11",
-        "body": "Library Board of Trustees"
-      },
-      "doc": {
-        "id": "15578",
-        "sha256": "9f3ac68785e0aa6e7099060184416a043ce4b12b0a05834f5d88618cc56037c3"
+        "id": "15340",
+        "sha256": "884a47ad8432c73799e7ed0842cd699d8a7367c2c69e81c8824d8eea8b23b2a2"
       }
     }
   ]
