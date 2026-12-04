@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015vHRSNay5ksX3hMouq9vV1",
-  "sent_at": "2026-12-03T09:38:31+00:00",
+  "id": "msgbatch_014GapeVxSqASHbv7CnF4ALC",
+  "sent_at": "2026-12-04T05:59:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,47 +11,59 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "860fa6956990ce4f0ac1467e72582b39655d4ca65b40a7ef497b50ccde469343",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Fair Rent Commission Regular Meeting",
-        "date": "2026-12-03",
-        "body": "Fair Rent Commission"
+        "title": "Planning & Zoning Commission Regular Meeting",
+        "date": "2026-12-08",
+        "body": "Planning & Zoning Commission"
       },
       "doc": {
-        "id": "civicclerk-14437",
-        "sha256": "09ff44e32c88e44f2cc0c0490a6c359c86397e45a876af01bafbcc1fca07e0e7"
+        "id": "civicclerk-14439",
+        "sha256": "1ff327ff84e3fb319250a37b01bdf4855858e67b51ff5206987642b3ec534ff4",
+        "file": "civicclerk-14439.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14439,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
       "older": false,
-      "source_hash": "dce6aa503de6efcec815773454c98e07b696e0600f7e476b091bfe0fd4fcb164",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
-        "date": "2026-11-30",
-        "body": "Legislative Council"
+        "title": "Inland Wetlands Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands Commission",
+        "agendas": [
+          {
+            "sha256": "e383562d0cb3b3488ca2cd45d6cfb6fda08131599e357cbe7f8e08252b14b642"
+          }
+        ]
       },
       "doc": {
-        "id": "civicclerk-14434",
-        "sha256": "217a8c1ff36e8f09fbbe53ba821cb1598c6a7392c28e2a37a95373c9aaf1cba8"
+        "id": "civicclerk-video-7563",
+        "sha256": "75cc369dbdc475d340285a11f8d2d404687a8edad51d544944e3aebb260273e9",
+        "file": "civicclerk-video-7563.txt",
+        "source_url": "https://hamdenct.portal.civicclerk.com/event/7563/media"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Newhall Foundations Repair Project Committee Special Meeting",
+        "date": "2026-12-02",
+        "body": "Newhall Foundations Repair Project Committee Special"
+      },
+      "doc": {
+        "id": "civicclerk-14440",
+        "sha256": "3b97bc09b93361eedd26dce275902fe59de86a82ddfc6a03e073d29a03f54f5e",
+        "file": "civicclerk-14440.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14440,plainText=false)"
       }
     }
   ]
