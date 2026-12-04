@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Szr66AxDsFPaK68HVXWvpu",
-  "sent_at": "2026-12-04T09:07:42+00:00",
+  "id": "msgbatch_01QfwKfSt7jC5XrYDhUJSZKc",
+  "sent_at": "2026-12-04T09:14:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "5314d7db2828b44ca602cabd79bedf2689b2543d3cfff7d3d7e77e23f45efa9f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
         "date": "2026-11-09",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "agendacenter-4087",
-        "sha256": "92abf537ffeab81f751de6b578a1f76ee523c80ff189a34a719fda7982c31a6b",
-        "file": "agendacenter-4087.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11092026-4087"
+        "sha256": "92abf537ffeab81f751de6b578a1f76ee523c80ff189a34a719fda7982c31a6b"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "1b8d794f2492c481b47578382b8c11bd3ba904588be55b7ef4ecedb332ab0d51",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-10-19",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "agendacenter-4068",
-        "sha256": "e9ab40223a4b56bb7ebba6bde037eb53b67f2edfeced9cbbd665841fe843cf9a",
-        "file": "agendacenter-4068.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10192026-4068"
+        "sha256": "e9ab40223a4b56bb7ebba6bde037eb53b67f2edfeced9cbbd665841fe843cf9a"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "29d63524bb15d92ce20d7e3996383ca48f65f0f57630949d3b6d4cf7c8a1cd67",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
         "date": "2026-10-15",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "agendacenter-4065",
-        "sha256": "473df2343335156fa13d9f03471a8e693a45935de42f74ed70bb710e508389cb",
-        "file": "agendacenter-4065.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10152026-4065"
+        "sha256": "473df2343335156fa13d9f03471a8e693a45935de42f74ed70bb710e508389cb"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "f534e294731f5b2d8c54c3b615b5d9327d11ed3ce858caa90a6f0e86c13b67e4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-10-05",
@@ -73,16 +95,21 @@
       },
       "doc": {
         "id": "agendacenter-4049",
-        "sha256": "fe71df85ca1b401e2359041ab1028a7fa125299cfbee72e9e0cecafbccdb0634",
-        "file": "agendacenter-4049.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10052026-4049"
+        "sha256": "fe71df85ca1b401e2359041ab1028a7fa125299cfbee72e9e0cecafbccdb0634"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
-      "older": true,
+      "older": false,
+      "source_hash": "6ecacbaf15fca2d5caac45e9cc23fc72f0f6c5ff127deb4346873c2ca22ad974",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-07-20",
@@ -90,53 +117,7 @@
       },
       "doc": {
         "id": "agendacenter-3976",
-        "sha256": "d7d1ecc499156e6b2f159c9347e9cce671aad8c15beec870c03502eaac988bcc",
-        "file": "agendacenter-3976.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_07202026-3976"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "78392cba16e5cecdc24405c8b0004a4bb726c192756ba8e86b1a857b5166b26c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Health Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "youtube-mle1dWfWmbw",
-        "sha256": "ea5d09dc6ace7448c3ce1e742ec33b1869b5a03f1a8989d1835e9ff9a58dfdd6"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "9a6a4dc2bb7b2924fae2d106ed2b2b1dc4b70e20ab3be07b1189df9410de6f9a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "youtube-7WcpxPBFZMY",
-        "sha256": "3514113fe89d7cbebb44e696373f6780a7381a90255841f9ccccdacddf89473c"
+        "sha256": "d7d1ecc499156e6b2f159c9347e9cce671aad8c15beec870c03502eaac988bcc"
       }
     }
   ]
