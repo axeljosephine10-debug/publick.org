@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TbNHQnX3z4ZXEZCk2AoTis",
-  "sent_at": "2026-12-04T09:26:51+00:00",
+  "id": "msgbatch_01D1PHpedFTcLLXwGE45ZqEH",
+  "sent_at": "2026-12-04T09:46:41+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "9d42328267632aca581b221b9d3162fdf66807f007d2563deb7c3e731710b237",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-12-03",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "civicclerk-15194",
-        "sha256": "7ffacb17733262e2a6382937db256469dc4a106d474b2ef4346ea1ac4bb5508b",
-        "file": "civicclerk-15194.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15194,plainText=false)"
+        "sha256": "7ffacb17733262e2a6382937db256469dc4a106d474b2ef4346ea1ac4bb5508b"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "a92af40d815298e6d3e8e129eda9d6cf8209fa6a2503317f719419148c10b940",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee",
         "date": "2026-12-02",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "civicclerk-15192",
-        "sha256": "5fc680129da54b6af8c131b3b6ad5d9a35d174e356f7b6f351244cef10d1c8ee",
-        "file": "civicclerk-15192.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15192,plainText=false)"
+        "sha256": "5fc680129da54b6af8c131b3b6ad5d9a35d174e356f7b6f351244cef10d1c8ee"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "075bff574861d91011692e1d76812e41befb66bfcea16e88823022d4bc85c0a0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Edgewood/Suburban Trustees",
         "date": "2026-12-01",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "civicclerk-15189",
-        "sha256": "d70f50e2512fa31b913656acc707418dfd745c2e004d18cb46d0bb8a7ec3816c",
-        "file": "civicclerk-15189.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15189,plainText=false)"
+        "sha256": "d70f50e2512fa31b913656acc707418dfd745c2e004d18cb46d0bb8a7ec3816c"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "7b69179c07cad70d76d5589bc79ed9110d1c6b2bdc4b17f81535de5eae476e62",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historic District Commission",
         "date": "2026-10-26",
@@ -73,88 +95,20 @@
       },
       "doc": {
         "id": "civicclerk-15191",
-        "sha256": "206239adf4b5d30875fe9abab4a46f9fc3aa87aefaac8e44cbb78ed668e7c822",
-        "file": "civicclerk-15191.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15191,plainText=false)"
+        "sha256": "206239adf4b5d30875fe9abab4a46f9fc3aa87aefaac8e44cbb78ed668e7c822"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f2c3be675740e9ea699d5fe8eccfef34e75cc89fa9ba620a838242ae9ddd8304",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Greater Nashua Revolving Loan Fund",
-        "date": "2026-12-07",
-        "body": "Greater Nashua Revolving Loan Fund"
-      },
-      "doc": {
-        "id": "civicclerk-15188",
-        "sha256": "12e0e2e1e60ff5ef6640db2789731e477f1e3882b705b221b56ba751c0d0b79d"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "72191a501c3ad6b3746e4b7b16b89284e672296148e1e864b6c6cf76540394f3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Mine Falls Advisory Committee",
-        "date": "2026-12-07",
-        "body": "Mine Falls Park Advisory Committee"
-      },
-      "doc": {
-        "id": "civicclerk-15177",
-        "sha256": "9f62e9208d7360d016351b18fd20cb922e3e77e1518629e91227846ee579d234"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "88b5a8829a0635a78cfa6153fe1adb4a4b5e4fcb9881a40fed57c8739587b2e7",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee on Infrastructure",
-        "date": "2026-12-01",
-        "body": "Committee on Infrastructure"
-      },
-      "doc": {
-        "id": "civicclerk-15173",
-        "sha256": "dd0a4e4e1d8cd66631992e442bf119cfb05520fbbc74a15985e45a1721820457"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ce50779f7b057b562210c2d9548991c1df699135dcb289925bb5bee47624831c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Nashua Housing and Redevelopment Authority",
