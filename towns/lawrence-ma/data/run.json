@@ -1,46 +1,46 @@
 {
   "town": "lawrence",
   "folder": "lawrence-ma",
-  "started_at": "2026-12-03T09:11:39+00:00",
-  "finished_at": "2026-12-03T09:13:56+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-04T09:17:21+00:00",
+  "finished_at": "2026-12-04T09:20:10+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 42.7
+      "seconds": 62.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 33.0
+      "seconds": 28.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 36.9
+      "seconds": 23.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 33.4
+      "seconds": 52.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "lawrence",
     "sources": "all",
-    "started_at": "2026-12-03T09:11:39+00:00",
+    "started_at": "2026-12-04T09:17:21+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 30.9,
+        "seconds": 51.3,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.7,
+        "seconds": 8.1,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -181,16 +181,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -199,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -208,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -217,7 +216,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -294,7 +293,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-03T04:11:39-05:00",
+      "updated_at": "2026-12-04T04:17:21-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -337,13 +336,13 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-11-27T04:11:23-05:00",
+      "updated_at": "2026-12-04T04:18:22-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
@@ -383,17 +382,18 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-03T10:00:48+00:00",
-  "full_fetch_at": "2026-12-03T09:13:56+00:00",
-  "data_bytes": 1505128,
-  "data_bytes_added": 7200,
+  "last_good_at": "2026-12-04T09:20:10+00:00",
+  "full_fetch_at": "2026-12-04T09:20:10+00:00",
+  "data_bytes": 1518333,
+  "data_bytes_added": 5044,
   "activity": {
     "boards": 34,
     "meetings_by_date": {
       "2026-12-04": 1,
-      "2026-12-08": 2,
-      "2026-12-09": 1,
-      "2026-12-10": 2
+      "2026-12-08": 3,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-15": 1
     }
   },
   "fact_checks": {
@@ -408,8 +408,8 @@
     "vote_counts_left_out": 7
   },
   "recordings": {
-    "since": "2026-11-26",
-    "until": "2026-12-02",
+    "since": "2026-11-27",
+    "until": "2026-12-03",
     "held": 3,
     "next_day": 1,
     "steps": {
@@ -437,12 +437,12 @@
     ]
   },
   "documents": {
-    "since": "2026-09-04",
-    "until": "2026-12-02",
-    "held": 87,
+    "since": "2026-09-05",
+    "until": "2026-12-03",
+    "held": 88,
     "boards": 30,
     "counts": {
-      "no_documents": 1,
+      "no_documents": 2,
       "no_minutes": 9,
       "pairs": 1,
       "beside": 0
@@ -451,6 +451,10 @@
       {
         "board": "Merrimack Valley Workforce Board",
         "meetings": 3
+      },
+      {
+        "board": "Lawrence Square Project",
+        "meetings": 2
       }
     ],
     "no_minutes": [
@@ -467,15 +471,15 @@
         "meetings": 4
       },
       {
+        "board": "City Council",
+        "meetings": 3
+      },
+      {
         "board": "City Council Budget and Finance Committee",
         "meetings": 3
       },
       {
         "board": "Airport Commission",
-        "meetings": 2
-      },
-      {
-        "board": "City Council",
         "meetings": 2
       },
       {
@@ -503,18 +507,22 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-04",
-    "until": "2026-12-02",
-    "held": 62,
+    "since": "2026-10-05",
+    "until": "2026-12-03",
+    "held": 63,
     "with_agenda": 47,
-    "share": 0.758,
+    "share": 0.746,
     "boards_without_agendas": [
       {
         "board": "Merrimack Valley Workforce Board",
         "meetings": 3
+      },
+      {
+        "board": "Lawrence Square Project",
+        "meetings": 2
       }
     ],
-    "boards_without_agendas_count": 1,
+    "boards_without_agendas_count": 2,
     "min_share": 0.7,
     "governing_body": "City Council",
     "governing_body_without_agendas": false,
@@ -523,7 +531,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-03T04:11:15-05:00",
+    "at": "2026-12-04T02:24:13-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T12:25:28-05:00"
@@ -535,7 +543,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 2,
-      "listed": 326,
+      "listed": 327,
       "baseline": 2,
       "rows": [
         "agendacenter-2006 (2026-11-10): School Committee -> Lawrence School Committee Superintendent Search Committee",
@@ -571,7 +579,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-03T10:00:48+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
