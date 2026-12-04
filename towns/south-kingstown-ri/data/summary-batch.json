@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017jcfxHLeM7F15CYeNRScGa",
-  "sent_at": "2026-12-03T09:40:20+00:00",
+  "id": "msgbatch_01G1CrffVJx6ArGbVGHkS8Zi",
+  "sent_at": "2026-12-04T09:26:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,84 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "opengov-572999-9ab1f9a4",
+        "sha256": "9ab1f9a4eb1f610c602d28a6fe0dedb18bcce22ea2f4f5b6d4dfb5ff0e81bc7a",
+        "file": "opengov-572999-9ab1f9a4.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3959%5C2026%5C572999.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "opengov-573080-29a516cf",
+        "sha256": "29a516cf696e417269f987067b7473250ca310b112aaa61326dae0defe44cbae",
+        "file": "opengov-573080-29a516cf.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3959%5C2026%5C573080.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Joint Town Council & School Committee",
+        "date": "2026-12-07",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "civicclerk-8459",
+        "sha256": "c29fdb2c439a2c5e29221d48b831431c4556659341681287359bf99633be7492",
+        "file": "civicclerk-8459.pdf",
+        "source_url": "https://southkingstownri.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8459,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Library Board of Trustees",
+        "date": "2026-12-08",
+        "body": "Library Board of Trustees"
+      },
+      "doc": {
+        "id": "civicclerk-8458",
+        "sha256": "c571ed437b273dd6efaa850cc33e357762a6382a6e84be4333c047629ca96944",
+        "file": "civicclerk-8458.pdf",
+        "source_url": "https://southkingstownri.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8458,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "dfa1aed4d5e77a46c15c8a083f967a3922b140890347a3e955314fe80ed5856d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Technical Review Committee (TRC)",
@@ -34,15 +102,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9eede1f3a8463375c103455df44989840518f9a6f4376f5432b6d750224d9703",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board - Combined Work & Regular Session",
@@ -56,15 +124,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "523641cc79750f91310e2568eb9f8baa489399b0a046393d8af0174f53bd77f1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Building Project Change Order Task Force",
