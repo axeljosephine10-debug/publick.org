@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Tjs7KRH6NDCXEbWDHeKC1m",
-  "sent_at": "2026-12-04T07:20:50+00:00",
+  "id": "msgbatch_01EaB7qSrppyDzMAaZZCzMBD",
+  "sent_at": "2026-12-04T07:25:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,85 +11,16 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 5,
-      "older": false,
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-03",
-        "body": "Cultural Council",
-        "agendas": [
-          {
-            "sha256": "d8e97e7858d6ddf88b01e85d7818919b001a4269f9c891e4b0037949537713b0"
-          },
-          {
-            "sha256": "8e07aeca26f46b29b9c12872b997071f5776784da6072cf63ffab00e4763a729"
-          }
-        ]
-      },
-      "doc": {
-        "id": "telvue-1071701",
-        "sha256": "0798b847c87e9fdbf7e73fc85e11c25d4ae8c07c661d7f0ce9065fab6cf960c7",
-        "file": "telvue-1071701.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071701"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3873a02df0721f9413f79fa6cadda2aa53f0abeaec27d9b1a5badc44f1e062a3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-12-10",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "5515-202612031529",
-        "sha256": "5144fcb289c3c7174547413391756b0ff8d0a5c3d4186b4279a3efa838445f1a"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "2c3e596cf903837f4a587024e48dd259c5ab5e5f3147d1fae2076f22340b7e4b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-10",
-        "body": "Cultural Council"
-      },
-      "doc": {
-        "id": "5510-202612030846",
-        "sha256": "e7510347502a3a2aace57e7a56f5831050fcabb72a4dd38dd915c1993fe85aa6"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "162aed4bf8a8a71f03bb9207ade85684a5ebac39983f8e29f53f17282336aa4d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
@@ -102,113 +33,25 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3aed84bde22981f05cdc7de66293832234ef6fdd620c22febe48344168fadc4b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-09",
-        "body": "Cultural Council"
-      },
-      "doc": {
-        "id": "5509-202612030846",
-        "sha256": "e8f70ec782ddf9f460d8e23d49d45ce08a9399bc0aa3e9ec1779ba6162ccf250"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3f2dc06b7a412014677fbb32e6b3c38ce8e5809f0f12025f7570a80b8f37c21a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Joint School Committee and Student Advisory Committee Meeting",
-        "date": "2026-12-07",
-        "body": "Joint School Committee and Student Advisory Committee"
-      },
-      "doc": {
-        "id": "5512-202612031227",
-        "sha256": "280506379f923b6fe0f5c86023a9cf6d1fd8fe7a495b1caa5c38f8fb0001d40d"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "d396945621c1f520613498037cc97df213c965684517829666c88f5f9dc3065b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "License Commission Meeting",
-        "date": "2026-12-07",
-        "body": "License Commission"
-      },
-      "doc": {
-        "id": "5514-202612031512",
-        "sha256": "c3194e47136bbffc4d826d4c02022dab46b973601012afbd76a6c3abb26a556f"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8e453ceec77a367996c2945823b5a98cae97a5ac8d3b10a53b2309880de2f3b9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-07",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "5513-202612031228",
-        "sha256": "a8958d1f7b64d0a3cca5e8fca8874684ab883b58fa3653bd319996b20c94663c"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
-      "source_hash": "63d92345f9d181b700e5f312803b4029b982aff8280149021bf9f532a584fc1b",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "df5bd9deb2e620c9f43c2536ba5a7a81fa4407b8027648f387d12a09bfa50d2d",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Agricultural Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Agricultural Commission"
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-03",
+        "body": "Cultural Council"
       },
       "doc": {
-        "id": "telvue-1071651",
-        "sha256": "2465a0ecf0c02b8be74d749104184eb4bedcae51db44a3bdf1ad0500a9207070"
+        "id": "telvue-1071701",
+        "sha256": "0798b847c87e9fdbf7e73fc85e11c25d4ae8c07c661d7f0ce9065fab6cf960c7"
       }
     }
   ]
