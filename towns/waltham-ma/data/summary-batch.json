@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011Kum37zDDppwXwxjW9VJZs",
-  "sent_at": "2026-12-04T09:10:38+00:00",
+  "id": "msgbatch_01GWFUWzEF22WCSHtmV7oKi1",
+  "sent_at": "2026-12-04T09:19:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "3e6dc77b5bb748aa6de4dc775d07b63a4fc54a9f150b443c18ad939aed044230",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Waltham Committee Meetings",
         "date": "2026-12-07",
@@ -22,66 +29,20 @@
       },
       "doc": {
         "id": "790",
-        "sha256": "1b137da6dd36afe83e7aaeadc5679c0a2ef7d4da56726e83e8118095039ede22",
-        "file": "790.pdf",
-        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12072026-790"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "783eebd5b89c8d030d026cb7f60e6a5443a034a632d55429114f22c13bee171b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-07",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1D1jlI2prUl6uMt5nkNc7j-JYpQDtftLt-e83b2b65",
-        "sha256": "e83b2b65a58e0608322ffcda73b68ffc1752269659a9637bd1e9827552e6adbb"
+        "sha256": "1b137da6dd36afe83e7aaeadc5679c0a2ef7d4da56726e83e8118095039ede22"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "6d71c794b5eaeb1139a5814999c4a69df5697c09fec86119121b5927ee236346",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Survey & Planning Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Survey and Planning"
-      },
-      "doc": {
-        "id": "telvue-1071545",
-        "sha256": "d7ffdd2e27650acc98f8637599dc2273851191ad1ff6c6ca08e6c013b778dc50"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "4f6ffdb09d5e496fb748617e2c0802bc191963265956822138e8e02e8767dcb5",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Waltham School Committee Meeting",
@@ -94,16 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ecadae0f1ead1ce64cc45a4f4d65643a8d5e0fc6e0e0b0da9d99e36ccc9edce9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Waltham School Committee Meeting",
