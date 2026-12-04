@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01JHfhChQxKJAP6pK78ws5Ak",
-  "sent_at": "2026-12-04T09:18:08+00:00",
+  "id": "msgbatch_017BS1bzcchvzzDCwzbYU7TK",
+  "sent_at": "2026-12-04T09:32:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "abeadf17535f403e3585906eafae07e29b7dee5b70ccd7da3fc5e7ae9f033843",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Meeting",
         "date": "2026-11-04",
@@ -22,9 +29,7 @@
       },
       "doc": {
         "id": "76f65cb22c69a1c1-41469a80",
-        "sha256": "41469a80266bbcbe81b7c408a9e89eddc5f78019eee99c7fbec20824fa7e8eeb",
-        "file": "76f65cb22c69a1c1-41469a80.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/4769/__approved___11-4-26__regular_meeting_minutesdocx.pdf"
+        "sha256": "41469a80266bbcbe81b7c408a9e89eddc5f78019eee99c7fbec20824fa7e8eeb"
       }
     }
   ]
