@@ -1,8 +1,8 @@
 {
   "town": "medford",
   "folder": "medford-ma",
-  "started_at": "2026-12-03T09:20:10+00:00",
-  "finished_at": "2026-12-03T09:23:07+00:00",
+  "started_at": "2026-12-04T09:11:57+00:00",
+  "finished_at": "2026-12-04T09:13:49+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 57.2
+      "seconds": 26.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 41.9
+      "seconds": 38.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 35.8
+      "seconds": 36.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 10.8
+      "seconds": 10.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.5
     }
   ],
   "update": {
     "town": "medford",
     "sources": "all",
-    "started_at": "2026-12-03T09:20:10+00:00",
+    "started_at": "2026-12-04T09:11:57+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mps02155.org/about/school-committee/meetings; exited with status 1",
-        "seconds": 6.6,
+        "seconds": 6.4,
         "browser_check": [
           "https://www.mps02155.org/about/school-committee/meetings"
         ],
@@ -59,7 +59,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mps02155.org/about/school-committee/meetings; exited with status 1",
-        "seconds": 0.5,
+        "seconds": 0.4,
         "browser_check": [
           "https://www.mps02155.org/about/school-committee/meetings"
         ],
@@ -168,7 +168,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.4,
+        "seconds": 6.1,
         "cadence": "continuous"
       },
       {
@@ -176,7 +176,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -184,9 +184,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
@@ -195,7 +194,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -204,7 +203,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -213,22 +212,23 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.8,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -236,7 +236,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -253,7 +253,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -261,7 +261,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -269,7 +269,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.8,
+        "seconds": 8.5,
         "cadence": "continuous"
       },
       {
@@ -286,7 +286,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.3,
+        "seconds": 1.5,
         "cadence": "continuous"
       }
     ]
@@ -310,21 +310,21 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-03T04:20:56-05:00",
+      "updated_at": "2026-12-04T04:12:14-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-03T04:21:05-05:00",
+      "updated_at": "2026-12-04T04:12:22-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-26T16:37:42-05:00",
+      "updated_at": "2026-12-04T04:12:12-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -407,9 +407,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-03T06:06:41+00:00",
-  "full_fetch_at": "2026-12-03T09:23:07+00:00",
-  "data_bytes": 7954486,
-  "data_bytes_added": 6436131,
+  "full_fetch_at": "2026-12-04T09:13:49+00:00",
+  "data_bytes": 7965996,
+  "data_bytes_added": 6431339,
   "activity": {
     "boards": 11,
     "meetings_by_date": {
@@ -417,7 +417,7 @@
       "2026-12-07": 1,
       "2026-12-08": 1,
       "2026-12-09": 1,
-      "2026-12-15": 1,
+      "2026-12-15": 2,
       "2026-12-16": 1
     }
   },
@@ -433,8 +433,8 @@
     "vote_counts_left_out": 196
   },
   "recordings": {
-    "since": "2026-11-26",
-    "until": "2026-12-02",
+    "since": "2026-11-27",
+    "until": "2026-12-03",
     "held": 2,
     "next_day": 0,
     "steps": {
@@ -457,8 +457,8 @@
     ]
   },
   "documents": {
-    "since": "2026-09-04",
-    "until": "2026-12-02",
+    "since": "2026-09-05",
+    "until": "2026-12-03",
     "held": 25,
     "boards": 7,
     "counts": {
@@ -475,8 +475,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-04",
-    "until": "2026-12-02",
+    "since": "2026-10-05",
+    "until": "2026-12-03",
     "held": 19,
     "with_agenda": 19,
     "share": 1.0,
@@ -490,7 +490,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-03T04:12:54-05:00",
+    "at": "2026-12-04T02:25:46-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-24T11:00:40-05:00"
@@ -528,7 +528,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-03T10:03:05+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
