@@ -5,25 +5,25 @@
     "Se remitió la revisión de casas grandes de la Junta de Planificación, que la junta impulsará y en la que participará.",
     "Se remitió a la gerencia municipal un plan de acción sobre opciones de baños para todos los géneros en edificios del Municipio.",
     "Se remitió la creación de un plan estratégico de desarrollo económico para el Municipio, que recibió una asignación de $50,000 en el presupuesto estatal.",
-    "Se remitió al Consejo de Asesores Económicos y a la dirección de Desarrollo Económico la guía sobre los usos disponibles del Town Common."
+    "Se remitió al Consejo de Asesores Económicos y a la dirección de Desarrollo Económico la guía sobre los usos disponibles de la plaza del Municipio."
   ],
   "decision_titles": [
     "Revisión de casas grandes de la Junta de Planificación",
     "Plan de acción para baños de todos los géneros en edificios del Municipio",
     "Plan estratégico de desarrollo económico",
-    "Usos disponibles del Town Common"
+    "Usos disponibles de la plaza del Municipio"
   ],
   "language": "es",
   "kind": "minutes",
   "source_sha256": "8d26a0e7da3df5e4fbb9a85d0bcfd9da914f76a10f84272ac8cd4367859172d4",
   "source_hash": "3b3d993dae540a4a26c54cf7dc40371ffc47711d65ba4b78f213ac9480b6392f",
-  "check": "ok",
-  "review": "decisions 4: 'Town Common' se dejó en inglés dentro de la oración en español. Es un lugar común, no un nombre propio de negocio ni programa; debe traducirse, por ejemplo 'plaza del Municipio' o 'parque central del Municipio'.; decision_titles 4: 'Town Common' se dejó en inglés dentro del texto en español; debe traducirse, por ejemplo 'plaza del Municipio'.",
-  "attempts": 1,
+  "check": "decisions 4: Advisors not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-03T04:32:52-05:00",
+  "generated_at": "2026-12-04T04:20:10-05:00",
   "reviewed": [
     "18ecf29e1c31c9f7",
     "1c8f171ab22cf651",

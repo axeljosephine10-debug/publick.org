@@ -168,6 +168,14 @@
    "attempts": 1,
    "generated_at": "2026-11-30T05:28:26-05:00"
   },
+  "Future School Needs Committee": {
+   "text": "Comité de Necesidades Futuras de las Escuelas",
+   "check": "ok",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-04T04:20:10-05:00"
+  },
   "High Rock and Pollard Joint School Council Advisory": {
    "text": "Junta Asesora del Consejo Escolar Conjunto de High Rock y Pollard",
    "check": "ok",
@@ -183,6 +191,14 @@
    "prompt_version": 2,
    "attempts": 1,
    "generated_at": "2026-11-30T05:28:26-05:00"
+  },
+  "Housing Authority Board of Commissioners -special": {
+   "text": "Junta de Comisionados de la Autoridad de Vivienda (sesión especial)",
+   "check": "review: El inglés dice \"special\" (reunión especial) sin mencionar una sesión. En español, \"sesión especial\" puede entenderse como una sesión ejecutiva o algo distinto. Debería decir \"reunión especial\", según el término indicado para \"meeting\".",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-04T04:20:10-05:00"
   },
   "How fast the town responds to service requests on SeeClickFix, by category and precinct.": {
    "text": "Qué tan rápido responde el municipio a las solicitudes de servicio en SeeClickFix, por categoría y precinto.",
@@ -287,6 +303,14 @@
    "prompt_version": 2,
    "attempts": 1,
    "generated_at": "2026-11-30T05:28:26-05:00"
+  },
+  "Newman School Council Advisory": {
+   "text": "Consejo Asesor de Newman School",
+   "check": "ok",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-04T04:20:10-05:00"
   },
   "Newman School Council Advsory": {
    "text": "Consejo Asesor de Newman School",
@@ -408,6 +432,14 @@
    "attempts": 1,
    "generated_at": "2026-11-30T05:28:26-05:00"
   },
+  "School Committee and Finance Committee FY28 Budget Workshop": {
+   "text": "Taller sobre el presupuesto del año fiscal 2028 del Comité Escolar y del Comité de Finanzas",
+   "check": "28 not in the translation",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-04T04:20:10-05:00"
+  },
   "School Committee minutes (school district website)": {
    "text": "Actas del Comité Escolar (sitio web del distrito escolar)",
    "check": "ok",
@@ -471,6 +503,14 @@
    "prompt_version": 2,
    "attempts": 1,
    "generated_at": "2026-11-30T05:34:48-05:00"
+  },
+  "Stephen Palmer Development Review Committee": {
+   "text": "Comité de Revisión del Desarrollo Stephen Palmer",
+   "check": "ok",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-04T04:20:10-05:00"
   },
   "Street Lights (S005)": {
    "text": "Alumbrado público (S005)",
@@ -697,6 +737,10 @@
   {
    "generated_at": "2026-12-02T04:28:00-05:00",
    "texts": 2
+  },
+  {
+   "generated_at": "2026-12-04T04:20:10-05:00",
+   "texts": 5
   }
  ]
 }
