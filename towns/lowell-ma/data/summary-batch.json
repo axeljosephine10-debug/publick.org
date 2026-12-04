@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01THozEWYjkASh9kML5rFrPc",
-  "sent_at": "2026-12-03T13:35:00+00:00",
+  "id": "msgbatch_01Szr66AxDsFPaK68HVXWvpu",
+  "sent_at": "2026-12-04T09:07:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,101 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-11-09",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "agendacenter-4087",
+        "sha256": "92abf537ffeab81f751de6b578a1f76ee523c80ff189a34a719fda7982c31a6b",
+        "file": "agendacenter-4087.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11092026-4087"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-10-19",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "agendacenter-4068",
+        "sha256": "e9ab40223a4b56bb7ebba6bde037eb53b67f2edfeced9cbbd665841fe843cf9a",
+        "file": "agendacenter-4068.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10192026-4068"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-10-15",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "agendacenter-4065",
+        "sha256": "473df2343335156fa13d9f03471a8e693a45935de42f74ed70bb710e508389cb",
+        "file": "agendacenter-4065.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10152026-4065"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-10-05",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "agendacenter-4049",
+        "sha256": "fe71df85ca1b401e2359041ab1028a7fa125299cfbee72e9e0cecafbccdb0634",
+        "file": "agendacenter-4049.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10052026-4049"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-07-20",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "agendacenter-3976",
+        "sha256": "d7d1ecc499156e6b2f159c9347e9cce671aad8c15beec870c03502eaac988bcc",
+        "file": "agendacenter-3976.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_07202026-3976"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "78392cba16e5cecdc24405c8b0004a4bb726c192756ba8e86b1a857b5166b26c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -34,15 +119,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "9a6a4dc2bb7b2924fae2d106ed2b2b1dc4b70e20ab3be07b1189df9410de6f9a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
