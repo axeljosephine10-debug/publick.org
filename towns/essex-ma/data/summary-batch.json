@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TrN8GcK66urM9KvtLx8kWQ",
-  "sent_at": "2026-12-04T09:16:20+00:00",
+  "id": "msgbatch_01W5ENn522nnBcLSYHRqxjak",
+  "sent_at": "2026-12-04T09:31:17+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,125 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "41dbca7e134090366fad55c10f872f14eefcee6da47b760fb25af5174cb9a8c5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Essex Fire Chief Preliminary Screening Committee",
-        "date": "2026-12-15",
-        "body": "Fire Chief Preliminary Screening Committee"
-      },
-      "doc": {
-        "id": "2114",
-        "sha256": "1820b32bc3e4b15c5f5e6b535e7324e7f77de1a790e38a4f507d1fb634a3fae3"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "907f5093f617de877becae5588202d5f7ae2309b5d86b82e389da6042854d864",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "2117",
-        "sha256": "bdc95d19cefd4822089a88e1811712de11aba6f41f48a5496f18d3601bed2ec1"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9fe727f6e6988666e5ec96640c2cddab3e089286bb79746d9f14ca1685275d30",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Essex Fire Chief Preliminary Screening Committee",
-        "date": "2026-12-08",
-        "body": "Fire Chief Preliminary Screening Committee"
-      },
-      "doc": {
-        "id": "2113",
-        "sha256": "0b2d4977455b2f85bf4aa8d57ffc1dd9eb195073334cdc5d1295dae492bfba50"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8ad30ade06a19c23ec40115e5dc06a4a4196bcd2e056334145a7001b8536c8e9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors Public Hearing",
-        "date": "2026-12-07",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "2112",
-        "sha256": "894ea180fa9455b13c8d0b21935b3cf1cd2e7b4b73d7b5a5980bc490cce9c474"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e36fba64f4f2280ab5513519d5d2022155f398815ee4211f1a56b455a27a02b1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors Meeting",
-        "date": "2026-12-07",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "2111",
-        "sha256": "151cf40dd48370390381dd37f34d01ea1ebdcd9b71aef48b3d256f9a92a4c2bc"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "43514bfcedc22aa7835c74b6d8e3b8317c3038865376d6ffdc7f0d09341fe051",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Selectmen",
@@ -143,38 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "3513e6c892bd2e7f635fc7574e8674a65e746ca4f34710e58feae4ab0b4bf991",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "youtube-O_mQvC3rifU",
-        "sha256": "ccfc9134748d179b91195b92c582fe6c3c5a9a3592c26a3cd8df2d42fafb737d"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7c42329f6cd6b45c02e63c08ba7f1c0ce123c1db0972eb4c1d27cb63c8305c70",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Fire Chief Preliminary Screening Committee",
