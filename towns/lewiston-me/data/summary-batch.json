@@ -1,0 +1,82 @@
+{
+  "id": "msgbatch_01QRypqRjMdXcjftoohu89ci",
+  "sent_at": "2026-12-04T09:09:11+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "19-_RC3kJnmEepueR4mfh_vGosjQd7qt-",
+        "sha256": "d986b578a9969391f799fc4ebe2ed7a0251ebf1bee43ea2238eaaf3d0f71d620",
+        "file": "19-_RC3kJnmEepueR4mfh_vGosjQd7qt-.pdf",
+        "source_url": "https://drive.google.com/file/d/19-_RC3kJnmEepueR4mfh_vGosjQd7qt-/view"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Special Meeting",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "7048",
+        "sha256": "d7a4cb856ac766f2ab2c2b12b12b85022039c02a9cd81b74d42085602ec9664f",
+        "file": "7048.pdf",
+        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=7048"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Workshop & Meeting",
+        "date": "2026-11-17",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "7047",
+        "sha256": "8215392abe8687de21055854f52db4bf71c83934ce98033acbc176f6fabfb06c",
+        "file": "7047.pdf",
+        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=7047"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee",
+        "date": "2026-11-16",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1qqa-vUIcQSLNscRrpsrIdtHuNl_xjhs4",
+        "sha256": "01bc59d0c570054d66e730afdb0ce012f89f792edc49048cbeb77ae4b7c79f5e",
+        "file": "1qqa-vUIcQSLNscRrpsrIdtHuNl_xjhs4.pdf",
+        "source_url": "https://drive.google.com/file/d/1qqa-vUIcQSLNscRrpsrIdtHuNl_xjhs4/view"
+      }
+    }
+  ]
+}
