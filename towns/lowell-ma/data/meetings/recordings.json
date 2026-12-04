@@ -690,11 +690,20 @@
     "url": "https://www.youtube.com/watch?v=dLdoP50PvcE",
     "part": null,
     "video_id": "dLdoP50PvcE",
-    "published": "2026-12-02T18:30:28Z",
-    "seconds": null,
+    "published": "2026-12-04T11:32:41Z",
+    "seconds": 1710,
     "source": 1,
     "meeting": "agendacenter-4105",
-    "matched_at": "2026-12-03T00:25:24-05:00"
+    "matched_at": "2026-12-03T00:25:24-05:00",
+    "transcript": {
+      "file": "youtube-dLdoP50PvcE.txt",
+      "sha256": "72fb0a5cd8bf1c132fedd21aee1e957cef9c55e677ea33399d4edf47316c33ca",
+      "bytes": 17192,
+      "words": 2745,
+      "seconds": 1710,
+      "transcribed_at": "2026-12-04T08:25:34-05:00",
+      "model": "gemini-3.8-flash"
+    }
   },
   "youtube-e-YXBzqtk4I": {
     "found_at": "2026-11-11T00:25:04-05:00",
@@ -831,10 +840,19 @@
     "url": "https://www.youtube.com/watch?v=sHFM5nnWcA4",
     "part": null,
     "video_id": "sHFM5nnWcA4",
-    "published": "2026-12-02T18:32:11Z",
-    "seconds": null,
+    "published": "2026-12-04T12:05:12Z",
+    "seconds": 2065,
     "source": 1,
     "meeting": "agendacenter-4110",
-    "matched_at": "2026-12-03T00:25:24-05:00"
+    "matched_at": "2026-12-03T00:25:24-05:00",
+    "transcript": {
+      "file": "youtube-sHFM5nnWcA4.txt",
+      "sha256": "600e2e6978b362bdd50d21c20538106b8b8cf48378603cc2da652d72eaf35605",
+      "bytes": 21601,
+      "words": 3724,
+      "seconds": 2065,
+      "transcribed_at": "2026-12-04T08:25:34-05:00",
+      "model": "gemini-3.8-flash"
+    }
   }
 }
