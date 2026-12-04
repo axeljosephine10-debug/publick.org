@@ -5,19 +5,19 @@
     "Asuntos continuados de una reunión anterior (no se nombran en la agenda)",
     "Certificado de idoneidad para tejas arquitectónicas de techo en 124 Derby Street, solicitante 124 Derby Street LLC",
     "Certificado de idoneidad para tejas arquitectónicas de techo en 177-179 Federal Street, solicitante Theodore Laskaris",
-    "Otros: infracciones y correspondencia"
+    "Otros asuntos: infracciones y correspondencia"
   ],
   "language": "es",
   "kind": "agenda",
   "source_sha256": "ee684e970c18d99e1f6c2b34af970d07e721712b08cc687bb2ad6241afa8eedd",
   "source_hash": "81cd5b568cdd01a493f0a33810f7cf9c1448b45dc22b24300c7365e8511cdd4c",
   "check": "ok",
-  "review": "items 4: \"Other business\" is rendered as \"Otros\", which drops the word \"asuntos\". The standard phrase is \"Otros asuntos\", so the heading as written is incomplete and unclear.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T04:37:53-05:00",
+  "generated_at": "2026-12-04T04:43:38-05:00",
   "reviewed": [
     "0251579d3555c69b",
     "0ea22c99d73ebfd5",
