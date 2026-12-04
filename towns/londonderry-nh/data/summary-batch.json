@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VUt2A3nzqBYednwVSv8UMY",
-  "sent_at": "2026-12-04T09:15:38+00:00",
+  "id": "msgbatch_013CErc9L9GRX1sEuhNsj4Q2",
+  "sent_at": "2026-12-04T09:28:48+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4cb56e4e7b99d3f002e50d7d431a5d4d9d89fb75a3c6f9b937aeec1789dc56c7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "79af30323d9fe3fd9d0b9296a07196d62b981db617415c3f997f9c92aac2b689",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Budget Committee Meeting - Budget Workshop",
