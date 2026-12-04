@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TFRQCmo5PHHgiyGT6omHNY",
-  "sent_at": "2026-12-03T17:54:10+00:00",
+  "id": "msgbatch_01E9L3qvnhSr2Ea2aHNKrPX4",
+  "sent_at": "2026-12-04T09:08:21+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,50 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Budget Committee Meeting - Budget Workshop",
+        "date": "2026-12-08",
+        "body": "Budget Committee"
+      },
+      "doc": {
+        "id": "1351",
+        "sha256": "5ff94b9bb71c5a0e9e371cc5d6cbd16d88a0fdb45a3d6313cfce74f91d90f76e",
+        "file": "1351.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1351"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-09",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "1358",
+        "sha256": "86b93806e6338cb9ef19a60465fc80f88299c699c9a6290ed0c21640dc1c73f8",
+        "file": "1358.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12092026-1358"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a2ab059d108c70edcc45bc089fd1f8d5a912e889ec8461c0fc39372a032039b2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Budget Committee Meeting - Budget Workshop",
