@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01W5ENn522nnBcLSYHRqxjak",
-  "sent_at": "2026-12-04T09:31:17+00:00",
+  "id": "msgbatch_015NCUtVBPiRVKwKrt5L6BaM",
+  "sent_at": "2026-12-04T09:37:05+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "43514bfcedc22aa7835c74b6d8e3b8317c3038865376d6ffdc7f0d09341fe051",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Selectmen",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7c42329f6cd6b45c02e63c08ba7f1c0ce123c1db0972eb4c1d27cb63c8305c70",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Fire Chief Preliminary Screening Committee",
