@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019MbAj1m3yTEU98kMKwadHH",
-  "sent_at": "2026-12-04T09:25:31+00:00",
+  "id": "msgbatch_011DKhBGeDJHbGowKw3yxaqP",
+  "sent_at": "2026-12-04T09:40:35+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Personnel Board Meeting",
-        "date": "2026-12-07",
-        "body": "Personnel Board"
+      "source_hash": "9ca13bc76af65d63421b7e60d8d8c6b2bdea7d2ce04c9cd604add7c1eaa3393e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "opengov-573005-e8c941d4",
-        "sha256": "e8c941d433fbd9b58fe58692f8f5a95ddda651dd2dfedd58c31ddcea9165c9fb",
-        "file": "opengov-573005-e8c941d4.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4016%5C2026%5C573005.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "opengov-572911-6b4c23a5",
-        "sha256": "6b4c23a5ad6d5aeabbdb426ee16e980bad93f9161ef98140bc661a065cc01ff4",
-        "file": "opengov-572911-6b4c23a5.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4011%5C2026%5C572911.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of License Commissioners Meeting",
         "date": "2026-12-09",
@@ -56,16 +29,21 @@
       },
       "doc": {
         "id": "opengov-573094-958309c8",
-        "sha256": "958309c864fbe6c7d04928e89fa5a1d189b46ad175ab293c2462d04aa8447c12",
-        "file": "opengov-573094-958309c8.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3985%5C2026%5C573094.pdf"
+        "sha256": "958309c864fbe6c7d04928e89fa5a1d189b46ad175ab293c2462d04aa8447c12"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "68b3646f20d36e5d6bdff99ae176323f7f8cbff81171e098e1d838f1282faee9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-09",
@@ -73,16 +51,21 @@
       },
       "doc": {
         "id": "opengov-573113-129af00b",
-        "sha256": "129af00b3d24cd9b074851c82e6de90e6a2032413976e084645c8feca3a8f3b5",
-        "file": "opengov-573113-129af00b.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3984%5C2026%5C573113.pdf"
+        "sha256": "129af00b3d24cd9b074851c82e6de90e6a2032413976e084645c8feca3a8f3b5"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "07b3e09d8eadf3d326fa9dc621d99da11bedb9caf94b4147558948b4598ee4f8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Committee on Claims and Pending Suits Meeting",
         "date": "2026-12-09",
@@ -90,16 +73,65 @@
       },
       "doc": {
         "id": "opengov-573096-211706e4",
-        "sha256": "211706e4b804b80c3d7cbebf306407bb1429a1b1e47cbb63c3ad7583ee441544",
-        "file": "opengov-573096-211706e4.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3989%5C2026%5C573096.pdf"
+        "sha256": "211706e4b804b80c3d7cbebf306407bb1429a1b1e47cbb63c3ad7583ee441544"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 6,
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "8a1c499c170f66b4006028d2e22117ebdef151c69d74c921fe25cef3a823dcc0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "opengov-572911-6b4c23a5",
+        "sha256": "6b4c23a5ad6d5aeabbdb426ee16e980bad93f9161ef98140bc661a065cc01ff4"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8e9eb486253c2d0559dca5a81b9858223c01b48bc660ff7b39f264c0e87c5157",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Personnel Board Meeting",
+        "date": "2026-12-07",
+        "body": "Personnel Board"
+      },
+      "doc": {
+        "id": "opengov-573005-e8c941d4",
+        "sha256": "e8c941d433fbd9b58fe58692f8f5a95ddda651dd2dfedd58c31ddcea9165c9fb"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "03af7206ed8bd0c769aba1cd4863781700ba01207b50843cf04e5a7d790c0025",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of License Commissioners Meeting",
         "date": "2026-11-24",
@@ -107,16 +139,21 @@
       },
       "doc": {
         "id": "opengov-573100-54c2c8dc",
-        "sha256": "54c2c8dc3a434c440119634e3ba060f27c43195af1280efa8b4a77bc261af3c8",
-        "file": "opengov-573100-54c2c8dc.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C3985%5C2026%5C573100.pdf"
+        "sha256": "54c2c8dc3a434c440119634e3ba060f27c43195af1280efa8b4a77bc261af3c8"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "e1a9b517b39e66efd9c1d0722b4b9cc54c78c6753599e44d5c879a3613cb7127",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-11-24",
@@ -124,16 +161,21 @@
       },
       "doc": {
         "id": "opengov-573099-9b12157b",
-        "sha256": "9b12157ba204a0305c8ab65c2e5457cfbf4615a78978b2e92d2a741184168be0",
-        "file": "opengov-573099-9b12157b.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C3984%5C2026%5C573099.pdf"
+        "sha256": "9b12157ba204a0305c8ab65c2e5457cfbf4615a78978b2e92d2a741184168be0"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "dfc688466be2fb5534ee0bf7aace489c52c6f63bd95fae17817f3b3b717c2782",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Committee of the Whole Meeting",
         "date": "2026-11-24",
@@ -141,16 +183,21 @@
       },
       "doc": {
         "id": "opengov-573101-c67ac08d",
-        "sha256": "c67ac08d14383aa2b01a0f8dda53adf64d62c06e81d4a91898d9294c9c894d99",
-        "file": "opengov-573101-c67ac08d.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C7093%5C2026%5C573101.pdf"
+        "sha256": "c67ac08d14383aa2b01a0f8dda53adf64d62c06e81d4a91898d9294c9c894d99"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "28bc101b249d1d5c3fd3d3f397f802f0e06343b0a277256b0a92b6cb0a49702f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
         "date": "2026-11-24",
@@ -158,16 +205,21 @@
       },
       "doc": {
         "id": "opengov-573103-3c19ae4b",
-        "sha256": "3c19ae4bdc4ea61961c7e26539de84936a73f7431e52ff2c202c829dba6997c8",
-        "file": "opengov-573103-3c19ae4b.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C3992%5C2026%5C573103.pdf"
+        "sha256": "3c19ae4bdc4ea61961c7e26539de84936a73f7431e52ff2c202c829dba6997c8"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "26d89a81d385c3dc35aef2e7d2ca541a00c9eda8476e4b43182b3e9c442c4a76",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
         "date": "2026-11-24",
@@ -175,16 +227,21 @@
       },
       "doc": {
         "id": "opengov-573104-4afb82ad",
-        "sha256": "4afb82ada66e0b17f184d4090f8d968bc001d5301350da62ca16dbd5e0900928",
-        "file": "opengov-573104-4afb82ad.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C3992%5C2026%5C573104.pdf"
+        "sha256": "4afb82ada66e0b17f184d4090f8d968bc001d5301350da62ca16dbd5e0900928"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "5d0c573e8cf8750d3a5130da5d86a9f43ea7cdfa9c21ded212406745d19ac2cb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Personnel Board Meeting",
         "date": "2026-10-06",
@@ -192,9 +249,7 @@
       },
       "doc": {
         "id": "opengov-573006-1f440c2e",
-        "sha256": "1f440c2e0a07a175c76024b5d946a302c88115554532ed296f70add53bbbb333",
-        "file": "opengov-573006-1f440c2e.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4016%5C2026%5C573006.pdf"
+        "sha256": "1f440c2e0a07a175c76024b5d946a302c88115554532ed296f70add53bbbb333"
       }
     }
   ]
