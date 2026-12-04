@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VPSQTA1b4GWqPchpE24ujb",
-  "sent_at": "2026-12-04T09:07:44+00:00",
+  "id": "msgbatch_01Pq6uAg5EemYx8BXbfYWWDn",
+  "sent_at": "2026-12-04T09:15:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6562f711d29a2921189645374537a7bf4c3d5fcd0a0b79c93af56ba6e922b106",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals",
-        "date": "2026-12-16",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "4805-202612031549",
-        "sha256": "3cc5a02bf60897e5d6010144593706345883bd4ce4169f8ad57ec5cf6da4291c"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "34e2c05eab735ba11ca2307ee0fc365ccdf8dd52223518c2fcfb60ac90ac2374",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
@@ -55,38 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0a6d15240601ad467d6cf0e5f9371026092d45d942ad64f32d5ee9620397c182",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Health",
-        "date": "2026-12-10",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "4807-202612031625",
-        "sha256": "f353c0e75a2540395bd587e29f6f54b8a9e1602db3a51f2da12a1c9838451545"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "41a5519583687eb287377f9e953c2465473b90684b1466b58adb8e4e951aef66",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Historic District Commission",
@@ -99,60 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
+      "custom_id": "tr-2",
       "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "15c0d5fcf9b82f9210c7677221757d2d41d98ab02dc20160ce773623b6e73418",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Council on Aging Executive Board",
-        "date": "2026-12-09",
-        "body": "Council on Aging Executive Board"
-      },
-      "doc": {
-        "id": "4803-202612031013",
-        "sha256": "453023bfe5fe016ffb54eb1fa7d771afdf3f5a2e62f7114666d9953b3aa1ac97"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5f7c748359db7f52fccc4b6f9b6a8a1d3e81bf81a6fb0013f212bf2e84a98e4a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board",
-        "date": "2026-12-07",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "4804-202612031544",
-        "sha256": "62f3ca8c01c43c14864f5c8e0e2d4b7bac1d663cf563d3c4dd65a0a543552235"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "11f99c1ce42c8a53abb6fcad667cd02036a94d5bdb5a1fd934fb637b70de6b4e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Meeting",
