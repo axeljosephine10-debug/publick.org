@@ -1,46 +1,46 @@
 {
   "town": "central-falls",
   "folder": "central-falls-ri",
-  "started_at": "2026-12-03T09:10:27+00:00",
-  "finished_at": "2026-12-03T09:13:42+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-04T09:07:19+00:00",
+  "finished_at": "2026-12-04T09:10:55+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 141.1
+      "seconds": 156.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 19.0
+      "seconds": 19.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 27.0
+      "seconds": 32.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 14.8
+      "seconds": 6.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "central-falls",
     "sources": "all",
-    "started_at": "2026-12-03T09:10:28+00:00",
+    "started_at": "2026-12-04T09:07:20+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -109,7 +109,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 102.1,
+        "seconds": 106.5,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.8,
+        "seconds": 5.0,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -188,7 +188,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -197,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 30 days"
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -206,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -215,7 +215,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -247,7 +247,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://centralfallsri.gov",
-        "seconds": 28.7,
+        "seconds": 39.4,
         "browser_check": [
           "https://centralfallsri.gov"
         ],
@@ -295,7 +295,7 @@
     {
       "label": "Meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-03T04:10:29-05:00",
+      "updated_at": "2026-12-04T04:07:21-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -372,20 +372,19 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-03T09:56:53+00:00",
-  "full_fetch_at": "2026-12-03T09:13:42+00:00",
-  "data_bytes": 901670,
-  "data_bytes_added": 5053,
+  "last_good_at": "2026-12-04T09:10:55+00:00",
+  "full_fetch_at": "2026-12-04T09:10:55+00:00",
+  "data_bytes": 905068,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 8,
     "meetings_by_date": {
-      "2026-12-03": 1,
       "2026-12-04": 1
     }
   },
   "fact_checks": {
-    "summaries": 56,
-    "ok": 54,
+    "summaries": 57,
+    "ok": 55,
     "failed": 2,
     "weak": 0,
     "unchecked": 0,
@@ -395,8 +394,8 @@
     "vote_counts_left_out": 6
   },
   "recordings": {
-    "since": "2026-11-26",
-    "until": "2026-12-02",
+    "since": "2026-11-27",
+    "until": "2026-12-03",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -413,9 +412,9 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-04",
-    "until": "2026-12-02",
-    "held": 24,
+    "since": "2026-09-05",
+    "until": "2026-12-03",
+    "held": 25,
     "boards": 7,
     "counts": {
       "no_documents": 0,
@@ -431,10 +430,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-04",
-    "until": "2026-12-02",
-    "held": 13,
-    "with_agenda": 13,
+    "since": "2026-10-05",
+    "until": "2026-12-03",
+    "held": 14,
+    "with_agenda": 14,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -446,13 +445,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-03T02:24:01-05:00",
+    "at": "2026-12-04T02:24:06-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T12:24:04-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-03T04:12:19-05:00",
+    "checked_at": "2026-12-04T04:09:16-05:00",
     "leads": [
       {
         "name": "Mayor",
@@ -470,9 +469,9 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 2,
-    "given": 6,
-    "taken_away": 0,
+    "agendas": 3,
+    "given": 7,
+    "taken_away": 1,
     "grouped": 1,
     "counted": 1,
     "one_action": 0,
@@ -497,7 +496,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-03T09:56:53+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
