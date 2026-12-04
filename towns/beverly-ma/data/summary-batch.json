@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Y6SndjNdpL5ZhNZTcJyvqj",
-  "sent_at": "2026-12-03T09:45:44+00:00",
+  "id": "msgbatch_015AYwqn2dbB7pVVmu55gawy",
+  "sent_at": "2026-12-04T09:08:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,88 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "1094f16eb2792954254179446e48e614be3f2eafc69a97710f24ea07914853b6",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Beverly Golf and Tennis Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Beverly Golf & Tennis Club Commission"
+        "title": "Regular City Council Meeting",
+        "date": "2026-12-07",
+        "body": "City Council"
       },
       "doc": {
-        "id": "3027-202612021512",
-        "sha256": "cd9cce3164ce8280cd0ebc05c9c85b386146a4c5c8c659f8cf9a72044d58d625"
+        "id": "3029-202612031315",
+        "sha256": "e5bf181e7e15b480f93526a0ee9b34a19e639214592e44523e78394e2c3a3cab",
+        "file": "3029-202612031315.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12072026-3029"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Public Srvices/Committee of the Whole Meeting Agenda",
+        "date": "2026-12-08",
+        "body": "City Council Public Services Committee"
+      },
+      "doc": {
+        "id": "3032-202612031755",
+        "sha256": "77cc22b1ff8a3596501568f4dc1cd9b16653dcd1f50e548109959b79b27d8f3d",
+        "file": "3032-202612031755.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3032"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "3031-202612031439",
+        "sha256": "3e0aba98aa71bcd410cfcc7f67d3812af02d0173f6a2aad93c4ea3c513792148",
+        "file": "3031-202612031439.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3031"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Beverly Airport Subcommission on Governance and Internal Policy Meeting",
+        "date": "2026-12-09",
+        "body": "Airport Commission Subcommittee"
+      },
+      "doc": {
+        "id": "3028-202612031139",
+        "sha256": "a169da03ce0b6f02ea68e273bba994422423b3ac2e053d147458b04625d0c2c3",
+        "file": "3028-202612031139.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3028"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Commission on Disabilities Meeting",
+        "date": "2026-12-10",
+        "body": "Commission on Disabilities"
+      },
+      "doc": {
+        "id": "3030-202612031318",
+        "sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4",
+        "file": "3030-202612031318.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3030"
       }
     }
   ]
