@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EiEEvpN5BjRDdY2wTiJPhr",
-  "sent_at": "2026-12-04T09:32:01+00:00",
+  "id": "msgbatch_01S11pbjv8mpP7rE1fksrmfm",
+  "sent_at": "2026-12-04T09:39:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "29d63524bb15d92ce20d7e3996383ca48f65f0f57630949d3b6d4cf7c8a1cd67",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
