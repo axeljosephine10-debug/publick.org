@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TVNayy1QAZ6chL8qi5p1hi",
-  "sent_at": "2026-12-04T09:08:34+00:00",
+  "id": "msgbatch_01M7cydvfDtP5EpMQZ1Ta9bR",
+  "sent_at": "2026-12-04T09:14:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6203f97c3edce2b327d51c4c112efb7292941ed4e1a07dda5a70ef16a6d6fe90",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Finance Committee Meeting",
         "date": "2026-12-02",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "114naiTA9VY7GIsqdxDBVDdsKdyWyV1Dl-4934be55",
-        "sha256": "4934be55745024e5bc9c412fa581d4f67a6bc25723508c59eac7ed0bc4aa41a6",
-        "file": "114naiTA9VY7GIsqdxDBVDdsKdyWyV1Dl-4934be55.pdf",
-        "source_url": "https://drive.google.com/file/d/114naiTA9VY7GIsqdxDBVDdsKdyWyV1Dl/view?usp=drive_link"
+        "sha256": "4934be55745024e5bc9c412fa581d4f67a6bc25723508c59eac7ed0bc4aa41a6"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0c79856ebf34d8ca47a44594f5ae1570853708dcde5c906bf070eceebebd0045",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Educational Programs Committee Meeting",
         "date": "2026-10-14",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "1gCTyx0xsUUxODazJs-qstET2ENcwyYei-c32f8a14",
-        "sha256": "c32f8a1458099d726f0887b14cc26d7b1c373ed70818f907693095d449d2fe07",
-        "file": "1gCTyx0xsUUxODazJs-qstET2ENcwyYei-c32f8a14.pdf",
-        "source_url": "https://drive.google.com/file/d/1gCTyx0xsUUxODazJs-qstET2ENcwyYei/view?usp=drive_link"
+        "sha256": "c32f8a1458099d726f0887b14cc26d7b1c373ed70818f907693095d449d2fe07"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "043d8da7e166c279b9ad0ab8256ea53207676a76da8e21801386215e560c8867",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Finance Committee Meeting",
         "date": "2026-10-07",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "1QlxOL7BygcAYdeNgE_NB-cUxEOKtDQAE-60b23634",
-        "sha256": "60b2363451930d31fe85804d47fea52c0d35609ec717ba8542f2f94c017611cc",
-        "file": "1QlxOL7BygcAYdeNgE_NB-cUxEOKtDQAE-60b23634.pdf",
-        "source_url": "https://drive.google.com/file/d/1QlxOL7BygcAYdeNgE_NB-cUxEOKtDQAE/view?usp=drive_link"
+        "sha256": "60b2363451930d31fe85804d47fea52c0d35609ec717ba8542f2f94c017611cc"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "e0d4fd31117a1db9ee2c44fdb49a4dbd92c31c237a0553d37cee7f1a2787d863",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Policy Committee Meeting",
         "date": "2026-09-23",
@@ -73,16 +95,21 @@
       },
       "doc": {
         "id": "1Jch-p5w6Qp3XMqISf_zUyMe068q1pXQa-1fe6ee41",
-        "sha256": "1fe6ee411eac0a191ca6fa34c64e78616fad194c2244e958a92f81e5ea993c7c",
-        "file": "1Jch-p5w6Qp3XMqISf_zUyMe068q1pXQa-1fe6ee41.pdf",
-        "source_url": "https://drive.google.com/file/d/1Jch-p5w6Qp3XMqISf_zUyMe068q1pXQa/view?usp=drive_link"
+        "sha256": "1fe6ee411eac0a191ca6fa34c64e78616fad194c2244e958a92f81e5ea993c7c"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "767910ede45a3507537706d072774a91403bde4cdb79d1feb06b18669454ed83",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Facilities Committee Meeting",
         "date": "2026-09-16",
@@ -90,16 +117,21 @@
       },
       "doc": {
         "id": "1_0oykRwMXD1SlynKfBMgw0FAzBSQUz-J-cf48cb9c",
-        "sha256": "cf48cb9c467d6960154cbfcced57c5c9285d0f6cff4857f0610dfc473a1f9cff",
-        "file": "1_0oykRwMXD1SlynKfBMgw0FAzBSQUz-J-cf48cb9c.pdf",
-        "source_url": "https://drive.google.com/file/d/1_0oykRwMXD1SlynKfBMgw0FAzBSQUz-J/view?usp=drive_link"
+        "sha256": "cf48cb9c467d6960154cbfcced57c5c9285d0f6cff4857f0610dfc473a1f9cff"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "463d89940a25cc6153439fc6c4245559874fa1e5b9af6b7984be7c015ff34e4d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Finance Committee Meeting",
         "date": "2026-09-02",
@@ -107,16 +139,21 @@
       },
       "doc": {
         "id": "1t2TxM7F1YL58AGyNLn9zGmsl53cI00fy-46c469b7",
-        "sha256": "46c469b7b03fd082a61a1d014c28367173361d8392cd21480a56b330320ec733",
-        "file": "1t2TxM7F1YL58AGyNLn9zGmsl53cI00fy-46c469b7.pdf",
-        "source_url": "https://drive.google.com/file/d/1t2TxM7F1YL58AGyNLn9zGmsl53cI00fy/view?usp=drive_link"
+        "sha256": "46c469b7b03fd082a61a1d014c28367173361d8392cd21480a56b330320ec733"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
-      "older": true,
+      "older": false,
+      "source_hash": "924d9c7812c41bd526a13ac2a85c5e4d8ed2521e3c6f210ab2d7f0be6ad72891",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Finance Committee Meeting",
         "date": "2026-08-12",
@@ -124,9 +161,7 @@
       },
       "doc": {
         "id": "1arG35b1cGiJc4e4E6OO7_sO0ZeLh_izz-6aedf779",
-        "sha256": "6aedf779bb3c44a834dee79790650f4ee14ca1ee3f46f6ecef8a5e047da4e1ae",
-        "file": "1arG35b1cGiJc4e4E6OO7_sO0ZeLh_izz-6aedf779.pdf",
-        "source_url": "https://drive.google.com/file/d/1arG35b1cGiJc4e4E6OO7_sO0ZeLh_izz/view?usp=drive_link"
+        "sha256": "6aedf779bb3c44a834dee79790650f4ee14ca1ee3f46f6ecef8a5e047da4e1ae"
       }
     }
   ]
