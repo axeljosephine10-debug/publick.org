@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01U4JTwXBziQsWL7sn17bxJN",
-  "sent_at": "2026-12-04T06:05:12+00:00",
+  "id": "msgbatch_01DtnP318hU8muuAeaL4W1jc",
+  "sent_at": "2026-12-04T06:07:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,95 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Board of Assessors Public Hearing",
-        "date": "2026-12-07",
-        "body": "Board of Assessors"
+      "source_hash": "41dbca7e134090366fad55c10f872f14eefcee6da47b760fb25af5174cb9a8c5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "2112",
-        "sha256": "894ea180fa9455b13c8d0b21935b3cf1cd2e7b4b73d7b5a5980bc490cce9c474",
-        "file": "2112.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12072026-2112"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Assessors Meeting",
-        "date": "2026-12-07",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "2111",
-        "sha256": "151cf40dd48370390381dd37f34d01ea1ebdcd9b71aef48b3d256f9a92a4c2bc",
-        "file": "2111.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12072026-2111"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Selectmen",
-        "date": "2026-12-07",
-        "body": "Board of Selectmen"
-      },
-      "doc": {
-        "id": "2116",
-        "sha256": "3636f1e1acd90975a4536ddb1502196f2a0e5a7b549b1373f0347acac6773343",
-        "file": "2116.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12072026-2116"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "2117",
-        "sha256": "bdc95d19cefd4822089a88e1811712de11aba6f41f48a5496f18d3601bed2ec1",
-        "file": "2117.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12082026-2117"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Essex Fire Chief Preliminary Screening Committee",
-        "date": "2026-12-08",
-        "body": "Fire Chief Preliminary Screening Committee"
-      },
-      "doc": {
-        "id": "2113",
-        "sha256": "0b2d4977455b2f85bf4aa8d57ffc1dd9eb195073334cdc5d1295dae492bfba50",
-        "file": "2113.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12082026-2113"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Essex Fire Chief Preliminary Screening Committee",
         "date": "2026-12-15",
@@ -107,38 +29,153 @@
       },
       "doc": {
         "id": "2114",
-        "sha256": "1820b32bc3e4b15c5f5e6b535e7324e7f77de1a790e38a4f507d1fb634a3fae3",
-        "file": "2114.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12152026-2114"
+        "sha256": "1820b32bc3e4b15c5f5e6b535e7324e7f77de1a790e38a4f507d1fb634a3fae3"
       }
     },
     {
-      "custom_id": "doc-6",
-      "kind": "recording",
-      "version": 5,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "907f5093f617de877becae5588202d5f7ae2309b5d86b82e389da6042854d864",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "2117",
+        "sha256": "bdc95d19cefd4822089a88e1811712de11aba6f41f48a5496f18d3601bed2ec1"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "9fe727f6e6988666e5ec96640c2cddab3e089286bb79746d9f14ca1685275d30",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Essex Fire Chief Preliminary Screening Committee",
+        "date": "2026-12-08",
+        "body": "Fire Chief Preliminary Screening Committee"
+      },
+      "doc": {
+        "id": "2113",
+        "sha256": "0b2d4977455b2f85bf4aa8d57ffc1dd9eb195073334cdc5d1295dae492bfba50"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8ad30ade06a19c23ec40115e5dc06a4a4196bcd2e056334145a7001b8536c8e9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Assessors Public Hearing",
+        "date": "2026-12-07",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "2112",
+        "sha256": "894ea180fa9455b13c8d0b21935b3cf1cd2e7b4b73d7b5a5980bc490cce9c474"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e36fba64f4f2280ab5513519d5d2022155f398815ee4211f1a56b455a27a02b1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-12-07",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "2111",
+        "sha256": "151cf40dd48370390381dd37f34d01ea1ebdcd9b71aef48b3d256f9a92a4c2bc"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "43514bfcedc22aa7835c74b6d8e3b8317c3038865376d6ffdc7f0d09341fe051",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Selectmen",
+        "date": "2026-12-07",
+        "body": "Board of Selectmen"
+      },
+      "doc": {
+        "id": "2116",
+        "sha256": "3636f1e1acd90975a4536ddb1502196f2a0e5a7b549b1373f0347acac6773343"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "3513e6c892bd2e7f635fc7574e8674a65e746ca4f34710e58feae4ab0b4bf991",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-01",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "4f50e64a6c84a6a7249b8bd593a0b29ed94ead585d90e0db3eb5790ecb3d7df3"
-          }
-        ]
+        "body": "School Committee"
       },
       "doc": {
         "id": "youtube-O_mQvC3rifU",
-        "sha256": "ccfc9134748d179b91195b92c582fe6c3c5a9a3592c26a3cd8df2d42fafb737d",
-        "file": "youtube-O_mQvC3rifU.txt",
-        "source_url": "https://www.youtube.com/watch?v=O_mQvC3rifU"
+        "sha256": "ccfc9134748d179b91195b92c582fe6c3c5a9a3592c26a3cd8df2d42fafb737d"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "7c42329f6cd6b45c02e63c08ba7f1c0ce123c1db0972eb4c1d27cb63c8305c70",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Fire Chief Preliminary Screening Committee",
         "date": "2026-11-09",
@@ -146,9 +183,7 @@
       },
       "doc": {
         "id": "agendacenter-2078",
-        "sha256": "4fc45f1a86c01da237d21b7c2978f0357214b1d092c70a00ee55f80c15eb56a1",
-        "file": "agendacenter-2078.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Minutes/_11092026-2078"
+        "sha256": "4fc45f1a86c01da237d21b7c2978f0357214b1d092c70a00ee55f80c15eb56a1"
       }
     }
   ]
