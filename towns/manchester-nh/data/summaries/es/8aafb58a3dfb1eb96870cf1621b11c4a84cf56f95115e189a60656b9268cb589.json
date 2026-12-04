@@ -11,13 +11,15 @@
   "source_sha256": "8aafb58a3dfb1eb96870cf1621b11c4a84cf56f95115e189a60656b9268cb589",
   "source_hash": "51a5caa8ce8ab7558aa6fd8536c447441f472fcd4997527353bb71ecaafdf522",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The English says 'Dr. Chmiel's benchmarks', meaning benchmarks that belong to Dr. Chmiel. The Spanish says 'presentados por Dr. Chmiel' (presented by), which changes the meaning. Also, 'Dr. Chmiel' without an article is awkward, though it is not itself an error.; items 3: The English says 'Dr. Chmiel's plan and goals', meaning a plan and goals that belong to Dr. Chmiel. The Spanish says 'el plan y las metas presentados por Dr. Chmiel' (presented by), which changes the meaning from authorship to presentation.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "dfe3e38189624f78",
-  "generated_at": "2026-12-03T04:26:45-05:00",
+  "generated_at": "2026-12-04T01:01:02-05:00",
   "reviewed": [
-    "78f3ec3e2a24db62"
+    "21e1cc48d03373f3",
+    "78f3ec3e2a24db62",
+    "c4bf12d93704f960"
   ]
 }

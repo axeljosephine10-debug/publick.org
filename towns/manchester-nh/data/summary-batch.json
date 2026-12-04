@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017BEH4AyBSAk55NFsDG7vX4",
-  "sent_at": "2026-12-03T09:28:25+00:00",
+  "id": "msgbatch_01L6k1RMCEsER1UvajSwYTrp",
+  "sent_at": "2026-12-04T06:01:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,65 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "51a5caa8ce8ab7558aa6fd8536c447441f472fcd4997527353bb71ecaafdf522",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
+        "title": "Trustees of Trust Funds",
         "date": "2026-12-08",
-        "body": "School Committee Strategic Plan Ad Hoc Committee"
+        "body": "Trustees of Trust Funds"
       },
       "doc": {
-        "id": "78176ab2f1e187c8-8aafb58a",
-        "sha256": "8aafb58a3dfb1eb96870cf1621b11c4a84cf56f95115e189a60656b9268cb589"
+        "id": "dnn-6f55de4612dec71e",
+        "sha256": "a52320316a028d15e5fe7fa13f357c782983da42774066078c5815e06c9a7bb2",
+        "file": "dnn-6f55de4612dec71e.pdf",
+        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/finance/AgendasMinutes/2026-12-08_TRUST_AGENDA.PDF"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "recording",
+      "version": 5,
       "older": false,
-      "source_hash": "229b56c21a5797cf5857c56dea3fdd7222a2f46e3f1e475582b732e003085329",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Board of Mayor and Aldermen",
-        "date": "2026-12-01",
-        "body": "Board of Mayor and Aldermen"
+        "title": "Planning Board Public Hearings",
+        "date": "2026-12-03",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "fca1557e27c76161d6d7ed0f15b281f7d5465967aacb7a6522620afe318f2325"
+          },
+          {
+            "sha256": "2781fdef5f624c573cccc33526cc946fe86e52a90f3f11070c2a808a727c0f2f"
+          },
+          {
+            "sha256": "344a19a768af7a857c2d73714cc97402b7838a7c9b8aeaa861e4056658ed95b2"
+          }
+        ]
       },
       "doc": {
-        "id": "castus-6b109ce1f4dfda0002e07c7f",
-        "sha256": "a0c072f4c24e1c9b2a094fe390598e710541643643563f5abfe3d41f9a3d8448"
+        "id": "castus-6b1200381f327b0002b0b3a6",
+        "sha256": "474af6cf0fb2ff195e8415a8d9de7ab8ea91f89cbe1ee224115e5476ad5cf191",
+        "file": "castus-6b1200381f327b0002b0b3a6.txt",
+        "source_url": "https://cloud.castus.tv/vod/#/manchestertv/video/6b1200381f327b0002b0b3a6"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-2",
       "kind": "minutes",
+      "version": 6,
       "older": false,
-      "source_hash": "51bfb7b83e8cf6953711cd1573ccd6be65a4e6d7e104eb95a21e3464d732494c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "School Committee Finance and Facilities Committee Meeting",
-        "date": "2026-11-10",
-        "body": "School Committee Finance and Facilities Committee"
+        "title": "Special Committee on Alcohol, Other Drugs & Youth Services",
+        "date": "2026-11-16",
+        "body": "Special Committee on Alcohol, Other Drugs & Youth Services"
       },
       "doc": {
-        "id": "2cbd1d983ef88b85-7dacfe52",
-        "sha256": "7dacfe524e259450fb753fb1e423a08fbb5688144692487145be88ab5cd492fb"
+        "id": "civicclerk-5451",
+        "sha256": "811afccf5aaba1f7b5c8d2e44b8dc6022963e03c6232d4202357004072625da2",
+        "file": "civicclerk-5451.pdf",
+        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5451,plainText=false)"
       }
     }
   ]
