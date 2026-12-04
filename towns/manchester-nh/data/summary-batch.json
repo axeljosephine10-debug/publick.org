@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017V61pQ2jfFNDVmMLmPLZEE",
-  "sent_at": "2026-12-04T09:18:39+00:00",
+  "id": "msgbatch_01C5d3EghV83BSvEGfq7PDPJ",
+  "sent_at": "2026-12-04T09:35:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e44065a9d7cfc5a1dfb94193a312c8f8c6ad33fa2d7cb5988017107b6e7ea93c",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Trustees of Trust Funds",
-        "date": "2026-12-08",
-        "body": "Trustees of Trust Funds"
-      },
-      "doc": {
-        "id": "dnn-6f55de4612dec71e",
-        "sha256": "a52320316a028d15e5fe7fa13f357c782983da42774066078c5815e06c9a7bb2"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "90bfec789c746950b057448550ea15d8230b4f971fe1ba5ba115dec80877b37c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Public Hearings",
@@ -52,28 +30,6 @@
       "doc": {
         "id": "castus-6b1200381f327b0002b0b3a6",
         "sha256": "474af6cf0fb2ff195e8415a8d9de7ab8ea91f89cbe1ee224115e5476ad5cf191"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "fe0c195822a624f35448b098fc169b23bcc5e52fbdd5671e14309064dd3261f7",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Committee on Alcohol, Other Drugs & Youth Services",
-        "date": "2026-11-16",
-        "body": "Special Committee on Alcohol, Other Drugs & Youth Services"
-      },
-      "doc": {
-        "id": "civicclerk-5451",
-        "sha256": "811afccf5aaba1f7b5c8d2e44b8dc6022963e03c6232d4202357004072625da2"
       }
     }
   ]

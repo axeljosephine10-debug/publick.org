@@ -4,7 +4,7 @@
   "items": [
     "Análisis del desempeño del tercer trimestre de 2026, presentado por Donald Ross de Wainwright Investment Counsel",
     "Formularios MS-9 y MS-10 pospuestos para el año fiscal que terminó el 30 de junio de 2026, para presentar a la Oficina del Fiscal General de New Hampshire",
-    "Transferencias para el Fondo Fiduciario del Cementerio (GW1A) y el Fondo Fiduciario de Dotación No Gastable (GW1D)",
+    "Transferencias para el Fondo Fiduciario del Cementerio (GW1A) y el Fondo Fiduciario de Dotación No Gastable (Endowment Non-Expendable Trust, GW1D)",
     "Transferencias para el Sistema Antiguo de Pensiones (GWIH)",
     "Terminar la asignación de Income Research + Management para el Plan de Pensiones Antiguo (GW1P) y liquidar todos los activos",
     "Transferencias del Plan de Pensiones Antiguo (GW1P) al Plan de Pensiones Antiguo (GW1H)",
@@ -16,11 +16,11 @@
   "kind": "agenda",
   "source_sha256": "a52320316a028d15e5fe7fa13f357c782983da42774066078c5815e06c9a7bb2",
   "source_hash": "e44065a9d7cfc5a1dfb94193a312c8f8c6ad33fa2d7cb5988017107b6e7ea93c",
-  "check": "items 3: Non-Expendable not in the translation",
+  "check": "items 7: Expendable not in the translation",
   "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "dfe3e38189624f78",
-  "generated_at": "2026-12-04T04:18:25-05:00"
+  "generated_at": "2026-12-04T04:35:46-05:00"
 }
