@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01YQKFTXhXwq5tE9kUcJE9RR",
-  "sent_at": "2026-12-04T09:07:52+00:00",
+  "id": "msgbatch_01PJ91ysFMwzhkcvvQZkn6Cg",
+  "sent_at": "2026-12-04T09:11:31+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Finance Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Finance Commission"
+      "source_hash": "62d9156ce0026bf9f6443027c6ea65a67e79fd4da80c6356ebcd88d7f7246d12",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "1734",
-        "sha256": "de902e789808d49b648263e97b86d4716b752a549508128d1263f5a35a530df0",
-        "file": "1734.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12082026-1734"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Safe, Healthy, Connected People Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Safe, Healthy, Connected People Commission"
-      },
-      "doc": {
-        "id": "1736",
-        "sha256": "a299937ed797220b2a1ebd69c911a264eb934e4e19ab7b486853fb1a57b971eb",
-        "file": "1736.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12082026-1736"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of Civil Authority Meeting",
         "date": "2026-12-10",
@@ -56,9 +29,51 @@
       },
       "doc": {
         "id": "1735",
-        "sha256": "77429307c0e12c540e7fbedf4bd143890c1309e9040ff926119cc8cc5f7899f9",
-        "file": "1735.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12102026-1735"
+        "sha256": "77429307c0e12c540e7fbedf4bd143890c1309e9040ff926119cc8cc5f7899f9"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "704a4f83e5cc8f3dc2329fb86e5a3865334b0c72b98c8c6d2ff7bfdc4f82ccc4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Finance Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Finance Commission"
+      },
+      "doc": {
+        "id": "1734",
+        "sha256": "de902e789808d49b648263e97b86d4716b752a549508128d1263f5a35a530df0"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ad509c2d590a478788cf9443800b75ea0bcc1fa5eacff1a735020b444d44c3f0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Safe, Healthy, Connected People Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Safe, Healthy, Connected People Commission"
+      },
+      "doc": {
+        "id": "1736",
+        "sha256": "a299937ed797220b2a1ebd69c911a264eb934e4e19ab7b486853fb1a57b971eb"
       }
     }
   ]
