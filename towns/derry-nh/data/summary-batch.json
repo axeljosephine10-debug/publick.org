@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011LyyhCixwhpRTCVmup5g4v",
-  "sent_at": "2026-12-04T09:16:52+00:00",
+  "id": "msgbatch_01BxU6ybaG6h8UfZjGpjHvrG",
+  "sent_at": "2026-12-04T09:30:38+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "442b186c5615963c5810e4e5ea3f0f5c9c8c174687aa25f735fc8faad4dd8f1a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board",
