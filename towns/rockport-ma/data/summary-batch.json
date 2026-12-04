@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MGXedFkU1Nmrs3gKFTByvE",
-  "sent_at": "2026-12-03T09:32:22+00:00",
+  "id": "msgbatch_017iUdGvDybB2hS5dgC6tNJD",
+  "sent_at": "2026-12-04T09:34:45+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bf686214dbeda767ff626b0309e52667dae2e7d74d432101f222b00b5f9e1741",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Granite Pier Committee Meeting",
@@ -38,33 +38,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "3d07e52be1126b3e28ace850dcaac5c9e6d2b62220b9305e9cd99f3c05b396d3",
+      "source_hash": "7a5fffc670e3d0a9c8f0a6758c5aff10bfc4fdc479b370a37a29a4ac1ddfce58",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historical Commission Meeting",
-        "date": "2026-12-03",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "laserfiche-372525-87308303",
-        "sha256": "8730830306ce3aff5db209338b6e428a5888d650b08ac323ac741a5835bd6158"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7a5fffc670e3d0a9c8f0a6758c5aff10bfc4fdc479b370a37a29a4ac1ddfce58",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -77,38 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
+      "custom_id": "tr-2",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "f152e116c6dec9f0b4b8f5d719065ae15c1d3c89b80cc7578b8a5a3b1b710c6a",
+      "source_hash": "de3f4cada969e72b846e814f8570a46f6add882ae6ef2e4db4ac286e97a5734c",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "laserfiche-373223-f5c9181d",
-        "sha256": "f5c9181d89181f1103c334c4e81d8dd5b403597a8fabdec9bd4d552fd27cbec4"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "de3f4cada969e72b846e814f8570a46f6add882ae6ef2e4db4ac286e97a5734c",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -121,16 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "73d74beeb0a7b253e9b02c74510da0df213e135310ca34aabc187cde115c117d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -143,16 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "b28a84a1794668ad5f3bc1ed9d2c81dc59b2a7788deba8f69f89045f95f82b2b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
