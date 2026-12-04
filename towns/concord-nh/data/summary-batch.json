@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Xd3XxpBdf8BEZv75Cb9pug",
-  "sent_at": "2026-12-03T09:43:42+00:00",
+  "id": "msgbatch_01YYUuPKMhmxwhZ16NHGvepf",
+  "sent_at": "2026-12-04T09:24:17+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,67 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "b12a039417934e9704e9cd0b073386dd0b0813765d8ae5926af3d6df9014acb2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-12-09",
-        "body": "Conservation Commission"
+        "title": "Ad-Hoc City Manager Search Committee",
+        "date": "2026-12-07",
+        "body": "Ad-Hoc City Manager Search Committee"
       },
       "doc": {
-        "id": "9783",
-        "sha256": "8557ba021144bb696d290f3839578f929488eda1b3ef99280b7a4d2142cac46e"
+        "id": "9788",
+        "sha256": "5a30c34e52d9f52958c90002c5407618813b7b2a4893624a26e29274cdcecefb",
+        "file": "9788.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9788"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Committee for Concord's Plan to End Homelessness",
+        "date": "2026-12-08",
+        "body": "Committee for Concord's Plan to End Homelessness"
+      },
+      "doc": {
+        "id": "9787",
+        "sha256": "8a5cbd3f29740a43bef6209b99f2a65a0eb95a4cd97cd997bfc09caeaf2fc36b",
+        "file": "9787.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9787"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Economic Development Advisory Committee Meeting",
+        "date": "2026-11-24",
+        "body": "Economic Development Advisory Committee"
+      },
+      "doc": {
+        "id": "9789",
+        "sha256": "b95ef5811dd027360c8730bf4b9f2bd5b650293963125cb4d71d35bfc782e012",
+        "file": "9789.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9789"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4e7aaabf5408fd4dd628fbac4839423121f8e218c0763ec6a50e9ce4e0deebf6",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Conservation Commission - Trails Subcommittee",
@@ -55,60 +84,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
+      "custom_id": "tr-1",
       "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f3ce2a9ce969b78786b9c5caba0da6b0872050e21aadfd1c4d43e6f295363e13",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Master Plan Subcommittee Meeting",
-        "date": "2026-12-08",
-        "body": "Master Plan Subcommittee"
-      },
-      "doc": {
-        "id": "9785",
-        "sha256": "f01bb753cfdf8648d62f2f8762cf1c6afdaa4f53b6f7c0a719e91e8cc06d2cc8"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "4828201ecf356e7d2ac4b7a821a50e7dc262d889fc8050af24a4b2edc8c50615",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Ad-Hoc City Manager Search Committee",
-        "date": "2026-11-23",
-        "body": "Ad-Hoc City Manager Search Committee"
-      },
-      "doc": {
-        "id": "9784",
-        "sha256": "877061de79b6c93d705abc8669e5abb7c6f682d603389f15378acea76c76c0f8"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "53ee417ce102282c8091edfe714e31ab793062890f1d39a6b0423cd598b39ee0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Recreation and Parks Advisory Committee meeting (RPAC)",
@@ -121,38 +106,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
+      "custom_id": "tr-2",
       "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "f48f913f19a81b3360b3c4c7ef539102c563f4988dc46bf5efb453fa4fe595a9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Recreation & Parks Advisory Committee",
-        "date": "2026-10-15",
-        "body": "Recreation and Parks Advisory Committee"
-      },
-      "doc": {
-        "id": "9780",
-        "sha256": "99f8d1da3fd9474e437b2c08e9f75a27d7b66cbab34c429785226de09dce7eaa"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b4e88f7aa43a7d3938d66349d31568f6079f59c827765096a2f1eb2d2f87e863",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Joint Memorial Field Planning Committee",
@@ -165,16 +128,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0ea67f043ec1637c3dbae6fc530ada8169521442abbd395502f47d4941941c11",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Adjustment",
@@ -187,82 +150,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b8f996ace587c0f9e7b10b167caae1b339fce4121e29e16ff70f5f230d5d8185",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Safety Board",
-        "date": "2026-08-20",
-        "body": "Public Safety Board"
-      },
-      "doc": {
-        "id": "9602",
-        "sha256": "e7294951899ca608fe527ad828c7287820293aea3780c45a536d1e2ad4e8a400"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "40e8dde0a7e7fa956ede36946b598f0940de63ab14f2e7e54ca387811b17940a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Heritage Commission Subcommittee Meeting",
-        "date": "2026-08-19",
-        "body": "Heritage Commission"
-      },
-      "doc": {
-        "id": "9605",
-        "sha256": "19fdc877d0b2b552841a1c13d4e8bbdd1746714c925b209ce50851d79a426374"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bbf9f8a9230f560fa7b56771c185376fe1cd93edf2d3ce72f3a5c8f7cabe4eca",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Diversity, Equity, Inclusion, Justice & Belonging Committee",
-        "date": "2026-08-18",
-        "body": "Diversity, Equity, Inclusion, Justice & Belonging Committee"
-      },
-      "doc": {
-        "id": "9609",
-        "sha256": "7224943bce2ff9901080555d27eb0ad7c9bd54b8f5b98df0f02f16f94c6ca158"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8b4f09ecbd054e856fdfc70e82ea4c7c24d0594be94affe0d07f108ea442a3be",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Conservation Commission",
@@ -275,38 +172,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
+      "custom_id": "tr-5",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "3e864987c54b78a40c8cd6686fe4b79442841df882cf0dc2d15330dd81f66ed0",
+      "source_hash": "06c8807e342e4831b1581a9fc9d7f85324b8c4b60df72dbed7e4282b6d726c56",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Trails Subcommittee",
-        "date": "2026-08-12",
-        "body": "Conservation Commission Trails Subcommittee"
-      },
-      "doc": {
-        "id": "9600",
-        "sha256": "b08714a729632a7774b19400ba21016a8a3491132f4c881e7982228fde635728"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "06c8807e342e4831b1581a9fc9d7f85324b8c4b60df72dbed7e4282b6d726c56",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Heritage Commission",
@@ -319,16 +194,16 @@
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "90f63806d746fd5be26024ae328f6cacd858621723d1cb4d6cba4aa786e6c5c4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Adjustment",
@@ -341,16 +216,16 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b7bc13b3ac4885b389646843dddbd02b5c0ff1a3b4597e4d99962e022bb614f8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Architectural Design Review Committee",
