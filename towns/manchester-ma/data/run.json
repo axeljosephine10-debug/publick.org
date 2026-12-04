@@ -1,8 +1,8 @@
 {
   "town": "manchester-by-the-sea",
   "folder": "manchester-ma",
-  "started_at": "2026-12-04T05:58:19+00:00",
-  "finished_at": "2026-12-04T06:01:16+00:00",
+  "started_at": "2026-12-04T09:07:03+00:00",
+  "finished_at": "2026-12-04T09:09:03+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 80.9
+      "seconds": 44.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 46.7
+      "seconds": 44.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.6
+      "seconds": 25.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.7
+      "seconds": 3.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "manchester-by-the-sea",
-    "sources": "meetings",
-    "started_at": "2026-12-04T05:58:20+00:00",
+    "sources": "all",
+    "started_at": "2026-12-04T09:07:04+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 45.8,
+        "seconds": 16.2,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 20.6,
+        "seconds": 5.6,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mersd.org/school-committee/meeting-agendas, https://www.mersd.org/school-committee/meeting-minutes; exited with status 1",
-        "seconds": 3.4,
+        "seconds": 3.3,
         "browser_check": [
           "https://www.mersd.org/school-committee/meeting-agendas",
           "https://www.mersd.org/school-committee/meeting-minutes"
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.6,
+        "seconds": 16.6,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -227,7 +227,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -235,7 +235,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -252,7 +252,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -260,8 +260,35 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -270,7 +297,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T00:58:20-05:00",
+      "updated_at": "2026-12-04T04:07:04-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -367,30 +394,30 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:35:26+00:00",
-  "full_fetch_at": "2026-12-03T09:10:39+00:00",
-  "data_bytes": 1663542,
-  "data_bytes_added": 19092,
+  "full_fetch_at": "2026-12-04T09:09:03+00:00",
+  "data_bytes": 1696728,
+  "data_bytes_added": 11169,
   "activity": {
     "boards": 41,
     "meetings_by_date": {
       "2026-12-05": 1,
       "2026-12-07": 1,
       "2026-12-09": 1,
-      "2026-12-10": 4,
+      "2026-12-10": 3,
       "2026-12-12": 1,
       "2026-12-14": 1,
       "2026-12-16": 1
     }
   },
   "fact_checks": {
-    "summaries": 71,
-    "ok": 65,
-    "failed": 5,
+    "summaries": 78,
+    "ok": 71,
+    "failed": 6,
     "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 5,
-    "entries_not_shown": 6,
+    "held_back": 6,
+    "entries_not_shown": 7,
     "vote_counts_left_out": 46
   },
   "recordings": {
@@ -399,9 +426,9 @@
     "held": 1,
     "next_day": 0,
     "steps": {
-      "summarized": 0,
+      "summarized": 1,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -409,14 +436,7 @@
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-12-01",
-        "board": "School Committee",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      }
-    ]
+    "misses": []
   },
   "documents": {
     "since": "2026-09-05",
@@ -461,9 +481,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T00:24:03-05:00",
+    "at": "2026-12-04T02:24:01-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-04T00:24:03-05:00"
   },
   "officials": {
@@ -479,11 +499,11 @@
     }
   },
   "agenda_actions": {
-    "agendas": 11,
-    "given": 6,
+    "agendas": 17,
+    "given": 15,
     "taken_away": 0,
     "grouped": 0,
-    "counted": 7,
+    "counted": 11,
     "one_action": 0,
     "shown": {
       "vote": 0,
@@ -506,7 +526,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-04T06:02:53+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
