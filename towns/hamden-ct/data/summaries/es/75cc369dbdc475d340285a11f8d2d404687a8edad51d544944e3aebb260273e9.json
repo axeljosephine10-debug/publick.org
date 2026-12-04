@@ -18,10 +18,19 @@
   "source_sha256": "75cc369dbdc475d340285a11f8d2d404687a8edad51d544944e3aebb260273e9",
   "source_hash": "86809c37c377e2548291e976a2e2629a82a28d0bb1ad177b2ae8cc39bcc9b931",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The English 'a week from the Saturday would be the 12' gives a day of the month with no month, and the translation does the same ('el 12'). The 'table' in 'motion to table' is rendered as 'dejar la solicitud pospuesto (tabled)'. The glossary says 'tabled' = 'pospuesto (tabled)', but this is the verb 'to table a motion', which should be 'posponer'. The sentence is also awkward: 'dejar la solicitud pospuesta' needs feminine agreement, and the English parenthetical should not be there. The translation should read 'una moción para posponer la solicitud hasta esa visita'.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-04T04:11:42-05:00"
+  "generated_at": "2026-12-04T04:23:19-05:00",
+  "reviewed": [
+    "103ff865a57af8d9",
+    "41130f6ff59b9fac",
+    "476de670e7556877",
+    "61a88b9c9195ac32",
+    "6ab117f00ba6f14b",
+    "9c7963812e7b928a",
+    "ebf7f04dcf65e4f7"
+  ]
 }
