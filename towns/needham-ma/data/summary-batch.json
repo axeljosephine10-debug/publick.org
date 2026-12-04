@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TnVYguYxdB2GAav82Sbvky",
-  "sent_at": "2026-12-04T09:22:05+00:00",
+  "id": "msgbatch_016dM6aS1CUd79Qn9C1uTmtQ",
+  "sent_at": "2026-12-04T09:41:55+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,78 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Newman School Council Advisory Agenda ( 12/2/26)",
-        "date": "2026-12-04",
-        "body": "Newman School Council Advisory"
+      "source_hash": "387d89225a9d07943ff5730936ae3aae82ddb6d66692f0e78b5bf5dc52389b52",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "page-27859-e34dce08",
-        "sha256": "e34dce08154d34d8d42a9a440561cdeafa22320fcdcf834a00b1779d5ac4721d",
-        "file": "page-27859-e34dce08.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27859"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Trustees of Memorial Park",
-        "date": "2026-12-09",
-        "body": "Trustees of Memorial Park"
-      },
-      "doc": {
-        "id": "page-27869-b60158a0",
-        "sha256": "b60158a0261dce56a36620e38c7a4254f4c4de5884dce1ca406cc5c41c23b65c",
-        "file": "page-27869-b60158a0.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27869"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "HOUSING AUTHORITY BOARD OF COMMISSIONERS -SPECIAL MEETING (Hybrid)",
-        "date": "2026-12-10",
-        "body": "Housing Authority Board of Commissioners -special"
-      },
-      "doc": {
-        "id": "page-27872-006cfc30",
-        "sha256": "006cfc3046fc24002c67a37c8f5d04272d3857fdc4f6db1beb5c867921875170",
-        "file": "page-27872-006cfc30.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27872"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Newman School Council Advisory Agenda",
-        "date": "2026-12-11",
-        "body": "Newman School Council Advisory"
-      },
-      "doc": {
-        "id": "page-27864-9c6d7dea",
-        "sha256": "9c6d7deab2be976c9f8bbc14d71ad718a53c8b55c9ee3252edb9b3b2fc36c244",
-        "file": "page-27864-9c6d7dea.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27864"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "School Committee and Finance Committee FY28 Budget Workshop",
         "date": "2026-12-16",
@@ -90,52 +29,104 @@
       },
       "doc": {
         "id": "page-27871-9053e07e",
-        "sha256": "9053e07ee898d1aa0881ab0d580d5b5e854d8247707ea3ca1a4e7a22e0b7e43a",
-        "file": "page-27871-9053e07e.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27871"
+        "sha256": "9053e07ee898d1aa0881ab0d580d5b5e854d8247707ea3ca1a4e7a22e0b7e43a"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-10-20",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15717",
-        "sha256": "bee877e268b79c171adfb40b53c1b85b701d5ad700a36c2e36ad3e5df2273812",
-        "file": "15717.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15717"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-10-19",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15718",
-        "sha256": "cec8090a351a73d6dffac24ef97ee03846be141be81782df84c4e87d4ceb8a5c",
-        "file": "15718.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15718"
-      }
-    },
-    {
-      "custom_id": "tr-0",
+      "custom_id": "tr-1",
       "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "cc332a1e1b3a4b5711e121dfe275eaa72e33ad3e721aab5f32cf22f836f18575",
+      "source_hash": "0380d0d5ba09a8f6925e769ae0c9c1e529a08ba74ab89906ff1a475254694971",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Newman School Council Advisory Agenda",
+        "date": "2026-12-11",
+        "body": "Newman School Council Advisory"
+      },
+      "doc": {
+        "id": "page-27864-9c6d7dea",
+        "sha256": "9c6d7deab2be976c9f8bbc14d71ad718a53c8b55c9ee3252edb9b3b2fc36c244"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e8f79b7a0d1d6c3743b436b64d9808a3a137c859e232b627f0bad53beab25cad",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "HOUSING AUTHORITY BOARD OF COMMISSIONERS -SPECIAL MEETING (Hybrid)",
+        "date": "2026-12-10",
+        "body": "Housing Authority Board of Commissioners -special"
+      },
+      "doc": {
+        "id": "page-27872-006cfc30",
+        "sha256": "006cfc3046fc24002c67a37c8f5d04272d3857fdc4f6db1beb5c867921875170"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0cff8c16aeac336529d5282fd967a097596b588a11a1e89757fd5919ef998252",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Trustees of Memorial Park",
+        "date": "2026-12-09",
+        "body": "Trustees of Memorial Park"
+      },
+      "doc": {
+        "id": "page-27869-b60158a0",
+        "sha256": "b60158a0261dce56a36620e38c7a4254f4c4de5884dce1ca406cc5c41c23b65c"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ec19a18f841249a1485a5ac828fae164423a8b25bba94c744823ee507cbd9353",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Newman School Council Advisory Agenda ( 12/2/26)",
+        "date": "2026-12-04",
+        "body": "Newman School Council Advisory"
+      },
+      "doc": {
+        "id": "page-27859-e34dce08",
+        "sha256": "e34dce08154d34d8d42a9a440561cdeafa22320fcdcf834a00b1779d5ac4721d"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "0f0d3d64ee4608031d77a6662acde9cb3a94e1ed8ff608d64c5e03ad817afda8",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
@@ -143,25 +134,47 @@
       },
       "meeting": {
         "title": "Planning Board",
-        "date": "2026-08-04",
+        "date": "2026-10-20",
         "body": "Planning Board"
       },
       "doc": {
-        "id": "15340",
-        "sha256": "884a47ad8432c73799e7ed0842cd699d8a7367c2c69e81c8824d8eea8b23b2a2"
+        "id": "15717",
+        "sha256": "bee877e268b79c171adfb40b53c1b85b701d5ad700a36c2e36ad3e5df2273812"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "61ffa3f708207223130d08c0fd7a235c3bc0cafc2519722c8b64fc5c3fa9e556",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-10-19",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15718",
+        "sha256": "cec8090a351a73d6dffac24ef97ee03846be141be81782df84c4e87d4ceb8a5c"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b9d71fefaba6dc94d5423a338256909bbbc2df511492b74d509e29d81826406b",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Climate Action Committee",
