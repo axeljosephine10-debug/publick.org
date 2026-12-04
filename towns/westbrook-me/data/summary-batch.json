@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01UYtz4y3UW46kZmfcNjaKMs",
-  "sent_at": "2026-12-04T09:23:37+00:00",
+  "id": "msgbatch_017t7PTx7TUGDPSXq9eUqLP1",
+  "sent_at": "2026-12-04T09:32:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6203f97c3edce2b327d51c4c112efb7292941ed4e1a07dda5a70ef16a6d6fe90",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Finance Committee Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0c79856ebf34d8ca47a44594f5ae1570853708dcde5c906bf070eceebebd0045",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Educational Programs Committee Meeting",
@@ -56,81 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "043d8da7e166c279b9ad0ab8256ea53207676a76da8e21801386215e560c8867",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Finance Committee Meeting",
-        "date": "2026-10-07",
-        "body": "School Committee Finance Committee"
-      },
-      "doc": {
-        "id": "1QlxOL7BygcAYdeNgE_NB-cUxEOKtDQAE-60b23634",
-        "sha256": "60b2363451930d31fe85804d47fea52c0d35609ec717ba8542f2f94c017611cc"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e0d4fd31117a1db9ee2c44fdb49a4dbd92c31c237a0553d37cee7f1a2787d863",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Policy Committee Meeting",
-        "date": "2026-09-23",
-        "body": "School Committee Policy Committee"
-      },
-      "doc": {
-        "id": "1Jch-p5w6Qp3XMqISf_zUyMe068q1pXQa-1fe6ee41",
-        "sha256": "1fe6ee411eac0a191ca6fa34c64e78616fad194c2244e958a92f81e5ea993c7c"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "767910ede45a3507537706d072774a91403bde4cdb79d1feb06b18669454ed83",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Facilities Committee Meeting",
-        "date": "2026-09-16",
-        "body": "School Committee Facilities Committee"
-      },
-      "doc": {
-        "id": "1_0oykRwMXD1SlynKfBMgw0FAzBSQUz-J-cf48cb9c",
-        "sha256": "cf48cb9c467d6960154cbfcced57c5c9285d0f6cff4857f0610dfc473a1f9cff"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "463d89940a25cc6153439fc6c4245559874fa1e5b9af6b7984be7c015ff34e4d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Finance Committee Meeting",
@@ -140,28 +74,6 @@
       "doc": {
         "id": "1t2TxM7F1YL58AGyNLn9zGmsl53cI00fy-46c469b7",
         "sha256": "46c469b7b03fd082a61a1d014c28367173361d8392cd21480a56b330320ec733"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "924d9c7812c41bd526a13ac2a85c5e4d8ed2521e3c6f210ab2d7f0be6ad72891",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Finance Committee Meeting",
-        "date": "2026-08-12",
-        "body": "School Committee Finance Committee"
-      },
-      "doc": {
-        "id": "1arG35b1cGiJc4e4E6OO7_sO0ZeLh_izz-6aedf779",
-        "sha256": "6aedf779bb3c44a834dee79790650f4ee14ca1ee3f46f6ecef8a5e047da4e1ae"
       }
     }
   ]

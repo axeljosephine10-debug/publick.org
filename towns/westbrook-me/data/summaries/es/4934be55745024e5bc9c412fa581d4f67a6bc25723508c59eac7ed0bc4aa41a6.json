@@ -14,10 +14,18 @@
   "source_sha256": "4934be55745024e5bc9c412fa581d4f67a6bc25723508c59eac7ed0bc4aa41a6",
   "source_hash": "6203f97c3edce2b327d51c4c112efb7292941ed4e1a07dda5a70ef16a6d6fe90",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 4: The English says 'Paid Maine family leave impact and substitutes', meaning the impact of the leave and the impact on substitutes is ambiguous, but the Spanish 'impacto de la licencia familiar de Paid Maine y de los suplentes' is acceptable. However, 'speech contracted services' became 'terapia del habla', which adds the meaning 'therapy' that the English does not state ('speech services').; summary: 'contracted speech services' was translated as 'servicios contratados de terapia del habla', adding 'therapy' that the English does not say.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "22cce8937292d052",
-  "generated_at": "2026-12-04T04:23:29-05:00"
+  "generated_at": "2026-12-04T04:32:21-05:00",
+  "reviewed": [
+    "5176a3ecb3c979e3",
+    "8690dd5d7c2ef477",
+    "87ddd6112e63ff2f",
+    "bd7cf62e91455f0d",
+    "be18c67a397b70ca",
+    "d0149a752d7ea31f"
+  ]
 }
