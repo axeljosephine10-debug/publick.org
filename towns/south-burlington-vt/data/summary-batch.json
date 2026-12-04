@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LV8i9FMyWUfi2fCmsFtuFw",
-  "sent_at": "2026-12-03T18:01:57+00:00",
+  "id": "msgbatch_016hqZoKWA9ZSobGFXJqAHRc",
+  "sent_at": "2026-12-04T09:12:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,118 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-07",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "303",
+        "sha256": "d5dfb94d4c72b4a4699ca2882d2d81c9c68c8b21ae7d87c549935c7594eafb19",
+        "file": "303.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12072026-303"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Planning Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "495",
+        "sha256": "07f9e3c96cf844f82a0667c896729021fe4f2ef096ede8dfa9ea6a616cccdab6",
+        "file": "495.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12082026-495"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Housing Committee Meeting",
+        "date": "2026-12-09",
+        "body": "Housing Committee"
+      },
+      "doc": {
+        "id": "494",
+        "sha256": "b5b01aea7e1816ee1eeef07c73a55db881ebc663c60a714b2a89415d0dfe1e17",
+        "file": "494.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12092026-494"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning Commission Meeting",
+        "date": "2026-11-24",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "agendacenter-490",
+        "sha256": "3b8c0f480d792143b6fb10946ee319291db419f970000e68f13272a2cae1a0f0",
+        "file": "agendacenter-490.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Minutes/_11242026-490"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Housing Committee Meeting",
+        "date": "2026-11-17",
+        "body": "Housing Committee"
+      },
+      "doc": {
+        "id": "agendacenter-487",
+        "sha256": "be309c5a8617a0a150e6dad22ac7c037afdd9e648a06bb566c363d8b3752e672",
+        "file": "agendacenter-487.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Minutes/_11172026-487"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning Commission Meeting",
+        "date": "2026-11-10",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "agendacenter-482",
+        "sha256": "59ba586f4b7103c0a40c2bee33385b8b917a8d2e8839eb64ecbe3bf95b1718a8",
+        "file": "agendacenter-482.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Minutes/_11102026-482"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2ec63f4b1a6775d6be2f1bfe1c7e95cdc3215259f4f4a18a729b46c76fe6b327",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Bicycle & Pedestrian Committee",
@@ -34,15 +136,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "1fb6ee3733ebf44079a4ed0258cd502521ff3993f772ca9690f449d30b427afe",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
@@ -56,15 +158,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "017ec2bdca99a735f6cfdf08cc3e3dcbec874fb4e461a55e18b3fa6e743d8cb4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Bicycle & Pedestrian Committee",
@@ -78,15 +180,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "980368df000fe066d2b04ec6bb61dad05c3460347d2d7174b4ba9bc8a3d5ba68",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
@@ -100,15 +202,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "1572074bb43d4543f941b99f4e5b46e32b7c2adaac18be2aa14b19807b98335f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Development Review Board Meeting",
