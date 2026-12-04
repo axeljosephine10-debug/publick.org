@@ -11,10 +11,15 @@
   "source_sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4",
   "source_hash": "f3d70a5f2aff7d4682fc1b7d89fa0d2fb136644c369c7bc67ccb029f4ce1df28",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The rules say to write the ADA term in Spanish ('Ley de Estadounidenses con Discapacidades (ADA)') wherever it appears. The summary leaves 'ADA' alone in 'estacionamiento ADA'. This is an acronym used without its Spanish term, so a Spanish reader may not understand it. Since the summary is a separate text, the Spanish term should appear there with the English in parentheses the first time.; items 1: 'ADA' is left as an English acronym in 'estacionamiento ADA'. It should use the Spanish term, 'Ley de Estadounidenses con Discapacidades (ADA)'.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T04:34:00-05:00"
+  "generated_at": "2026-12-04T04:41:12-05:00",
+  "reviewed": [
+    "44540a3136a9d0de",
+    "58694c2e7627f340",
+    "93e27a8c87cc8bc1"
+  ]
 }
