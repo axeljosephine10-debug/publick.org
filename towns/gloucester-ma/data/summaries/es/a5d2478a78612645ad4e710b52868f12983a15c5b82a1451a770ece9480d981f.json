@@ -1,18 +1,18 @@
 {
-  "headline": "Sesión ejecutiva sobre reducciones de impuestos (abatements), exenciones y solicitudes de terrenos de capítulo.",
-  "summary": "Después de los asuntos de apertura, la reunión pasa a sesión ejecutiva y no volverá a la sesión abierta. La sesión cerrada incluye la aprobación de las actas de la sesión ejecutiva y el análisis de reducciones de impuestos, exenciones y solicitudes de terrenos de capítulo.",
+  "headline": "Sesión ejecutiva sobre reducciones de impuestos (abatements), exenciones y solicitudes de terrenos clasificados bajo los capítulos 61, 61A y 61B de las Leyes Generales de Massachusetts (M.G.L.).",
+  "summary": "Después de los asuntos de apertura, la reunión pasa a sesión ejecutiva y no volverá a la sesión abierta. La sesión cerrada incluye la aprobación de las actas de la sesión ejecutiva y el análisis de reducciones de impuestos, exenciones y solicitudes de terrenos clasificados bajo los capítulos 61, 61A y 61B.",
   "items": [
-    "Sesión ejecutiva para aprobar las actas de la sesión ejecutiva y analizar reducciones de impuestos, exenciones y solicitudes de terrenos de capítulo"
+    "Sesión ejecutiva para aprobar las actas de la sesión ejecutiva y analizar reducciones de impuestos, exenciones y solicitudes de terrenos clasificados bajo los capítulos 61, 61A y 61B"
   ],
   "language": "es",
   "kind": "agenda",
   "source_sha256": "a5d2478a78612645ad4e710b52868f12983a15c5b82a1451a770ece9480d981f",
   "source_hash": "3ab8259ac9db51e076930e4e418a0a2ebc65fe6364d0d95b1c5647b0b74eb8b4",
-  "check": "ok",
-  "review": "headline: 'Chapter land' (land classified under M.G.L. Chapter 61/61A/61B) is translated literally as 'terrenos de capítulo', which is meaningless to a Spanish reader. It should be rendered in a way that conveys the meaning, e.g. 'terrenos clasificados bajo los capítulos 61, 61A y 61B' or similar, not a literal word-for-word translation.; summary: 'terrenos de capítulo' is a literal mistranslation of 'chapter land' and is misleading. Also 'sesión abierta' for 'open session' is acceptable, but the chapter land term is unclear.; items 1: 'terrenos de capítulo' is a literal mistranslation of 'chapter land' and does not convey that these are land classified under a state law chapter.",
-  "attempts": 1,
+  "check": "headline: amounts' scale differs (million, billion)",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-03T04:39:03-05:00"
+  "generated_at": "2026-12-04T04:23:29-05:00"
 }
