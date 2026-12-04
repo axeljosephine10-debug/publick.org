@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Qnhz3AGswEyaLbWCYQZifa",
-  "sent_at": "2026-12-04T09:18:02+00:00",
+  "id": "msgbatch_01Dmu3d9v4nNjC9Ng1UV8kCz",
+  "sent_at": "2026-12-04T09:38:22+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,152 +11,16 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Salem Food Policy Council Meeting 12/7/2026",
-        "date": "2026-12-07",
-        "body": "Salem Food Policy Council"
-      },
-      "doc": {
-        "id": "8556-202612031729",
-        "sha256": "86ccc1ef2eb552dc5313a1609a5f66df84872cde972d4250f94e705b1ac19a8e",
-        "file": "8556-202612031729.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12072026-8556"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Salem School Committee - Regular Session",
-        "date": "2026-12-07",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "8551-202612031054",
-        "sha256": "d6553e406a6889e2d9abff65ab2ae17476fa7b38fec4c322705536d1654850a6",
-        "file": "8551-202612031054.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12072026-8551"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Beautification Committee Meeting",
-        "date": "2026-12-08",
-        "body": "Beautification Committee"
-      },
-      "doc": {
-        "id": "8553-202612031302",
-        "sha256": "c5ad8f518fffb64eda6e76d054f4796855bb5ebc5fd22f8abeaddcd6d4a42f1b",
-        "file": "8553-202612031302.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12082026-8553"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Health Meeting 12/8/2026",
-        "date": "2026-12-08",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "8552-202612031104",
-        "sha256": "cc4047cd72adf5e82219c3dcb81050010e4ad85619a30ff49d5b8bfc88c83058",
-        "file": "8552-202612031104.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12082026-8552"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Cemetery Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Cemetery Commission"
-      },
-      "doc": {
-        "id": "8555-202612031526",
-        "sha256": "c3daff1ceb90d9d1bb074c5758623616385e93aa82514714bca2389c2fc934a3",
-        "file": "8555-202612031526.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12082026-8555"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Transportation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Transportation Commission"
-      },
-      "doc": {
-        "id": "8554-202612031413",
-        "sha256": "39219fd795463eb772c889e9a902096fdf5b343a0ec93cd74df677ef4d62f3b6",
-        "file": "8554-202612031413.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12092026-8554"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Design Review Board Meetings",
-        "date": "2026-11-18",
-        "body": "Design Review Board"
-      },
-      "doc": {
-        "id": "agendacenter-8508",
-        "sha256": "49ae8a21464ce67646bfb7b799b47c5cab783a771853a0e4f2c7faa361a78f00",
-        "file": "agendacenter-8508.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11182026-8508"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Community Preservation Committee Meeting",
-        "date": "2026-11-10",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "agendacenter-8496",
-        "sha256": "8b5b8bec60c6f61e5806d2638f85eb90840fa36285a0e71581a08525eac84eaa",
-        "file": "agendacenter-8496.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11102026-8496"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "81cd5b568cdd01a493f0a33810f7cf9c1448b45dc22b24300c7365e8511cdd4c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Historical Commission meeting",
@@ -170,24 +34,178 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
-      "kind": "recording",
+      "kind": "agenda",
       "older": false,
-      "source_hash": "af22311ad4f456729c8854afc4c317dd5cc93d05cf2ce8d63eab3fdef957ccbd",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "b1c8efa9374cc4a2a01717ec12a554176d9a68cac2ffcda907ccc0df400795de",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Sustainability, Energy, Resiliency Committee - Regular Meeting",
-        "date": "2026-11-18",
-        "body": "Sustainability, Energy, & Resiliency Committee"
+        "title": "Transportation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Transportation Commission"
       },
       "doc": {
-        "id": "cablecast-47333",
-        "sha256": "1d418dc12cb993446c7208970a22807b410a6e8bde04016c268c1a4258f0df8d"
+        "id": "8554-202612031413",
+        "sha256": "39219fd795463eb772c889e9a902096fdf5b343a0ec93cd74df677ef4d62f3b6"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0d4eceb29874c6e6b50f586db4574db467d7b8ff1b2cb930abde4f2331448942",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Beautification Committee Meeting",
+        "date": "2026-12-08",
+        "body": "Beautification Committee"
+      },
+      "doc": {
+        "id": "8553-202612031302",
+        "sha256": "c5ad8f518fffb64eda6e76d054f4796855bb5ebc5fd22f8abeaddcd6d4a42f1b"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "08a2805ea72ce14c1893ad8d9e732c7b10ece7def8d37a8f3cc2ab677c2a5b43",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Health Meeting 12/8/2026",
+        "date": "2026-12-08",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "8552-202612031104",
+        "sha256": "cc4047cd72adf5e82219c3dcb81050010e4ad85619a30ff49d5b8bfc88c83058"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d5606ae14c60999c9e7ca15c86d339b4532d2b1e377e747025d2daf864eff599",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Cemetery Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Cemetery Commission"
+      },
+      "doc": {
+        "id": "8555-202612031526",
+        "sha256": "c3daff1ceb90d9d1bb074c5758623616385e93aa82514714bca2389c2fc934a3"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "904347e2f704da48dd962473d873d0a58c0ba935ea19f2dbcf98c57702900ab5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Salem Food Policy Council Meeting 12/7/2026",
+        "date": "2026-12-07",
+        "body": "Salem Food Policy Council"
+      },
+      "doc": {
+        "id": "8556-202612031729",
+        "sha256": "86ccc1ef2eb552dc5313a1609a5f66df84872cde972d4250f94e705b1ac19a8e"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1b349bd9f6eb42692fc2ad171f938712ec82dd77128fdc68561564766c2df27e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Salem School Committee - Regular Session",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "8551-202612031054",
+        "sha256": "d6553e406a6889e2d9abff65ab2ae17476fa7b38fec4c322705536d1654850a6"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "688c26d0a2e3bf2fc3e74196c2fe7bb9b20bec816aae79ff7029c532c61b63c3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Design Review Board Meetings",
+        "date": "2026-11-18",
+        "body": "Design Review Board"
+      },
+      "doc": {
+        "id": "agendacenter-8508",
+        "sha256": "49ae8a21464ce67646bfb7b799b47c5cab783a771853a0e4f2c7faa361a78f00"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "a1489d606ddf0e0d4e582adbfc1e80f180c982f837e9e11ff1d87fff54bc26bf",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Community Preservation Committee Meeting",
+        "date": "2026-11-10",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "agendacenter-8496",
+        "sha256": "8b5b8bec60c6f61e5806d2638f85eb90840fa36285a0e71581a08525eac84eaa"
       }
     }
   ]
