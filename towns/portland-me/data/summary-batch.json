@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TJfKiMmUZxeBpai2K9orKA",
-  "sent_at": "2026-12-04T05:59:44+00:00",
+  "id": "msgbatch_01Na1KhHcDGSxGsFy3CDKNuM",
+  "sent_at": "2026-12-04T06:02:43+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "2731dd43b491a124f81afd40debe1edb0c3d901206f5110d29f9443143ab8e4d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Public Education Policy Committee Meeting",
         "date": "2026-12-09",
@@ -22,56 +29,51 @@
       },
       "doc": {
         "id": "diligent-24606-c6f1af5c",
-        "sha256": "c6f1af5c3716d336234ddbcfa5bc08ed11e9dfd27d5ef02aa33ef2919d8a2566",
-        "file": "diligent-24606-c6f1af5c.pdf",
-        "source_url": "https://portlandschools.community.highbond.com/document/24606/?printPdf=true"
+        "sha256": "c6f1af5c3716d336234ddbcfa5bc08ed11e9dfd27d5ef02aa33ef2919d8a2566"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "fce1cdb42e8d16cd5d389d2c8beb2d488c0e57cdc23c3bec9cdca51d2af3a5f4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Hybrid Zoning Board of Appeals Meeting",
         "date": "2026-12-03",
-        "body": "Zoning Board of Appeals",
-        "agendas": [
-          {
-            "sha256": "f7347a5c00315a479cb1db83c621a9cfcc636e15491c827c515d97bc3139ef89"
-          }
-        ]
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "civicclerk-video-8403",
-        "sha256": "5a06f623c843913f178c47b48becc6c6961c627a35ec1319da16dec0440c5422",
-        "file": "civicclerk-video-8403.txt",
-        "source_url": "https://portlandme.portal.civicclerk.com/event/8403/media"
+        "sha256": "5a06f623c843913f178c47b48becc6c6961c627a35ec1319da16dec0440c5422"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "ecc9cef97311410d4c2b9145396346c281c4fb55566630dbf5de3f915ac8678c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Public Education Policy Committee Meeting",
         "date": "2026-12-02",
-        "body": "Board of Public Education Policy Committee",
-        "agendas": [
-          {
-            "sha256": "1b0619c672a80136bc7c4261fa96d6291ace009a0dc57d64c53283bbecdf30e8"
-          },
-          {
-            "sha256": "b80219371a0d1e3605925bf3a5b2c1097a62671dd4e6e941821496a630b135c0"
-          }
-        ]
+        "body": "Board of Public Education Policy Committee"
       },
       "doc": {
         "id": "youtube-olzHNczMDB0",
-        "sha256": "7e703764c7fa7ac8d36302fcb80c7474193a3541ebb65660e59066fedd378d88",
-        "file": "youtube-olzHNczMDB0.txt",
-        "source_url": "https://www.youtube.com/watch?v=olzHNczMDB0"
+        "sha256": "7e703764c7fa7ac8d36302fcb80c7474193a3541ebb65660e59066fedd378d88"
       }
     }
   ]
