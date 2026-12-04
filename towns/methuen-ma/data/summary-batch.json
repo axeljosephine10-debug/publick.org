@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BPVTtpN23QJR2kBWpA954P",
-  "sent_at": "2026-12-04T09:31:37+00:00",
+  "id": "msgbatch_01P6uBi9xtvfeMwUVgFsAr7E",
+  "sent_at": "2026-12-04T09:44:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "c81419d8ab350ecc4e1ec51caee83ff6a10c00e44e1d7da5d733f686d2dcd7e4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Regular Meeting",
         "date": "2026-12-16",
@@ -22,39 +29,20 @@
       },
       "doc": {
         "id": "1195",
-        "sha256": "918abb32866f48b43ca3be5607c0e4e7176cb63ce377bcbb7a80e9a8ac3b67a4",
-        "file": "1195.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12162026-1195"
+        "sha256": "918abb32866f48b43ca3be5607c0e4e7176cb63ce377bcbb7a80e9a8ac3b67a4"
       }
     },
     {
-      "custom_id": "doc-1",
-      "kind": "minutes",
-      "version": 6,
-      "older": true,
-      "meeting": {
-        "title": "Board of Assessors Meeting",
-        "date": "2026-10-01",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "agendacenter-1194",
-        "sha256": "55272681710ce021e7b0dde555150847d3bc04981fad3816c4766ae1842da31b",
-        "file": "agendacenter-1194.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Minutes/_10012026-1194"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8641e0b6e3ccf15981cf85d520aaaeb0e90b297fbd3cf4347b7e42769d952dcb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Regular Meeting",
@@ -67,25 +55,25 @@
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "7229c1a192d55681679e73e27e9b02886a34235d4f1af734fc25d56fda933681",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "0b666439e98ce137bacef73b60cc2aacccdd9ccbaef2d95053ea6295cb1c1d35",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Commission on Disability Meeting",
-        "date": "2026-12-03",
-        "body": "Commission on Disability"
+        "title": "Board of Assessors Meeting",
+        "date": "2026-10-01",
+        "body": "Board of Assessors"
       },
       "doc": {
-        "id": "1188",
-        "sha256": "32ae2c52713857f9fdf18ae7f34b4c3a97a25a6ecc3400960015881079d7eb30"
+        "id": "agendacenter-1194",
+        "sha256": "55272681710ce021e7b0dde555150847d3bc04981fad3816c4766ae1842da31b"
       }
     }
   ]
