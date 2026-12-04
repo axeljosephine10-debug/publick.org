@@ -1,0 +1,36 @@
+{
+  "id": "msgbatch_01VukCdvEoVzkDfP8G6JmBuW",
+  "sent_at": "2026-12-04T16:20:14+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Special Portland Fish Pier Authority Board Meeting",
+        "date": "2026-12-03",
+        "body": "Portland Fish Pier Authority",
+        "agendas": [
+          {
+            "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-9860",
+        "sha256": "b661923f76118973b85091b47c4d7a010ad86a491a07dc98d0fed5d1227ccbb4",
+        "file": "civicclerk-video-9860.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/9860/media"
+      }
+    }
+  ]
+}
