@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GWFUWzEF22WCSHtmV7oKi1",
-  "sent_at": "2026-12-04T09:19:08+00:00",
+  "id": "msgbatch_01Tf8JUMPzKGuPsPdErycR2t",
+  "sent_at": "2026-12-04T09:32:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3e6dc77b5bb748aa6de4dc775d07b63a4fc54a9f150b443c18ad939aed044230",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Waltham Committee Meetings",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "4f6ffdb09d5e496fb748617e2c0802bc191963265956822138e8e02e8767dcb5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Waltham School Committee Meeting",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ecadae0f1ead1ce64cc45a4f4d65643a8d5e0fc6e0e0b0da9d99e36ccc9edce9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Waltham School Committee Meeting",
