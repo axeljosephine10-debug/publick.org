@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0127spTCHzdX3KnkPQiA3xtM",
-  "sent_at": "2026-12-03T09:39:51+00:00",
+  "id": "msgbatch_01B7NFcEvyKScfeikdowXd1J",
+  "sent_at": "2026-12-04T05:58:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,123 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "fc7ffb7b1af6e94435db0623343805362208ec8a5531dbdfbaea57e646476790",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-12-07",
         "body": "Conservation Commission"
       },
       "doc": {
-        "id": "primegov-22859-20261202180819",
-        "sha256": "18920621f929c67ad704cb00f2d1f132f9f0513d20b87055a32dc4a86ab3564b"
+        "id": "primegov-22869-20261203202522",
+        "sha256": "60a59123311f85c244cd1d56a564637ed7f13a01cfa985d9c75182ffe7593b5e",
+        "file": "primegov-22869-20261203202522.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77749&compileOutputType=1"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "License Commission",
+        "date": "2026-12-08",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "primegov-22865-20261203183316",
+        "sha256": "12bb4fc4034af9e2aa405405f20c27334d5c259d8e41f5df2bcd2d42524eff5d",
+        "file": "primegov-22865-20261203183316.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77763&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "License Commission",
+        "date": "2026-12-03",
+        "body": "License Commission",
+        "agendas": [
+          {
+            "sha256": "53f757d6d7568ec0a09ba16d4f96ddee3ca4b63fa7f503d430f0a2c889864523"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-hgUb_hlwkAo",
+        "sha256": "c9f30e73fa3dd1b73d51d744611b110564b4d280be60a06ac31bb5db3a1c94f1",
+        "file": "youtube-hgUb_hlwkAo.txt",
+        "source_url": "https://www.youtube.com/watch?v=hgUb_hlwkAo"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "primegov-22868-20261203202432",
+        "sha256": "0c6ec1b4b5f9c2b8bb5289d4cf7b8fa993a1b442cfd2c0447a3df617ce3c219b",
+        "file": "primegov-22868-20261203202432.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77563&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "License Commission",
+        "date": "2026-11-12",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "primegov-22864-20261203183212",
+        "sha256": "a4654f3368a77c13b84006e7a28374dbb5816df4c2b3ec9b463a52b433389df8",
+        "file": "primegov-22864-20261203183212.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77268&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee",
+        "date": "2026-12-03",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1V4_294wdxT0FzmoQNgp4gskd7T1UWUCb-2b309838",
+        "sha256": "2b309838a397044b679d331f59f8c507053e5040676a59335df12d5bcb3af953",
+        "file": "1V4_294wdxT0FzmoQNgp4gskd7T1UWUCb-2b309838.pdf",
+        "source_url": "https://drive.google.com/file/d/1V4_294wdxT0FzmoQNgp4gskd7T1UWUCb/view?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8da0cb1b4f14a5d1ed944cc82e544ab96fcb591c9f9eedba632367e51a49f089",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
