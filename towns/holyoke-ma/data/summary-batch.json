@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013T2mRK8b2RAQz18BrNREvT",
-  "sent_at": "2026-12-04T09:33:48+00:00",
+  "id": "msgbatch_01QqhBdq79TD5qRuPEdmyxgM",
+  "sent_at": "2026-12-04T09:42:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7d33af8f1a742c8493da3c0f7c657820605345747b80138462af27a0e95d3d95",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Redevelopment Authority Meeting",
@@ -34,37 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "05aa56682ffa3ec4bd7aa9433f4c1872934965cec3e41599d718a24117457a2b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Library Board Meeting",
-        "date": "2026-12-08",
-        "body": "Library Board"
-      },
-      "doc": {
-        "id": "proudcity-51458-660391bd",
-        "sha256": "660391bd780f7f86fbd368a5e40f57180a6f3a6f3c6522f3743c26403ce36c0c"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "20ba61f3cef0ef4cee652dc12e4815a69af879d21bffcf60b6d9297b6948b62e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Ordinance Committee Meeting",
@@ -77,16 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e8037d25a931704db5f7209cf2c0e9e0823a0914b174b30f907552a8884cadc4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Public Works Commission Meeting",

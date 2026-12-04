@@ -13,10 +13,18 @@
   "source_sha256": "d0a22916ad6b55d3f867488a705e89084370e5b58c9a6d0b36af3deeb7994f09",
   "source_hash": "7d33af8f1a742c8493da3c0f7c657820605345747b80138462af27a0e95d3d95",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The English says \"a Jackson Canal, LLC loan closeout\" and does not say \"HRA\". The translation reads \"un préstamo de HRA a Jackson Canal, LLC\" and so changes the lender/borrower relationship by adding an HRA loan to Jackson Canal. The English text (summary) never mentions HRA; it was added. It also reverses who the loan belongs to.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T04:33:38-05:00"
+  "generated_at": "2026-12-04T04:41:57-05:00",
+  "reviewed": [
+    "448f7ad55521751e",
+    "49334b6a6f887d5e",
+    "93d93abaa75c63c5",
+    "a2a1935972aa6e54",
+    "a3e5a53f9a8e5a9f",
+    "c7ba08bca8904313"
+  ]
 }
