@@ -1,46 +1,46 @@
 {
   "town": "malden",
   "folder": "malden-ma",
-  "started_at": "2026-12-03T09:09:29+00:00",
-  "finished_at": "2026-12-03T09:16:03+00:00",
-  "engine": "v1.119.0",
+  "started_at": "2026-12-04T09:10:58+00:00",
+  "finished_at": "2026-12-04T09:18:02+00:00",
+  "engine": "v1.120.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 53.8
+      "seconds": 90.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 202.3
+      "seconds": 207.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 60.1
+      "seconds": 98.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 68.1
+      "seconds": 26.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.2
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "malden",
     "sources": "all",
-    "started_at": "2026-12-03T09:09:30+00:00",
+    "started_at": "2026-12-04T09:10:59+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.maldenps.org/district-information/school-committee/school-committee-meetings; exited with status 1",
-        "seconds": 16.1,
+        "seconds": 43.1,
         "browser_check": [
           "https://www.maldenps.org/district-information/school-committee/school-committee-meetings"
         ],
@@ -59,7 +59,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 9.9,
         "cadence": "continuous"
       },
       {
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.2,
+        "seconds": 18.4,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -184,7 +184,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -235,7 +235,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -260,7 +260,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -268,7 +268,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.0,
+        "seconds": 9.6,
         "cadence": "continuous"
       },
       {
@@ -302,14 +302,14 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-03T04:10:08-05:00",
+      "updated_at": "2026-12-04T04:12:14-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-03T04:10:18-05:00",
+      "updated_at": "2026-12-04T04:12:24-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -401,22 +401,23 @@
   ],
   "ok": true,
   "last_good_at": "2026-12-02T09:51:29+00:00",
-  "full_fetch_at": "2026-12-03T09:16:03+00:00",
-  "data_bytes": 20550633,
-  "data_bytes_added": 16209381,
+  "full_fetch_at": "2026-12-04T09:18:02+00:00",
+  "data_bytes": 20599793,
+  "data_bytes_added": 16248978,
   "activity": {
-    "boards": 58,
+    "boards": 59,
     "meetings_by_date": {
-      "2026-12-03": 1,
       "2026-12-07": 1,
+      "2026-12-08": 4,
       "2026-12-09": 2,
+      "2026-12-10": 3,
       "2026-12-15": 1,
       "2026-12-16": 2
     }
   },
   "fact_checks": {
-    "summaries": 292,
-    "ok": 256,
+    "summaries": 293,
+    "ok": 257,
     "failed": 15,
     "weak": 4,
     "unchecked": 15,
@@ -426,8 +427,8 @@
     "vote_counts_left_out": 109
   },
   "recordings": {
-    "since": "2026-11-26",
-    "until": "2026-12-02",
+    "since": "2026-11-27",
+    "until": "2026-12-03",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -444,9 +445,9 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-04",
-    "until": "2026-12-02",
-    "held": 120,
+    "since": "2026-09-05",
+    "until": "2026-12-03",
+    "held": 121,
     "boards": 47,
     "counts": {
       "no_documents": 0,
@@ -475,11 +476,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-04",
-    "until": "2026-12-02",
-    "held": 82,
-    "with_agenda": 79,
-    "share": 0.963,
+    "since": "2026-10-05",
+    "until": "2026-12-03",
+    "held": 83,
+    "with_agenda": 80,
+    "share": 0.964,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -490,7 +491,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-03T02:24:11-05:00",
+    "at": "2026-12-04T02:24:16-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:24:09-05:00"
@@ -502,7 +503,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 1,
-      "listed": 426,
+      "listed": 433,
       "baseline": 1,
       "rows": [
         "agendacenter-4534 (2026-11-17): Public Works Commission -> Public Works Commission Hearing for Curb Cuts and Scheduled Water Abatements"
@@ -537,7 +538,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-03T10:05:57+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
