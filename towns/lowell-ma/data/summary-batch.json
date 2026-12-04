@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01S11pbjv8mpP7rE1fksrmfm",
-  "sent_at": "2026-12-04T09:39:02+00:00",
+  "id": "msgbatch_01LvbiTDG48GULK19bFLkLcn",
+  "sent_at": "2026-12-04T13:29:35+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,47 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
       "older": false,
-      "source_hash": "29d63524bb15d92ce20d7e3996383ca48f65f0f57630949d3b6d4cf7c8a1cd67",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-10-15",
-        "body": "Zoning Board of Appeals"
+        "title": "Community Preservation Committee Meeting",
+        "date": "2026-12-03",
+        "body": "Community Preservation Committee",
+        "agendas": [
+          {
+            "sha256": "ebce067e754c6e2e95312bb0d23e4a2add2cb0f01d8ba981d68deb5f8a090a03"
+          }
+        ]
       },
       "doc": {
-        "id": "agendacenter-4065",
-        "sha256": "473df2343335156fa13d9f03471a8e693a45935de42f74ed70bb710e508389cb"
+        "id": "youtube-sHFM5nnWcA4",
+        "sha256": "600e2e6978b362bdd50d21c20538106b8b8cf48378603cc2da652d72eaf35605",
+        "file": "youtube-sHFM5nnWcA4.txt",
+        "source_url": "https://www.youtube.com/watch?v=sHFM5nnWcA4"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-12-03",
+        "body": "License Commission",
+        "agendas": [
+          {
+            "sha256": "43f752ac053354b9e6ae6aaab8a7295ae5619d41286cea14662271e8fa448d7a"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-dLdoP50PvcE",
+        "sha256": "72fb0a5cd8bf1c132fedd21aee1e957cef9c55e677ea33399d4edf47316c33ca",
+        "file": "youtube-dLdoP50PvcE.txt",
+        "source_url": "https://www.youtube.com/watch?v=dLdoP50PvcE"
       }
     }
   ]
