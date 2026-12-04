@@ -1,10 +1,10 @@
 {
   "headline": "Gasto de $5,788,200 para la reconstrucción del Fitchburg Municipal Airport Main Apron, y $42,640 en fondos de subvención para la seguridad vial.",
-  "summary": "Hay tres órdenes de gasto en la agenda. Cubren trabajos en la plataforma del aeropuerto, una subvención de seguridad vial para la policía y fondos para cuentas de servicios personales de aguas residuales. La reunión también incluye un foro público y un anuncio sobre la grabación de reuniones públicas.",
+  "summary": "Hay tres órdenes de gasto en la agenda. Cubren trabajos en la plataforma del aeropuerto, una subvención de seguridad vial para la policía y fondos del Fondo de Empresa de Aguas Residuales para cuentas de servicios personales. La reunión también incluye un foro público y un anuncio sobre la grabación de reuniones públicas.",
   "items": [
     "Anuncio sobre la grabación de reuniones públicas",
     "Aprobar unos $42,640 de los fondos de la Subvención Municipal para la Seguridad Vial, de la oficina estatal de seguridad pública, para trabajos de seguridad vial del Departamento de Policía",
-    "Asignar $93,042 del Wastewater Enterprise Fund para cuentas de servicios personales",
+    "Asignar $93,042 del Fondo de Empresa de Aguas Residuales para cuentas de servicios personales",
     "Aprobar unos $5,788,200 para la reconstrucción del Fitchburg Municipal Airport Main Apron",
     "Foro público"
   ],
@@ -13,15 +13,14 @@
   "source_sha256": "c399bf4b461df1ebae1c790ca549664658c1a49f60ca6574b47264e41cc0fb45",
   "source_hash": "162aed4bf8a8a71f03bb9207ade85684a5ebac39983f8e29f53f17282336aa4d",
   "check": "ok",
-  "review": "items 3: \"Wastewater Enterprise Fund\" is left in English inside a Spanish sentence. It is the name of a fund, not of a person, place, business or program, so it should be translated (e.g., \"Fondo de Empresa de Aguas Residuales\"). The summary translates it as \"aguas residuales\", so the two are inconsistent.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T02:22:38-05:00",
+  "generated_at": "2026-12-04T04:08:55-05:00",
   "reviewed": [
     "135eb10c69fc45fa",
-    "15b8ad63373e50b9",
     "671b3c1e94eaa269",
     "81703cfd4703927a",
     "c0271c675257edcb",

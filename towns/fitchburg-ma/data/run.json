@@ -1,8 +1,8 @@
 {
   "town": "fitchburg",
   "folder": "fitchburg-ma",
-  "started_at": "2026-12-04T07:20:36+00:00",
-  "finished_at": "2026-12-04T07:22:34+00:00",
+  "started_at": "2026-12-04T09:08:52+00:00",
+  "finished_at": "2026-12-04T09:11:06+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 17.0
+      "seconds": 24.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 52.3
+      "seconds": 53.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 41.4
+      "seconds": 51.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 4.4
     },
     {
       "name": "Check live site",
@@ -39,8 +39,8 @@
   ],
   "update": {
     "town": "fitchburg",
-    "sources": "meetings",
-    "started_at": "2026-12-04T07:20:37+00:00",
+    "sources": "all",
+    "started_at": "2026-12-04T09:08:52+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.5,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.0,
+        "seconds": 8.3,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -224,7 +224,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -259,6 +259,31 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 8.6,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 2.0,
+        "cadence": "continuous"
       }
     ]
   },
@@ -267,21 +292,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T02:20:37-05:00",
+      "updated_at": "2026-12-04T04:08:52-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-03T04:10:58-05:00",
+      "updated_at": "2026-12-04T04:09:06-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-03T04:11:07-05:00",
+      "updated_at": "2026-12-04T04:09:14-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -370,10 +395,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-04T07:27:13+00:00",
-  "full_fetch_at": "2026-12-03T09:13:15+00:00",
-  "data_bytes": 6475907,
-  "data_bytes_added": 4707183,
+  "last_good_at": "2026-12-04T09:11:06+00:00",
+  "full_fetch_at": "2026-12-04T09:11:06+00:00",
+  "data_bytes": 6484656,
+  "data_bytes_added": 4703131,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
@@ -384,8 +409,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 85,
-    "ok": 71,
+    "summaries": 86,
+    "ok": 72,
     "failed": 11,
     "weak": 3,
     "unchecked": 0,
@@ -533,7 +558,5 @@
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-04T07:27:13+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
