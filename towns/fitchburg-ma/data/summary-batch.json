@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Sdmq6QTWeJNQLtCnSCPYbp",
-  "sent_at": "2026-12-04T06:02:15+00:00",
+  "id": "msgbatch_01Tjs7KRH6NDCXEbWDHeKC1m",
+  "sent_at": "2026-12-04T07:20:50+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,41 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-03",
+        "body": "Cultural Council",
+        "agendas": [
+          {
+            "sha256": "d8e97e7858d6ddf88b01e85d7818919b001a4269f9c891e4b0037949537713b0"
+          },
+          {
+            "sha256": "8e07aeca26f46b29b9c12872b997071f5776784da6072cf63ffab00e4763a729"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071701",
+        "sha256": "0798b847c87e9fdbf7e73fc85e11c25d4ae8c07c661d7f0ce9065fab6cf960c7",
+        "file": "telvue-1071701.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071701"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3873a02df0721f9413f79fa6cadda2aa53f0abeaec27d9b1a5badc44f1e062a3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging Meeting",
@@ -34,15 +59,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2c3e596cf903837f4a587024e48dd259c5ab5e5f3147d1fae2076f22340b7e4b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -56,15 +81,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "162aed4bf8a8a71f03bb9207ade85684a5ebac39983f8e29f53f17282336aa4d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
@@ -78,15 +103,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3aed84bde22981f05cdc7de66293832234ef6fdd620c22febe48344168fadc4b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -100,15 +125,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3f2dc06b7a412014677fbb32e6b3c38ce8e5809f0f12025f7570a80b8f37c21a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Joint School Committee and Student Advisory Committee Meeting",
@@ -122,15 +147,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d396945621c1f520613498037cc97df213c965684517829666c88f5f9dc3065b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "License Commission Meeting",
@@ -144,15 +169,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8e453ceec77a367996c2945823b5a98cae97a5ac8d3b10a53b2309880de2f3b9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -166,15 +191,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "63d92345f9d181b700e5f312803b4029b982aff8280149021bf9f532a584fc1b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Agricultural Commission Meeting",

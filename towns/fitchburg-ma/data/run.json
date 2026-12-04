@@ -1,8 +1,8 @@
 {
   "town": "fitchburg",
   "folder": "fitchburg-ma",
-  "started_at": "2026-12-04T05:58:23+00:00",
-  "finished_at": "2026-12-04T06:01:54+00:00",
+  "started_at": "2026-12-04T07:20:36+00:00",
+  "finished_at": "2026-12-04T07:22:34+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 51.3
+      "seconds": 17.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 54.6
+      "seconds": 54.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 56.5
+      "seconds": 43.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 6.3
+      "seconds": 2.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.5
     }
   ],
   "update": {
     "town": "fitchburg",
     "sources": "meetings",
-    "started_at": "2026-12-04T05:58:23+00:00",
+    "started_at": "2026-12-04T07:20:37+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 36.1,
+        "seconds": 2.5,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.1,
+        "seconds": 11.0,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -224,7 +224,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -257,7 +257,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       }
     ]
@@ -267,7 +267,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T00:58:24-05:00",
+      "updated_at": "2026-12-04T02:20:37-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -370,10 +370,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-04T06:04:28+00:00",
+  "last_good_at": "2026-12-04T07:22:34+00:00",
   "full_fetch_at": "2026-12-03T09:13:15+00:00",
-  "data_bytes": 6430524,
-  "data_bytes_added": 4710446,
+  "data_bytes": 6475907,
+  "data_bytes_added": 4707183,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
@@ -384,8 +384,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 77,
-    "ok": 63,
+    "summaries": 85,
+    "ok": 71,
     "failed": 11,
     "weak": 3,
     "unchecked": 0,
@@ -496,34 +496,42 @@
     }
   },
   "agenda_actions": {
-    "agendas": 13,
-    "given": 66,
+    "agendas": 20,
+    "given": 76,
     "taken_away": 11,
-    "grouped": 7,
-    "counted": 11,
+    "grouped": 9,
+    "counted": 16,
     "one_action": 2,
     "shown": {
-      "vote": 30,
+      "vote": 38,
       "hearing": 11,
       "continued": 0,
       "referred": 0,
       "information": 6,
-      "unstated": 17
+      "unstated": 23
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 18,
+        "vote": 26,
         "hearing": 9,
         "continued": 0,
         "referred": 0,
         "information": 6,
-        "unstated": 16
+        "unstated": 22
       }
     },
-    "baseline": null
+    "baseline": {
+      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 26,
+        "hearing": 9,
+        "continued": 0,
+        "referred": 0,
+        "information": 6,
+        "unstated": 22
+      }
+    }
   },
-  "count_errors": null,
-  "published_at": "2026-12-04T06:04:28+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
