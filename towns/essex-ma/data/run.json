@@ -1,8 +1,8 @@
 {
   "town": "essex",
   "folder": "essex-ma",
-  "started_at": "2026-12-04T06:03:25+00:00",
-  "finished_at": "2026-12-04T06:07:19+00:00",
+  "started_at": "2026-12-04T09:15:10+00:00",
+  "finished_at": "2026-12-04T09:17:46+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 112.4
+      "seconds": 75.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 45.2
+      "seconds": 43.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 40.1
+      "seconds": 31.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 6.9
+      "seconds": 3.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.1
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "essex",
-    "sources": "meetings",
-    "started_at": "2026-12-04T06:03:26+00:00",
+    "sources": "all",
+    "started_at": "2026-12-04T09:15:11+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 86.0,
+        "seconds": 51.1,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mersd.org/school-committee/meeting-agendas, https://www.mersd.org/school-committee/meeting-minutes; exited with status 1",
-        "seconds": 3.5,
+        "seconds": 3.4,
         "browser_check": [
           "https://www.mersd.org/school-committee/meeting-agendas",
           "https://www.mersd.org/school-committee/meeting-minutes"
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.9,
+        "seconds": 16.2,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -262,6 +262,33 @@
         "error": null,
         "seconds": 0.4,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -270,7 +297,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T01:03:26-05:00",
+      "updated_at": "2026-12-04T04:15:11-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -367,9 +394,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:40:53+00:00",
-  "full_fetch_at": "2026-12-03T09:14:39+00:00",
-  "data_bytes": 1489888,
-  "data_bytes_added": 18252,
+  "full_fetch_at": "2026-12-04T09:17:46+00:00",
+  "data_bytes": 1557341,
+  "data_bytes_added": 15889,
   "activity": {
     "boards": 27,
     "meetings_by_date": {
@@ -385,13 +412,13 @@
     }
   },
   "fact_checks": {
-    "summaries": 58,
-    "ok": 54,
-    "failed": 3,
+    "summaries": 66,
+    "ok": 61,
+    "failed": 4,
     "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 3,
+    "held_back": 4,
     "entries_not_shown": 3,
     "vote_counts_left_out": 4
   },
@@ -401,9 +428,9 @@
     "held": 2,
     "next_day": 0,
     "steps": {
-      "summarized": 0,
+      "summarized": 1,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -412,12 +439,6 @@
       "no_recordings": 0
     },
     "misses": [
-      {
-        "date": "2026-12-01",
-        "board": "School Committee",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      },
       {
         "date": "2026-12-02",
         "board": "Planning Board",
@@ -476,9 +497,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T00:24:09-05:00",
+    "at": "2026-12-04T02:24:08-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-04T00:24:09-05:00"
   },
   "officials": {
@@ -494,34 +515,32 @@
     }
   },
   "agenda_actions": {
-    "agendas": 18,
-    "given": 12,
-    "taken_away": 2,
-    "grouped": 0,
-    "counted": 9,
+    "agendas": 24,
+    "given": 57,
+    "taken_away": 29,
+    "grouped": 1,
+    "counted": 12,
     "one_action": 0,
     "shown": {
-      "vote": 0,
-      "hearing": 0,
+      "vote": 8,
+      "hearing": 1,
       "continued": 0,
       "referred": 0,
-      "information": 0,
-      "unstated": 0
+      "information": 9,
+      "unstated": 3
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 0,
-        "hearing": 0,
+        "vote": 8,
+        "hearing": 1,
         "continued": 0,
         "referred": 0,
-        "information": 0,
-        "unstated": 0
+        "information": 9,
+        "unstated": 3
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-04T06:09:28+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
