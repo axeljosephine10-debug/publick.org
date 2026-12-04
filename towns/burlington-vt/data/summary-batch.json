@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01D3RncauiUT2AV3B5bepbjz",
-  "sent_at": "2026-12-03T09:38:03+00:00",
+  "id": "msgbatch_01MoTUABVExHdKL17B87X9wG",
+  "sent_at": "2026-12-04T09:14:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,203 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "c6b518d704a8b94b56d8fbc0b3493336f5c3560d63a32f480f5dc93a44829ce7",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Conservation Board",
-        "date": "2026-12-07",
-        "body": "Conservation Board"
+        "title": "City Council - Ordinance Committee Meeting",
+        "date": "2026-12-04",
+        "body": "City Council Ordinance Committee"
       },
       "doc": {
-        "id": "civicclerk-21810",
-        "sha256": "3584944d1a8d964d3ffba539cc47dde7c43af30868f643d3f0b9fee867f8c91e"
+        "id": "civicclerk-21823",
+        "sha256": "a7ffd6a53cc551293bed1b86ffca00a0b09e3ec7e920ee82ba7697de72d8472c",
+        "file": "civicclerk-21823.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21823,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-12-07",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "civicclerk-21819",
+        "sha256": "4d020f2367afbff10aac16687460889a462b6688bcabd60943e8816557e256e3",
+        "file": "civicclerk-21819.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21819,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-07",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-21839",
+        "sha256": "b05c21945f7e1103921e1852a19702d38bd88a325994afa8bfa868a18b7b06f7",
+        "file": "civicclerk-21839.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21839,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Local Control Commission Meeting",
+        "date": "2026-12-07",
+        "body": "Local Control Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21841",
+        "sha256": "2ac24da7aff36a1787690a2975fca4a13aed014e6a2ec7e22d6e5955de6d9de4",
+        "file": "civicclerk-21841.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21841,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Design Advisory Board Meeting",
+        "date": "2026-12-08",
+        "body": "Design Advisory Board"
+      },
+      "doc": {
+        "id": "civicclerk-21835",
+        "sha256": "6df8f23df4e2b5b5b482a0d874fae17ce55d3d148ab9713f63a182df242ac847",
+        "file": "civicclerk-21835.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21835,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Fire Commission",
+        "date": "2026-12-08",
+        "body": "Fire Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21828",
+        "sha256": "bdf59ecacc3570f60d76cd82dea51a43bc6adb396a155715ef49ca8cc5abae0c",
+        "file": "civicclerk-21828.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21828,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Parks & Recreation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Parks Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21845",
+        "sha256": "914b2b153aa19940ab4df40dd2c032030dd1ad5e6c1fdb5ebf29298dabf11e19",
+        "file": "civicclerk-21845.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21845,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Regular Planning Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21833",
+        "sha256": "9417c8121d1a192685f9c81b9615646bd78b0475957eaf53f736bd3cec05c824",
+        "file": "civicclerk-21833.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21833,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board for Registration of Voters Meeting",
+        "date": "2026-12-01",
+        "body": "Board for Registration of Voters"
+      },
+      "doc": {
+        "id": "civicclerk-21830",
+        "sha256": "81398be29e52c4a59c8cd9956de4f9f9ab0f2f953d97d40387a1e557bf587043",
+        "file": "civicclerk-21830.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21830,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Development Review Board Meeting",
+        "date": "2026-12-01",
+        "body": "Development Review Board"
+      },
+      "doc": {
+        "id": "civicclerk-21826",
+        "sha256": "1899f9fe3690384000981b1bf7fedc2161343da5d2b8f07b484b5574f479121a",
+        "file": "civicclerk-21826.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21826,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Ordinance Committee",
+        "date": "2026-11-19",
+        "body": "Ordinance Committee"
+      },
+      "doc": {
+        "id": "civicclerk-21825",
+        "sha256": "b6aea6124f2a5e0a86397eed2d77ba002fadef7279b3c55b056ef814b8a18ee0",
+        "file": "civicclerk-21825.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21825,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ba068b6cf4612ffc7d595add1051c4d0fea96946fce8378da273478e207bdfc9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Tax Appeals Hearings",
@@ -52,28 +217,6 @@
       "doc": {
         "id": "civicclerk-21812",
         "sha256": "b4dfc7aef839b5690c1a4012254b926c5b78868bab5de2597b78b500442fe981"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "b0470e7842169994f8c8e1c7be0ed1bc3a20ae93a9de4cc90aa17c8fb68daf3a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Burlington Electric Commission",
-        "date": "2026-11-10",
-        "body": "Burlington Electric Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21815",
-        "sha256": "8769d59b13b60039af41bfb0ee3d90d4966f479c0cf54499eb1a8344a98aaaa5"
       }
     }
   ]
