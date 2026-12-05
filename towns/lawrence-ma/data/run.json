@@ -1,46 +1,46 @@
 {
   "town": "lawrence",
   "folder": "lawrence-ma",
-  "started_at": "2026-12-04T09:17:21+00:00",
-  "finished_at": "2026-12-04T09:20:10+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:11:56+00:00",
+  "finished_at": "2026-12-05T09:14:42+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 62.7
+      "seconds": 67.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 32.3
+      "seconds": 30.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 23.2
+      "seconds": 27.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.6
+      "seconds": 39.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "lawrence",
     "sources": "all",
-    "started_at": "2026-12-04T09:17:21+00:00",
+    "started_at": "2026-12-05T09:11:56+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 51.3,
+        "seconds": 40.9,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.1,
+        "seconds": 10.0,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 14.1,
         "cadence": "continuous"
       },
       {
@@ -181,15 +181,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +208,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -223,7 +224,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -293,7 +294,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:17:21-05:00",
+      "updated_at": "2026-12-05T04:11:56-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -382,14 +383,13 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:15:30+00:00",
-  "full_fetch_at": "2026-12-04T09:20:10+00:00",
-  "data_bytes": 1518333,
-  "data_bytes_added": 5044,
+  "last_good_at": "2026-12-05T09:14:42+00:00",
+  "full_fetch_at": "2026-12-05T09:14:42+00:00",
+  "data_bytes": 1531657,
+  "data_bytes_added": 4040,
   "activity": {
     "boards": 34,
     "meetings_by_date": {
-      "2026-12-04": 1,
       "2026-12-08": 3,
       "2026-12-09": 2,
       "2026-12-10": 2,
@@ -397,8 +397,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 73,
-    "ok": 64,
+    "summaries": 74,
+    "ok": 65,
     "failed": 6,
     "weak": 2,
     "unchecked": 0,
@@ -408,9 +408,9 @@
     "vote_counts_left_out": 7
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
-    "held": 3,
+    "since": "2026-11-28",
+    "until": "2026-12-04",
+    "held": 4,
     "next_day": 1,
     "steps": {
       "summarized": 1,
@@ -419,7 +419,7 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 2,
+      "not_found": 3,
       "no_source": 0,
       "no_recordings": 0
     },
@@ -433,17 +433,22 @@
         "date": "2026-12-02",
         "board": "School Committee",
         "step": "not_found"
+      },
+      {
+        "date": "2026-12-04",
+        "board": "School Committee",
+        "step": "not_found"
       }
     ]
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
-    "held": 88,
+    "since": "2026-09-06",
+    "until": "2026-12-04",
+    "held": 89,
     "boards": 30,
     "counts": {
       "no_documents": 2,
-      "no_minutes": 9,
+      "no_minutes": 11,
       "pairs": 1,
       "beside": 0
     },
@@ -459,15 +464,15 @@
     ],
     "no_minutes": [
       {
-        "board": "City Council Ordinance and Intergovernmental Relations Committee",
-        "meetings": 4
-      },
-      {
         "board": "Licensing Board",
-        "meetings": 4
+        "meetings": 5
       },
       {
         "board": "School Committee",
+        "meetings": 5
+      },
+      {
+        "board": "City Council Ordinance and Intergovernmental Relations Committee",
         "meetings": 4
       },
       {
@@ -483,6 +488,10 @@
         "meetings": 2
       },
       {
+        "board": "Bellevue Cemetery Board",
+        "meetings": 2
+      },
+      {
         "board": "City Council Personnel and Administration Committee",
         "meetings": 2
       },
@@ -492,6 +501,10 @@
       },
       {
         "board": "Lawrence Housing Authority",
+        "meetings": 2
+      },
+      {
+        "board": "Lawrence Redevelopment Authority",
         "meetings": 2
       }
     ],
@@ -507,11 +520,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 63,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 64,
     "with_agenda": 47,
-    "share": 0.746,
+    "share": 0.734,
     "boards_without_agendas": [
       {
         "board": "Merrimack Valley Workforce Board",
@@ -531,7 +544,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T02:24:13-05:00",
+    "at": "2026-12-05T02:24:09-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T12:25:28-05:00"
@@ -543,7 +556,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 2,
-      "listed": 327,
+      "listed": 328,
       "baseline": 2,
       "rows": [
         "agendacenter-2006 (2026-11-10): School Committee -> Lawrence School Committee Superintendent Search Committee",
@@ -552,11 +565,11 @@
     }
   },
   "agenda_actions": {
-    "agendas": 10,
-    "given": 48,
+    "agendas": 11,
+    "given": 49,
     "taken_away": 34,
     "grouped": 0,
-    "counted": 7,
+    "counted": 8,
     "one_action": 1,
     "shown": {
       "vote": 0,
@@ -579,7 +592,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:15:30+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01CoTe3qH3PuPmfvGtS3EdDC",
-  "sent_at": "2026-12-04T09:45:01+00:00",
+  "id": "msgbatch_01NTNbjurZ3Wgm4raLivkwYD",
+  "sent_at": "2026-12-05T09:12:46+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,33 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Budget and Finance Committee Meeting",
+        "date": "2026-12-09",
+        "body": "City Council Budget and Finance Committee"
+      },
+      "doc": {
+        "id": "2031-202612040927",
+        "sha256": "cbe929cb278c97124108103698e7df8c9fc9ab166359850257db244eff89d300",
+        "file": "2031-202612040927.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2031"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3e2bb452744ca469e9e1728f4df3da9c8d7715b6bb792bfdab0f55e35ba57349",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Licensing Board Meeting",
