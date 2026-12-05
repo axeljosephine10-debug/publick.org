@@ -3,7 +3,7 @@
   "summary": "Personas que hablaron expresaron preocupaciones sobre los cambios propuestos al seguro de salud y una valla publicitaria propuesta. Las tarifas de agua podrían subir 30% en el año fiscal 2028, o 17% en cada uno de los años fiscales 2029 y 2030, y los Comisionados del Agua decidirán el 29 de octubre de 2026. Los escenarios del Grupo de Trabajo sobre Impuestos se volverán a discutir la próxima temporada de impuestos.",
   "decisions": [
     "Se aprobó la agenda de consentimiento (consent agenda), que incluye la licencia especial para bebidas alcohólicas de Good Pickin' Farm, 5-0, sujeta a las recomendaciones de Seguridad Pública.",
-    "Se aprobó un acuerdo de licencia para demolición y eliminación en 35 Town Farm Road antes del cierre, 5-0.",
+    "Se aprobó un acuerdo de licencia para demolición y reducción de impuestos (abatement) en 35 Town Farm Road antes del cierre, 5-0.",
     "Se aprobó la Política de Presupuesto del año fiscal 2028 con enmiendas, 5-0.",
     "Se recomendó el Artículo 1 sobre el reglamento de zonificación de Small Clean Energy Infrastructure Facilities, 5-0.",
     "Se recomendó el Artículo 3, $393,977 en asignaciones suplementarias y transferencias para el año fiscal 2027, 5-0.",
@@ -51,11 +51,11 @@
   "kind": "minutes",
   "source_sha256": "58222c2bdb22f8a14ba4a22e181d630c42c3e44a12d95ed2e83c42f790c0e04b",
   "source_hash": "83d71a273a7bc5daf00e98fc622aa324b03c68314eecee035f48b462878742be",
-  "check": "decisions 2: \"abatement\" isn't written \"reducción de impuestos (abatement)\"",
-  "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "check": "ok",
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T21:33:31-05:00"
+  "generated_at": "2026-12-04T21:35:27-05:00"
 }

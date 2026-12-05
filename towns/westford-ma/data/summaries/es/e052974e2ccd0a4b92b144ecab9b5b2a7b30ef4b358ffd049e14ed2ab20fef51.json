@@ -12,10 +12,14 @@
   "source_sha256": "e052974e2ccd0a4b92b144ecab9b5b2a7b30ef4b358ffd049e14ed2ab20fef51",
   "source_hash": "93101aae81522494ab0ffc650ff20aea97231625affdc89c21d880948f42a3e1",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: 'brush truck' (a fire department vehicle for brush fires) is translated as 'camión para maleza', which reads as a truck for weeds. It should be something like 'camión para incendios forestales/de monte'. The same mistranslation appears in the summary.; summary: 'brush truck' is mistranslated as 'camión para maleza' (a truck for weeds), when it is a firefighting vehicle for brush fires.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T21:33:31-05:00"
+  "generated_at": "2026-12-04T21:35:27-05:00",
+  "reviewed": [
+    "032b4af7354cc51d",
+    "bf9c2fbcdbee6e2e"
+  ]
 }
