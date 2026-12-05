@@ -1,0 +1,70 @@
+{
+  "id": "msgbatch_014mSFZ4ejBWFhNm2vDmpyPL",
+  "sent_at": "2026-12-05T09:26:49+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "DPW Commissioners Meeting",
+        "date": "2026-12-08",
+        "body": "DPW Commissioners"
+      },
+      "doc": {
+        "id": "laserfiche-373883-ece12cb9",
+        "sha256": "ece12cb90f2e300d050c317ff4a94fa452b31c7e482403efbe3684f8619e771d",
+        "file": "laserfiche-373883-ece12cb9.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6540/DPW-Commissioners-Agenda-12-8-26-4pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-16",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "laserfiche-373884-81064e3e",
+        "sha256": "81064e3e990f30a2785e76d9cb7325c1bd572ec4d04b3d8a87464652a6d296d6",
+        "file": "laserfiche-373884-81064e3e.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6541/Conservation-Commission-Agenda-12-16-2026-630PM-PDF"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "552106bec7a4786dd12c7fd81921241ee728b938fe3c0543603183e54fd34919",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-11-03",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "laserfiche-370224-03137a9c",
+        "sha256": "03137a9cfed06d8a1fa173d072f5469fcbf45531c8f76831e108540f9c589492"
+      }
+    }
+  ]
+}
