@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_012YHrehRSYjrZCoeb7GX61Y",
-  "sent_at": "2026-12-04T09:40:31+00:00",
+  "id": "msgbatch_01NyuReyDGRE92UfBozi6KPe",
+  "sent_at": "2026-12-05T09:08:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "6203f97c3edce2b327d51c4c112efb7292941ed4e1a07dda5a70ef16a6d6fe90",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "School Committee Finance Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Committee Finance Committee"
+        "title": "Regular City Council Meeting",
+        "date": "2026-12-07",
+        "body": "City Council"
       },
       "doc": {
-        "id": "114naiTA9VY7GIsqdxDBVDdsKdyWyV1Dl-4934be55",
-        "sha256": "4934be55745024e5bc9c412fa581d4f67a6bc25723508c59eac7ed0bc4aa41a6"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0c79856ebf34d8ca47a44594f5ae1570853708dcde5c906bf070eceebebd0045",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Educational Programs Committee Meeting",
-        "date": "2026-10-14",
-        "body": "School Committee Educational Programs Committee"
-      },
-      "doc": {
-        "id": "1gCTyx0xsUUxODazJs-qstET2ENcwyYei-c32f8a14",
-        "sha256": "c32f8a1458099d726f0887b14cc26d7b1c373ed70818f907693095d449d2fe07"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "463d89940a25cc6153439fc6c4245559874fa1e5b9af6b7984be7c015ff34e4d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Finance Committee Meeting",
-        "date": "2026-09-02",
-        "body": "School Committee Finance Committee"
-      },
-      "doc": {
-        "id": "1t2TxM7F1YL58AGyNLn9zGmsl53cI00fy-46c469b7",
-        "sha256": "46c469b7b03fd082a61a1d014c28367173361d8392cd21480a56b330320ec733"
+        "id": "1041-202612041721",
+        "sha256": "b65df43fc714e5214654b6593e16de8b2adf8b3a163e7ad4c3e34f2d0d65dd14",
+        "file": "1041-202612041721.pdf",
+        "source_url": "https://www.westbrookmaine.gov/AgendaCenter/ViewFile/Agenda/_12072026-1041"
       }
     }
   ]
