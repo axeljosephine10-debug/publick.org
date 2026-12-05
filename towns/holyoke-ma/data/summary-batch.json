@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013v2pKxjqY32BNS21TUjQev",
-  "sent_at": "2026-12-05T09:24:42+00:00",
+  "id": "msgbatch_01NZuD4tMofGzLpa2J1y8DjA",
+  "sent_at": "2026-12-05T09:28:49+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b99ccdcb8e11fbb05f5af3ae2f0ec3757c00acaa880f1e10a9c510851105ce90",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Housing Authority Meeting",
-        "date": "2026-12-10",
-        "body": "Housing Authority"
-      },
-      "doc": {
-        "id": "proudcity-51468-24c408a2",
-        "sha256": "24c408a2e975a81f5ebd98fd7e1b2363cc5d9b44827659827cbfed88ec5a1759"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5c8e27daaf9f52df9e83564b953c4d2b838882cf93b0b4c32ab774f5e7c865f9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
