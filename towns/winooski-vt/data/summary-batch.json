@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018rZNFkyw3DXyxPSx7HXVUo",
-  "sent_at": "2026-12-05T09:14:11+00:00",
+  "id": "msgbatch_01GZz8onbu5kRdqo98awe7Eo",
+  "sent_at": "2026-12-05T09:19:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "28b3a5fbc34ee4de27e86f4445e787cac794790b6489f03c100c7f38f2afeafb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "94bf9a3c5f1d4817a3425a2ac1662e2d266809d6712c6b0766b1bcd2318baaf6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
