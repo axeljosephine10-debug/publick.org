@@ -1,46 +1,46 @@
 {
   "town": "lewiston",
   "folder": "lewiston-me",
-  "started_at": "2026-12-04T09:07:18+00:00",
-  "finished_at": "2026-12-04T09:10:53+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:10:00+00:00",
+  "finished_at": "2026-12-05T09:13:50+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 118.1
+      "seconds": 138.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 55.7
+      "seconds": 53.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 34.8
+      "seconds": 29.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.9
+      "seconds": 6.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "lewiston",
     "sources": "all",
-    "started_at": "2026-12-04T09:07:19+00:00",
+    "started_at": "2026-12-05T09:10:00+00:00",
     "ok": true,
     "steps": [
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.0,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -64,7 +64,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 39.9,
+        "seconds": 35.6,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.8,
+        "seconds": 7.3,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 11.8,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,16 +189,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 28 days ago; checked every 30 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch budget figures",
@@ -207,14 +206,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 24.5,
         "cadence": "monthly"
       },
       {
@@ -247,7 +246,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -292,7 +291,7 @@
     {
       "label": "Meetings (city calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:07:19-05:00",
+      "updated_at": "2026-12-05T04:10:01-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -323,7 +322,7 @@
     {
       "label": "School figures",
       "file": "schools/schools.json",
-      "updated_at": "2026-11-05T04:11:50-05:00",
+      "updated_at": "2026-12-05T04:11:52-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -347,7 +346,7 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-27T05:18:43-05:00",
+      "updated_at": "2026-12-05T04:11:53-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -381,10 +380,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:16:02+00:00",
-  "full_fetch_at": "2026-12-04T09:10:53+00:00",
-  "data_bytes": 1672896,
-  "data_bytes_added": 5419,
+  "last_good_at": "2026-12-05T09:13:50+00:00",
+  "full_fetch_at": "2026-12-05T09:13:50+00:00",
+  "data_bytes": 1739183,
+  "data_bytes_added": 871,
   "activity": {
     "boards": 9,
     "meetings_by_date": {
@@ -393,8 +392,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 61,
-    "ok": 56,
+    "summaries": 65,
+    "ok": 60,
     "failed": 4,
     "weak": 1,
     "unchecked": 0,
@@ -404,8 +403,8 @@
     "vote_counts_left_out": 1
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -422,8 +421,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 27,
     "boards": 7,
     "counts": {
@@ -445,11 +444,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 18,
-    "with_agenda": 13,
-    "share": 0.722,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 17,
+    "with_agenda": 12,
+    "share": 0.706,
     "boards_without_agendas": [
       {
         "board": "Public Safety Committee",
@@ -469,7 +468,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T02:24:14-05:00",
+    "at": "2026-12-05T02:24:10-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T00:24:10-05:00"
@@ -486,34 +485,32 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 2,
-    "given": 9,
+    "agendas": 3,
+    "given": 21,
     "taken_away": 0,
-    "grouped": 1,
-    "counted": 1,
+    "grouped": 2,
+    "counted": 2,
     "one_action": 0,
     "shown": {
-      "vote": 5,
+      "vote": 11,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
-      "information": 1,
-      "unstated": 0
+      "information": 7,
+      "unstated": 3
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 5,
+        "vote": 11,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 1,
-        "unstated": 0
+        "information": 7,
+        "unstated": 3
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:16:02+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
