@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DiQ7CVBLWkK9guvJHswmAH",
-  "sent_at": "2026-12-05T09:08:20+00:00",
+  "id": "msgbatch_01TWutykbqt9DVXZh3Jinhde",
+  "sent_at": "2026-12-05T09:13:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Heritage Commission",
-        "date": "2026-12-07",
-        "body": "Heritage Commission"
+      "source_hash": "b5c11d32b4a0b2e07cb34ea2fb3e42a4b09ef5060223e3dd6a2e4a618638fa36",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "397",
-        "sha256": "5621efb62d7ae1a28b0e599c9a89d2ff40c365e49d174bfd7eeb4a173730bf20",
-        "file": "397.pdf",
-        "source_url": "https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-397"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Derry School Board Meeting",
         "date": "2026-12-08",
@@ -39,9 +29,29 @@
       },
       "doc": {
         "id": "12lERbBpRfrYO1elyX6ZZkI40ohdA_lhd-91a34333",
-        "sha256": "91a34333f62cab9ed16a3df852974ecb8b07349b452c5b72ab78c60c7112c723",
-        "file": "12lERbBpRfrYO1elyX6ZZkI40ohdA_lhd-91a34333.pdf",
-        "source_url": "https://drive.google.com/file/d/12lERbBpRfrYO1elyX6ZZkI40ohdA_lhd/view?usp=sharing"
+        "sha256": "91a34333f62cab9ed16a3df852974ecb8b07349b452c5b72ab78c60c7112c723"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0cb4071eab2bcc2f30cc1f8b48099d26c41f12f55d4fd57f999fc7f38761f97c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Heritage Commission",
+        "date": "2026-12-07",
+        "body": "Heritage Commission"
+      },
+      "doc": {
+        "id": "397",
+        "sha256": "5621efb62d7ae1a28b0e599c9a89d2ff40c365e49d174bfd7eeb4a173730bf20"
       }
     }
   ]
