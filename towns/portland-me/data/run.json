@@ -1,8 +1,8 @@
 {
   "town": "portland",
   "folder": "portland-me",
-  "started_at": "2026-12-04T16:18:46+00:00",
-  "finished_at": "2026-12-04T16:23:30+00:00",
+  "started_at": "2026-12-05T05:39:10+00:00",
+  "finished_at": "2026-12-05T05:44:06+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 116.5
+      "seconds": 111.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 69.9
+      "seconds": 69.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 68.1
+      "seconds": 59.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.0
+      "seconds": 54.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "portland",
     "sources": "meetings",
-    "started_at": "2026-12-04T16:18:47+00:00",
+    "started_at": "2026-12-05T05:39:11+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 35.1,
+        "seconds": 46.3,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -91,7 +91,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 40.7,
+        "seconds": 36.4,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.6,
+        "seconds": 12.7,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 13.7,
         "cadence": "continuous"
       },
       {
@@ -178,7 +178,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -213,8 +213,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -229,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -246,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -264,14 +265,14 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T11:18:47-05:00",
+      "updated_at": "2026-12-05T00:39:11-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Board of Public Education meetings (Diligent Community)",
       "file": "meetings/diligent_status.json",
-      "updated_at": "2026-12-04T11:19:22-05:00",
+      "updated_at": "2026-12-05T00:39:57-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -362,10 +363,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:20:18+00:00",
+  "last_good_at": "2026-12-05T05:44:06+00:00",
   "full_fetch_at": "2026-12-04T09:16:43+00:00",
-  "data_bytes": 13904663,
-  "data_bytes_added": 11327025,
+  "data_bytes": 13915489,
+  "data_bytes_added": 11333779,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
@@ -380,8 +381,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 206,
-    "ok": 180,
+    "summaries": 207,
+    "ok": 181,
     "failed": 25,
     "weak": 1,
     "unchecked": 0,
@@ -391,8 +392,8 @@
     "vote_counts_left_out": 61
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -409,13 +410,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 124,
     "boards": 35,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 13,
+      "no_minutes": 17,
       "pairs": 0,
       "beside": 1
     },
@@ -431,6 +432,10 @@
       },
       {
         "board": "Board of Public Education Public and Legislative Affairs Committee",
+        "meetings": 3
+      },
+      {
+        "board": "Public Art Committee",
         "meetings": 3
       },
       {
@@ -450,11 +455,23 @@
         "meetings": 2
       },
       {
+        "board": "City Council Sustainability and Transportation Committee",
+        "meetings": 2
+      },
+      {
+        "board": "Civilian Police Review Board Subcommittee",
+        "meetings": 2
+      },
+      {
         "board": "Creative Portland Corporation",
         "meetings": 2
       },
       {
         "board": "Ethics Commission",
+        "meetings": 2
+      },
+      {
+        "board": "Historic Preservation Board",
         "meetings": 2
       },
       {
@@ -486,11 +503,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 82,
-    "with_agenda": 80,
-    "share": 0.976,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 79,
+    "with_agenda": 77,
+    "share": 0.975,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -501,7 +518,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T11:09:31-05:00",
+    "at": "2026-12-05T00:26:04-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-04T00:27:34-05:00"
@@ -539,7 +556,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:20:18+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
