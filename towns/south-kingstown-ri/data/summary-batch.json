@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01G9e4NynUEuxS6jxAuPwmgA",
-  "sent_at": "2026-12-05T10:05:38+00:00",
+  "id": "msgbatch_0195GXVTrvEQEgUAGbV2xREo",
+  "sent_at": "2026-12-05T10:11:05+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a79f58c6a0927918c0e3aaa735055cb8c3ab3348d1d0351c956865ff331f88f7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Board of Trustees",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fc1f0378ef6698aecc710b3e4681ec9595522dab1778dca34e8984627e5d3d24",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
