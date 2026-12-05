@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HwAEmS93mt3J9D2ZRJ9kNc",
-  "sent_at": "2026-12-05T09:10:00+00:00",
+  "id": "msgbatch_01QxpDXTLJo4DgLF2UEKuXtL",
+  "sent_at": "2026-12-05T09:18:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Finance Committee"
+      "source_hash": "b99ccdcb8e11fbb05f5af3ae2f0ec3757c00acaa880f1e10a9c510851105ce90",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "proudcity-50002-d18128ae",
-        "sha256": "d18128ae6a7ebb0e01dc590c07d0b3b0fb5540e3469ee76673b140de1b9a9f6a",
-        "file": "proudcity-50002-d18128ae.pdf",
-        "source_url": "https://www.holyoke.org/meetings/finance-committee-meeting-december-8-2026/"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Housing Authority Meeting",
         "date": "2026-12-10",
@@ -39,75 +29,29 @@
       },
       "doc": {
         "id": "proudcity-51468-24c408a2",
-        "sha256": "24c408a2e975a81f5ebd98fd7e1b2363cc5d9b44827659827cbfed88ec5a1759",
-        "file": "proudcity-51468-24c408a2.pdf",
-        "source_url": "https://www.holyoke.org/meetings/holyoke-housing-authority-december-10-2026/"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7d33af8f1a742c8493da3c0f7c657820605345747b80138462af27a0e95d3d95",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Redevelopment Authority Meeting",
-        "date": "2026-12-09",
-        "body": "Redevelopment Authority"
-      },
-      "doc": {
-        "id": "proudcity-51445-d0a22916",
-        "sha256": "d0a22916ad6b55d3f867488a705e89084370e5b58c9a6d0b36af3deeb7994f09"
+        "sha256": "24c408a2e975a81f5ebd98fd7e1b2363cc5d9b44827659827cbfed88ec5a1759"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "20ba61f3cef0ef4cee652dc12e4815a69af879d21bffcf60b6d9297b6948b62e",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "5c8e27daaf9f52df9e83564b953c4d2b838882cf93b0b4c32ab774f5e7c865f9",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "City Council Ordinance Committee Meeting",
-        "date": "2026-12-07",
-        "body": "City Council Ordinance Committee"
+        "title": "City Council Finance Committee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Finance Committee"
       },
       "doc": {
-        "id": "proudcity-50023-c88add4e",
-        "sha256": "c88add4e903dceda3d4d6dee0884eecbfe5d17d6a6f4dcaaf1d61af6b2923fa3"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e8037d25a931704db5f7209cf2c0e9e0823a0914b174b30f907552a8884cadc4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Works Commission Meeting",
-        "date": "2026-12-07",
-        "body": "Public Works Commission"
-      },
-      "doc": {
-        "id": "proudcity-51452-6986e940",
-        "sha256": "6986e940cdb264bccfdc4fad2fcbcf80519f3dd607e543116535f7c49d06772f"
+        "id": "proudcity-50002-d18128ae",
+        "sha256": "d18128ae6a7ebb0e01dc590c07d0b3b0fb5540e3469ee76673b140de1b9a9f6a"
       }
     }
   ]
