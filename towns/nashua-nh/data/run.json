@@ -1,46 +1,46 @@
 {
   "town": "nashua",
   "folder": "nashua-nh",
-  "started_at": "2026-12-04T09:25:32+00:00",
-  "finished_at": "2026-12-04T09:31:47+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:22:27+00:00",
+  "finished_at": "2026-12-05T09:29:17+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 83.2
+      "seconds": 124.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 202.6
+      "seconds": 200.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 72.5
+      "seconds": 57.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 5.3
+      "seconds": 26.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "nashua",
     "sources": "all",
-    "started_at": "2026-12-04T09:25:32+00:00",
+    "started_at": "2026-12-05T09:22:27+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 52.1,
+        "seconds": 66.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.0,
+        "seconds": 4.0,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes; exited with status 1",
-        "seconds": 0.4,
+        "seconds": 0.5,
         "browser_check": [
           "https://www.nashua.edu/our-district/board-of-education/boe-meeting-agendas-and-minutes"
         ],
@@ -165,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 18.0,
+        "seconds": 16.7,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 9.7,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 22 days ago; checked every 30 days"
+        "skipped": "checked 23 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -192,7 +192,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -201,7 +201,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch budget figures",
@@ -210,23 +210,22 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 24.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -234,7 +233,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -259,7 +258,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -296,7 +295,7 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:25:32-05:00",
+      "updated_at": "2026-12-05T04:22:27-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -358,7 +357,7 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-27T16:32:43-05:00",
+      "updated_at": "2026-12-05T04:24:05-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -393,9 +392,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:57:39+00:00",
-  "full_fetch_at": "2026-12-04T09:31:47+00:00",
-  "data_bytes": 8764755,
-  "data_bytes_added": 12288,
+  "full_fetch_at": "2026-12-05T09:29:17+00:00",
+  "data_bytes": 8856102,
+  "data_bytes_added": 19174,
   "activity": {
     "boards": 72,
     "meetings_by_date": {
@@ -405,12 +404,13 @@
       "2026-12-11": 1,
       "2026-12-15": 2,
       "2026-12-16": 1,
-      "2026-12-17": 3
+      "2026-12-17": 3,
+      "2026-12-18": 2
     }
   },
   "fact_checks": {
-    "summaries": 328,
-    "ok": 295,
+    "summaries": 332,
+    "ok": 299,
     "failed": 20,
     "weak": 13,
     "unchecked": 0,
@@ -420,8 +420,8 @@
     "vote_counts_left_out": 120
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -444,8 +444,8 @@
     ]
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 163,
     "boards": 57,
     "counts": {
@@ -473,11 +473,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 110,
-    "with_agenda": 97,
-    "share": 0.882,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 108,
+    "with_agenda": 96,
+    "share": 0.889,
     "boards_without_agendas": [
       {
         "board": "Business and Industrial Development Authority",
@@ -493,7 +493,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T04:24:06-05:00",
+    "at": "2026-12-05T02:24:01-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T04:24:09-05:00"
@@ -531,7 +531,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:21:42+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01D1PHpedFTcLLXwGE45ZqEH",
-  "sent_at": "2026-12-04T09:46:41+00:00",
+  "id": "msgbatch_015iq8oV2kp2acDCxueySBZP",
+  "sent_at": "2026-12-05T09:23:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,135 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Personnel/Administrative Affairs Committee",
+        "date": "2026-12-07",
+        "body": "Personnel/Administrative Affairs Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15184",
+        "sha256": "433c88e3ef487e1bf0dd38c6feb9522ac7854a50195ec2996e599bb3d04dea2f",
+        "file": "civicclerk-15184.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15184,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Arts Commission meeting",
+        "date": "2026-12-08",
+        "body": "Arts Commission"
+      },
+      "doc": {
+        "id": "civicclerk-15217",
+        "sha256": "035cc084e595373f9484cce96c75c23f0ebabead3f1277962d811f2e7a5305fe",
+        "file": "civicclerk-15217.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15217,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Aldermen",
+        "date": "2026-12-08",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15202",
+        "sha256": "300abf0164236ac9b9cb8aa71f414761aa22cc0789c8badb2fbecbe171342ca8",
+        "file": "civicclerk-15202.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15202,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Special Board of Aldermen - 12/08/26 - Budget Discussion",
+        "date": "2026-12-08",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15211",
+        "sha256": "de76dda5fc40d078f4676ed3388fab9c38392949b76f9f3e63ef68c410232c22",
+        "file": "civicclerk-15211.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15211,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Joint Meeting - Committee on Infrastructure and Board of Public Works",
+        "date": "2026-12-08",
+        "body": "Joint Board of Public Works and Committee on Infrastructure"
+      },
+      "doc": {
+        "id": "civicclerk-15213",
+        "sha256": "254cdf3c47423c663f5b6af714832415be8c9c4c551a6007c78a2682f5c163f2",
+        "file": "civicclerk-15213.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15213,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Homeless Services Gap Analysis Committee",
+        "date": "2026-12-03",
+        "body": "Homeless Services Gap Analysis Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15197",
+        "sha256": "d8e89c324a7c9b780bb9c46ab6baec27378a1f1c5da1c3d8d272d3ff6dfb359a",
+        "file": "civicclerk-15197.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15197,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Fire Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Fire Commissioners"
+      },
+      "doc": {
+        "id": "civicclerk-15216",
+        "sha256": "5da7e1cf1082f883f0a44efbe12d04e3cf1f5122c40a7817627761c9eeeab3f0",
+        "file": "civicclerk-15216.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15216,plainText=false)"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "9d42328267632aca581b221b9d3162fdf66807f007d2563deb7c3e731710b237",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting",
@@ -56,15 +175,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "075bff574861d91011692e1d76812e41befb66bfcea16e88823022d4bc85c0a0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Edgewood/Suburban Trustees",
@@ -78,15 +197,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7b69179c07cad70d76d5589bc79ed9110d1c6b2bdc4b17f81535de5eae476e62",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission",
@@ -100,15 +219,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ce50779f7b057b562210c2d9548991c1df699135dcb289925bb5bee47624831c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Nashua Housing and Redevelopment Authority",
