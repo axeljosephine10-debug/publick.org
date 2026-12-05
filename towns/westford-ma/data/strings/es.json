@@ -161,12 +161,12 @@
    "generated_at": "2026-12-04T21:19:37-05:00"
   },
   "Five members, elected townwide for staggered three-year terms at the annual town election in May. The Select Board is the town's chief policy-making and governing body; it appoints the Town Manager. Town Meeting, open to every registered voter, is the town's legislature. Write to the whole Board at selectboard@westfordma.gov.": {
-   "text": "Cinco integrantes, elegidos por todo el municipio para períodos escalonados de tres años en la elección municipal anual de mayo. La Junta de Gobierno (Select Board) es el órgano principal de políticas y de gobierno del municipio; nombra al Gerente Municipal (Town Manager). La asamblea municipal (town meeting), abierta a todo votante registrado, es el órgano legislativo del municipio. Para escribir a toda la Junta, use selectboard@westfordma.gov.",
-   "check": "review: \"nombra al Gerente Municipal\" gives the Town Manager a gender (\"el Gerente\"). The rules say not to guess gender; \"gerente\" is the same for a man or woman, so the article should be neutral, e.g. \"nombra a la gerencia municipal\" or \"nombra a quien está a cargo de la gerencia municipal\".",
+   "text": "Cinco integrantes, elegidos por toda el municipio para períodos escalonados de tres años en la elección municipal anual de mayo. La Junta de Gobierno (Select Board) es el órgano principal de políticas y de gobierno del municipio; nombra al administrador municipal. La asamblea municipal (town meeting), abierta a todos los votantes registrados, es el órgano legislativo del municipio. Correo para toda la Junta: selectboard@westfordma.gov.",
+   "check": "review: \"nombra al administrador municipal\" gives the Town Manager a gender (el administrador) that the English does not give. It should use the office, e.g. \"nombra a la administración municipal\" or \"a quien está a cargo de la administración municipal\".",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-12-04T21:19:37-05:00"
+   "attempts": 2,
+   "generated_at": "2026-12-04T21:22:26-05:00"
   },
   "Health Insurance Trust Fund": {
    "text": "Fondo Fiduciario de Seguro de Salud",
@@ -369,12 +369,12 @@
    "generated_at": "2026-12-04T21:19:37-05:00"
   },
   "School Committee Superintendent Evaluation Subcommittee": {
-   "text": "Subcomité de Evaluación del Superintendente del Comité Escolar",
-   "check": "review: \"Evaluación del Superintendente\" gives the Superintendent a masculine gender. It should be neutral, e.g. \"Evaluación de la Superintendencia\".",
+   "text": "Subcomité para la Evaluación de la Superintendencia del Comité Escolar",
+   "check": "ok",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-12-04T21:19:37-05:00"
+   "attempts": 2,
+   "generated_at": "2026-12-04T21:22:26-05:00"
   },
   "Select Board, School Committee and Finance Committee": {
    "text": "Junta de Gobierno (Select Board), Comité Escolar y Comité de Finanzas",
@@ -385,12 +385,12 @@
    "generated_at": "2026-12-04T21:19:37-05:00"
   },
   "Seven members, elected townwide for staggered three-year terms at the annual town election in May. The School Committee oversees Westford Public Schools: it sets policy, adopts the district's budget and hires the Superintendent.": {
-   "text": "Siete integrantes, elegidos por todo el municipio para períodos escalonados de tres años en la elección municipal anual de mayo. El Comité Escolar supervisa las Escuelas Públicas de Westford: establece políticas, aprueba el presupuesto del distrito y contrata al superintendente.",
-   "check": "review: \"contrata al superintendente\" gives the Superintendent a masculine gender. It should be neutral, e.g. \"contrata a quien dirige la superintendencia\" or \"contrata para la superintendencia\".",
+   "text": "Siete integrantes, elegidos por toda el municipio para períodos escalonados de tres años en la elección municipal anual de mayo. El Comité Escolar supervisa las Westford Public Schools: fija las políticas, aprueba el presupuesto del distrito y contrata a la persona que ocupa la superintendencia.",
+   "check": "ok",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-12-04T21:19:37-05:00"
+   "attempts": 2,
+   "generated_at": "2026-12-04T21:22:26-05:00"
   },
   "Stony Brook School Advisory Council": {
    "text": "Consejo Asesor de la Escuela Stony Brook",
@@ -417,12 +417,12 @@
    "generated_at": "2026-12-04T21:19:37-05:00"
   },
   "Town Manager Search Committee": {
-   "text": "Comité de Búsqueda del Gerente Municipal",
-   "check": "review: \"Búsqueda del Gerente Municipal\" gives a gender to the Town Manager. It should use a neutral form such as \"Comité de Búsqueda de la Gerencia Municipal\".",
+   "text": "Comité de Búsqueda de la Administración Municipal",
+   "check": "ok",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-12-04T21:19:37-05:00"
+   "attempts": 2,
+   "generated_at": "2026-12-04T21:22:26-05:00"
   },
   "Town budget": {
    "text": "Presupuesto municipal",
@@ -433,12 +433,12 @@
    "generated_at": "2026-12-04T21:19:37-05:00"
   },
   "Tree Warden": {
-   "text": "Encargado de Árboles (Tree Warden)",
-   "check": "review: \"Encargado de Árboles\" gives the Tree Warden a masculine gender, which the English doesn't state. The role label should be neutral, e.g. \"Inspección de Árboles (Tree Warden)\" or \"Responsable de Árboles (Tree Warden)\".",
+   "text": "Responsable de Árboles",
+   "check": "ok",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-12-04T21:19:37-05:00"
+   "attempts": 2,
+   "generated_at": "2026-12-04T21:22:26-05:00"
   },
   "Westford Academy School Council": {
    "text": "Consejo Escolar de Westford Academy",
@@ -485,6 +485,10 @@
   {
    "generated_at": "2026-12-04T21:19:37-05:00",
    "texts": 60
+  },
+  {
+   "generated_at": "2026-12-04T21:22:26-05:00",
+   "texts": 5
   }
  ]
 }
