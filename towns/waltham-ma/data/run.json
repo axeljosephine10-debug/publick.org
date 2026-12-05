@@ -1,46 +1,46 @@
 {
   "town": "waltham",
   "folder": "waltham-ma",
-  "started_at": "2026-12-04T09:09:22+00:00",
-  "finished_at": "2026-12-04T09:12:39+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:15:10+00:00",
+  "finished_at": "2026-12-05T09:18:56+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 79.4
+      "seconds": 106.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 75.2
+      "seconds": 68.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 43.3
+      "seconds": 24.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.5
+      "seconds": 25.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "waltham",
     "sources": "all",
-    "started_at": "2026-12-04T09:09:23+00:00",
+    "started_at": "2026-12-05T09:15:11+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.5,
+        "seconds": 55.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.9,
+        "seconds": 5.2,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.6,
+        "seconds": 7.4,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 10.7,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 22 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,16 +207,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 22 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 24.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -293,14 +292,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:09:23-05:00",
+      "updated_at": "2026-12-05T04:15:11-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-04T04:10:25-05:00",
+      "updated_at": "2026-12-05T04:16:08-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -355,7 +354,7 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-27T16:25:59-05:00",
+      "updated_at": "2026-12-05T04:16:31-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -389,26 +388,26 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:23:07+00:00",
-  "full_fetch_at": "2026-12-04T09:12:39+00:00",
-  "data_bytes": 2255944,
-  "data_bytes_added": 13434,
+  "last_good_at": "2026-12-05T09:18:56+00:00",
+  "full_fetch_at": "2026-12-05T09:18:56+00:00",
+  "data_bytes": 2296280,
+  "data_bytes_added": 6167,
   "activity": {
     "boards": 24,
     "meetings_by_date": {
       "2026-12-07": 2,
       "2026-12-08": 2,
-      "2026-12-09": 1,
+      "2026-12-09": 2,
       "2026-12-14": 2,
       "2026-12-16": 2,
       "2026-12-17": 2
     }
   },
   "fact_checks": {
-    "summaries": 102,
+    "summaries": 103,
     "ok": 84,
     "failed": 15,
-    "weak": 3,
+    "weak": 4,
     "unchecked": 0,
     "not_yet": 0,
     "held_back": 15,
@@ -416,8 +415,8 @@
     "vote_counts_left_out": 50
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 3,
     "next_day": 2,
     "steps": {
@@ -434,9 +433,9 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
-    "held": 62,
+    "since": "2026-09-06",
+    "until": "2026-12-04",
+    "held": 63,
     "boards": 18,
     "counts": {
       "no_documents": 0,
@@ -452,11 +451,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 44,
-    "with_agenda": 41,
-    "share": 0.932,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 40,
+    "with_agenda": 37,
+    "share": 0.925,
     "boards_without_agendas": [
       {
         "board": "Zoning Board of Appeals",
@@ -479,17 +478,17 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 236,
+      "listed": 237,
       "baseline": 0,
       "rows": []
     }
   },
   "agenda_actions": {
-    "agendas": 5,
-    "given": 4,
-    "taken_away": 0,
+    "agendas": 6,
+    "given": 6,
+    "taken_away": 2,
     "grouped": 1,
-    "counted": 3,
+    "counted": 4,
     "one_action": 0,
     "shown": {
       "vote": 1,
@@ -512,7 +511,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:23:07+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
