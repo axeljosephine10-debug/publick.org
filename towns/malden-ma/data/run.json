@@ -1,46 +1,46 @@
 {
   "town": "malden",
   "folder": "malden-ma",
-  "started_at": "2026-12-04T09:10:58+00:00",
-  "finished_at": "2026-12-04T09:18:02+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:29:32+00:00",
+  "finished_at": "2026-12-05T09:35:53+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 90.7
+      "seconds": 59.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 209.3
+      "seconds": 204.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 88.5
+      "seconds": 75.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.1
+      "seconds": 39.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "malden",
     "sources": "all",
-    "started_at": "2026-12-04T09:10:59+00:00",
+    "started_at": "2026-12-05T09:29:33+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.maldenps.org/district-information/school-committee/school-committee-meetings; exited with status 1",
-        "seconds": 43.1,
+        "seconds": 15.9,
         "browser_check": [
           "https://www.maldenps.org/district-information/school-committee/school-committee-meetings"
         ],
@@ -59,7 +59,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.9,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 18.4,
+        "seconds": 15.7,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 11.9,
         "cadence": "continuous"
       },
       {
@@ -184,7 +184,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -252,7 +252,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -260,7 +260,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -268,7 +268,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.6,
+        "seconds": 9.7,
         "cadence": "continuous"
       },
       {
@@ -285,7 +285,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 5.7,
+        "seconds": 4.3,
         "cadence": "continuous"
       }
     ]
@@ -302,14 +302,14 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-04T04:12:14-05:00",
+      "updated_at": "2026-12-05T04:30:18-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-04T04:12:24-05:00",
+      "updated_at": "2026-12-05T04:30:28-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -401,9 +401,9 @@
   ],
   "ok": true,
   "last_good_at": "2026-12-02T09:51:29+00:00",
-  "full_fetch_at": "2026-12-04T09:18:02+00:00",
-  "data_bytes": 20599793,
-  "data_bytes_added": 16248978,
+  "full_fetch_at": "2026-12-05T09:35:53+00:00",
+  "data_bytes": 20731238,
+  "data_bytes_added": 16240845,
   "activity": {
     "boards": 59,
     "meetings_by_date": {
@@ -416,19 +416,19 @@
     }
   },
   "fact_checks": {
-    "summaries": 293,
-    "ok": 257,
-    "failed": 15,
+    "summaries": 304,
+    "ok": 266,
+    "failed": 17,
     "weak": 4,
     "unchecked": 15,
     "not_yet": 2,
-    "held_back": 15,
-    "entries_not_shown": 17,
+    "held_back": 17,
+    "entries_not_shown": 19,
     "vote_counts_left_out": 109
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -445,13 +445,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 121,
     "boards": 47,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 3,
+      "no_minutes": 4,
       "pairs": 0,
       "beside": 0
     },
@@ -460,6 +460,10 @@
       {
         "board": "Comprehensive Master Plan Steering Committee",
         "meetings": 4
+      },
+      {
+        "board": "Emergency Management Team",
+        "meetings": 2
       },
       {
         "board": "Northeast Metropolitan Regional Vocational School District",
@@ -476,11 +480,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 83,
-    "with_agenda": 80,
-    "share": 0.964,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 82,
+    "with_agenda": 79,
+    "share": 0.963,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -491,7 +495,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T02:24:16-05:00",
+    "at": "2026-12-05T04:24:10-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:24:09-05:00"
@@ -511,34 +515,32 @@
     }
   },
   "agenda_actions": {
-    "agendas": 12,
-    "given": 21,
-    "taken_away": 1,
-    "grouped": 2,
-    "counted": 7,
+    "agendas": 19,
+    "given": 35,
+    "taken_away": 5,
+    "grouped": 3,
+    "counted": 10,
     "one_action": 0,
     "shown": {
-      "vote": 2,
+      "vote": 5,
       "hearing": 2,
       "continued": 0,
-      "referred": 0,
-      "information": 4,
-      "unstated": 4
+      "referred": 1,
+      "information": 5,
+      "unstated": 8
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 2,
+        "vote": 5,
         "hearing": 2,
         "continued": 0,
-        "referred": 0,
-        "information": 4,
-        "unstated": 4
+        "referred": 1,
+        "information": 5,
+        "unstated": 8
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:19:51+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
