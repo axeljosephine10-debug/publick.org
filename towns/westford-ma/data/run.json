@@ -1,46 +1,46 @@
 {
   "town": "westford",
   "folder": "westford-ma",
-  "started_at": "2026-12-05T03:00:23+00:00",
-  "finished_at": "2026-12-05T03:05:21+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T20:34:19+00:00",
+  "finished_at": "2026-12-05T20:36:12+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 210.3
+      "seconds": 49.8
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 33.4
+      "seconds": 33.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 30.3
+      "seconds": 25.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.4
+      "seconds": 2.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "westford",
     "sources": "all",
-    "started_at": "2026-12-05T03:00:23+00:00",
+    "started_at": "2026-12-05T20:34:20+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 26.1,
+        "seconds": 25.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 171.0,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.0,
+        "seconds": 10.6,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 10.9,
         "cadence": "continuous"
       },
       {
@@ -224,7 +224,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -257,7 +257,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (town calendar and Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T22:00:24-05:00",
+      "updated_at": "2026-12-05T15:34:20-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,10 +383,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T13:02:11+00:00",
-  "full_fetch_at": "2026-12-05T03:05:21+00:00",
-  "data_bytes": 1406803,
-  "data_bytes_added": 15843,
+  "last_good_at": "2026-12-05T20:36:12+00:00",
+  "full_fetch_at": "2026-12-05T20:36:12+00:00",
+  "data_bytes": 1411290,
+  "data_bytes_added": 1121,
   "activity": {
     "boards": 62,
     "meetings_by_date": {
@@ -410,8 +410,8 @@
     "vote_counts_left_out": 39
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -499,10 +499,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 103,
-    "with_agenda": 103,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 96,
+    "with_agenda": 96,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -558,7 +558,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T13:02:11+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
