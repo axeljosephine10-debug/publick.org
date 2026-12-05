@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01NCy5tJsmSXtm8HTcreUMRu",
-  "sent_at": "2026-12-05T09:16:30+00:00",
+  "id": "msgbatch_01CaUPGqP8XGxwYQxiqc76ii",
+  "sent_at": "2026-12-05T09:30:47+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,59 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f29b02634c0706f3993702cdc9142b734efed24ff2c017c9e77056dce589e77f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Land Bank Commission",
-        "date": "2026-12-09",
-        "body": "Land Bank Commission"
-      },
-      "doc": {
-        "id": "civicclerk-20749",
-        "sha256": "32db6dca2a146e49018e6d1ae454e3b3f2c2b88a0ed072c307e5643d6c7f3267"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "dcac3c5c99cd5d8373fa18c47604a95ef2c0777aebec7f5dfaf36d19720a8ec1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Legislative/Nominating Committee Meeting - December 8, 2026",
-        "date": "2026-12-08",
-        "body": "City Council Legislative and Nominating Committee"
-      },
-      "doc": {
-        "id": "civicclerk-20739",
-        "sha256": "57f1da8bcdd43f4d1987d5a69513f474e8a4d32796200d05ae86cd19af0379f0"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b7ac067fe77ef0a20746d17b9603426b384a822c99bc60074668692acffbd201",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Meeting - December 7, 2026",
@@ -74,50 +30,6 @@
       "doc": {
         "id": "civicclerk-20745",
         "sha256": "d68b9cbaa9d9bc72a76b59b057bcf18cb720a91983833e12b869b91017131ad2"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5f19613eb2187764d366efe37150ae67db3698b3f00bae2014c7642e15bbf479",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Inaugural City Council Meeting - December 7, 2026 at 6:00 PM",
-        "date": "2026-12-07",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "civicclerk-20743",
-        "sha256": "1a395e7694c8e5ef43e519a2075eccc1743c1e03695db098f2b17803d7ff7053"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "27875cf4b47fd34af37c6cd113286d0ac4f6a2ba08cfdefbb660a770e7b8378f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Parks Commission",
-        "date": "2026-12-03",
-        "body": "Parks Commission"
-      },
-      "doc": {
-        "id": "civicclerk-video-8268",
-        "sha256": "c6728cb9f25cbda2cce3a05481f76343c9d377403c6f88ef93c20ec8c90480de"
       }
     }
   ]
