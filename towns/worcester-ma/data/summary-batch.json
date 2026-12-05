@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01S4jcPofWuVGM38Bf7f4HPT",
-  "sent_at": "2026-12-04T09:47:56+00:00",
+  "id": "msgbatch_016uRzxyTeAkyVL946iBS29A",
+  "sent_at": "2026-12-05T09:23:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,67 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council",
+        "date": "2026-12-08",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "primegov-22883-20261204204342",
+        "sha256": "a150017205e24199e9783a83f38d04e2bd97e925ee9f88de309f981bd37e8b3d",
+        "file": "primegov-22883-20261204204342.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77825&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Standing Committee on Urban Technologies, Innovation and Environment Committee",
+        "date": "2026-12-21",
+        "body": "Standing Committee on Urban Technologies, Innovation and Environment"
+      },
+      "doc": {
+        "id": "primegov-22879-20261204185144",
+        "sha256": "21a36d4fb1153e907c895703faf9f1160e0fa3804667b9f5bc82e69813d429df",
+        "file": "primegov-22879-20261204185144.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77777&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-11-19",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1XxdTZnjxuHQLhiJscHmF_1EfLyVjYpc2-ee0e91a8",
+        "sha256": "ee0e91a8f50770b8674f87e46625db8c4e743825893a30594197cc183b07bc64",
+        "file": "1XxdTZnjxuHQLhiJscHmF_1EfLyVjYpc2-ee0e91a8.pdf",
+        "source_url": "https://drive.google.com/file/d/1XxdTZnjxuHQLhiJscHmF_1EfLyVjYpc2/view?usp=drive_link"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5503267ac7013e6912bd3a00ecf7e61d564d7459358cdb96d42dc150e03420d1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee",
@@ -34,15 +85,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "433adf6aeeec301957a0351a82dea0dd039e444127886bf5796fe705f7deb490",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council",
@@ -56,15 +107,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4bb5516eb84fd59d763d5af30d3a0b9258517ccdf77409692e9d932dc3c19f37",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "License Commission",
