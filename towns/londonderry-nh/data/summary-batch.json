@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GtKuTeCwF4GmjGyyBmCyvs",
-  "sent_at": "2026-12-05T09:08:25+00:00",
+  "id": "msgbatch_013EVCCaG8kSu2BfcR2Mwwsg",
+  "sent_at": "2026-12-05T09:29:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "283ab13750cfac7091bc769fc3860681bce3b1554c0ee64b739bd39acbd8a687",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Town Council Meeting / Budget Workshop",
         "date": "2026-12-07",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "1357",
-        "sha256": "efb643d0e3130800b8ed0e193955ef492765c27c4a066d3a4bcf1c08a6ae1294",
-        "file": "1357.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1357"
+        "sha256": "efb643d0e3130800b8ed0e193955ef492765c27c4a066d3a4bcf1c08a6ae1294"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "f2c1542da9c5699e408f18e04a9f52fe5e9ac07ec59aa5b797b080ad47463548",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Town Council Special Meeting",
         "date": "2026-11-23",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "agendacenter-1344",
-        "sha256": "b46831ef4847f4b218acabc3bef13c25e141fa82e25eeb617cb0a97e13ffdb8b",
-        "file": "agendacenter-1344.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11232026-1344"
+        "sha256": "b46831ef4847f4b218acabc3bef13c25e141fa82e25eeb617cb0a97e13ffdb8b"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "bff68d28be511b84cdf552f8e737ec5c47f9c66f7aa1fb16fe9901c576d85ada",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Town Council Meeting / Budget Workshop",
         "date": "2026-11-16",
@@ -56,31 +73,7 @@
       },
       "doc": {
         "id": "agendacenter-1339",
-        "sha256": "000b40786742961fa3c1f7f5cff68de5adaec1b863449b3139995342c559049c",
-        "file": "agendacenter-1339.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11162026-1339"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4cb56e4e7b99d3f002e50d7d431a5d4d9d89fb75a3c6f9b937aeec1789dc56c7",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-12-09",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "1358",
-        "sha256": "86b93806e6338cb9ef19a60465fc80f88299c699c9a6290ed0c21640dc1c73f8"
+        "sha256": "000b40786742961fa3c1f7f5cff68de5adaec1b863449b3139995342c559049c"
       }
     }
   ]
