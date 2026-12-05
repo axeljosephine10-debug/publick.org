@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BjcZJDqfLajXyP2HHsdtmJ",
-  "sent_at": "2026-12-04T09:42:26+00:00",
+  "id": "msgbatch_01JFPZB624ydd9svWxbng6jF",
+  "sent_at": "2026-12-05T09:19:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,152 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-08",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "20340-8264f134",
+        "sha256": "8264f134a24136a64d51d5d06e0720992f228ded895171de8e0aa9a8463fc464",
+        "file": "20340-8264f134.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20340"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Gloucester Housing Authority",
+        "date": "2026-12-09",
+        "body": "Gloucester Housing Authority"
+      },
+      "doc": {
+        "id": "20342",
+        "sha256": "3fe6c5a335113ef3c59710554a3245e7cd11435495e70604e23493c08679d15d",
+        "file": "20342.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20342"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Gloucester Public Schools B&F Subcommittee",
+        "date": "2026-12-09",
+        "body": "Gloucester Public Schools B&F Subcommittee"
+      },
+      "doc": {
+        "id": "20344",
+        "sha256": "51ad7919c4c17b1e36f9727e9a064be4c54c02df8438c29a4f498a8a515d640d",
+        "file": "20344.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20344"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-12-10",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "20345",
+        "sha256": "2e61ab6926245f71121dcd2c69d6d626804161a4d2039df80d1952246a925143",
+        "file": "20345.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20345"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Gloucester Lyceum & SFL Board of Trustees Executive Committee",
+        "date": "2026-12-10",
+        "body": "Gloucester Lyceum & SFL Board of Trustees Executive Committee"
+      },
+      "doc": {
+        "id": "20346",
+        "sha256": "36d21534d0fd2dee9269d9b8d6ae76f683740eef1ae0116d99d053104a0714e3",
+        "file": "20346.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20346"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Gloucester Lyceum Committee",
+        "date": "2026-12-10",
+        "body": "Gloucester Lyceum Committee"
+      },
+      "doc": {
+        "id": "20347",
+        "sha256": "2dec94448502963e9f6b15c4a15dbc926124a16cf4d4f75f69cd5ee0cc5027e6",
+        "file": "20347.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20347"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Shellfish Advisory Commission",
+        "date": "2026-12-15",
+        "body": "Shellfish Advisory Commission"
+      },
+      "doc": {
+        "id": "20348",
+        "sha256": "b5c806afd1b03f518fae593c9e76dd8f64ee63e88b0f1c9dc33116dacab4c75c",
+        "file": "20348.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20348"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-11-18",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "20343",
+        "sha256": "306417c8467629c281bdb33d5d5cb8ee47aa0500897223860b63ed12d6a8b8da",
+        "file": "20343.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20343"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "95b388e88cd2453488c7eca338a2c7b687209fa22401cac4352b40e2d3591f4a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cape Ann Transportation Authority Advisory Board",
@@ -34,37 +170,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f1c270c0a053e7958fdb57a6de2a7e21b21da0279a5d5e121500209f0da13735",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-08",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "20340",
-        "sha256": "cdb2fde8617b5a574caabfbc9848c8ceba327472a4f5f94c7cc276506a59b3c4"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8c36a6c1b418018e80d4ad512b1b831e2c1bda4455ee691df308b71c120723ed",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission",
@@ -77,16 +191,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c4170308f085295bb09fe9ceb15e856bca64140a95a80c68f9885d9ef251226c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Meeting",
@@ -99,16 +213,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e5df1483c43c2921e4988e38397a4be6b7ef03eec5b2afd5fd3dbe5075de4c25",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Special Meeting",
@@ -121,16 +235,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4d2d497b0d707c0fe00cc17ca2a1b2c80f480fef92f86a889b54162e12d6fd29",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Gloucester School Committee Meeting",

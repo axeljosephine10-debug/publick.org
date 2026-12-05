@@ -120,6 +120,14 @@
    "attempts": 1,
    "generated_at": "2026-11-13T07:16:12-05:00"
   },
+  "Gloucester Lyceum & SFL Board of Trustees Executive Committee": {
+   "text": "Comité Ejecutivo de la Junta de Fideicomisarios de Gloucester Lyceum & SFL",
+   "check": "ok",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-05T04:18:38-05:00"
+  },
   "Gloucester Lyceum Committee": {
    "text": "Comité del Gloucester Lyceum",
    "check": "ok",
@@ -127,6 +135,14 @@
    "prompt_version": 2,
    "attempts": 1,
    "generated_at": "2026-10-10T05:18:59-04:00"
+  },
+  "Gloucester Public Schools B&F Subcommittee": {
+   "text": "Subcomité de Presupuesto y Finanzas (B&F) de las Escuelas Públicas de Gloucester",
+   "check": "review: The translation adds \"Presupuesto y Finanzas\" and expands \"B&F\", which the English never spells out. It presents a guess about the abbreviation as the official name of the subcommittee, which could mislead readers.",
+   "model": "claude-haiku-5-5",
+   "prompt_version": 2,
+   "attempts": 1,
+   "generated_at": "2026-12-05T04:18:38-05:00"
   },
   "Gloucester Schools Building & Finance Subcommittee": {
    "text": "Subcomité de Edificios y Finanzas de las Escuelas de Gloucester",
@@ -277,6 +293,10 @@
   {
    "generated_at": "2026-12-04T04:23:29-05:00",
    "texts": 1
+  },
+  {
+   "generated_at": "2026-12-05T04:18:38-05:00",
+   "texts": 2
   }
  ]
 }
