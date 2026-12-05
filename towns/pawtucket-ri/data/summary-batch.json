@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01KH3BxLfQUwTtNPGnaUGwjw",
-  "sent_at": "2026-12-05T09:20:55+00:00",
+  "id": "msgbatch_015XRmRnXa2bhc1PNjBRsFVn",
+  "sent_at": "2026-12-05T09:29:37+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,59 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9ca13bc76af65d63421b7e60d8d8c6b2bdea7d2ce04c9cd604add7c1eaa3393e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of License Commissioners Meeting",
-        "date": "2026-12-09",
-        "body": "Board of License Commissioners"
-      },
-      "doc": {
-        "id": "opengov-573094-958309c8",
-        "sha256": "958309c864fbe6c7d04928e89fa5a1d189b46ad175ab293c2462d04aa8447c12"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "68b3646f20d36e5d6bdff99ae176323f7f8cbff81171e098e1d838f1282faee9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-09",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "opengov-573113-129af00b",
-        "sha256": "129af00b3d24cd9b074851c82e6de90e6a2032413976e084645c8feca3a8f3b5"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "07b3e09d8eadf3d326fa9dc621d99da11bedb9caf94b4147558948b4598ee4f8",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Committee on Claims and Pending Suits Meeting",
@@ -77,38 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8a1c499c170f66b4006028d2e22117ebdef151c69d74c921fe25cef3a823dcc0",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "opengov-572911-6b4c23a5",
-        "sha256": "6b4c23a5ad6d5aeabbdb426ee16e980bad93f9161ef98140bc661a065cc01ff4"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8e9eb486253c2d0559dca5a81b9858223c01b48bc660ff7b39f264c0e87c5157",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Personnel Board Meeting",
@@ -121,16 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "03af7206ed8bd0c769aba1cd4863781700ba01207b50843cf04e5a7d790c0025",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of License Commissioners Meeting",
@@ -143,38 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
+      "custom_id": "tr-3",
       "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "e1a9b517b39e66efd9c1d0722b4b9cc54c78c6753599e44d5c879a3613cb7127",
+      "source_hash": "dfc688466be2fb5534ee0bf7aace489c52c6f63bd95fae17817f3b3b717c2782",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "opengov-573099-9b12157b",
-        "sha256": "9b12157ba204a0305c8ab65c2e5457cfbf4615a78978b2e92d2a741184168be0"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "dfc688466be2fb5534ee0bf7aace489c52c6f63bd95fae17817f3b3b717c2782",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Committee of the Whole Meeting",
@@ -187,38 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
+      "custom_id": "tr-4",
       "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "28bc101b249d1d5c3fd3d3f397f802f0e06343b0a277256b0a92b6cb0a49702f",
+      "source_hash": "26d89a81d385c3dc35aef2e7d2ca541a00c9eda8476e4b43182b3e9c442c4a76",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "opengov-573103-3c19ae4b",
-        "sha256": "3c19ae4bdc4ea61961c7e26539de84936a73f7431e52ff2c202c829dba6997c8"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "26d89a81d385c3dc35aef2e7d2ca541a00c9eda8476e4b43182b3e9c442c4a76",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
@@ -231,16 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "5d0c573e8cf8750d3a5130da5d86a9f43ea7cdfa9c21ded212406745d19ac2cb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Personnel Board Meeting",
