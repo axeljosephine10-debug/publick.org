@@ -26,10 +26,25 @@
   "source_sha256": "00b7cd7942f8ac527a35bb7d8a4263907c23aad281aa2d98ccc372abd536ca1a",
   "source_hash": "d6ca77f0be9f6cf5813f64b36089ae4d3deb7c9b12f1358ae3beb4255e6720e8",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Warrants\" here are payment warrants (library bills approved for payment), not town meeting warrant articles. Translating them as \"artículos de la convocatoria (warrant article)\" misleads the reader. The same mistake appears in decisions 1, 4 and decision_titles 1, 4. The term was applied mechanically even though the text is not about warrant articles.; \"Los Fideicomisarios de la Biblioteca\" adds \"de la Biblioteca\", which the English doesn't have (\"Trustees\").; decisions 1: \"Warrant 27-13\" is a payment warrant, not a \"artículo de la convocatoria\". The term is mistranslated.; decisions 4: \"Warrants 27-06 through 27-09\" are payment warrants, not \"artículos de la convocatoria\". The term is mistranslated.; decision_titles 1: \"Warrant 27-13\" is a payment warrant, not a \"artículo de la convocatoria\". The term is mistranslated.; decision_titles 4: \"Warrants 27-06 through 27-09\" are payment warrants, not \"artículos de la convocatoria\". The term is mistranslated.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T21:51:46-05:00"
+  "generated_at": "2026-12-04T21:53:43-05:00",
+  "reviewed": [
+    "128f66a31759f145",
+    "3ecac8931efda0ca",
+    "438a24438ff33ee7",
+    "46fdbd7e6ea0f2b4",
+    "69e03802966aa10f",
+    "6b22eb4affff933c",
+    "a64e8010bdf5862a",
+    "c38ddda931dcd36c",
+    "cc6f8124045d99bf",
+    "dd3fc1ea3cb98889",
+    "ddc747ff3501afe1",
+    "df6ecd8682057065",
+    "efbc2f2a3f2ed45e"
+  ]
 }
