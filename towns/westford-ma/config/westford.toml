@@ -1,0 +1,340 @@
+# Site configuration for Westford, Massachusetts. Everything town-specific
+# lives here; the code is the Publick engine
+# (github.com/publick-org/publick-engine).
+#
+# Westford's website runs on CivicPlus. Its boards and committees post their
+# agendas and minutes in the town's Agenda Center, the School Committee's
+# among them, and list their meetings on the town calendar. The minutes are
+# mostly text PDFs; the School Committee's are signed scans, which the model
+# transcribes. The school district's own website (westfordk12.us) answers
+# automated readers with a browser check, so nothing is read from it.
+# WestfordCAT, the town's public access station, records the Select Board, the
+# School Committee and the other main boards on its Castus video channel
+# ([recordings]). There's no public 311 system ([absences]). Town Meeting,
+# open to every registered voter, is the town's legislature. The state
+# sources (DLS, DESE, BLS, Census, the Subsidized Housing Inventory) are the
+# same as Malden's.
+#
+# Started on 2026-12-04 by the engine's helper (python -m pipeline.new_town),
+# from Essex's config.
+#
+# The site is in English and Spanish ([site] languages), as every town's is.
+# The first runs draft the Spanish for the town's own text; a [strings.es]
+# table can correct it.
+
+[site]
+name = "Westford Publick"
+# The masthead shows name_prefix in dark ink and name_suffix in the accent
+# color: the town, then the network.
+name_prefix = "Westford "
+domain = "westford-ma.publick.org"
+tagline = "Public data on how Westford, Massachusetts decides and spends. Updated daily."
+# One line under the name at the top of every page.
+masthead = "An independent guide to town government in Westford, Massachusetts"
+# Public contact address. Shown on the About and Accessibility pages when set.
+contact_email = "westford-ma@publick.org"
+user_agent = "westford-ma.publick.org (+https://westford-ma.publick.org/about/)"
+
+# From the town website's stylesheets (www.westfordma.gov): its most used
+# color (32 uses), the maroon of its top bar and headings, and a darker shade
+# of it; the next most used (17 uses), the navy of its quick-links band, as
+# the accent; primary_soft a light tint of primary. Each passes WCAG AA on
+# white (10.4, 15.0, 12.8 to 1).
+[site.colors]
+primary = "#772112"
+primary_dark = "#4a140b"
+primary_soft = "#f1e9e7"
+accent = "#003554"
+
+[town]
+name = "Westford"
+state_abbr = "MA"
+official_site = "https://www.westfordma.gov"
+# Westford has no wards: its areas are its voting precincts (MassGIS's 2022
+# file has no WARD).
+areas = "precincts"
+
+# Sections appear in the main navigation in this order. Each one is a folder
+# under site/pages/<slug>/ and is served at https://<domain>/<slug>/.
+[[sections]]
+slug = "meetings"
+title = "Meetings"
+summary = "Every board and committee meeting on the town calendar and in its Agenda Center, with agendas, and minutes from January 2026 on."
+status = "live"
+
+[[sections]]
+slug = "schools"
+title = "Schools"
+summary = "Graduation, attendance, and MCAS results compared with the state."
+status = "live"
+
+[[sections]]
+slug = "budget"
+title = "Town budget"
+nav = "Budget"
+summary = "Where general fund money comes from and how it is spent, reserves, and the property tax limit."
+status = "live"
+
+[[sections]]
+slug = "housing"
+title = "Housing"
+summary = "New homes permitted, home values and rents, affordable housing, and the housing stock."
+status = "live"
+
+[[sections]]
+slug = "officials"
+title = "Who represents you"
+nav = "Officials"
+summary = "The Select Board and the School Committee, and how to reach them."
+status = "live"
+
+[[sections]]
+slug = "about"
+title = "About"
+summary = "Data sources, update schedule, metric definitions, and corrections."
+status = "live"
+
+# Page view counting with GoatCounter, on the network's site; prefix is this
+# town's folder.
+[analytics]
+prefix = "westford-ma"
+
+# Public meetings, from the town calendar and its Agenda Center.
+[meetings]
+base_url = "https://www.westfordma.gov"
+archive_url = "https://www.westfordma.gov/AgendaCenter"
+archive_name = "town's Agenda Center"
+governing_body = "Select Board"
+# The town's site resets some connections (4 of the helper's); a slower pace
+# and the client's retries help.
+request_delay = 5.0
+max_event_pages = 40
+
+# The town calendar, read month by month: the meetings the town lists before
+# their agendas are posted, with their times and places. Read: the calendars
+# whose events, over the last three months and the next three, were mostly
+# meetings, and Main Calendar - Events, with meetings of the town's boards
+# among its other events. Not read: Council on Aging, Health Department, Town
+# Common, Veterans Services.
+[meetings.civicplus]
+calendars = ["Discover Westford", "Main Calendar - Events", "Main Calendar - Meetings"]
+# Read: Main Calendar - Meetings, the town's calendar of public meetings;
+# Main Calendar - Events and Discover Westford, which list a few boards'
+# meetings among other events. Not read: Council on Aging, Health Department,
+# Town Common and Veterans Services, which listed no board's meetings from
+# September 2026 to March 2027 (the helper's check).
+# Some of their events aren't meetings: only titles naming a board are kept
+# (the engine's words for a public body, fetch_meetings.BOARD_WORD), and the
+# Economic Development Committee's, which the calendar titles "EDC Meeting".
+# Left out: the committee's office hours ("EDC Office Hour"), and the
+# Recycling Commission's collection day ("Westford Recycling Commission Junk
+# in the Trunk"), which aren't meetings. The Tree Warden's notices of a
+# hearing ("Tree Hearing Notice- 34 Nutting Rd") name no board and aren't
+# kept from the calendar; the Agenda Center lists each under "Tree Warden",
+# where it's shown as the hearing.
+boards_only = true
+include_pattern = '\bEDC Meeting\b'
+exclude_pattern = '\boffice hours?\b|\bjunk in the trunk\b'
+# A meeting on the calendar and in the Agenda Center is shown once.
+
+# Calendar and Agenda Center names renamed to the board's usual name, where
+# they differ by more than capitals, "&" or the words the engine leaves out
+# of a listing's name itself. Found with python -m pipeline.listings on
+# 2026-12-04, from the meetings since January 2026, and from the calendar's
+# titles from October 2026 to January 2027.
+[meetings.aliases]
+"EDC" = "Economic Development Committee"
+"Select Board Meeting 2nd Tuesday" = "Select Board"
+"Select Board Meeting 4th Tuesday" = "Select Board"
+"Board of Water Commissioners Monthly" = "Board of Water Commissioners"
+"Library Board of Trustees" = "Library Trustees"
+"Library Board of Trustees with Permanent Town Building Committee" = "Library Trustees"
+"Conservation Committee" = "Conservation Commission"
+"Affordable Housing Trust Fund" = "Affordable Housing Trust"
+"Blanchard School- School Advisory Council" = "Blanchard Middle School Advisory Council"
+"School Committee - Policy SubCommittee" = "School Committee Policy Subcommittee"
+"Crisafulli School Advisory Council" = "J.A. Crisafulli School Advisory Council"
+"_Abbot Elementary School Advisory Council" = "Abbot Elementary School Advisory Council"
+"Abbot School Advisory Council" = "Abbot Elementary School Advisory Council"
+"J.V. Fletcher Library Board of Trustees" = "Library Trustees"
+
+[meetings.agenda_center]
+base_url = "https://www.westfordma.gov"
+# The first run lists meetings from here, and minutes are collected from here
+# on.
+since = "2026-01-01"
+# The Town Clerk's category posts election work, not meetings of a public body
+# ("Voting Machine Testing", "Opening of Vote-By-Mail Ballots"). The Board of
+# Registrars' sessions, such as reading the precincts' tally tapes, are its
+# meetings, and stay.
+exclude_categories = ["Town Clerk"]
+
+# Titles naming a second board are joint sessions, each the meeting of the
+# board that posts it ("Select Board with Conservation Commission", "Library
+# Trustees with PTBC", "Tri Board Meeting" under the Finance Committee's and
+# the School Committee's categories), so no committees are listed. After each
+# meeting the Select Board's category also posts the agenda again, titled
+# "ACTION TAKEN", with each item's outcome written under it; the engine shows
+# it with that day's meeting.
+
+# The School Committee posts with the other boards ("School Committee"), and
+# so do its subcommittees ("School Committee Finance Subcommittee").
+
+# Agenda and minutes PDFs live in the network's documents bucket, not in git
+# (see pipeline/documents.py). Keys: STORAGE_ACCESS_KEY_ID,
+# STORAGE_SECRET_ACCESS_KEY.
+[storage]
+prefix = "westford-ma"
+
+# Plain-English agenda text and previews, and decisions from minutes, written
+# by a language model and labeled as AI-generated on the site. Only meetings
+# from `since` on are summarized, about three months before launch: a new
+# town's site starts with its recent meetings, not its whole history.
+[summaries]
+since = "2026-09-01"
+
+# The boards' meetings below, transcribed from their recordings for a summary
+# the day after, until the minutes come (the engine's pipeline/recordings.py).
+[recordings]
+since = "2026-12-04"
+
+# WestfordCAT's Castus channel, which the Select Board's and the School
+# Committee's agendas name ("recorded for playback online, video-on-demand
+# viewing at https://cloud.castus.tv/vod/westfordcat"): a playlist a board,
+# each recording's file named with the board and the meeting's date ("Select
+# Board Meeting - 11/24/2026", "School Committee - 11/16/2026", "Planning
+# Board - 11/02/2026"), checked against the Agenda Center's meetings of those
+# days. Its other playlists are the station's own programs, and Town
+# Meeting's, whose sessions the town lists in no calendar.
+[[recordings.sources]]
+platform = "castus"
+channel = "westfordcat"
+playlists = ["Selectboard", "School Committee", "Finance Committee", "Planning Board", "Zoning Board of Appeals", "Conservation Commission"]
+boards = "listed"
+
+# How residents can take part, per board, shown on its meeting pages: the
+# Select Board's from its agenda of November 24, 2026 (the Zoom webinar and
+# broadcast at its top, and item 4, "Open Forum/FAQ/Announcements"); the
+# School Committee's from its agenda of November 16, 2026 (the notice at its
+# top, and item 2, "Public Comment").
+[participation."Select Board"]
+comment = "Each regular meeting has an Open Forum near its start. Meetings are held at Town Hall (55 Main Street) and can be joined on Zoom, by registering at the link on the agenda. To write to the whole Select Board, email selectboard@westfordma.gov."
+source_title = "the Select Board's agenda of November 24, 2026"
+source_url = "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_11242026-7069"
+video_title = "WestfordCAT's meeting videos"
+video_url = "https://cloud.castus.tv/vod/#/westfordcat"
+
+[participation."School Committee"]
+comment = "Each meeting has Public Comment near its start, on matters within the committee's purview: two minutes a speaker, and the Chair may extend the period. Anyone can join on Zoom, public comment included, with the link on the agenda."
+source_title = "the School Committee's agenda of November 16, 2026"
+source_url = "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_11162026-7051"
+video_title = "WestfordCAT's meeting videos"
+video_url = "https://cloud.castus.tv/vod/#/westfordcat"
+
+# No glossary terms of the town's own yet: the state's and the network's cover
+# its agendas' terms.
+
+# School district figures from the state's education data portal (DESE).
+[schools]
+district_code = "03260000"
+district_name = "Westford Public Schools"
+
+# Tax bill and budget figures (Mass. Division of Local Services). Some DLS
+# reports take the name, others the DOR code.
+[finance]
+dls_municipality = "Westford"
+dls_code = "330"
+
+# Housing: Census building permits (state and place FIPS codes), American
+# Community Survey through Census Reporter (geo ids), and the state's
+# Subsidized Housing Inventory PDF (the town's name as the PDF lists it).
+[housing]
+bps_mcd = "76135"
+census_geo = "06000US2501776135"
+shi_name = "Westford"
+
+# Unemployment rate (BLS Local Area Unemployment Statistics, area
+# CS2576135000000, Westford town, MA). City rates are not seasonally adjusted;
+# the state series is shown for context.
+[labor]
+local_series = "LAUCS257613500000003"
+
+# How often each data source should update. Figures published monthly or
+# yearly are judged by the engine, by the period they cover
+# (pipeline/rhythms.py).
+[freshness]
+sources = [
+  { label = "Meetings (town calendar and Agenda Center)", file = "meetings/status.json", max_days = 2 },
+]
+
+# No public 311 system: SeeClickFix's place for Westford (75396) has 20
+# residents' reports from 2022 to August 2026, none acknowledged, and the town
+# takes requests through department forms and a comment form on its website
+# (Form Center), which publish nothing (on 2026-12-04).
+[absences]
+311 = "The town takes residents' requests through its departments and the forms on its website, which don't publish them, so there's no data to show."
+
+# Who represents you (the Officials page). Kept by hand from official town and
+# school websites; checked is the date the list was last checked against them.
+# Only town- and school-issued email addresses.
+[officials]
+checked = "2026-12-04"
+# The annual town election: the first Tuesday in May (General Bylaws, Chapter
+# 51, Section 51.1 A, as the 2025 Annual Town Meeting's Article 24, which
+# would have moved it to a Saturday and was dismissed, quotes it), May 4,
+# 2027. The 2025 election was on May 6, the first Tuesday (the FY25 Annual
+# Town Report's official results).
+next_election = "2027-05-04"
+# No wards: data/static/westford-precincts-2022.geojson (MassGIS) has the
+# voting precincts.
+
+# Names and officers from the roll of the Board's minutes of October 13, 2026
+# (Chair Chris Barrett, Vice Chair Sean Kelly, Clerk Noëlle Donovan, G. Thomas
+# Clay, Elizabeth Sawyer), and the town's directory page for the Select Board
+# (url), which lists all five and gives two members' town addresses and one
+# for the Board. Terms
+# from the FY25 Annual Town Report's list of elected officials and its
+# official results of the May 6, 2025 election (Donovan and Kelly, three
+# years). Clay's and Barrett's seats (2023 to 2026) were on the 2026 ballot,
+# and Elizabeth Sawyer has taken the seat John H. Cunningham held to 2027;
+# the 2026 results aren't posted yet, so their terms are left out.
+[[officials.bodies]]
+name = "Select Board"
+url = "https://www.westfordma.gov/Directory.aspx?did=29"
+note = "Five members, elected townwide for staggered three-year terms at the annual town election in May. The Select Board is the town's chief policy-making and governing body; it appoints the Town Manager. Town Meeting, open to every registered voter, is the town's legislature. Write to the whole Board at selectboard@westfordma.gov."
+members = [
+  { name = "Chris Barrett", seat = "At-large", role = "Chair", email = "cbarrett@westfordma.gov" },
+  { name = "Sean Kelly", seat = "At-large", role = "Vice Chair", term_ends = "2028-05" },
+  { name = "Noëlle Donovan", seat = "At-large", role = "Clerk", term_ends = "2028-05" },
+  { name = "G. Thomas Clay", seat = "At-large", email = "tclay@westfordma.gov" },
+  { name = "Elizabeth Sawyer", seat = "At-large" },
+]
+
+# Names as the roll of the Committee's minutes of October 19, 2026 writes
+# them, which give Laurie Oliver as its Secretary; terms from the FY25 Annual
+# Town Report's list of elected officials ("Thomas LaFlamme", "William
+# McDonald") and the May 6, 2025 results (Farnsworth and Silverman, three
+# years; LaFlamme, 2025 to 2027). Valery Young's and McDonald's seats (2023
+# to 2026) were on the 2026 ballot, whose results aren't posted yet, so their
+# terms are left out. No page on the town's website lists the Committee's
+# members, and the district's own page (westfordk12.us) can't be read
+# automatically, so the body has no url, and its Chair and its members'
+# addresses aren't listed.
+[[officials.bodies]]
+name = "School Committee"
+note = "Seven members, elected townwide for staggered three-year terms at the annual town election in May. The School Committee oversees Westford Public Schools: it sets policy, adopts the district's budget and hires the Superintendent."
+members = [
+  { name = "Laurie Oliver", seat = "At-large", role = "Secretary", term_ends = "2027-05" },
+  { name = "Kathryn Clear", seat = "At-large", term_ends = "2027-05" },
+  { name = "Tom Laflamme", seat = "At-large", term_ends = "2027-05" },
+  { name = "Shana Farnsworth", seat = "At-large", term_ends = "2028-05" },
+  { name = "Jessica Silverman", seat = "At-large", term_ends = "2028-05" },
+  { name = "Bill McDonald", seat = "At-large" },
+  { name = "Valery Young", seat = "At-large" },
+]
+
+# The weekly digest by email, from launch: the signup on /digest/, and the
+# network's scheduler emails each town with this table. A week with no
+# meetings and no new minutes has no issue, so a town with no data yet sends
+# nothing.
+[digest]
