@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MLJUQDPY1oD3wFjKrUR4uc",
-  "sent_at": "2026-12-05T09:20:56+00:00",
+  "id": "msgbatch_01RMGLXLPeobFh2BR1ySScPd",
+  "sent_at": "2026-12-05T09:41:12+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "e19bdc131347f0d1674a06c3606cc09af47c4e4552d68302ee11ee81efde84e7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Caucus",
         "date": "2026-12-10",
@@ -22,9 +29,7 @@
       },
       "doc": {
         "id": "legistar-4116-agenda-20261204165546",
-        "sha256": "35d8e1b8578b97f5175f7b9f31c08fd1ce639fb177341b83d166f7844023634f",
-        "file": "legistar-4116-agenda-20261204165546.pdf",
-        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/12/4116_A_City_Council_Caucus_26-12-10_Caucus_Agenda.pdf"
+        "sha256": "35d8e1b8578b97f5175f7b9f31c08fd1ce639fb177341b83d166f7844023634f"
       }
     }
   ]
