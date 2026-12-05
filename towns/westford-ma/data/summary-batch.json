@@ -1,0 +1,694 @@
+{
+  "id": "msgbatch_01LprVtQEZV23G4YJN6Yoy8v",
+  "sent_at": "2026-12-05T02:20:17+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Agricultural Commission",
+        "date": "2026-12-07",
+        "body": "Agricultural Commission"
+      },
+      "doc": {
+        "id": "7081-202612030820",
+        "sha256": "752694e4a2c1e8288c6e9b7c69198466962dfc45fe308c0818cb9934a0056e11",
+        "file": "7081-202612030820.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12072026-7081"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "J.V. Fletcher Library Board of Trustees",
+        "date": "2026-12-07",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "7078-202612020957",
+        "sha256": "c716b9f32d8c53fc4d3a9b9131f8ccd280c7b0d80600bfdec0a2eb17f0fcc9c4",
+        "file": "7078-202612020957.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12072026-7078"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-12-07",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "7083",
+        "sha256": "0cbcebc187abf17a22b8f11509cd4336b80bf57d528905d289645eb966f93543",
+        "file": "7083.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12072026-7083"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Parks and Recreation Commission",
+        "date": "2026-12-07",
+        "body": "Parks and Recreation Commission"
+      },
+      "doc": {
+        "id": "7079-202612021511",
+        "sha256": "320cc5173df8adbeb55fd98b25cc25716481498682304d203ccd3d0cf50024e4",
+        "file": "7079-202612021511.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12072026-7079"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "J.A. Crisafulli School Advisory Council",
+        "date": "2026-12-08",
+        "body": "J.A. Crisafulli School Advisory Council"
+      },
+      "doc": {
+        "id": "7057-202611160814",
+        "sha256": "c11f8515cfee59ff8354f78225014e462670f4bd37c6ec88ac75a49e45aeb2db",
+        "file": "7057-202611160814.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7057"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Policy Subcommittee",
+        "date": "2026-12-08",
+        "body": "School Committee Policy Subcommittee"
+      },
+      "doc": {
+        "id": "7080-202612030819",
+        "sha256": "75c65e0ca9dbe773caafa76fd1a18b2a915b40adaf95b992773cae577504897b",
+        "file": "7080-202612030819.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7080"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Select Board, School Committee and Finance Committee",
+        "date": "2026-12-08",
+        "body": "Select Board, School Committee and Finance Committee"
+      },
+      "doc": {
+        "id": "7074-202612011358",
+        "sha256": "89e1856053e7cba0413056509b53dcc314bcdc61eb4d4c89a24116843e99a445",
+        "file": "7074-202612011358.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7074"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Water Commissioners Monthly Meeting",
+        "date": "2026-12-09",
+        "body": "Board of Water Commissioners"
+      },
+      "doc": {
+        "id": "7086-202612041003",
+        "sha256": "03b8a48677b91a3d1f242ecefe5c129c561ff41082019ff614c89835369f2dd4",
+        "file": "7086-202612041003.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7086"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Clean Energy and Sustainability Committee",
+        "date": "2026-12-09",
+        "body": "Clean Energy and Sustainability Committee"
+      },
+      "doc": {
+        "id": "7082-202612030944",
+        "sha256": "2ea1b65480a6e958c07176fa81add215b1053c66f89c41c84c8bea5f6df0e4bd",
+        "file": "7082-202612030944.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7082"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Board of Cemetery Commissioners",
+        "date": "2026-12-10",
+        "body": "Board of Cemetery Commissioners"
+      },
+      "doc": {
+        "id": "7087-202612041128",
+        "sha256": "15f828482c620b4c26542d2c8cdfe9c7f1b86bd921853b9a702369710894f580",
+        "file": "7087-202612041128.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7087"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Housing Authority",
+        "date": "2026-12-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "7085-202612040953",
+        "sha256": "512c2e2c6fe32024645ffa50ec67673c6138a8d62902a60c8dea155a02f9fec5",
+        "file": "7085-202612040953.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7085"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Parkerville Schoolhouse Committee",
+        "date": "2027-01-20",
+        "body": "Parkerville Schoolhouse Committee"
+      },
+      "doc": {
+        "id": "7067",
+        "sha256": "5fc2a79347ea224d0c3d9fe2c632a0fed790e494f808861a5bb3276640699799",
+        "file": "7067.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_01202027-7067"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Capital Planning Committee Meeting",
+        "date": "2026-11-16",
+        "body": "Capital Planning Committee"
+      },
+      "doc": {
+        "id": "agendacenter-7049",
+        "sha256": "a546931d3a1c302034749c35cf001997444957bdfd0609b7884f6aa55fe990e4",
+        "file": "agendacenter-7049.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_11162026-7049"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-10-21",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "agendacenter-6991",
+        "sha256": "2253eed782cdb7f609b5022f543bb63e3c0ab19f317a11d6cc80aac5e309db61",
+        "file": "agendacenter-6991.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10212026-6991"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-10-20",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "agendacenter-6994",
+        "sha256": "ee2576af5cc8c240aaffc6374f733e78d6a88bc66e7afa28c672c51467a1631f",
+        "file": "agendacenter-6994.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10202026-6994"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-19",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6992",
+        "sha256": "699ab01907e851da19a960cdaefbe10a80e2f58decc54a5f2cd5be59f8433475",
+        "file": "agendacenter-6992.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10192026-6992"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Capital Planning Committee Meeting",
+        "date": "2026-10-16",
+        "body": "Capital Planning Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6989",
+        "sha256": "d5deea99b8661bed751a2ac947b3d12a4f41af3b9320eff91fb61e0eaadc6a65",
+        "file": "agendacenter-6989.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10162026-6989"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "300th Anniversary Committee Meeting",
+        "date": "2026-10-15",
+        "body": "300th Anniversary Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6981",
+        "sha256": "0c8893eba1d142135eabaa94f8573d073e07b631fe5e45718b43db0e09426eb8",
+        "file": "agendacenter-6981.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10152026-6981"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-10-13",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "agendacenter-6982",
+        "sha256": "58222c2bdb22f8a14ba4a22e181d630c42c3e44a12d95ed2e83c42f790c0e04b",
+        "file": "agendacenter-6982.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10132026-6982"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Cemetery Commissioners Meeting",
+        "date": "2026-10-08",
+        "body": "Board of Cemetery Commissioners"
+      },
+      "doc": {
+        "id": "agendacenter-6964",
+        "sha256": "9d2c2fb990b09dc3b5c96d52f7bd213c949b816a1b3d4ce72a06d78f993a442d",
+        "file": "agendacenter-6964.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10082026-6964"
+      }
+    },
+    {
+      "custom_id": "doc-20",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Housing Authority Meeting",
+        "date": "2026-10-08",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "agendacenter-6975",
+        "sha256": "c058746bb9106dba04834e2445cea3e69ce2ad22fe0ccc391d13df4bd7735089",
+        "file": "agendacenter-6975.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10082026-6975"
+      }
+    },
+    {
+      "custom_id": "doc-21",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Recycling Commission Meeting",
+        "date": "2026-10-08",
+        "body": "Recycling Commission"
+      },
+      "doc": {
+        "id": "agendacenter-6974",
+        "sha256": "034f43d32c21800b1a495a9f8e757bd857aacaed49dfc6596dc8640d851a091e",
+        "file": "agendacenter-6974.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10082026-6974"
+      }
+    },
+    {
+      "custom_id": "doc-22",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "J.A. Crisafulli School Advisory Council Meeting",
+        "date": "2026-10-06",
+        "body": "J.A. Crisafulli School Advisory Council"
+      },
+      "doc": {
+        "id": "agendacenter-6965",
+        "sha256": "541cf93c804b1f207f6bfba257fb78a4db6da0503914f30c20e38e686cd73647",
+        "file": "agendacenter-6965.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10062026-6965"
+      }
+    },
+    {
+      "custom_id": "doc-23",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-10-05",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "agendacenter-6967",
+        "sha256": "8cd42b15bb91c64e079351b6ee313bdd630035a020077cac656cef4597a2810c",
+        "file": "agendacenter-6967.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10052026-6967"
+      }
+    },
+    {
+      "custom_id": "doc-24",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-10-05",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-6966",
+        "sha256": "1799600b514e97748a279afda6bbd8552ebb04fafde842a7512db3bbcb21943f",
+        "file": "agendacenter-6966.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10052026-6966"
+      }
+    },
+    {
+      "custom_id": "doc-25",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-10-05",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-6970",
+        "sha256": "32f22c9630c5b6f1e6084b96eb80abba649a416c17468659880f5f0c9a776eea",
+        "file": "agendacenter-6970.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10052026-6970"
+      }
+    },
+    {
+      "custom_id": "doc-26",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Capital Planning Committee Meeting",
+        "date": "2026-10-02",
+        "body": "Capital Planning Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6959",
+        "sha256": "e052974e2ccd0a4b92b144ecab9b5b2a7b30ef4b358ffd049e14ed2ab20fef51",
+        "file": "agendacenter-6959.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_10022026-6959"
+      }
+    },
+    {
+      "custom_id": "doc-27",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Pedestrian Improvement Plan Advisory Committee Meeting",
+        "date": "2026-09-30",
+        "body": "Pedestrian Improvement Plan Advisory Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6957",
+        "sha256": "2bad101c495f824f77f46c99362cf14ab36ed9c10d341d2186064c1991a9f735",
+        "file": "agendacenter-6957.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09302026-6957"
+      }
+    },
+    {
+      "custom_id": "doc-28",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-09-28",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-6952",
+        "sha256": "7fda462c10040092c24450a04850d71ee63bcb1113aac01ab6d03d61bdd13802",
+        "file": "agendacenter-6952.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09282026-6952"
+      }
+    },
+    {
+      "custom_id": "doc-29",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Board of Water Commissioners Meeting",
+        "date": "2026-09-23",
+        "body": "Board of Water Commissioners"
+      },
+      "doc": {
+        "id": "agendacenter-6943",
+        "sha256": "1f3a6dc6ac38c499e3d85cab8cfc54a5b096ba771e0f4807993512227ba5551b",
+        "file": "agendacenter-6943.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09232026-6943"
+      }
+    },
+    {
+      "custom_id": "doc-30",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-09-22",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "agendacenter-6933",
+        "sha256": "2aa6a6aec34c26084a9e60968c0d0cb4db878b04b181c26ae913c528a743276f",
+        "file": "agendacenter-6933.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09222026-6933"
+      }
+    },
+    {
+      "custom_id": "doc-31",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Finance Committee Meeting",
+        "date": "2026-09-21",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6936",
+        "sha256": "b8fc7b4eb70118183ebf1e9c6e5c986a023b81d13a84dcd8034d1c8725f2af05",
+        "file": "agendacenter-6936.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09212026-6936"
+      }
+    },
+    {
+      "custom_id": "doc-32",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Housing Authority Meeting",
+        "date": "2026-09-21",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "agendacenter-6938",
+        "sha256": "387923f9f5015cc6db0278be797999187f557f0e6647972c0e82b1881f23202b",
+        "file": "agendacenter-6938.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09212026-6938"
+      }
+    },
+    {
+      "custom_id": "doc-33",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Capital Planning Committee Meeting",
+        "date": "2026-09-18",
+        "body": "Capital Planning Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6930",
+        "sha256": "a4396eb191140be9a6af9715a077f20cef9ee9b73b2303431c9c8dc4f5e63051",
+        "file": "agendacenter-6930.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09182026-6930"
+      }
+    },
+    {
+      "custom_id": "doc-34",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Select Board Meeting",
+        "date": "2026-09-18",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "agendacenter-6932",
+        "sha256": "d7971dfc2f2e7bba4ae87025beb591584d255b0e8efb1f49e89065d5eb9cc86c",
+        "file": "agendacenter-6932.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09182026-6932"
+      }
+    },
+    {
+      "custom_id": "doc-35",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "300th Anniversary Committee Meeting",
+        "date": "2026-09-17",
+        "body": "300th Anniversary Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6919",
+        "sha256": "96a833c9c1bc2f9b4367dac834a9400d8f4e3b538765aa7c2b16e9c918dd085c",
+        "file": "agendacenter-6919.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09172026-6919"
+      }
+    },
+    {
+      "custom_id": "doc-36",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-09-16",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "agendacenter-6920",
+        "sha256": "64db985e497a4507658233b529e1718d44b155bd40cb220709a6f9531d859bfe",
+        "file": "agendacenter-6920.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09162026-6920"
+      }
+    },
+    {
+      "custom_id": "doc-37",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-09-16",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "agendacenter-6915",
+        "sha256": "3898ee83f8a253f59b29f436892f1d1e2cc1c266a4f250f731a4407b85dae180",
+        "file": "agendacenter-6915.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09162026-6915"
+      }
+    },
+    {
+      "custom_id": "doc-38",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Route 40 Corridor Study Advisory Committee Meeting",
+        "date": "2026-09-15",
+        "body": "Route 40 Corridor Study Advisory Committee"
+      },
+      "doc": {
+        "id": "agendacenter-6913",
+        "sha256": "6c2c7d8d2894511b9227c7f3ff3dbbe076b7785c55d2eecad5f02ad72f9e93a0",
+        "file": "agendacenter-6913.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09152026-6913"
+      }
+    },
+    {
+      "custom_id": "doc-39",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Agricultural Commission Meeting",
+        "date": "2026-09-14",
+        "body": "Agricultural Commission"
+      },
+      "doc": {
+        "id": "agendacenter-6912",
+        "sha256": "adc6ff8acf443b3c6849247dde01b6960be8d7bd5f7fb54a568adc4788048c3e",
+        "file": "agendacenter-6912.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09142026-6912"
+      }
+    }
+  ]
+}
