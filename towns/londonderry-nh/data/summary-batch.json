@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Szx3ZpgKf93vBXkQbnqHZ8",
-  "sent_at": "2026-12-04T09:34:44+00:00",
+  "id": "msgbatch_01GtKuTeCwF4GmjGyyBmCyvs",
+  "sent_at": "2026-12-05T09:08:25+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,67 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting / Budget Workshop",
+        "date": "2026-12-07",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "1357",
+        "sha256": "efb643d0e3130800b8ed0e193955ef492765c27c4a066d3a4bcf1c08a6ae1294",
+        "file": "1357.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1357"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Special Meeting",
+        "date": "2026-11-23",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "agendacenter-1344",
+        "sha256": "b46831ef4847f4b218acabc3bef13c25e141fa82e25eeb617cb0a97e13ffdb8b",
+        "file": "agendacenter-1344.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11232026-1344"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting / Budget Workshop",
+        "date": "2026-11-16",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "agendacenter-1339",
+        "sha256": "000b40786742961fa3c1f7f5cff68de5adaec1b863449b3139995342c559049c",
+        "file": "agendacenter-1339.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11162026-1339"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4cb56e4e7b99d3f002e50d7d431a5d4d9d89fb75a3c6f9b937aeec1789dc56c7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
