@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QdLEmXHCrH5P4pCjhxAXEt",
-  "sent_at": "2026-12-05T09:11:22+00:00",
+  "id": "msgbatch_01AzKKHc2sfiMUuktTsZyaRR",
+  "sent_at": "2026-12-05T09:22:12+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a61b0cfa09d953d8968babbceda4c18339b114f117941fc1c790c72f2f14470b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council Public Works & Facilities Committee Meeting",
-        "date": "2026-12-09",
-        "body": "Council Public Works & Facilities Committee"
-      },
-      "doc": {
-        "id": "civicclerk-1052",
-        "sha256": "a0338cf7ff7b90a6089cd2454adeb7c708f916ef55b04bdcbed208d8fee54dba"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "42917bb8b2f4fcb1c80a6dc2b01aa61c143a4e6a2e8f63b70ddf338d721bb51b",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Council Public Health and Community Safety Committee Meeting",
@@ -55,16 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "1c1fc1ce170738459631a30bf6b51fa677e485013a8a02fc220a863c2eb0b80f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Facilities & Capital Planning Subcommittee Meeting",
