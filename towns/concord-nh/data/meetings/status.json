@@ -3,24 +3,28 @@
   "calendars": {
     "Legistar": {
       "listed": 5,
-      "updated_at": "2026-12-04T04:19:39-05:00"
+      "updated_at": "2026-12-05T04:26:36-05:00"
     },
     "city calendar": {
       "listed": 51,
       "updated_at": "2026-12-04T04:19:39-05:00"
     }
   },
-  "errors": [],
-  "event_pages_checked": 40,
-  "failed_calendars": [],
+  "errors": [
+    "city calendar: https://www.concordnh.gov/Calendar.aspx?CID=0&view=list&month=12&year=2026: HTTPSConnectionPool(host='www.concordnh.gov', port=443): Max retries exceeded with url: /Calendar.aspx?CID=0&view=list&month=12&year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.concordnh.gov', port=443) at 0x735255a31c10>, 'Connection to www.concordnh.gov timed out. (connect timeout=30.0)'))"
+  ],
+  "event_pages_checked": 0,
+  "failed_calendars": [
+    "city calendar"
+  ],
   "filed_with_meeting": {
     "count": 0,
     "listings": []
   },
-  "listed_in_feed": 56,
+  "listed_in_feed": 5,
   "new_meetings": 0,
   "renamed": 0,
-  "requests": 45,
+  "requests": 5,
   "seen_once_beside_another": [],
   "updated_at": "2026-12-04T04:19:39-05:00"
 }

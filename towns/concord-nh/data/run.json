@@ -1,62 +1,62 @@
 {
   "town": "concord",
   "folder": "concord-nh",
-  "started_at": "2026-12-04T09:19:38+00:00",
-  "finished_at": "2026-12-04T09:27:34+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:26:36+00:00",
+  "finished_at": "2026-12-05T09:38:50+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 294.8
+      "seconds": 563.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 85.2
+      "seconds": 89.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 33.4
+      "seconds": 56.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.1
+      "seconds": 23.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.1
     }
   ],
   "update": {
     "town": "concord",
     "sources": "all",
-    "started_at": "2026-12-04T09:19:38+00:00",
+    "started_at": "2026-12-05T09:26:36+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 221.0,
+        "error": "exited with status 1",
+        "seconds": 251.7,
         "cadence": "continuous"
       },
       {
         "name": "Fetch minutes",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 31.2,
+        "error": "exited with status 1",
+        "seconds": 250.7,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 4.5,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 28.0,
+        "seconds": 29.2,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 15.5,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -216,7 +216,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -264,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.4,
+        "seconds": 8.3,
         "cadence": "continuous"
       },
       {
@@ -281,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.3,
         "cadence": "continuous"
       }
     ]
@@ -298,21 +298,21 @@
     {
       "label": "Board of Education meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-04T04:23:51-05:00",
+      "updated_at": "2026-12-05T04:34:59-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-04T04:24:23-05:00",
+      "updated_at": "2026-12-05T04:35:50-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-04T04:24:32-05:00",
+      "updated_at": "2026-12-05T04:35:58-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -401,14 +401,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:13:39+00:00",
-  "full_fetch_at": "2026-12-04T09:27:34+00:00",
-  "data_bytes": 5450945,
-  "data_bytes_added": 2288276,
+  "last_good_at": "2026-12-05T09:38:50+00:00",
+  "full_fetch_at": "2026-12-05T09:38:50+00:00",
+  "data_bytes": 5588091,
+  "data_bytes_added": 2286327,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
-      "2026-12-07": 1,
+      "2026-12-07": 2,
       "2026-12-08": 3,
       "2026-12-09": 3,
       "2026-12-10": 1,
@@ -419,8 +419,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 165,
-    "ok": 146,
+    "summaries": 168,
+    "ok": 149,
     "failed": 15,
     "weak": 3,
     "unchecked": 1,
@@ -430,8 +430,8 @@
     "vote_counts_left_out": 42
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -454,8 +454,8 @@
     ]
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 72,
     "boards": 32,
     "counts": {
@@ -478,11 +478,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 52,
-    "with_agenda": 47,
-    "share": 0.904,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 51,
+    "with_agenda": 46,
+    "share": 0.902,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -493,7 +493,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T02:24:17-05:00",
+    "at": "2026-12-05T04:24:17-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T00:24:28-05:00"
@@ -504,44 +504,42 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 68,
-    "given": 103,
+    "agendas": 70,
+    "given": 104,
     "taken_away": 1,
-    "grouped": 13,
+    "grouped": 14,
     "counted": 48,
     "one_action": 1,
     "shown": {
-      "vote": 13,
+      "vote": 14,
       "hearing": 51,
       "continued": 1,
       "referred": 0,
       "information": 31,
-      "unstated": 37
+      "unstated": 38
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 13,
+        "vote": 14,
         "hearing": 51,
         "continued": 1,
         "referred": 0,
         "information": 31,
-        "unstated": 37
+        "unstated": 38
       }
     },
     "baseline": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 13,
+        "vote": 14,
         "hearing": 51,
         "continued": 1,
         "referred": 0,
         "information": 31,
-        "unstated": 37
+        "unstated": 38
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:13:39+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
