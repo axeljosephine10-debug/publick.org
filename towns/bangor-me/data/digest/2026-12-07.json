@@ -3,29 +3,33 @@
   "version": 1,
   "model": "claude-opus-5-5",
   "effort": null,
-  "input": "c3984c23dba3fe884da58ad3e8b8c06b98e92af8af2ef4649717b74e16def6a5",
-  "tries": 1,
-  "generated_at": "2026-12-05T04:25:59-05:00",
+  "input": "0887691fd0edd862f9674bb03e21b6b2b290bdf1f6d5611f85e955be87430f15",
+  "tries": 2,
+  "generated_at": "2026-12-05T04:49:02-05:00",
   "answer": {
-    "pick": "D1",
-    "subject": "Planning Board recommends zone change for 1397 Ohio Street",
-    "preheader": "Gym and fitness center plan goes to City Council; 32 Thatcher Street findings approved"
+    "pick": "A1",
+    "subject": "School Committee Wed on law enforcement limits in schools",
+    "preheader": "Also: Finance Committee Mon on $212,154 plow truck, $195,247 fleet software upgrade"
   },
   "problems": [],
-  "subject": "Planning Board recommends zone change for 1397 Ohio Street",
-  "preheader": "Gym and fitness center plan goes to City Council; 32 Thatcher Street findings approved",
+  "subject": "School Committee Wed on law enforcement limits in schools",
+  "preheader": "Also: Finance Committee Mon on $212,154 plow truck, $195,247 fleet software upgrade",
   "pick": {
-    "id": "D1",
-    "kind": "decided",
-    "url": "/meetings/2026-12-01-planning-board/",
-    "board": "Planning Board",
-    "date": "2026-12-01",
-    "day": "Tuesday",
-    "main_board": false,
-    "source": "recording",
-    "line": "Zone change for 1397 Ohio Street recommended to City Council for gym and fitness center",
-    "decisions": [
-      "approved: Findings for 32 Thatcher Street land development permit"
+    "id": "A1",
+    "kind": "ahead",
+    "url": "/meetings/2026-12-09-school-committee/",
+    "board": "School Committee",
+    "date": "2026-12-09",
+    "day": "Wednesday",
+    "time": "19:00",
+    "main_board": true,
+    "hearing": false,
+    "line": "Second reading of new policy KLGC on law enforcement limits in schools, and revised policy BDE on standing committees.",
+    "items": [
+      "High School Service Club presentation",
+      "Penobscot Community Health Care presentation",
+      "Superintendent's update",
+      "Report of resignations"
     ]
   }
 }

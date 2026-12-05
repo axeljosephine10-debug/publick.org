@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Wn7yodfDaPUYNN5a7nC7hV",
-  "sent_at": "2026-12-05T09:25:55+00:00",
+  "id": "msgbatch_018STBn5gRBPYeqWMKpJYZNG",
+  "sent_at": "2026-12-05T09:48:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,180 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Business & Economic Development Committee",
-        "date": "2026-12-07",
-        "body": "City Council Business and Economic Development Committee"
+      "source_hash": "595f0594e5791d80a0641ac7a0edd311d0b7aa27c10f853b8adaab530ce350ed",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "995",
-        "sha256": "fc711a1b0d223c6d4047584c43d0bf9e3fba7622df972a85eb510c22a160b1e7",
-        "file": "995.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12072026-995"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Finance Committee",
-        "date": "2026-12-07",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "997",
-        "sha256": "99a9c9e04e1af2af8852b315e68ec55af7dc533cef3c94ff3f0c6a5694659dbf",
-        "file": "997.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12072026-997"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Government Operations Committee",
-        "date": "2026-12-07",
-        "body": "City Council Government Operations Committee"
-      },
-      "doc": {
-        "id": "998",
-        "sha256": "b8278be37cd983559fb36a5f4ab2f553a6f245997b7bdd4547094d2993ad63e8",
-        "file": "998.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12072026-998"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Infrastructure Committee",
-        "date": "2026-12-07",
-        "body": "City Council Infrastructure Committee"
-      },
-      "doc": {
-        "id": "996",
-        "sha256": "b60e07dc573842444262defd69a088df0cc9c306c85d33a86272b754fc641bdb",
-        "file": "996.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12072026-996"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Advisory Committee on Homelessness",
-        "date": "2026-12-08",
-        "body": "Advisory Committee on Homelessness"
-      },
-      "doc": {
-        "id": "999",
-        "sha256": "a1f6bda61e5c4b81874cd749f69e1cc618274d71fedaaa86c8ae326c75633265",
-        "file": "999.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12082026-999"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Appeals Hearing",
-        "date": "2026-12-08",
-        "body": "Board of Appeals"
-      },
-      "doc": {
-        "id": "1000",
-        "sha256": "ad17e55822f1b8354aab52bfbff4a61c5f177bce192fd04ed0d7237aebcae718",
-        "file": "1000.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12082026-1000"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Special City Council Workshop",
-        "date": "2026-12-09",
-        "body": "City Council Workshop"
-      },
-      "doc": {
-        "id": "1001",
-        "sha256": "6676841eadc7cd8fda3bb1887b90eb9f4b27681eae18b06fe2ed6d0a01bf15c1",
-        "file": "1001.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12092026-1001"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee",
-        "date": "2026-12-09",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1002",
-        "sha256": "e27ed64b9cff5c3afd3a4b5d4b25539535971f4d53088b3dda8d6fb14cfe1eae",
-        "file": "1002.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12092026-1002"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Historic Preservation Commission",
-        "date": "2026-12-10",
-        "body": "Historic Preservation Commission"
-      },
-      "doc": {
-        "id": "1004",
-        "sha256": "5dfbcedc549c32bd921fb2b3a0ec76d847dc5878f06a792452233f69a7a9a410",
-        "file": "1004.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12102026-1004"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Parks, Recreation & Harbor Advisory Committee",
-        "date": "2026-12-10",
-        "body": "Parks, Recreation & Harbor Advisory Committee"
-      },
-      "doc": {
-        "id": "1003",
-        "sha256": "5af413b2e19c0f232742157ea41eee9c65cd72c7234d58771e7c9e11bf4822f8",
-        "file": "1003.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12102026-1003"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Special City Council Workshop",
         "date": "2026-12-11",
@@ -192,31 +29,227 @@
       },
       "doc": {
         "id": "1005",
-        "sha256": "7749ed3d932b40d48bbcfa600f2a0508194392ee09b4a4ac6edb34dfcc2f6957",
-        "file": "1005.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12112026-1005"
+        "sha256": "7749ed3d932b40d48bbcfa600f2a0508194392ee09b4a4ac6edb34dfcc2f6957"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
-      "kind": "minutes",
+      "kind": "agenda",
       "older": false,
-      "source_hash": "5ae339cc20d4c3d98765b96fa3ad4252ae66aba123d2a6a6647e3687fe528900",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "0ed5b366f38e8d3d43b8eb86bb8a74822df8470faf1433d346c693f1be9ffb9d",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "Planning Board",
-        "date": "2026-11-17",
-        "body": "Planning Board"
+        "title": "Historic Preservation Commission",
+        "date": "2026-12-10",
+        "body": "Historic Preservation Commission"
       },
       "doc": {
-        "id": "agendacenter-985",
-        "sha256": "9c5067bb8efa975a303e572e7c641f955d959809b9311a6021bbb1cab4a5cee1"
+        "id": "1004",
+        "sha256": "5dfbcedc549c32bd921fb2b3a0ec76d847dc5878f06a792452233f69a7a9a410"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "aa9624729796d6d4fc77de842909ef454455ed42a9689d29a9a002b0d3a788ef",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Parks, Recreation & Harbor Advisory Committee",
+        "date": "2026-12-10",
+        "body": "Parks, Recreation & Harbor Advisory Committee"
+      },
+      "doc": {
+        "id": "1003",
+        "sha256": "5af413b2e19c0f232742157ea41eee9c65cd72c7234d58771e7c9e11bf4822f8"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d23074bbd18187ebf1f608c8f43cee7950b25317163b37d0a53cea7046fc3e2f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Special City Council Workshop",
+        "date": "2026-12-09",
+        "body": "City Council Workshop"
+      },
+      "doc": {
+        "id": "1001",
+        "sha256": "6676841eadc7cd8fda3bb1887b90eb9f4b27681eae18b06fe2ed6d0a01bf15c1"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1467d0a0cffbdfcc36a6bb79eac348f69fe1d9341815137e3776f306b380b3e8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee",
+        "date": "2026-12-09",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1002",
+        "sha256": "e27ed64b9cff5c3afd3a4b5d4b25539535971f4d53088b3dda8d6fb14cfe1eae"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e5cc6841f3f08a193400f26a1dab742693a5e64756139089484483ca7278bc7a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Advisory Committee on Homelessness",
+        "date": "2026-12-08",
+        "body": "Advisory Committee on Homelessness"
+      },
+      "doc": {
+        "id": "999",
+        "sha256": "a1f6bda61e5c4b81874cd749f69e1cc618274d71fedaaa86c8ae326c75633265"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "75a22662bc7a3d731b5de9809cce99b5492e23c7d5b6b34f222966d7c38fa9c2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Appeals Hearing",
+        "date": "2026-12-08",
+        "body": "Board of Appeals"
+      },
+      "doc": {
+        "id": "1000",
+        "sha256": "ad17e55822f1b8354aab52bfbff4a61c5f177bce192fd04ed0d7237aebcae718"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "cc58a4f2f8c77eaafc5ed2faa58dca0793b3eab534bd5cc2a9114c795f4e80eb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Business & Economic Development Committee",
+        "date": "2026-12-07",
+        "body": "City Council Business and Economic Development Committee"
+      },
+      "doc": {
+        "id": "995",
+        "sha256": "fc711a1b0d223c6d4047584c43d0bf9e3fba7622df972a85eb510c22a160b1e7"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "523b8ec8da8d2e8767e72a43a87253d1758a5733098b86d6ff28f2bafbb50334",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Finance Committee",
+        "date": "2026-12-07",
+        "body": "City Council Finance Committee"
+      },
+      "doc": {
+        "id": "997",
+        "sha256": "99a9c9e04e1af2af8852b315e68ec55af7dc533cef3c94ff3f0c6a5694659dbf"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "967eebd7c2f97c7205e5368f699bf56b25524372b4534b54b049647fbc4e4a81",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Government Operations Committee",
+        "date": "2026-12-07",
+        "body": "City Council Government Operations Committee"
+      },
+      "doc": {
+        "id": "998",
+        "sha256": "b8278be37cd983559fb36a5f4ab2f553a6f245997b7bdd4547094d2993ad63e8"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "5e32e4adec358db336e376536e081ecc96c4cfefc360f4c74738c4ca0ee53065",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Infrastructure Committee",
+        "date": "2026-12-07",
+        "body": "City Council Infrastructure Committee"
+      },
+      "doc": {
+        "id": "996",
+        "sha256": "b60e07dc573842444262defd69a088df0cc9c306c85d33a86272b754fc641bdb"
       }
     }
   ]
