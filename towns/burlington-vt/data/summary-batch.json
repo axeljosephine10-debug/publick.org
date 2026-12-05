@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Pag71o1oYcWBkkgcFU13rR",
-  "sent_at": "2026-12-05T09:28:43+00:00",
+  "id": "msgbatch_018XhBbGAYVsaJyfmuZsTCfU",
+  "sent_at": "2026-12-05T09:36:34+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7f0ae3736c7347701ee79944f0c0d4b6035031197a2e22b8c64095371e74bd89",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council - Tax Abatement Committee Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "de6bfcb5b65b3540f1f9265dbb0d3d4c3fde1221367415f755cde2b7d60de790",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Board Diversity, Equity and Inclusion Committee Meeting",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c1fd80944412c2ce4a27e82e89d2266cafe8e3b9047d23c90593e79453880ab5",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Board of Finance Meeting",
@@ -78,15 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "342580cd3af7595340717d78e7f7394265d722a357422c3b302ed60996167ce3",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -100,37 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "79c1cd3308515422e4b09dfc362d1ccbafb1d294bf3a779ecf2c1fb6346e38cf",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board for Registration of Voters Meeting",
-        "date": "2026-12-01",
-        "body": "Board for Registration of Voters"
-      },
-      "doc": {
-        "id": "civicclerk-21830",
-        "sha256": "81398be29e52c4a59c8cd9956de4f9f9ab0f2f953d97d40387a1e557bf587043"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "24259f13c826df3d6f5872fd65aadc06bdbd0cbf0265f2fd83059546862b3735",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Board Meeting",
