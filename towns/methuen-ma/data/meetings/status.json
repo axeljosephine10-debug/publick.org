@@ -16,17 +16,23 @@
       "updated_at": "2026-12-04T04:30:38-05:00"
     }
   },
-  "errors": [],
-  "event_pages_checked": 9,
-  "failed_calendars": [],
+  "errors": [
+    "city calendar: https://www.methuen.gov/Calendar.aspx?CID=0&view=list&month=12&year=2026: HTTPSConnectionPool(host='www.methuen.gov', port=443): Max retries exceeded with url: /Calendar.aspx?CID=0&view=list&month=12&year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.methuen.gov', port=443) at 0x76a3380bdf70>, 'Connection to www.methuen.gov timed out. (connect timeout=30.0)'))",
+    "Agenda Center: https://www.methuen.gov/AgendaCenter/Search/?term=&CIDs=all&startDate=01/01/2026&endDate=02/03/2027&dateRange=&dateSelector=: HTTPSConnectionPool(host='www.methuen.gov', port=443): Max retries exceeded with url: /AgendaCenter/Search/?term=&CIDs=all&startDate=01/01/2026&endDate=02/03/2027&dateRange=&dateSelector= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.methuen.gov', port=443) at 0x76a3384c6c60>, 'Connection to www.methuen.gov timed out. (connect timeout=30.0)'))"
+  ],
+  "event_pages_checked": 0,
+  "failed_calendars": [
+    "city calendar",
+    "Agenda Center"
+  ],
   "filed_with_meeting": {
     "count": 0,
     "listings": []
   },
-  "listed_in_feed": 206,
-  "new_meetings": 2,
+  "listed_in_feed": 0,
+  "new_meetings": 0,
   "renamed": 0,
-  "requests": 11,
+  "requests": 8,
   "seen_once_beside_another": [],
   "updated_at": "2026-12-04T04:30:38-05:00"
 }
