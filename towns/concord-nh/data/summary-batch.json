@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01H3tuM9648PKiJudbkDotmm",
-  "sent_at": "2026-12-05T09:35:29+00:00",
+  "id": "msgbatch_016EaAL5W1vfWgNFMQdf7DBC",
+  "sent_at": "2026-12-05T09:44:12+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fc124c77d771c477bf91545a6ae3dce6aae3a5a7288c2b338aa496755cddd752",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Meeting",
         "date": "2026-12-07",
@@ -22,97 +29,7 @@
       },
       "doc": {
         "id": "5218ddd883c57d88-e3d8e032",
-        "sha256": "e3d8e032f7488a7bd602340b722177df6e8095fda1fa04061be222316b14f517",
-        "file": "5218ddd883c57d88-e3d8e032.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/8931/boe_agenda-_december_2026.pdf"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f3ce2a9ce969b78786b9c5caba0da6b0872050e21aadfd1c4d43e6f295363e13",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Master Plan Subcommittee Meeting",
-        "date": "2026-12-08",
-        "body": "Master Plan Subcommittee"
-      },
-      "doc": {
-        "id": "9785",
-        "sha256": "f01bb753cfdf8648d62f2f8762cf1c6afdaa4f53b6f7c0a719e91e8cc06d2cc8"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1c7e3d7cb5097b8f56b12e9d4215ce4a118ef3e4693a54b627c3675574c5625b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee for Concord's Plan to End Homelessness",
-        "date": "2026-12-08",
-        "body": "Committee for Concord's Plan to End Homelessness"
-      },
-      "doc": {
-        "id": "9787",
-        "sha256": "8a5cbd3f29740a43bef6209b99f2a65a0eb95a4cd97cd997bfc09caeaf2fc36b"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f9ac05379bfd54c1f92467b5f1b7f45d0cc05dc198a311b489dee96356fd097c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Ad-Hoc City Manager Search Committee",
-        "date": "2026-12-07",
-        "body": "Ad-Hoc City Manager Search Committee"
-      },
-      "doc": {
-        "id": "9788",
-        "sha256": "5a30c34e52d9f52958c90002c5407618813b7b2a4893624a26e29274cdcecefb"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "578066dbd9a7f04a3f764d357768e729458215f2c1ab7a66cf78a2aab019b2c2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Economic Development Advisory Committee Meeting",
-        "date": "2026-11-24",
-        "body": "Economic Development Advisory Committee"
-      },
-      "doc": {
-        "id": "9789",
-        "sha256": "b95ef5811dd027360c8730bf4b9f2bd5b650293963125cb4d71d35bfc782e012"
+        "sha256": "e3d8e032f7488a7bd602340b722177df6e8095fda1fa04061be222316b14f517"
       }
     }
   ]
