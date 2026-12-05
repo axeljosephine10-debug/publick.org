@@ -1,8 +1,8 @@
 {
   "town": "fitchburg",
   "folder": "fitchburg-ma",
-  "started_at": "2026-12-04T09:08:52+00:00",
-  "finished_at": "2026-12-04T09:11:06+00:00",
+  "started_at": "2026-12-05T09:07:11+00:00",
+  "finished_at": "2026-12-05T09:13:19+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 24.4
+      "seconds": 215.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 53.7
+      "seconds": 53.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 46.1
+      "seconds": 50.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 47.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "fitchburg",
     "sources": "all",
-    "started_at": "2026-12-04T09:08:52+00:00",
+    "started_at": "2026-12-05T09:07:11+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 21.1,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.3,
+        "seconds": 13.2,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 15.4,
         "cadence": "continuous"
       },
       {
@@ -181,16 +181,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -199,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 20 days ago; checked every 30 days"
+        "skipped": "checked 21 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -208,16 +207,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 20 days ago; checked every 30 days"
+        "skipped": "checked 21 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 24.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -232,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -249,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 6.8,
         "cadence": "continuous"
       },
       {
@@ -265,7 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.6,
+        "seconds": 129.4,
         "cadence": "continuous"
       },
       {
@@ -282,7 +280,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 2.2,
         "cadence": "continuous"
       }
     ]
@@ -292,21 +290,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:08:52-05:00",
+      "updated_at": "2026-12-05T04:07:12-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-04T04:09:06-05:00",
+      "updated_at": "2026-12-05T04:08:35-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-04T04:09:14-05:00",
+      "updated_at": "2026-12-05T04:10:44-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -349,19 +347,19 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-11-27T16:23:01-05:00",
+      "updated_at": "2026-12-05T04:08:02-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-27T16:23:01-05:00",
+      "updated_at": "2026-12-05T04:08:02-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -395,17 +393,18 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:13:27+00:00",
-  "full_fetch_at": "2026-12-04T09:11:06+00:00",
-  "data_bytes": 6484656,
-  "data_bytes_added": 4703131,
+  "last_good_at": "2026-12-05T09:13:19+00:00",
+  "full_fetch_at": "2026-12-05T09:13:19+00:00",
+  "data_bytes": 6514693,
+  "data_bytes_added": 4730093,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
       "2026-12-07": 3,
       "2026-12-08": 2,
-      "2026-12-09": 2,
-      "2026-12-10": 2
+      "2026-12-09": 4,
+      "2026-12-10": 2,
+      "2026-12-15": 1
     }
   },
   "fact_checks": {
@@ -420,8 +419,8 @@
     "vote_counts_left_out": 8
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -438,13 +437,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 109,
     "boards": 36,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 9,
+      "no_minutes": 11,
       "pairs": 0,
       "beside": 0
     },
@@ -452,7 +451,7 @@
     "no_minutes": [
       {
         "board": "Fitchburg Redevelopment Authority",
-        "meetings": 4
+        "meetings": 5
       },
       {
         "board": "City Council Appointments Committee",
@@ -467,11 +466,19 @@
         "meetings": 3
       },
       {
+        "board": "Airport Commission",
+        "meetings": 2
+      },
+      {
         "board": "Conservation Commission",
         "meetings": 2
       },
       {
         "board": "Fitchburg Housing Authority Board of Commissioners",
+        "meetings": 2
+      },
+      {
+        "board": "School Committee Policy Subcommittee",
         "meetings": 2
       },
       {
@@ -493,10 +500,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 74,
-    "with_agenda": 74,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 71,
+    "with_agenda": 71,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -509,13 +516,13 @@
   },
   "gemini": null,
   "officials": {
-    "checked_at": "2026-11-27T16:23:25-05:00",
+    "checked_at": "2026-12-05T04:08:28-05:00",
     "leads": []
   },
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 439,
+      "listed": 442,
       "baseline": 0,
       "rows": []
     }
@@ -558,7 +565,5 @@
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:13:27+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
