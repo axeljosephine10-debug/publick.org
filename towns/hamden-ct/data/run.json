@@ -1,46 +1,46 @@
 {
   "town": "hamden",
   "folder": "hamden-ct",
-  "started_at": "2026-12-04T09:10:55+00:00",
-  "finished_at": "2026-12-04T09:14:02+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:13:22+00:00",
+  "finished_at": "2026-12-05T09:18:13+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 67.8
+      "seconds": 106.8
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 86.8
+      "seconds": 81.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 63.8
+      "seconds": 44.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.1
+      "seconds": 56.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "hamden",
     "sources": "all",
-    "started_at": "2026-12-04T09:10:55+00:00",
+    "started_at": "2026-12-05T09:13:22+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 42.5,
+        "seconds": 48.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 3.6,
+        "seconds": 19.0,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.1,
+        "seconds": 12.3,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 15.5,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 2 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 2 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -216,14 +216,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -231,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -256,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -281,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 0.9,
+        "seconds": 1.2,
         "cadence": "continuous"
       }
     ]
@@ -291,21 +291,21 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:10:55-05:00",
+      "updated_at": "2026-12-05T04:13:22-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-04T04:11:54-05:00",
+      "updated_at": "2026-12-05T04:14:59-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-04T04:12:02-05:00",
+      "updated_at": "2026-12-05T04:15:08-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -395,15 +395,16 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-01T17:22:04+00:00",
-  "full_fetch_at": "2026-12-04T09:14:02+00:00",
-  "data_bytes": 6075795,
-  "data_bytes_added": 2555796,
+  "full_fetch_at": "2026-12-05T09:18:13+00:00",
+  "data_bytes": 6089701,
+  "data_bytes_added": 2564917,
   "activity": {
     "boards": 52,
     "meetings_by_date": {
-      "2026-12-08": 6,
+      "2026-12-08": 7,
       "2026-12-09": 4,
       "2026-12-10": 2,
+      "2026-12-13": 1,
       "2026-12-14": 3,
       "2026-12-15": 3,
       "2026-12-16": 1,
@@ -422,8 +423,8 @@
     "vote_counts_left_out": 25
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -440,8 +441,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 142,
     "boards": 49,
     "counts": {
@@ -458,7 +459,7 @@
     ],
     "no_minutes": [
       {
-        "board": "Board of Education Finance Committee",
+        "board": "Human Services Commission",
         "meetings": 2
       }
     ],
@@ -474,11 +475,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 97,
-    "with_agenda": 92,
-    "share": 0.948,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 94,
+    "with_agenda": 89,
+    "share": 0.947,
     "boards_without_agendas": [
       {
         "board": "Hamden Housing Authority",
@@ -531,7 +532,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:16:21+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
