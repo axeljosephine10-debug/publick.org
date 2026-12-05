@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QfEMWXQwfqTuxnPAyvJ2mo",
-  "sent_at": "2026-12-05T09:15:21+00:00",
+  "id": "msgbatch_013XmEKwdz4RAnqoPATnqKeV",
+  "sent_at": "2026-12-05T09:26:43+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,95 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Minuteman School Committee - Regular Meeting -zoom Only",
-        "date": "2026-12-08",
-        "body": "Minuteman School Committee"
+      "source_hash": "bc4de6bee5d4f343d2dd6296b01f014a53fd8d2a29edbb36464e6e54aff95a71",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "page-27874-0329f398",
-        "sha256": "0329f3987c72b7bf48653700f6340ca1d1076a553245d48e695c6adbb7048b25",
-        "file": "page-27874-0329f398.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27874"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
-        "date": "2026-12-08",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "sharpschool-202612042119-f1c5add4",
-        "sha256": "f1c5add4093ca500c417a6805211d17f0071703bdf7130d90e3ed212a6c93a29",
-        "file": "sharpschool-202612042119-f1c5add4.pdf",
-        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=EmReBbOe"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Select Board - Regular Meeting (hybrid)",
-        "date": "2026-12-08",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15720",
-        "sha256": "f76807e02270eebba697acb7278dae109cad19f149e8ce42a7fb98a184f15ec8",
-        "file": "15720.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15720"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit -ZOOM",
-        "date": "2026-12-09",
-        "body": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit"
-      },
-      "doc": {
-        "id": "page-27875-a16935d4",
-        "sha256": "a16935d452e37ef5ef99d47a9a4e92e55fc10b3ab690f103d0f2c338efb7e883",
-        "file": "page-27875-a16935d4.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27875"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Finance Committee - Meeting Agenda (Hybrid)",
-        "date": "2026-12-09",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "page-27873-4f16ac95",
-        "sha256": "4f16ac95404f0b7085ea2e92330c50ced737fd30421f91edab2f4e3c6081c647",
-        "file": "page-27873-4f16ac95.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27873"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
         "date": "2026-12-10",
@@ -107,16 +29,21 @@
       },
       "doc": {
         "id": "15721",
-        "sha256": "7e2279d5a71bd7ff51267dc847ed4813d91c0c7ef718059a8233697fc4dd4cac",
-        "file": "15721.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15721"
+        "sha256": "7e2279d5a71bd7ff51267dc847ed4813d91c0c7ef718059a8233697fc4dd4cac"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "31fe6e4cb16d51804b3a842b025f31ac7913875ac2bc6d90a0466c91199accf3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Select Board & Zoning Board of Appeals Appointment Subcommittee (zoom)",
         "date": "2026-12-10",
@@ -124,22 +51,130 @@
       },
       "doc": {
         "id": "page-27878-b61da7b7",
-        "sha256": "b61da7b7d703bfccc43014329f21d5bdae72cc2160708b912fe4383b12ece81f",
-        "file": "page-27878-b61da7b7.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27878"
+        "sha256": "b61da7b7d703bfccc43014329f21d5bdae72cc2160708b912fe4383b12ece81f"
       }
     },
     {
-      "custom_id": "tr-0",
+      "custom_id": "tr-2",
       "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "ec19a18f841249a1485a5ac828fae164423a8b25bba94c744823ee507cbd9353",
+      "source_hash": "b5b94490f96f1d03b4d766c5b9bcf19445e6ea5e39ca10949233ad79c3df2071",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit -ZOOM",
+        "date": "2026-12-09",
+        "body": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit"
+      },
+      "doc": {
+        "id": "page-27875-a16935d4",
+        "sha256": "a16935d452e37ef5ef99d47a9a4e92e55fc10b3ab690f103d0f2c338efb7e883"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "5ebbb69b4253b34878260ec56840403b8dbfb8401075376e003dd9a5971c3db3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Finance Committee - Meeting Agenda (Hybrid)",
+        "date": "2026-12-09",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "page-27873-4f16ac95",
+        "sha256": "4f16ac95404f0b7085ea2e92330c50ced737fd30421f91edab2f4e3c6081c647"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "3abb7ffaa7e320d03a3929fc31d95bfca725d5f62fcb6465fca3d0943c698b8a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Minuteman School Committee - Regular Meeting -zoom Only",
+        "date": "2026-12-08",
+        "body": "Minuteman School Committee"
+      },
+      "doc": {
+        "id": "page-27874-0329f398",
+        "sha256": "0329f3987c72b7bf48653700f6340ca1d1076a553245d48e695c6adbb7048b25"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7d9f4c0a87c1b09292485137a2c895c33f55b736e29d9ae7a4cc5b35da487df9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
+        "date": "2026-12-08",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202612042119-f1c5add4",
+        "sha256": "f1c5add4093ca500c417a6805211d17f0071703bdf7130d90e3ed212a6c93a29"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ff541480ad32afbe4374c3904f46a2c35f2a039c06578acba0582fb0711b91bb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Select Board - Regular Meeting (hybrid)",
+        "date": "2026-12-08",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15720",
+        "sha256": "f76807e02270eebba697acb7278dae109cad19f149e8ce42a7fb98a184f15ec8"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ec19a18f841249a1485a5ac828fae164423a8b25bba94c744823ee507cbd9353",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Newman School Council Advisory Agenda ( 12/2/26)",

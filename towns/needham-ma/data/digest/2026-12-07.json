@@ -3,30 +3,33 @@
   "version": 1,
   "model": "claude-opus-5-5",
   "effort": null,
-  "input": "91a861f05d43b2d1f0282713b5e033bdc33b9575f3da7f605bca004fe06e8ff5",
-  "tries": 1,
-  "generated_at": "2026-12-05T04:15:24-05:00",
+  "input": "e5dffb60d1794a848546ba2dfe31e69636d227832a68436b4e2b69c3e7c0524d",
+  "tries": 2,
+  "generated_at": "2026-12-05T04:26:46-05:00",
   "answer": {
-    "pick": "D1",
-    "subject": "Planning Board approved First Ave site plan special permit",
-    "preheader": "Coming up: Housing Authority Thu on CY 2027 budget review and approval"
+    "pick": "A1",
+    "subject": "School Committee Tue on FY28 school budget request",
+    "preheader": "Last week: Planning Board continued hearing on North Hill's 39-unit building"
   },
   "problems": [],
-  "subject": "Planning Board approved First Ave site plan special permit",
-  "preheader": "Coming up: Housing Authority Thu on CY 2027 budget review and approval",
+  "subject": "School Committee Tue on FY28 school budget request",
+  "preheader": "Last week: Planning Board continued hearing on North Hill's 39-unit building",
   "pick": {
-    "id": "D1",
-    "kind": "decided",
-    "url": "/meetings/2026-12-01-planning-board/",
-    "board": "Planning Board - Hybrid",
-    "date": "2026-12-01",
+    "id": "A1",
+    "kind": "ahead",
+    "url": "/meetings/2026-12-08-school-committee/",
+    "board": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
+    "date": "2026-12-08",
     "day": "Tuesday",
-    "main_board": false,
-    "source": "recording",
-    "line": "North Hill's proposed 39-unit independent living building, with Farley renovation, draws neighbor concerns; hearing continued.",
-    "decisions": [
-      "approved: First Ave major site plan special permit 2026-03",
-      "approved: First Ave decision with red-line changes"
+    "time": "17:30",
+    "main_board": true,
+    "hearing": false,
+    "line": "Superintendent's FY28 school operating budget request and new Massachusetts high school graduation requirements.",
+    "items": [
+      "Executive session on negotiations over the Superintendent's employment contract",
+      "FY27 budget transfers",
+      "New Massachusetts high school graduation requirements",
+      "Superintendent's FY28 school operating budget request"
     ]
   }
 }
