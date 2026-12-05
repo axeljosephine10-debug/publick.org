@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BncHLjcxuS6GzbjxQFRfXq",
-  "sent_at": "2026-12-05T09:08:04+00:00",
+  "id": "msgbatch_018rZNFkyw3DXyxPSx7HXVUo",
+  "sent_at": "2026-12-05T09:14:11+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "28b3a5fbc34ee4de27e86f4445e787cac794790b6489f03c100c7f38f2afeafb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-07",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "1737",
-        "sha256": "936b6e64cf8c883f61f3f189ee508faa7163ef10fb73d1c822557f0be9c7d1e7",
-        "file": "1737.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12072026-1737"
+        "sha256": "936b6e64cf8c883f61f3f189ee508faa7163ef10fb73d1c822557f0be9c7d1e7"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "94bf9a3c5f1d4817a3425a2ac1662e2d266809d6712c6b0766b1bcd2318baaf6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Board Meeting",
         "date": "2026-11-11",
@@ -39,31 +51,7 @@
       },
       "doc": {
         "id": "1mI6DeESQip0K2yA0sMzADNXGu7zz-0xy_qA_HEcSmRg-17cdb168",
-        "sha256": "17cdb168945b5ee775fa2d29df4d511d696f33e058c2a7cbf0bbfbb3b313c177",
-        "file": "1mI6DeESQip0K2yA0sMzADNXGu7zz-0xy_qA_HEcSmRg-17cdb168.pdf",
-        "source_url": "https://docs.google.com/document/d/1mI6DeESQip0K2yA0sMzADNXGu7zz-0xy_qA_HEcSmRg/preview"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "62d9156ce0026bf9f6443027c6ea65a67e79fd4da80c6356ebcd88d7f7246d12",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Civil Authority Meeting",
-        "date": "2026-12-10",
-        "body": "Board of Civil Authority"
-      },
-      "doc": {
-        "id": "1735",
-        "sha256": "77429307c0e12c540e7fbedf4bd143890c1309e9040ff926119cc8cc5f7899f9"
+        "sha256": "17cdb168945b5ee775fa2d29df4d511d696f33e058c2a7cbf0bbfbb3b313c177"
       }
     }
   ]
