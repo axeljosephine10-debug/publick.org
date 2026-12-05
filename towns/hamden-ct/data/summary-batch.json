@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PFhg2oEBPJNgFdr7Uo3ikw",
-  "sent_at": "2026-12-05T09:14:42+00:00",
+  "id": "msgbatch_01XUD7ncvCjdjZzBRxAaxDja",
+  "sent_at": "2026-12-05T09:27:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,61 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Board of Education",
-        "date": "2026-12-08",
-        "body": "Board of Education"
+      "source_hash": "4d3aa63cd967b9572e922a0d718d74afdb5df2b643ed2f19e2da8b02b4afb385",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "fef93e023df0706c-aa7d520c",
-        "sha256": "aa7d520c62df598be078690fbff47c0e4df80874a1805b0ab94c3ddcb8ec70e6",
-        "file": "fef93e023df0706c-aa7d520c.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/boeagenda_dec82026.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Board of Education Finance Committee Meeting",
-        "date": "2026-12-08",
-        "body": "Board of Education Finance Committee"
-      },
-      "doc": {
-        "id": "e4a4d7919c28951e-192c8e30",
-        "sha256": "192c8e30b02322da5e147904b4cce2d139ae06ccee510af7995e28f21f519b09",
-        "file": "e4a4d7919c28951e-192c8e30.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_dec8_26.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Parks & Recreation Commission Regular Meeting",
-        "date": "2026-12-08",
-        "body": "Parks & Recreation Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14443",
-        "sha256": "f30f850865c2bb259df82315555f573c4a8bce6305066b02e11b5f65b6728682",
-        "file": "civicclerk-14443.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14443,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Solid Waste & Recycling Commission Regular Meeting",
         "date": "2026-12-09",
@@ -73,16 +29,87 @@
       },
       "doc": {
         "id": "civicclerk-14444",
-        "sha256": "d1cf9ae27016fdeada80a6fae6c6c2c0c4b7cb1dbae658dbf2ca7ed2da7bd078",
-        "file": "civicclerk-14444.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14444,plainText=false)"
+        "sha256": "d1cf9ae27016fdeada80a6fae6c6c2c0c4b7cb1dbae658dbf2ca7ed2da7bd078"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "minutes",
-      "version": 6,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "64156d42468e60aac99136664b50ac639e94eb196621843b53118bbd5e8e5362",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-12-08",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "fef93e023df0706c-aa7d520c",
+        "sha256": "aa7d520c62df598be078690fbff47c0e4df80874a1805b0ab94c3ddcb8ec70e6"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "45962b0838292726d1f3787be6623666daa6e8742576ad403afcf329de251e7d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Board of Education Finance Committee Meeting",
+        "date": "2026-12-08",
+        "body": "Board of Education Finance Committee"
+      },
+      "doc": {
+        "id": "e4a4d7919c28951e-192c8e30",
+        "sha256": "192c8e30b02322da5e147904b4cce2d139ae06ccee510af7995e28f21f519b09"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ee81cbcea49c67bcf9bd3b45d5e9ec30f8566293ee7c862b73b415334251eed0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Parks & Recreation Commission Regular Meeting",
+        "date": "2026-12-08",
+        "body": "Parks & Recreation Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14443",
+        "sha256": "f30f850865c2bb259df82315555f573c4a8bce6305066b02e11b5f65b6728682"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "a6f2073a63eb1e3412c92089dc51b1e7d8d070e7331269649b467d96e872a572",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Personnel Committee Meeting",
         "date": "2026-11-30",
@@ -90,16 +117,21 @@
       },
       "doc": {
         "id": "238afd7775e4fb7d-aaf959ad",
-        "sha256": "aaf959ad6491e685a163b3a1c37af51caa69bff1474df53ae1799b4e1b94b977",
-        "file": "238afd7775e4fb7d-aaf959ad.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/personnel_committee_minutes_for_11-24-26.pdf"
+        "sha256": "aaf959ad6491e685a163b3a1c37af51caa69bff1474df53ae1799b4e1b94b977"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "e5ce7ddc927b0acb95ef6d7154708e2e5250749b2746a707929de26c21f63d08",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Finance Committee Meeting",
         "date": "2026-10-13",
@@ -107,16 +139,21 @@
       },
       "doc": {
         "id": "d14b49026e7d7683-0b16d3da",
-        "sha256": "0b16d3da1f531352070ac2fe660ee99699ddf5602cbc9215d096dd12affd218c",
-        "file": "d14b49026e7d7683-0b16d3da.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_minutes_1013.pdf"
+        "sha256": "0b16d3da1f531352070ac2fe660ee99699ddf5602cbc9215d096dd12affd218c"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
-      "older": true,
+      "older": false,
+      "source_hash": "acc249b81fba37c81e6b81da48f367d8d7437455a01d557a9ae484e79006da38",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Education Finance Committee Meeting",
         "date": "2026-09-08",
@@ -124,9 +161,7 @@
       },
       "doc": {
         "id": "27c86bcadab1108c-821d0c54",
-        "sha256": "821d0c5474c8e593396e64d919fec89ba30243d5eab44be5d351d2bb74e3ecc5",
-        "file": "27c86bcadab1108c-821d0c54.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_minutes_98.pdf"
+        "sha256": "821d0c5474c8e593396e64d919fec89ba30243d5eab44be5d351d2bb74e3ecc5"
       }
     }
   ]
