@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01WdvSeqVjDTopzpwV7nRKgz",
-  "sent_at": "2026-12-05T09:56:29+00:00",
+  "id": "msgbatch_01KxVYKZK9T9Gq7RXxsZdC4j",
+  "sent_at": "2026-12-05T10:02:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4240e4adf08fd20ebdb3baa9acdf5e780bd4bfe39025015bef3f62201a72ee12",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e5a51fd50df047f254f5354eb31eea79bbd8d7d7ce9044fba3c692f522b26fd8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Disability Services Commission Meeting",
