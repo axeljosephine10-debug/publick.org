@@ -1,8 +1,8 @@
 {
   "town": "westford",
   "folder": "westford-ma",
-  "started_at": "2026-12-05T02:28:07+00:00",
-  "finished_at": "2026-12-05T02:35:23+00:00",
+  "started_at": "2026-12-05T02:46:21+00:00",
+  "finished_at": "2026-12-05T02:53:38+00:00",
   "engine": "v1.120.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 359.3
+      "seconds": 343.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 35.2
+      "seconds": 37.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.1
+      "seconds": 45.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 8.9
+      "seconds": 8.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.2
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "westford",
     "sources": "all",
-    "started_at": "2026-12-05T02:28:07+00:00",
+    "started_at": "2026-12-05T02:46:22+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 26.0,
+        "seconds": 26.2,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 296.0,
+        "seconds": 296.1,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 32.9,
+        "seconds": 16.3,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 2.1,
         "cadence": "continuous"
       },
       {
@@ -224,7 +224,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -257,7 +257,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (town calendar and Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T21:28:08-05:00",
+      "updated_at": "2026-12-04T21:46:22-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,10 +383,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T02:43:16+00:00",
-  "full_fetch_at": "2026-12-05T02:35:23+00:00",
-  "data_bytes": 1274050,
-  "data_bytes_added": 98278,
+  "last_good_at": "2026-12-05T02:53:38+00:00",
+  "full_fetch_at": "2026-12-05T02:53:38+00:00",
+  "data_bytes": 1396336,
+  "data_bytes_added": 38093,
   "activity": {
     "boards": 62,
     "meetings_by_date": {
@@ -399,15 +399,15 @@
     }
   },
   "fact_checks": {
-    "summaries": 40,
-    "ok": 28,
-    "failed": 5,
+    "summaries": 45,
+    "ok": 37,
+    "failed": 6,
     "weak": 2,
-    "unchecked": 5,
+    "unchecked": 0,
     "not_yet": 0,
-    "held_back": 5,
+    "held_back": 6,
     "entries_not_shown": 5,
-    "vote_counts_left_out": 27
+    "vote_counts_left_out": 39
   },
   "recordings": {
     "since": "2026-11-27",
@@ -498,9 +498,9 @@
     "waiting": {},
     "backlog": {
       "minutes_status": {
-        "count": 95,
+        "count": 35,
         "unit": "minutes",
-        "newest": "2026-04-09"
+        "newest": "2026-02-10"
       }
     }
   },
@@ -564,7 +564,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:43:16+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
