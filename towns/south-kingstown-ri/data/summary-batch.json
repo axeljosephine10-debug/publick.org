@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VSnXg3QN3mLqgPxusFd4wv",
-  "sent_at": "2026-12-05T09:40:21+00:00",
+  "id": "msgbatch_01G9e4NynUEuxS6jxAuPwmgA",
+  "sent_at": "2026-12-05T10:05:38+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,33 +11,16 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-08",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "opengov-573214-a0e7ad82",
-        "sha256": "a0e7ad827409763a6022db49d77a98143c3ca78c59462e97be3a4c066f5f0779",
-        "file": "opengov-573214-a0e7ad82.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3959%5C2026%5C573214.pdf"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a79f58c6a0927918c0e3aaa735055cb8c3ab3348d1d0351c956865ff331f88f7",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Library Board of Trustees",
@@ -51,68 +34,24 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "af421ca38c9f7051a2715efafb89ae2f410067801246cca8de5185db0a808b0f",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "fc1f0378ef6698aecc710b3e4681ec9595522dab1778dca34e8984627e5d3d24",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Meeting",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "body": "School Committee"
       },
       "doc": {
-        "id": "opengov-572999-9ab1f9a4",
-        "sha256": "9ab1f9a4eb1f610c602d28a6fe0dedb18bcce22ea2f4f5b6d4dfb5ff0e81bc7a"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6c8687a651e28f0829e4b80dc84ed395c74df5deec851a330828fe794d4409cf",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-07",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "opengov-573080-29a516cf",
-        "sha256": "29a516cf696e417269f987067b7473250ca310b112aaa61326dae0defe44cbae"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f3dfa7835d78fd006e059c4b4cf9006c87bb16c7f1ae48dfb89356bea25873eb",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Joint Town Council & School Committee",
-        "date": "2026-12-07",
-        "body": "Town Council"
-      },
-      "doc": {
-        "id": "civicclerk-8459",
-        "sha256": "c29fdb2c439a2c5e29221d48b831431c4556659341681287359bf99633be7492"
+        "id": "opengov-573214-a0e7ad82",
+        "sha256": "a0e7ad827409763a6022db49d77a98143c3ca78c59462e97be3a4c066f5f0779"
       }
     }
   ]
