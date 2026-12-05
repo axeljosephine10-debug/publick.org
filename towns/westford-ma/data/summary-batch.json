@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MdeKTwGrHHRnTGuhX6HBD8",
-  "sent_at": "2026-12-05T02:23:40+00:00",
+  "id": "msgbatch_01AM7RcqxYDKmCNqurFSsQo4",
+  "sent_at": "2026-12-05T02:34:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,101 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Board of Health Meeting",
+        "date": "2026-09-14",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "agendacenter-6909",
+        "sha256": "4b9acd7cfd33750469a72d06df6fc773c89dc98a38e8be3969cee7c48330c46f",
+        "file": "agendacenter-6909.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09142026-6909"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-09-14",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-6917",
+        "sha256": "841eef06659ad9f3d81c7cf373607bec39dc02e92cf46e63c88fba60d8516b82",
+        "file": "agendacenter-6917.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09142026-6917"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-09-14",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-6914",
+        "sha256": "00b7cd7942f8ac527a35bb7d8a4263907c23aad281aa2d98ccc372abd536ca1a",
+        "file": "agendacenter-6914.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09142026-6914"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Housing Authority Meeting",
+        "date": "2026-09-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "agendacenter-6900",
+        "sha256": "31da01d092ab5961f5ddbd4dbd21ff9dd4c5cef1ffff6b01b315fbc95012f976",
+        "file": "agendacenter-6900.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09102026-6900"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Recycling Commission Meeting",
+        "date": "2026-09-10",
+        "body": "Recycling Commission"
+      },
+      "doc": {
+        "id": "agendacenter-6905",
+        "sha256": "93363bce1706a08cc7ec1751de4630848a324049e84c75034687dd1477cf5e38",
+        "file": "agendacenter-6905.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09102026-6905"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c5c41f001c6fa4a573d3e6b84738d46e87d946ac5b415a7629dffb3f2ede2768",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Parkerville Schoolhouse Committee",
@@ -34,15 +119,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e9c215fa3d71bd2368d009d01ce2fb69cc72d7db8ae33e16bab2bbe47702cd91",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Cemetery Commissioners",
@@ -56,15 +141,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e1c39cdc4a56d62dcb662c72ff69b4a1aa9a5043fbe2af7c8ffc44ffbaa92397",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Housing Authority",
@@ -78,15 +163,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "16dec90344c7658e74e16749947948e685142088a1cb746e9098dca6312562f0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Water Commissioners Monthly Meeting",
@@ -100,15 +185,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3dcc888f0b1fc15244a66a08aa4b1241ef4278beba63be7a88a43d5a402d8067",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Clean Energy and Sustainability Committee",
@@ -122,15 +207,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b1d50927d90c91b480111482f174aecb59b3514e3b69d2c130547e59feca4f48",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "J.A. Crisafulli School Advisory Council",
@@ -144,15 +229,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "204318ea6a43f4a61998a0f8e5cfd0d0269b5bfadd15629a50f3f979ee379ea1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Policy Subcommittee",
@@ -166,15 +251,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3ae8d8055fb4a3cbd0aec64f59bb39a9598cb0b9ab549ab7fb2ef3c63be3cfde",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board, School Committee and Finance Committee",
@@ -232,15 +317,15 @@
     },
     {
       "custom_id": "tr-10",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c9367608b9d2f21f8a467dcf864919096134f056c01a121d9adfefd82a916272",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Trustees Meeting",
@@ -254,15 +339,15 @@
     },
     {
       "custom_id": "tr-11",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4552e52b5612f7928634d65f357e1be808771bbf5f36dc4c0ff25aace6fb93cc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Parks and Recreation Commission",
@@ -276,15 +361,15 @@
     },
     {
       "custom_id": "tr-12",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "5686e5c0cae8313e36997193a41533faa6b0e5e6f571d101c6d577f0f0caa4cf",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Capital Planning Committee Meeting",
@@ -298,15 +383,15 @@
     },
     {
       "custom_id": "tr-13",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "856b614ccbf6e0e2188dd3081ecba917b4b4ea7152df2ae910bb1f0d115818c9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging Meeting",
@@ -320,15 +405,15 @@
     },
     {
       "custom_id": "tr-14",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "cea7bdab6894c6e5abacda9a86c1b9ed732867cfb0ca533a374407e7a33c0d41",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting",
@@ -364,15 +449,15 @@
     },
     {
       "custom_id": "tr-16",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "53b7bf5ccd7aca2bbaa085605a65cf0737a3cee61ead62f794c616b035184e09",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Capital Planning Committee Meeting",
@@ -386,15 +471,15 @@
     },
     {
       "custom_id": "tr-17",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "1e2bc03aa05096e5649ab1e7f12d3ed97ecfd33e71cda0694f74a4e402067c04",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "300th Anniversary Committee Meeting",
@@ -430,15 +515,15 @@
     },
     {
       "custom_id": "tr-19",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2253719d7cb0bc5735d5b8c4b9f40871529c0876104c526f133fffaf977a1c68",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Cemetery Commissioners Meeting",
@@ -452,15 +537,15 @@
     },
     {
       "custom_id": "tr-20",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "cbc25ab228c0bf87872a1abf7cdea9e9e5d645aa9fc2f6110278b9fd0a868aba",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Housing Authority Meeting",
@@ -474,15 +559,15 @@
     },
     {
       "custom_id": "tr-21",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "af72ae0f41cd9c99f7441d96c515da5d0e80b3690924d7dadf6cf74f0e0a7854",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Recycling Commission Meeting",
@@ -496,15 +581,15 @@
     },
     {
       "custom_id": "tr-22",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8c29ce656b145da5be87602537d67fd8f7baf3700c6d507ac8ad630079fa1974",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "J.A. Crisafulli School Advisory Council Meeting",
@@ -518,15 +603,15 @@
     },
     {
       "custom_id": "tr-23",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a4bbac9a31206618a2fe2e35cae5090c3358b477ef5d4b506a07cd2b9dd3b908",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -540,15 +625,15 @@
     },
     {
       "custom_id": "tr-24",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "bf02c1610ebbb37c77df32efe512ba99ff54e9c74909bd0bf66241459ead6978",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Trustees Meeting",
@@ -562,15 +647,15 @@
     },
     {
       "custom_id": "tr-25",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "495f5694c4457f1f784a8dd635ade65b4bf02589f63202c4b5b6c14da0190248",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Trustees Meeting",
@@ -584,15 +669,15 @@
     },
     {
       "custom_id": "tr-26",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "93101aae81522494ab0ffc650ff20aea97231625affdc89c21d880948f42a3e1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Capital Planning Committee Meeting",
@@ -606,15 +691,15 @@
     },
     {
       "custom_id": "tr-27",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "6d208e21d28800d8393a275ced4930fc50cc12e5ed82880093e8aa77a24b506c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Pedestrian Improvement Plan Advisory Committee Meeting",
@@ -628,15 +713,15 @@
     },
     {
       "custom_id": "tr-28",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "464c526bb7eb32852735e75de971719bdb01e5ba30fe4ecf03af17c265dd4087",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Trustees Meeting",
@@ -650,15 +735,15 @@
     },
     {
       "custom_id": "tr-29",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "286e9cf48bfa0af1f332e575b3601a54b07bc78226e9b0344655002234417955",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Water Commissioners Meeting",
@@ -672,15 +757,15 @@
     },
     {
       "custom_id": "tr-30",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2c99942fe7778eb7cb67bee6db77c2ff91545fd453d5f48174f3443c3c0fe183",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting",
@@ -694,15 +779,15 @@
     },
     {
       "custom_id": "tr-31",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8241c12e0df88f888cbeb7c4d78b395e12b75fe3d931ea4cf6210d971a08f354",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee Meeting",
@@ -716,15 +801,15 @@
     },
     {
       "custom_id": "tr-32",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "cdd5be876d192570fe0894aa28e439c911dffa8e2b5b1ef007bbdc9689c92980",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Housing Authority Meeting",
@@ -760,15 +845,15 @@
     },
     {
       "custom_id": "tr-34",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ea3d60864449e650c086ba9110ca3dc3ab32050af2538622a63422a7df3e4fa5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Meeting",
@@ -782,15 +867,15 @@
     },
     {
       "custom_id": "tr-35",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "1d6a199559a25722dc0b230eae600ec1c0857dc7050d477b2fabe21756a491d3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "300th Anniversary Committee Meeting",
@@ -804,15 +889,15 @@
     },
     {
       "custom_id": "tr-36",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8afa76d3cf2544ef52e375bb365977f0574c72ca8bf774fce45fe649d3d0a947",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging Meeting",
@@ -826,15 +911,15 @@
     },
     {
       "custom_id": "tr-37",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e3ae726766c0d9ea4e2d741c23ba2e16075aa46e0165b9935c9151a5da6b2013",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
@@ -848,15 +933,15 @@
     },
     {
       "custom_id": "tr-38",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "38c2b978e987323c98bb013ca7e8848b702e1a19cd279f166ec7ac5cfe5d8881",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Route 40 Corridor Study Advisory Committee Meeting",
@@ -870,15 +955,15 @@
     },
     {
       "custom_id": "tr-39",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "20de6dba30e7978d6f2036ff47730588011194f5b073035c2126c20770498f63",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Agricultural Commission Meeting",
