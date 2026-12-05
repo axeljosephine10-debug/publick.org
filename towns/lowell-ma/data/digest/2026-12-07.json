@@ -3,33 +3,33 @@
   "version": 1,
   "model": "claude-opus-5-5",
   "effort": null,
-  "input": "7906647052cf72fc88d3f36a3f58d95a3632cbecf3ec57755dfe7329784058b5",
-  "tries": 1,
-  "generated_at": "2026-12-05T04:09:59-05:00",
+  "input": "5a26d7bb7a66d40b6eb3ba6b5d048f92370d845c82c1e06f86e32cb0c91a9468",
+  "tries": 2,
+  "generated_at": "2026-12-05T04:24:26-05:00",
   "answer": {
-    "pick": "D1",
-    "subject": "School Committee approved $423,435 NRT bus contract",
-    "preheader": "Coming up: Planning Board Mon on car wash, cannabis business, 15 residential units"
+    "pick": "A1",
+    "subject": "Council hearings Tue on school loan orders, tree committee",
+    "preheader": "Last week: School Committee approved $423,435 NRT bus contract"
   },
   "problems": [],
-  "subject": "School Committee approved $423,435 NRT bus contract",
-  "preheader": "Coming up: Planning Board Mon on car wash, cannabis business, 15 residential units",
+  "subject": "Council hearings Tue on school loan orders, tree committee",
+  "preheader": "Last week: School Committee approved $423,435 NRT bus contract",
   "pick": {
-    "id": "D1",
-    "kind": "decided",
-    "url": "/meetings/2026-12-02-school-committee/",
-    "board": "School Committee",
-    "date": "2026-12-02",
-    "day": "Wednesday",
+    "id": "A1",
+    "kind": "ahead",
+    "url": "/meetings/2026-12-08-city-council/",
+    "board": "City Council",
+    "date": "2026-12-08",
+    "day": "Tuesday",
+    "time": "18:30",
     "main_board": true,
-    "source": "recording",
-    "line": "",
-    "decisions": [
-      "approved: NRT bus contract, $423,435",
-      "approved: Full committee executive session on superintendent hiring",
-      "approved: City solicitor opinion on three- or four-zone school model",
-      "approved: Report on restraint training policies and practices",
-      "approved: Accept and expend allocated FY27 awards"
+    "hearing": true,
+    "line": "Public hearings on an urban forestry committee ordinance, three school loan orders, and two Boston Gas main replacements.",
+    "items": [
+      "Notice on remote and Zoom participation in meetings.",
+      "Recognition of Jill Davis.",
+      "Memo on auditor carryover vacation time for 2026.",
+      "Public hearing on ordinance to create an Urban Forestry (Tree) Committee."
     ]
   }
 }

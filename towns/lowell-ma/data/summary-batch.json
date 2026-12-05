@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01G297NLQeLUKwyKRWUs2oug",
-  "sent_at": "2026-12-05T09:09:56+00:00",
+  "id": "msgbatch_01Lyt8QSFGQyQ4sdWzaKgifn",
+  "sent_at": "2026-12-05T09:24:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-08",
-        "body": "City Council"
+      "source_hash": "0e9e9e331477eadb466e71902669ba95e0e065739cf4b9b094328d46a90dbcc7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "4109-202612041143",
-        "sha256": "04ebfd153b01fbaa4ef1cc045fd1b891e7174b6adfe29a3e882ff8bb0a3a6e74",
-        "file": "4109-202612041143.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12082026-4109"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "City Council Public Safety Subcommittee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Public Safety Subcommittee"
-      },
-      "doc": {
-        "id": "4116-202612040959",
-        "sha256": "c98f4dd35e741153cf215e5eedb3cd341ec39b599ee6c02b26d72e937a4397e8",
-        "file": "4116-202612040959.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12082026-4116"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Pollard Memorial Library Board of Trustees Meeting",
         "date": "2026-12-09",
@@ -56,53 +29,51 @@
       },
       "doc": {
         "id": "4118-202612041037",
-        "sha256": "26d885fa58b2c3dd7749e665e6e533bceb136f6bf060082f470e5a86ab278a2d",
-        "file": "4118-202612041037.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12092026-4118"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "b36a37603a573f005cc813ed570b3f0602f90559945153a6dba371b54c9d8a94",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Community Preservation Committee Meeting",
-        "date": "2026-12-03",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "youtube-sHFM5nnWcA4",
-        "sha256": "600e2e6978b362bdd50d21c20538106b8b8cf48378603cc2da652d72eaf35605"
+        "sha256": "26d885fa58b2c3dd7749e665e6e533bceb136f6bf060082f470e5a86ab278a2d"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
-      "kind": "recording",
+      "kind": "agenda",
       "older": false,
-      "source_hash": "553c85c86bade089b8caaae606f1ed9cc58bf823b9e4371ece4b80b098de41c7",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "93d1ab4ce04519e1e71115dfce8982611675c57db593dc8797c9af2271f756a9",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "License Commission Meeting",
-        "date": "2026-12-03",
-        "body": "License Commission"
+        "title": "City Council Meeting",
+        "date": "2026-12-08",
+        "body": "City Council"
       },
       "doc": {
-        "id": "youtube-dLdoP50PvcE",
-        "sha256": "72fb0a5cd8bf1c132fedd21aee1e957cef9c55e677ea33399d4edf47316c33ca"
+        "id": "4109-202612041143",
+        "sha256": "04ebfd153b01fbaa4ef1cc045fd1b891e7174b6adfe29a3e882ff8bb0a3a6e74"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8bd9bebe2158a5ac1bfc5b6a88750c4970636bac8822dfc17e7ddcd4a7cc0080",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Public Safety Subcommittee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Public Safety Subcommittee"
+      },
+      "doc": {
+        "id": "4116-202612040959",
+        "sha256": "c98f4dd35e741153cf215e5eedb3cd341ec39b599ee6c02b26d72e937a4397e8"
       }
     }
   ]
