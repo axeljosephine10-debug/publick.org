@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017xNZHw4ZJQ8tMVXBn7f7Kc",
-  "sent_at": "2026-12-05T09:18:58+00:00",
+  "id": "msgbatch_017G64R93FfU4nCzNTk43jsT",
+  "sent_at": "2026-12-05T09:30:07+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Charter Revision Commission Meeting (Live)",
-        "date": "2026-12-07",
-        "body": "Charter Revision Commission"
+      "source_hash": "44fa72711b8d8e275f5e1ee433c0fc95afe2cfec7c87dcb679cb84a7842605ce",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-10161",
-        "sha256": "fef96da2be72c380e886d03ce8c7ed2381dbd7506025b85137740581ba0455f9",
-        "file": "civicclerk-10161.pdf",
-        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10161,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-09",
@@ -39,16 +29,43 @@
       },
       "doc": {
         "id": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-1c884279",
-        "sha256": "1c884279f6000dd50c8c1b37bb11c5eb4bf664ed4c0674e3e159ac98767ed3b9",
-        "file": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-1c884279.pdf",
-        "source_url": "https://docs.google.com/document/d/1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc/edit?usp=sharing"
+        "sha256": "1c884279f6000dd50c8c1b37bb11c5eb4bf664ed4c0674e3e159ac98767ed3b9"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "minutes",
-      "version": 6,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "21d0c77d4f8a0d9df7562234e94064aae7e8445ef3412af5a1ba25428531bf6f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Charter Revision Commission Meeting (Live)",
+        "date": "2026-12-07",
+        "body": "Charter Revision Commission"
+      },
+      "doc": {
+        "id": "civicclerk-10161",
+        "sha256": "fef96da2be72c380e886d03ce8c7ed2381dbd7506025b85137740581ba0455f9"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "e734af1ab7e94aecd99343858e886ed5a31ae82d95a52341e0b0e020338c1ce2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-11-18",
@@ -56,31 +73,7 @@
       },
       "doc": {
         "id": "1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow-bb293cd8",
-        "sha256": "bb293cd8b29b9a899ec83f1c7cb18231f3480d0be0187a0813346d7ace511e0e",
-        "file": "1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow-bb293cd8.pdf",
-        "source_url": "https://docs.google.com/document/d/1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow/edit?usp=sharing"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "13ce96286da54beda050a1c6b10b6e68c5b9c8cef467d486ffdc1c11abc8b1ad",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Art Commission Meeting",
-        "date": "2026-12-10",
-        "body": "Public Art Commission"
-      },
-      "doc": {
-        "id": "civicclerk-10153",
-        "sha256": "a7374048d0173e6de63c37208ec95fa73befc2b26fb0334b7d871a49b6b4894e"
+        "sha256": "bb293cd8b29b9a899ec83f1c7cb18231f3480d0be0187a0813346d7ace511e0e"
       }
     }
   ]
