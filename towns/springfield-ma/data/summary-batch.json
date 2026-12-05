@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VAxYNCwq4EArD2a4uwuVg5",
-  "sent_at": "2026-12-04T09:48:56+00:00",
+  "id": "msgbatch_01Qi2m3a2KpEFy9jekYTwkmA",
+  "sent_at": "2026-12-05T09:21:37+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,118 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-12-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25850",
+        "sha256": "ce49e6ed3620130c483a51ff8ea2bcd8fb4d7793a5af1b9becc91fefbac9a770",
+        "file": "civicclerk-25850.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25850,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "License Commission Hearing \u2013 December 9, 2026",
+        "date": "2026-12-09",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25846",
+        "sha256": "c7334b1cea4b220258f438ccc36897a92447dbd81dc2de4c8eabe8dd685b2588",
+        "file": "civicclerk-25846.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25846,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "School Building Commission Meeting",
+        "date": "2026-12-09",
+        "body": "School Building Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25848",
+        "sha256": "1ec6c31e8acd4e7aa5a4d05ef16a821a8514f25ee7e86aeac36390a17b7c772e",
+        "file": "civicclerk-25848.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25848,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Building Commission Meeting",
+        "date": "2026-12-09",
+        "body": "School Building Commission"
+      },
+      "doc": {
+        "id": "civicclerk-25849",
+        "sha256": "195b231b3f4e0268a241d7e375f26a67841d7025a86df82d20c8e6802b8d77ef",
+        "file": "civicclerk-25849.pdf",
+        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25849,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Springfield School Committee - Special Meeting",
+        "date": "2026-11-12",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202612042123-4c5195ea",
+        "sha256": "4c5195eae09c3f456b630ac0cb6ae49c1d4297561f0ed1bab273dff1e9f58e83",
+        "file": "sharpschool-202612042123-4c5195ea.pdf",
+        "source_url": "https://www.springfieldpublicschools.com/common/pages/GetFile.ashx?key=orP2DqtC"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Springfield School Committee - Student Advisory Reps. (2) & Regular Meeting",
+        "date": "2026-11-12",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202612042123-791dcc1a",
+        "sha256": "791dcc1a74fa887bc8c1e44e31c3e5fc9504c51ce9ec01285e220aa102b1de0c",
+        "file": "sharpschool-202612042123-791dcc1a.pdf",
+        "source_url": "https://www.springfieldpublicschools.com/common/pages/GetFile.ashx?key=pLP2Dq1C"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6131ba3a3becbf36fc1639ebc96c039e0267fea904af86bfd14edf742fe41525",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -34,15 +136,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "12167a79dcf4ee53d0e67b9478b08fae783d789c5f689b24842b1a4c31ae4fd1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -56,15 +158,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6296607c18424d89c4208d942f0e8d12c054dd3736f8295c2d27bda3b4555af3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting 12/10/2026",
@@ -78,15 +180,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c9dcb8f949ee7b3feffe8ae2ab876d02f3259d1f92717362e225ab2133b5cc83",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "General Government Subcommittee",
@@ -102,35 +204,13 @@
       "custom_id": "tr-4",
       "type": "review",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "e1de0a1ccb8c9111ec56d3970c0c9857ea8b4e80c43d74f87830ee1b69f06e6e",
+      "source_hash": "966ba3c6cc07bed55b7dd8fc7cbfb5822abba5db56c91261b5c7018ec92c6c27",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee Meeting",
-        "date": "2026-12-07",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "civicclerk-25832",
-        "sha256": "05ad8e166791f917ef19e0f825afc2b12040cfd7a6813a9fb2547739de56d71e"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "966ba3c6cc07bed55b7dd8fc7cbfb5822abba5db56c91261b5c7018ec92c6c27",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Planning Board",
