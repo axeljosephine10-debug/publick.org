@@ -1,46 +1,46 @@
 {
   "town": "essex",
   "folder": "essex-ma",
-  "started_at": "2026-12-04T09:15:10+00:00",
-  "finished_at": "2026-12-04T09:17:46+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-05T09:10:49+00:00",
+  "finished_at": "2026-12-05T09:13:53+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 75.0
+      "seconds": 86.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 45.7
+      "seconds": 44.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.9
+      "seconds": 35.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 16.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.1
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "essex",
     "sources": "all",
-    "started_at": "2026-12-04T09:15:11+00:00",
+    "started_at": "2026-12-05T09:10:49+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 51.1,
+        "seconds": 61.0,
         "cadence": "continuous"
       },
       {
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.2,
+        "seconds": 8.5,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 10.8,
         "cadence": "continuous"
       },
       {
@@ -184,7 +184,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -297,7 +297,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:15:11-05:00",
+      "updated_at": "2026-12-05T04:10:50-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -394,18 +394,18 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:40:53+00:00",
-  "full_fetch_at": "2026-12-04T09:17:46+00:00",
-  "data_bytes": 1557341,
-  "data_bytes_added": 15889,
+  "full_fetch_at": "2026-12-05T09:13:53+00:00",
+  "data_bytes": 1560167,
+  "data_bytes_added": 4305,
   "activity": {
     "boards": 27,
     "meetings_by_date": {
       "2026-12-07": 4,
-      "2026-12-08": 3,
+      "2026-12-08": 4,
       "2026-12-09": 3,
       "2026-12-10": 2,
       "2026-12-11": 1,
-      "2026-12-14": 2,
+      "2026-12-14": 3,
       "2026-12-15": 1,
       "2026-12-16": 2,
       "2026-12-17": 1
@@ -423,8 +423,8 @@
     "vote_counts_left_out": 4
   },
   "recordings": {
-    "since": "2026-11-27",
-    "until": "2026-12-03",
+    "since": "2026-11-28",
+    "until": "2026-12-04",
     "held": 2,
     "next_day": 0,
     "steps": {
@@ -447,8 +447,8 @@
     ]
   },
   "documents": {
-    "since": "2026-09-05",
-    "until": "2026-12-03",
+    "since": "2026-09-06",
+    "until": "2026-12-04",
     "held": 94,
     "boards": 24,
     "counts": {
@@ -482,11 +482,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-05",
-    "until": "2026-12-03",
-    "held": 70,
-    "with_agenda": 63,
-    "share": 0.9,
+    "since": "2026-10-06",
+    "until": "2026-12-04",
+    "held": 69,
+    "with_agenda": 62,
+    "share": 0.899,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -497,7 +497,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-04T02:24:08-05:00",
+    "at": "2026-12-05T02:24:04-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-04T00:24:09-05:00"
@@ -509,7 +509,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 307,
+      "listed": 309,
       "baseline": 0,
       "rows": []
     }
@@ -542,7 +542,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T02:13:13+00:00",
-  "published_engine": "v1.120.0"
+  "count_errors": null
 }
