@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017G64R93FfU4nCzNTk43jsT",
-  "sent_at": "2026-12-05T09:30:07+00:00",
+  "id": "msgbatch_017zAd8BY39rXGVt62kRQzNp",
+  "sent_at": "2026-12-05T09:33:25+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "44fa72711b8d8e275f5e1ee433c0fc95afe2cfec7c87dcb679cb84a7842605ce",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "21d0c77d4f8a0d9df7562234e94064aae7e8445ef3412af5a1ba25428531bf6f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Charter Revision Commission Meeting (Live)",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e734af1ab7e94aecd99343858e886ed5a31ae82d95a52341e0b0e020338c1ce2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
