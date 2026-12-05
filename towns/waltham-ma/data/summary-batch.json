@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018h1DkVsNRFL5fTyKSRGAmF",
-  "sent_at": "2026-12-05T09:16:20+00:00",
+  "id": "msgbatch_01WdvSeqVjDTopzpwV7nRKgz",
+  "sent_at": "2026-12-05T09:56:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "4240e4adf08fd20ebdb3baa9acdf5e780bd4bfe39025015bef3f62201a72ee12",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-09",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q-a22b1129",
-        "sha256": "a22b11295a8f8e97111626eb9014ca40050c6aaeb23186669397c1a27bf07a78",
-        "file": "1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q-a22b1129.pdf",
-        "source_url": "https://drive.google.com/file/d/1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q/view?usp=sharing"
+        "sha256": "a22b11295a8f8e97111626eb9014ca40050c6aaeb23186669397c1a27bf07a78"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "e5a51fd50df047f254f5354eb31eea79bbd8d7d7ce9044fba3c692f522b26fd8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Disability Services Commission Meeting",
         "date": "2026-12-04",
@@ -39,9 +51,7 @@
       },
       "doc": {
         "id": "agendacenter-791",
-        "sha256": "d58908ceb77ecd76a5fa951b41ec1a717d2db3c641a7e98e45e89f341718d2d0",
-        "file": "agendacenter-791.pdf",
-        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Minutes/_12042026-791"
+        "sha256": "d58908ceb77ecd76a5fa951b41ec1a717d2db3c641a7e98e45e89f341718d2d0"
       }
     }
   ]
