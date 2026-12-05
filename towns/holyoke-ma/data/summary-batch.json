@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QqhBdq79TD5qRuPEdmyxgM",
-  "sent_at": "2026-12-04T09:42:08+00:00",
+  "id": "msgbatch_01HwAEmS93mt3J9D2ZRJ9kNc",
+  "sent_at": "2026-12-05T09:10:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,50 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "City Council Finance Committee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Finance Committee"
+      },
+      "doc": {
+        "id": "proudcity-50002-d18128ae",
+        "sha256": "d18128ae6a7ebb0e01dc590c07d0b3b0fb5540e3469ee76673b140de1b9a9f6a",
+        "file": "proudcity-50002-d18128ae.pdf",
+        "source_url": "https://www.holyoke.org/meetings/finance-committee-meeting-december-8-2026/"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Housing Authority Meeting",
+        "date": "2026-12-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "proudcity-51468-24c408a2",
+        "sha256": "24c408a2e975a81f5ebd98fd7e1b2363cc5d9b44827659827cbfed88ec5a1759",
+        "file": "proudcity-51468-24c408a2.pdf",
+        "source_url": "https://www.holyoke.org/meetings/holyoke-housing-authority-december-10-2026/"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7d33af8f1a742c8493da3c0f7c657820605345747b80138462af27a0e95d3d95",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Redevelopment Authority Meeting",
@@ -34,15 +68,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "20ba61f3cef0ef4cee652dc12e4815a69af879d21bffcf60b6d9297b6948b62e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Ordinance Committee Meeting",
@@ -56,15 +90,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e8037d25a931704db5f7209cf2c0e9e0823a0914b174b30f907552a8884cadc4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Public Works Commission Meeting",
