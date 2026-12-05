@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BsPTgYoUSbiu2GGGgPyHds",
-  "sent_at": "2026-12-05T09:12:02+00:00",
+  "id": "msgbatch_01MWWLyWsgzCQztW7AxGu5GT",
+  "sent_at": "2026-12-05T09:24:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Housing Authority Meeting",
-        "date": "2026-12-08",
-        "body": "Housing Authority"
+      "source_hash": "9d67566f40cc80cc444645c83d284e5570883ad46a14d6fb10e35deae92995c1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "2118",
-        "sha256": "0ca060b603da340b80d2ff9389fd24f9d0e9452402f4cad8fe052c672ef689d9",
-        "file": "2118.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12082026-2118"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Board of Library Trustees Meeting",
         "date": "2026-12-14",
@@ -39,9 +29,29 @@
       },
       "doc": {
         "id": "2119",
-        "sha256": "a6275231ef8caf775ac8a4cfb3a74a89a1287a7428af8aea759e2ce604513709",
-        "file": "2119.pdf",
-        "source_url": "https://www.essexma.org/AgendaCenter/ViewFile/Agenda/_12142026-2119"
+        "sha256": "a6275231ef8caf775ac8a4cfb3a74a89a1287a7428af8aea759e2ce604513709"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "98ffc56bb0ee3332b99270cc478e4ff1e7d3f8a784fc63692890f6ec3fc54a3c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Housing Authority Meeting",
+        "date": "2026-12-08",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "2118",
+        "sha256": "0ca060b603da340b80d2ff9389fd24f9d0e9452402f4cad8fe052c672ef689d9"
       }
     }
   ]
