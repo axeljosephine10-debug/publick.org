@@ -1,46 +1,46 @@
 {
   "town": "beverly",
   "folder": "beverly-ma",
-  "started_at": "2026-12-05T09:09:15+00:00",
-  "finished_at": "2026-12-05T09:13:59+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-06T09:19:43+00:00",
+  "finished_at": "2026-12-06T09:24:42+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 69.1
+      "seconds": 51.8
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 140.9
+      "seconds": 144.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 35.9
+      "seconds": 48.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.6
+      "seconds": 52.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "beverly",
     "sources": "all",
-    "started_at": "2026-12-05T09:09:15+00:00",
+    "started_at": "2026-12-06T09:19:43+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 36.8,
+        "seconds": 32.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.1,
+        "seconds": 14.2,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 12.5,
+        "seconds": 2.1,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -190,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -208,7 +208,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -217,14 +217,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -257,7 +257,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T04:09:15-05:00",
+      "updated_at": "2026-12-06T04:19:44-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,10 +383,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T10:24:35+00:00",
-  "full_fetch_at": "2026-12-05T09:13:59+00:00",
-  "data_bytes": 4827086,
-  "data_bytes_added": 6426,
+  "last_good_at": "2026-12-06T09:24:42+00:00",
+  "full_fetch_at": "2026-12-06T09:24:42+00:00",
+  "data_bytes": 4834783,
+  "data_bytes_added": 1,
   "activity": {
     "boards": 57,
     "meetings_by_date": {
@@ -400,8 +400,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 240,
-    "ok": 230,
+    "summaries": 242,
+    "ok": 232,
     "failed": 4,
     "weak": 5,
     "unchecked": 1,
@@ -411,8 +411,8 @@
     "vote_counts_left_out": 13
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -429,13 +429,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 137,
     "boards": 48,
     "counts": {
       "no_documents": 4,
-      "no_minutes": 10,
+      "no_minutes": 14,
       "pairs": 1,
       "beside": 0
     },
@@ -475,6 +475,10 @@
         "meetings": 2
       },
       {
+        "board": "Commission on Disabilities",
+        "meetings": 2
+      },
+      {
         "board": "Contributory Retirement Board",
         "meetings": 2
       },
@@ -483,7 +487,15 @@
         "meetings": 2
       },
       {
+        "board": "Economic & Community Development Council",
+        "meetings": 2
+      },
+      {
         "board": "Harbor Management Authority",
+        "meetings": 2
+      },
+      {
+        "board": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District",
         "meetings": 2
       },
       {
@@ -496,6 +508,10 @@
       },
       {
         "board": "South Essex Sewerage Board",
+        "meetings": 2
+      },
+      {
+        "board": "Veterans Advisory Committee",
         "meetings": 2
       }
     ],
@@ -511,11 +527,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 79,
-    "with_agenda": 77,
-    "share": 0.975,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 76,
+    "with_agenda": 74,
+    "share": 0.974,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -526,7 +542,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:24:31-05:00",
+    "at": "2026-12-06T02:24:14-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T12:30:00-05:00"
@@ -548,11 +564,11 @@
     }
   },
   "agenda_actions": {
-    "agendas": 15,
+    "agendas": 16,
     "given": 50,
     "taken_away": 9,
     "grouped": 3,
-    "counted": 10,
+    "counted": 11,
     "one_action": 1,
     "shown": {
       "vote": 2,
@@ -575,7 +591,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:24:35+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
