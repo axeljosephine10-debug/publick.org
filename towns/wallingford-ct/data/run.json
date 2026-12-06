@@ -1,46 +1,46 @@
 {
   "town": "wallingford",
   "folder": "wallingford-ct",
-  "started_at": "2026-12-05T09:07:16+00:00",
-  "finished_at": "2026-12-05T09:09:26+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-06T09:09:13+00:00",
+  "finished_at": "2026-12-06T09:11:15+00:00",
+  "engine": "v1.120.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 31.7
+      "seconds": 21.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 54.5
+      "seconds": 53.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 33.0
+      "seconds": 30.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 15.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "wallingford",
     "sources": "all",
-    "started_at": "2026-12-05T09:07:16+00:00",
+    "started_at": "2026-12-06T09:09:13+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.1,
+        "seconds": 8.7,
         "cadence": "continuous"
       },
       {
@@ -165,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.0,
+        "seconds": 8.3,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 30 days"
+        "skipped": "checked 2 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -192,7 +192,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -201,7 +201,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -210,7 +210,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -219,7 +219,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -296,7 +296,7 @@
     {
       "label": "Meetings (town website)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T04:07:17-05:00",
+      "updated_at": "2026-12-06T04:09:13-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -393,9 +393,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-01T17:31:47+00:00",
-  "full_fetch_at": "2026-12-05T09:09:26+00:00",
-  "data_bytes": 2916444,
-  "data_bytes_added": 1332,
+  "full_fetch_at": "2026-12-06T09:11:15+00:00",
+  "data_bytes": 2916528,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
@@ -420,8 +420,8 @@
     "vote_counts_left_out": 149
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -438,8 +438,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 71,
     "boards": 23,
     "counts": {
@@ -456,10 +456,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 48,
-    "with_agenda": 48,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 46,
+    "with_agenda": 46,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -471,7 +471,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:24:10-05:00",
+    "at": "2026-12-06T02:24:09-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-03T12:24:13-05:00"
@@ -509,7 +509,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:32:07+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
