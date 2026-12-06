@@ -1,54 +1,54 @@
 {
   "town": "methuen",
   "folder": "methuen-ma",
-  "started_at": "2026-12-05T09:50:12+00:00",
-  "finished_at": "2026-12-05T10:02:23+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-06T09:18:17+00:00",
+  "finished_at": "2026-12-06T09:23:55+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 575.3
+      "seconds": 206.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 62.4
+      "seconds": 58.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 61.1
+      "seconds": 44.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 28.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "methuen",
     "sources": "all",
-    "started_at": "2026-12-05T09:50:13+00:00",
+    "started_at": "2026-12-06T09:18:17+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "exited with status 1",
-        "seconds": 500.9,
+        "error": null,
+        "seconds": 45.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.methuen.k12.ma.us/school-community/meetings-documents; exited with status 1",
-        "seconds": 0.9,
+        "seconds": 0.8,
         "browser_check": [
           "https://www.methuen.k12.ma.us/school-community/meetings-documents"
         ],
@@ -165,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.9,
+        "seconds": 6.9,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.9,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -192,7 +192,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -201,7 +201,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 23 days ago; checked every 30 days"
+        "skipped": "checked 24 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -210,22 +210,23 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 23 days ago; checked every 30 days"
+        "skipped": "checked 24 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 26.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -233,7 +234,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -247,10 +248,13 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.4,
+        "error": "answered with a browser check: https://www.methuen.k12.ma.us/school-community/directory",
+        "seconds": 4.4,
+        "browser_check": [
+          "https://www.methuen.k12.ma.us/school-community/directory"
+        ],
         "cadence": "continuous"
       },
       {
@@ -258,7 +262,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -266,7 +270,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.0,
+        "seconds": 143.9,
         "cadence": "continuous"
       },
       {
@@ -283,7 +287,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.2,
         "cadence": "continuous"
       }
     ]
@@ -293,7 +297,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:30:38-05:00",
+      "updated_at": "2026-12-06T04:18:17-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -307,14 +311,14 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-05T04:59:37-05:00",
+      "updated_at": "2026-12-06T04:19:19-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-05T04:59:46-05:00",
+      "updated_at": "2026-12-06T04:21:43-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -404,9 +408,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:54:34+00:00",
-  "full_fetch_at": "2026-12-05T10:02:23+00:00",
-  "data_bytes": 5852918,
-  "data_bytes_added": 3435458,
+  "full_fetch_at": "2026-12-06T09:23:55+00:00",
+  "data_bytes": 5858036,
+  "data_bytes_added": 3439533,
   "activity": {
     "boards": 27,
     "meetings_by_date": {
@@ -429,8 +433,8 @@
     "vote_counts_left_out": 38
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -447,13 +451,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 71,
     "boards": 18,
     "counts": {
       "no_documents": 1,
-      "no_minutes": 3,
+      "no_minutes": 4,
       "pairs": 0,
       "beside": 0
     },
@@ -473,6 +477,10 @@
         "meetings": 4
       },
       {
+        "board": "Historic District Commission",
+        "meetings": 2
+      },
+      {
         "board": "Methuen Housing Authority",
         "meetings": 2
       }
@@ -483,8 +491,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
+    "since": "2026-10-07",
+    "until": "2026-12-05",
     "held": 45,
     "with_agenda": 40,
     "share": 0.889,
@@ -503,19 +511,19 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T04:25:38-05:00",
+    "at": "2026-12-06T02:25:25-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T04:26:55-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-29T04:14:54-05:00",
+    "checked_at": "2026-12-06T04:19:14-05:00",
     "leads": []
   },
   "filed_by_title": {
     "Agenda Center": {
       "count": 1,
-      "listed": 187,
+      "listed": 188,
       "baseline": 1,
       "rows": [
         "agendacenter-1176 (2026-11-09): City Council -> City Council Workshop"
@@ -550,7 +558,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:28:27+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
