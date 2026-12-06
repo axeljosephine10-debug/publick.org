@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017zAd8BY39rXGVt62kRQzNp",
-  "sent_at": "2026-12-05T09:33:25+00:00",
+  "id": "msgbatch_01R3ouCyRhNB9kYskAvyXSaN",
+  "sent_at": "2026-12-06T09:14:24+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,105 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 9,
       "older": false,
-      "source_hash": "44fa72711b8d8e275f5e1ee433c0fc95afe2cfec7c87dcb679cb84a7842605ce",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Beach Management Ad-Hoc Task Force",
+        "date": "2026-12-08",
+        "body": "Beach Management Ad-Hoc Task Force"
       },
+      "doc": {
+        "id": "civicclerk-10163",
+        "sha256": "7baa29751bbdeaa083c97a2ce51dcc61ac06d4e29163e3d047f5de876d79f734",
+        "file": "civicclerk-10163.pdf",
+        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10163,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-09",
         "body": "School Committee"
       },
       "doc": {
-        "id": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-1c884279",
-        "sha256": "1c884279f6000dd50c8c1b37bb11c5eb4bf664ed4c0674e3e159ac98767ed3b9"
+        "id": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-8cef1c14",
+        "sha256": "8cef1c14c9dba3582885808b1dc6592dbc65aabd0bbdf383ad491469d28822db",
+        "file": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-8cef1c14.pdf",
+        "source_url": "https://docs.google.com/document/d/1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc/edit?usp=sharing"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "21d0c77d4f8a0d9df7562234e94064aae7e8445ef3412af5a1ba25428531bf6f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Charter Revision Commission Meeting (Live)",
-        "date": "2026-12-07",
-        "body": "Charter Revision Commission"
-      },
-      "doc": {
-        "id": "civicclerk-10161",
-        "sha256": "fef96da2be72c380e886d03ce8c7ed2381dbd7506025b85137740581ba0455f9"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-2",
       "kind": "minutes",
+      "version": 6,
       "older": false,
-      "source_hash": "e734af1ab7e94aecd99343858e886ed5a31ae82d95a52341e0b0e020338c1ce2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-11-18",
         "body": "School Committee"
       },
       "doc": {
-        "id": "1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow-bb293cd8",
-        "sha256": "bb293cd8b29b9a899ec83f1c7cb18231f3480d0be0187a0813346d7ace511e0e"
+        "id": "1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow-842c98a5",
+        "sha256": "842c98a5941bc688e2a5e034f1374e363f219811621570d789fc797272ab5236",
+        "file": "1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow-842c98a5.pdf",
+        "source_url": "https://docs.google.com/document/d/1weC9MiVF9Ds82G9xw1gSXXlJ-RKtOka-qcvJk5b4sow/edit?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-11-10",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1NRaifC-xCMcU9GdQP_fGLSsmqEm_20Isz-dICMj-WR8-6d8363c5",
+        "sha256": "6d8363c58163f06e53ca3fc3331a265c25394d5702866858caa4a351cdcbc3bc",
+        "file": "1NRaifC-xCMcU9GdQP_fGLSsmqEm_20Isz-dICMj-WR8-6d8363c5.pdf",
+        "source_url": "https://docs.google.com/document/d/1NRaifC-xCMcU9GdQP_fGLSsmqEm_20Isz-dICMj-WR8/edit?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-28",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1wUTT4cj_c0YATcDorZbaWW6PDM6GqoHxlc1Jfmsfj-E-6ef32365",
+        "sha256": "6ef32365508e22c859e150271264d170c47ae224bf1e44d37230965be4ab128c",
+        "file": "1wUTT4cj_c0YATcDorZbaWW6PDM6GqoHxlc1Jfmsfj-E-6ef32365.pdf",
+        "source_url": "https://docs.google.com/document/d/1wUTT4cj_c0YATcDorZbaWW6PDM6GqoHxlc1Jfmsfj-E/edit?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-10-14",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1-uf2MAr6ws2QPubxCMIGVkvbMayjn9xIAt2AwTYSBic-378f72d8",
+        "sha256": "378f72d8834be69dd5d1e943e4acf24c81307a79b564d8fd6267c16006e2d9c8",
+        "file": "1-uf2MAr6ws2QPubxCMIGVkvbMayjn9xIAt2AwTYSBic-378f72d8.pdf",
+        "source_url": "https://docs.google.com/document/d/1-uf2MAr6ws2QPubxCMIGVkvbMayjn9xIAt2AwTYSBic/edit?usp=sharing"
       }
     }
   ]
