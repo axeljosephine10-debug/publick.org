@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01S188ycMAu1izyFMUmAvYLB",
-  "sent_at": "2026-12-06T09:23:33+00:00",
+  "id": "msgbatch_016cruNJvPTndVWGncooBbSe",
+  "sent_at": "2026-12-06T09:32:18+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6d706b510799d62b0f2c68fa533b486ed579cdb23bb29c20688a8b3ff63baa34",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem Housing Authority Regular Board of Directors Meeting",
@@ -30,28 +30,6 @@
       "doc": {
         "id": "8557-202612040943",
         "sha256": "6466f4ed6e7bc38abe67a1acfe2ab1b0da34b1047d7736b9cdd07503bf7c72e2"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "cf699d35b4246ed218ba08bad61f06a525fa0be1d280138859fb10cdc24d01ba",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zero Waste Salem November Committee Meeting",
-        "date": "2026-11-03",
-        "body": "Zero Waste Salem"
-      },
-      "doc": {
-        "id": "agendacenter-8493",
-        "sha256": "d62d064e0f3377dc61a7c0eb94a3f6193acf07d7e7b60dab855053367df32387"
       }
     }
   ]
