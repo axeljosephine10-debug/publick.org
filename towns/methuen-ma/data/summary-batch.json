@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01FERLekMM97hDBEPS4eKWDJ",
-  "sent_at": "2026-12-06T09:19:11+00:00",
+  "id": "msgbatch_015aN1Cqj28qQuLLgG3bYMrM",
+  "sent_at": "2026-12-06T09:29:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "a63551786e84f83808f4f8345e2c8f1fbbc835bd1b5aed8445b822a2d1983efe",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Licensing Board Meeting",
         "date": "2026-12-09",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "1196",
-        "sha256": "6fbda4c138c2beff388e1694847df8522c456ad709da21f5865415b212b79f53",
-        "file": "1196.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12092026-1196"
+        "sha256": "6fbda4c138c2beff388e1694847df8522c456ad709da21f5865415b212b79f53"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "0b5f226790881f4c6e3f3ff091a5ccc50b51fdcd34435bbeeffe58a00ea64f3d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-11-19",
@@ -39,9 +51,7 @@
       },
       "doc": {
         "id": "agendacenter-1187",
-        "sha256": "b13a3ebc1471d379041cebd6b1812a1840d8b6181ac3353b311b82f928236f71",
-        "file": "agendacenter-1187.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Minutes/_11192026-1187"
+        "sha256": "b13a3ebc1471d379041cebd6b1812a1840d8b6181ac3353b311b82f928236f71"
       }
     }
   ]
