@@ -4,11 +4,11 @@
   "decisions": [
     "Se aprobaron los registros de la reunión del 10 de noviembre de 2026, preparados por la secretaría.",
     "Se aprobó la agenda de consentimiento (consent agenda) de renovaciones rutinarias de licencias y solicitudes, por votación por voz unánime.",
-    "Se recibió y archivó un informe de actividad del Departamento de Policía de Pawtucket sobre Wendy's Properties en 120 Broad Street.",
+    "Se archivó un informe de actividad del Departamento de Policía de Pawtucket sobre Wendy's Properties en 120 Broad Street.",
     "Se negó la solicitud de Wendy's para permanecer abierto hasta las 4:00 a. m., por votación por voz unánime.",
     "Se aprobó la renovación de la licencia Clase A para Stateline Wine & Spirits en 880 Central Ave., del 2 de diciembre de 2026 al 1 de diciembre de 2027, por votación por voz unánime.",
     "Se aprobó una nueva licencia Clase B de venta de comidas (victualler) para Mornin Sunshine Café en 176 Columbus Avenue, por votación por voz unánime.",
-    "Se aprobó una nueva licencia Victualling House First Class para Mornin Sunshine Café en 176 Columbus Avenue, por votación por voz unánime.",
+    "Se aprobó una nueva licencia de venta de comidas (victualling license) de Primera Clase para Mornin Sunshine Café en 176 Columbus Avenue, por votación por voz unánime.",
     "Se aprobó una solicitud de entretenimiento y Clase F-1 para una fiesta con comida y alcohol en 120 High Street el 26 de diciembre de 2026, por votación por voz unánime."
   ],
   "decision_titles": [
@@ -18,7 +18,7 @@
     "Wendy's en 23 Mason Street abierto hasta las 4:00 a. m.",
     "Renovación Clase A para Stateline Wine & Spirits, 880 Central Ave.",
     "Licencia Clase B para Mornin Sunshine Café, 176 Columbus Avenue",
-    "Licencia Victualling House First Class, 176 Columbus Avenue",
+    "Licencia de venta de comidas de Primera Clase, 176 Columbus Avenue",
     "Fiesta con comida y alcohol en 120 High Street"
   ],
   "language": "es",
@@ -26,12 +26,12 @@
   "source_sha256": "54c2c8dc3a434c440119634e3ba060f27c43195af1280efa8b4a77bc261af3c8",
   "source_hash": "03af7206ed8bd0c769aba1cd4863781700ba01207b50843cf04e5a7d790c0025",
   "check": "ok",
-  "review": "decisions 3: English says \"Filed\" a report. The translation says \"recibió y archivó\" (received and filed), which adds \"received\". The term \"receive and file\" is a defined civic term, but the English only says filed, so the meaning is slightly changed.; decisions 7: The license name \"Victualling House First Class\" is left in English with no Spanish rendering. The required term \"victualling license\" = \"licencia de venta de comidas (victualling license)\" is not used, so a Spanish reader gets an English phrase in a Spanish sentence.; decision_titles 7: \"Victualling House First Class\" is left in English. It should use \"licencia de venta de comidas\" with the English in parentheses, not an English phrase in the Spanish text.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "0b2a00eb9a8ad93a",
-  "generated_at": "2026-12-05T04:29:26-05:00",
+  "generated_at": "2026-12-06T04:19:55-05:00",
   "reviewed": [
     "001689c2f3601532",
     "02b5fb3ce34c51d0",
