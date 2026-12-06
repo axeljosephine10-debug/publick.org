@@ -22,10 +22,24 @@
   "source_sha256": "000b40786742961fa3c1f7f5cff68de5adaec1b863449b3139995342c559049c",
   "source_hash": "bff68d28be511b84cdf552f8e737ec5c47f9c66f7aa1fb16fe9901c576d85ada",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decisions 5: 'sewer abatements' is translated as 'reducciones de alcantarillado'. The required term for abatement is 'reducción de impuestos' (abatement), and the English term in parentheses should appear the first time it comes up. 'abatement' is missing in this text, and the consent agenda already uses the first parenthetical, so 'reducciones de impuestos' is needed for sewer abatements.; decision_titles 5: 'sewer abatements' is translated as 'reducciones de alcantarillado' instead of the required 'reducciones de impuestos' (abatement). Also 'Agenda de consentimiento' lacks '(consent agenda)', but that is only needed on first use in each text.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-06T04:08:09-05:00"
+  "generated_at": "2026-12-06T04:16:44-05:00",
+  "reviewed": [
+    "247b4dbb2d1aac04",
+    "271b2009dd545ea6",
+    "295d3511cc4b1870",
+    "304b8c2f754a09af",
+    "5b3ebdda24c688ae",
+    "9a8f6fbf98e48160",
+    "b4a56d612f069dbe",
+    "d00e7bce7d2144c1",
+    "d8a83ba266e40d2e",
+    "e5c60b3f2711e20f",
+    "ebed573aca8cbad0",
+    "fe9110f6091e9fce"
+  ]
 }
