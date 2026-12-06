@@ -1,46 +1,46 @@
 {
   "town": "portland",
   "folder": "portland-me",
-  "started_at": "2026-12-05T09:15:09+00:00",
-  "finished_at": "2026-12-05T09:19:27+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-06T09:16:29+00:00",
+  "finished_at": "2026-12-06T09:22:13+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 100.0
+      "seconds": 104.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 70.2
+      "seconds": 70.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 68.9
+      "seconds": 87.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.0
+      "seconds": 80.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "portland",
     "sources": "all",
-    "started_at": "2026-12-05T09:15:09+00:00",
+    "started_at": "2026-12-06T09:16:29+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 33.6,
+        "seconds": 34.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -91,7 +91,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 36.5,
+        "seconds": 36.6,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.7,
+        "seconds": 14.7,
         "cadence": "continuous"
       },
       {
@@ -178,7 +178,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -188,7 +188,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -197,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 23 days ago; checked every 30 days"
+        "skipped": "checked 24 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -206,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -215,7 +215,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -247,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -255,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -263,7 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.8,
+        "seconds": 9.4,
         "cadence": "continuous"
       },
       {
@@ -280,7 +280,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 4.1,
+        "seconds": 4.9,
         "cadence": "continuous"
       }
     ]
@@ -290,28 +290,28 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T04:15:09-05:00",
+      "updated_at": "2026-12-06T04:16:29-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Board of Public Education meetings (Diligent Community)",
       "file": "meetings/diligent_status.json",
-      "updated_at": "2026-12-05T04:15:43-05:00",
+      "updated_at": "2026-12-06T04:17:04-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-05T04:16:35-05:00",
+      "updated_at": "2026-12-06T04:17:59-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-05T04:16:45-05:00",
+      "updated_at": "2026-12-06T04:18:08-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -388,10 +388,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T10:29:59+00:00",
-  "full_fetch_at": "2026-12-05T09:19:27+00:00",
-  "data_bytes": 13977675,
-  "data_bytes_added": 11367688,
+  "last_good_at": "2026-12-06T09:22:13+00:00",
+  "full_fetch_at": "2026-12-06T09:22:13+00:00",
+  "data_bytes": 13994376,
+  "data_bytes_added": 11378289,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
@@ -417,8 +417,8 @@
     "vote_counts_left_out": 61
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -435,13 +435,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 124,
     "boards": 35,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 17,
+      "no_minutes": 18,
       "pairs": 0,
       "beside": 1
     },
@@ -469,6 +469,10 @@
       },
       {
         "board": "Board of Public Education Policy Committee",
+        "meetings": 2
+      },
+      {
+        "board": "City Council Finance Committee",
         "meetings": 2
       },
       {
@@ -528,11 +532,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 79,
-    "with_agenda": 77,
-    "share": 0.975,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 77,
+    "with_agenda": 75,
+    "share": 0.974,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -543,7 +547,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:26:01-05:00",
+    "at": "2026-12-06T02:25:52-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-04T00:27:34-05:00"
@@ -591,7 +595,5 @@
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:29:59+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
