@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015h6w4KMph4orGwLbRv9PZv",
-  "sent_at": "2026-12-06T09:30:01+00:00",
+  "id": "msgbatch_01LDPCuBkrvKtRLMrU2o7J4e",
+  "sent_at": "2026-12-06T09:33:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "618ca33423dbe2983648a086ff08103e836d9e511933f3e7d035399951a07100",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Golf Course Advisory Committee Meeting",
         "date": "2026-12-10",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "9791",
-        "sha256": "d31afd6bcccf3cf5dc62c31e95c3a7a7c9a5cb9c5c6884de6fc82b8a50e0900b",
-        "file": "9791.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9791"
+        "sha256": "d31afd6bcccf3cf5dc62c31e95c3a7a7c9a5cb9c5c6884de6fc82b8a50e0900b"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "62fac95801dc1bd9009c0940b96a9a3343d4aa4aa3cf5fcaee1841a59e52d973",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Transportation Policy Advisory Committee",
         "date": "2026-12-03",
@@ -39,9 +51,7 @@
       },
       "doc": {
         "id": "9790",
-        "sha256": "1bec156bff499a41c0f71885ac4b0cce8f3341657e6184163071543dd1427c48",
-        "file": "9790.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9790"
+        "sha256": "1bec156bff499a41c0f71885ac4b0cce8f3341657e6184163071543dd1427c48"
       }
     }
   ]
