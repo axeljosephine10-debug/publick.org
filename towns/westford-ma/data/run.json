@@ -1,46 +1,46 @@
 {
   "town": "westford",
   "folder": "westford-ma",
-  "started_at": "2026-12-05T20:34:19+00:00",
-  "finished_at": "2026-12-05T20:36:12+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-06T09:17:49+00:00",
+  "finished_at": "2026-12-06T09:20:49+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 49.8
+      "seconds": 37.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 33.7
+      "seconds": 35.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 25.5
+      "seconds": 42.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.5
+      "seconds": 62.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 1.2
     }
   ],
   "update": {
     "town": "westford",
     "sources": "all",
-    "started_at": "2026-12-05T20:34:20+00:00",
+    "started_at": "2026-12-06T09:17:50+00:00",
     "ok": true,
     "steps": [
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.6,
+        "seconds": 7.1,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.9,
+        "seconds": 2.0,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -190,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 30 days"
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -208,7 +208,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 30 days"
+        "skipped": "checked 1 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -217,14 +217,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -257,7 +257,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (town calendar and Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T15:34:20-05:00",
+      "updated_at": "2026-12-06T04:17:50-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,10 +383,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T20:36:12+00:00",
-  "full_fetch_at": "2026-12-05T20:36:12+00:00",
-  "data_bytes": 1411290,
-  "data_bytes_added": 1121,
+  "last_good_at": "2026-12-06T09:20:49+00:00",
+  "full_fetch_at": "2026-12-06T09:20:49+00:00",
+  "data_bytes": 1412230,
+  "data_bytes_added": 1027,
   "activity": {
     "boards": 62,
     "meetings_by_date": {
@@ -410,8 +410,8 @@
     "vote_counts_left_out": 39
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -428,13 +428,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 158,
     "boards": 53,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 13,
+      "no_minutes": 14,
       "pairs": 0,
       "beside": 0
     },
@@ -477,6 +477,10 @@
         "meetings": 2
       },
       {
+        "board": "Lowell Regional Transit Authority Advisory Board",
+        "meetings": 2
+      },
+      {
         "board": "Pedestrian Safety Committee",
         "meetings": 2
       },
@@ -499,10 +503,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 96,
-    "with_agenda": 96,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 95,
+    "with_agenda": 95,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
