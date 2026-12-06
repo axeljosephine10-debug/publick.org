@@ -19,10 +19,25 @@
   "source_sha256": "c716b9f32d8c53fc4d3a9b9131f8ccd280c7b0d80600bfdec0a2eb17f0fcc9c4",
   "source_hash": "7c9980567fa6a397aec5a3aa1dd85c0698b87bc1a68697b67e9966f736edf200",
   "check": "items 10: Upcoming not in the translation",
-  "review": "not reviewed: the check failed",
+  "review": "items 6: The English says \"Project grant\" (Massachusetts Public Library Construction Project). The translation renders it as \"Programa de Construcción\", a program, which changes the name.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T21:35:27-05:00"
+  "generated_at": "2026-12-06T04:29:38-05:00",
+  "review_retries": 1,
+  "reviewed": [
+    "03acf44ab16004a4",
+    "2216d31040ff1167",
+    "336913102bc4e48e",
+    "479a7f15c75a69b7",
+    "57b8ac7b82535191",
+    "7c09f5392270353a",
+    "9f5b8783e774d086",
+    "c422fc5d41a117ba",
+    "c5753d470e789fb9",
+    "df3b0b94e18ae41e",
+    "e4b2cb32fcfe381e",
+    "fd06c06ee0ccd20e"
+  ]
 }
