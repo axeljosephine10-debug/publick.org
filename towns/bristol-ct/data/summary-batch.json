@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Nn4cmDzdP7P9S3ri9D5Yc8",
-  "sent_at": "2026-12-05T09:35:01+00:00",
+  "id": "msgbatch_01ARZG1Axa32izrctAEkEW4q",
+  "sent_at": "2026-12-06T09:17:06+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3d01f0f788e2a7ede42267185e2e6a0b8940b400cfff169313f24eecefc457a6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education Policy Committee Meeting",
