@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EW8hPVZx3GsMaUQPzahE2g",
-  "sent_at": "2026-12-05T09:40:32+00:00",
+  "id": "msgbatch_01S188ycMAu1izyFMUmAvYLB",
+  "sent_at": "2026-12-06T09:23:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6d706b510799d62b0f2c68fa533b486ed579cdb23bb29c20688a8b3ff63baa34",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Salem Housing Authority Regular Board of Directors Meeting",
@@ -38,33 +38,11 @@
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "c691744067cf5ab7dbbb9dd7e1b39da2ade5772fb7cf9c156b124c46ecfb66ac",
+      "source_hash": "cf699d35b4246ed218ba08bad61f06a525fa0be1d280138859fb10cdc24d01ba",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Trust Fund Commissioners Meeting",
-        "date": "2026-11-12",
-        "body": "Board of Trust Fund Commissioners"
-      },
-      "doc": {
-        "id": "agendacenter-8486",
-        "sha256": "200a80eb28176212450c77e55eecee425f18454d752560832bae2538990ad15f"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "cf699d35b4246ed218ba08bad61f06a525fa0be1d280138859fb10cdc24d01ba",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Zero Waste Salem November Committee Meeting",
@@ -74,28 +52,6 @@
       "doc": {
         "id": "agendacenter-8493",
         "sha256": "d62d064e0f3377dc61a7c0eb94a3f6193acf07d7e7b60dab855053367df32387"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "9c81d8f46e1b5d81a3229c0059d8c6d7e2db051d994c7285cd4d66470aa5d6d8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zero Waste Salem Committee Meeting",
-        "date": "2026-10-06",
-        "body": "Zero Waste Salem"
-      },
-      "doc": {
-        "id": "agendacenter-8445",
-        "sha256": "fe9490adc416a0d2072f341128c87615b0c10372b733a47370749a1d15bc3ae4"
       }
     }
   ]
