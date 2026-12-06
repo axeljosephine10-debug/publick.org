@@ -2,13 +2,6 @@
   "method": "api",
   "months": [
     {
-      "month": 8,
-      "preliminary": false,
-      "rate": 1.5,
-      "state_rate": 2.0,
-      "year": 2023
-    },
-    {
       "month": 9,
       "preliminary": false,
       "rate": 1.7,
@@ -255,9 +248,16 @@
     },
     {
       "month": 9,
-      "preliminary": true,
-      "rate": 1.9,
+      "preliminary": false,
+      "rate": 2.0,
       "state_rate": 2.6,
+      "year": 2026
+    },
+    {
+      "month": 10,
+      "preliminary": true,
+      "rate": 1.7,
+      "state_rate": 2.0,
       "year": 2026
     }
   ],
@@ -265,5 +265,5 @@
   "series_id": "LAUCT506617500000003",
   "source": "U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics",
   "source_url": "https://data.bls.gov/timeseries/LAUCT506617500000003",
-  "updated_at": "2026-11-29T04:11:27-05:00"
+  "updated_at": "2026-12-06T04:08:10-05:00"
 }

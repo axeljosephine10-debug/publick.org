@@ -1,8 +1,8 @@
 {
   "town": "south-burlington",
   "folder": "south-burlington-vt",
-  "started_at": "2026-12-05T09:10:14+00:00",
-  "finished_at": "2026-12-05T09:13:17+00:00",
+  "started_at": "2026-12-06T09:07:04+00:00",
+  "finished_at": "2026-12-06T09:09:34+00:00",
   "engine": "v1.120.1",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 83.8
+      "seconds": 67.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 43.0
+      "seconds": 40.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 24.5
+      "seconds": 28.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.3
+      "seconds": 12.5
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "south-burlington",
     "sources": "all",
-    "started_at": "2026-12-05T09:10:14+00:00",
+    "started_at": "2026-12-06T09:07:04+00:00",
     "ok": true,
     "steps": [
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.5,
+        "seconds": 6.1,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.6,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -180,16 +180,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 0.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -216,14 +215,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -256,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -293,14 +292,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T04:10:14-05:00",
+      "updated_at": "2026-12-06T04:07:05-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-05T04:11:11-05:00",
+      "updated_at": "2026-12-06T04:08:01-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -343,13 +342,13 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-11-29T04:11:27-05:00",
+      "updated_at": "2026-12-06T04:08:10-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
@@ -389,10 +388,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T10:30:53+00:00",
-  "full_fetch_at": "2026-12-05T09:13:17+00:00",
-  "data_bytes": 2125925,
-  "data_bytes_added": 2271,
+  "last_good_at": "2026-12-06T09:09:34+00:00",
+  "full_fetch_at": "2026-12-06T09:09:34+00:00",
+  "data_bytes": 2125952,
+  "data_bytes_added": 3,
   "activity": {
     "boards": 25,
     "meetings_by_date": {
@@ -417,8 +416,8 @@
     "vote_counts_left_out": 3
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -435,8 +434,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 67,
     "boards": 21,
     "counts": {
@@ -474,11 +473,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 48,
-    "with_agenda": 46,
-    "share": 0.958,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 46,
+    "with_agenda": 44,
+    "share": 0.957,
     "boards_without_agendas": [
       {
         "board": "Safe Routes to School Task Force",
@@ -494,7 +493,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:26:24-05:00",
+    "at": "2026-12-06T02:25:57-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-03T12:30:35-05:00"
@@ -539,7 +538,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:30:53+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
