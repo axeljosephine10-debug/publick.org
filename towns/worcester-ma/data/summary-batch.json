@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PEqMcuhfAspaCaE4JRMVTX",
-  "sent_at": "2026-12-05T10:04:12+00:00",
+  "id": "msgbatch_01438Coj7WQYXaM63sdNzFKd",
+  "sent_at": "2026-12-06T09:09:26+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a1bb1f8ecbbfc8cde033b9713adc3b5adc2d8f33407281fdbb46c7ea64deaae2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Standing Committee on Urban Technologies, Innovation and Environment Committee",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f205d72b12aedf0a3a006c31e1436d6832e8ccc382fcc16a8cba85c06f7e6b24",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
