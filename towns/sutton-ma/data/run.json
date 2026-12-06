@@ -1,46 +1,46 @@
 {
   "town": "sutton",
   "folder": "sutton-ma",
-  "started_at": "2026-12-05T09:07:13+00:00",
-  "finished_at": "2026-12-05T09:09:58+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-06T09:12:24+00:00",
+  "finished_at": "2026-12-06T09:15:28+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 92.2
+      "seconds": 105.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 33.5
+      "seconds": 30.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 23.6
+      "seconds": 28.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.1
+      "seconds": 18.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "sutton",
     "sources": "all",
-    "started_at": "2026-12-05T09:07:14+00:00",
+    "started_at": "2026-12-06T09:12:24+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.0,
+        "seconds": 55.7,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.5,
+        "seconds": 10.6,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.9,
+        "seconds": 7.7,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.8,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -181,15 +181,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 22 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,14 +208,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 22 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 24.8,
         "cadence": "monthly"
       },
       {
@@ -247,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 2.6,
         "cadence": "continuous"
       },
       {
@@ -292,7 +293,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T04:07:14-05:00",
+      "updated_at": "2026-12-06T04:12:24-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -347,7 +348,7 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-28T05:12:05-05:00",
+      "updated_at": "2026-12-06T04:13:40-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -381,10 +382,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T10:31:53+00:00",
-  "full_fetch_at": "2026-12-05T09:09:58+00:00",
-  "data_bytes": 883780,
-  "data_bytes_added": 3670,
+  "last_good_at": "2026-12-06T09:15:28+00:00",
+  "full_fetch_at": "2026-12-06T09:15:28+00:00",
+  "data_bytes": 883115,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 25,
     "meetings_by_date": {
@@ -408,8 +409,8 @@
     "vote_counts_left_out": 24
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -426,13 +427,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 61,
     "boards": 21,
     "counts": {
       "no_documents": 2,
-      "no_minutes": 2,
+      "no_minutes": 3,
       "pairs": 0,
       "beside": 0
     },
@@ -454,6 +455,10 @@
       {
         "board": "Finance & Warrant Advisory Committee",
         "meetings": 2
+      },
+      {
+        "board": "Housing Authority",
+        "meetings": 2
       }
     ],
     "pairs": [],
@@ -462,11 +467,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 42,
-    "with_agenda": 34,
-    "share": 0.81,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 40,
+    "with_agenda": 32,
+    "share": 0.8,
     "boards_without_agendas": [
       {
         "board": "School Committee Budget Subcommittee",
@@ -482,13 +487,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:24:08-05:00",
-    "refused": 1,
+    "at": "2026-12-06T02:24:08-05:00",
+    "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-04T08:24:08-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-28T05:12:28-05:00",
+    "checked_at": "2026-12-06T04:14:06-05:00",
     "leads": []
   },
   "filed_by_title": {
@@ -527,7 +532,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:31:53+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
