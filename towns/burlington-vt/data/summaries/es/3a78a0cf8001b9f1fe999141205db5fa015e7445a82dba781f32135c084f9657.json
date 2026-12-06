@@ -1,6 +1,6 @@
 {
-  "headline": "Audiencias sobre cuatro solicitudes de reducción del impuesto a la propiedad (abatement), incluida una para una casa perdida en un incendio.",
-  "summary": "Cuatro propietarios pedirán una reducción del impuesto a la propiedad, incluido uno antes de una venta de la ciudad por impuestos atrasados. Las solicitudes se refieren a la pérdida de un empleo, a la pérdida por incendio, a problemas médicos y a un edificio demolido.",
+  "headline": "Audiencias sobre cuatro solicitudes de reducción de impuestos a la propiedad (abatement), incluida una para una casa perdida en un incendio.",
+  "summary": "Cuatro propietarios pedirán una reducción de impuestos, incluido uno antes de una venta de la ciudad por impuestos (tax sale). Las solicitudes se refieren a la pérdida de un empleo, a la pérdida por incendio, a problemas médicos y a un edificio demolido.",
   "items": [
     "Comentarios verbales del público",
     "Audiencia sobre reducción de impuestos para Menou, 36 Ridgewood Drive",
@@ -13,18 +13,17 @@
   "source_sha256": "3a78a0cf8001b9f1fe999141205db5fa015e7445a82dba781f32135c084f9657",
   "source_hash": "7f0ae3736c7347701ee79944f0c0d4b6035031197a2e22b8c64095371e74bd89",
   "check": "ok",
-  "review": "summary: 'a city tax sale' se tradujo como 'una venta de la ciudad por impuestos atrasados'; se añade 'atrasados', que no está en el original, y se pierde que es una venta de la ciudad por impuestos (tax sale). Además, 'reducción del impuesto a la propiedad' no sigue el término fijado 'reducción de impuestos'.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-05T04:36:12-05:00",
+  "generated_at": "2026-12-06T04:07:54-05:00",
   "reviewed": [
     "0226f2a856d84148",
     "14d3b044bc17c552",
     "1c6958698179b141",
     "61c96d0f82b644b9",
-    "acc893832ff7645b",
     "e02fa086f99e369b"
   ]
 }
