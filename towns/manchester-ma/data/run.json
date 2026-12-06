@@ -1,54 +1,54 @@
 {
   "town": "manchester-by-the-sea",
   "folder": "manchester-ma",
-  "started_at": "2026-12-05T09:07:17+00:00",
-  "finished_at": "2026-12-05T09:26:33+00:00",
-  "engine": "v1.120.0",
+  "started_at": "2026-12-06T09:15:30+00:00",
+  "finished_at": "2026-12-06T09:18:30+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 1032.1
+      "seconds": 64.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 50.6
+      "seconds": 47.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 43.5
+      "seconds": 34.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.7
+      "seconds": 32.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "manchester-by-the-sea",
     "sources": "all",
-    "started_at": "2026-12-05T09:07:17+00:00",
+    "started_at": "2026-12-06T09:15:31+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "exited with status 1",
-        "seconds": 502.0,
+        "error": null,
+        "seconds": 16.2,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 501.5,
+        "seconds": 5.6,
         "cadence": "continuous"
       },
       {
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.3,
+        "seconds": 9.0,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.4,
+        "seconds": 2.0,
         "cadence": "continuous"
       },
       {
@@ -182,18 +182,16 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.7,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -202,7 +200,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -211,23 +209,22 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 24.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -297,7 +294,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-04T04:07:04-05:00",
+      "updated_at": "2026-12-06T04:15:31-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -311,7 +308,7 @@
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-28T23:03:22-05:00",
+      "updated_at": "2026-12-06T04:16:07-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -347,25 +344,25 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-11-28T23:03:23-05:00",
+      "updated_at": "2026-12-06T04:16:08-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-28T23:03:24-05:00",
+      "updated_at": "2026-12-06T04:16:08-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates",
-      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
+      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2026 parcel counts",
+      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2027 parcel counts usually by March 1, 2027",
       "behind": null
     },
     {
@@ -394,13 +391,12 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-02T09:35:26+00:00",
-  "full_fetch_at": "2026-12-05T09:26:33+00:00",
-  "data_bytes": 1696769,
-  "data_bytes_added": 2808,
+  "full_fetch_at": "2026-12-06T09:18:30+00:00",
+  "data_bytes": 1695761,
+  "data_bytes_added": -1215,
   "activity": {
     "boards": 41,
     "meetings_by_date": {
-      "2026-12-05": 1,
       "2026-12-07": 1,
       "2026-12-09": 1,
       "2026-12-10": 3,
@@ -421,8 +417,8 @@
     "vote_counts_left_out": 46
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -439,13 +435,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
-    "held": 95,
+    "since": "2026-09-07",
+    "until": "2026-12-05",
+    "held": 96,
     "boards": 30,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 4,
+      "no_minutes": 5,
       "pairs": 0,
       "beside": 0
     },
@@ -457,6 +453,10 @@
       },
       {
         "board": "Downtown Improvement Committee",
+        "meetings": 2
+      },
+      {
+        "board": "Northeast MA Mosquito Control and Wetlands Management District",
         "meetings": 2
       },
       {
@@ -474,11 +474,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
+    "since": "2026-10-07",
+    "until": "2026-12-05",
     "held": 64,
-    "with_agenda": 60,
-    "share": 0.938,
+    "with_agenda": 61,
+    "share": 0.953,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -489,7 +489,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:23:59-05:00",
+    "at": "2026-12-06T02:23:58-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-04T00:24:03-05:00"
@@ -534,7 +534,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:26:44+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }

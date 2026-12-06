@@ -51,7 +51,18 @@
     "years": "2020-2024"
   },
   "bps_page": "https://www.census.gov/construction/bps/",
-  "parcels": null,
+  "parcels": {
+    "fiscal_year": 2026,
+    "source_url": "https://dls-gw.dor.state.ma.us/reports/rdPage.aspx?rdReport=PropertyTaxInformation.LA4.Parcel_counts_vals",
+    "types": {
+      "Apartment buildings (4 or more units)": 10,
+      "Condominiums": 210,
+      "Other residential": 59,
+      "Single-family homes": 1610,
+      "Three-family homes": 21,
+      "Two-family homes": 89
+    }
+  },
   "permits": {
     "year_to_date": {
       "estimated": false,
@@ -193,5 +204,5 @@
     "source_url": "https://www.mass.gov/info-details/subsidized-housing-inventory-shi",
     "year_round_homes": 2293
   },
-  "updated_at": "2026-11-28T23:03:24-05:00"
+  "updated_at": "2026-12-06T04:16:08-05:00"
 }
