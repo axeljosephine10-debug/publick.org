@@ -1,46 +1,46 @@
 {
   "town": "bangor",
   "folder": "bangor-me",
-  "started_at": "2026-12-05T09:23:57+00:00",
-  "finished_at": "2026-12-05T09:28:56+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-06T09:21:29+00:00",
+  "finished_at": "2026-12-06T09:25:36+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 144.1
+      "seconds": 79.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 75.8
+      "seconds": 73.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.0
+      "seconds": 38.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 54.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "bangor",
     "sources": "all",
-    "started_at": "2026-12-05T09:23:58+00:00",
+    "started_at": "2026-12-06T09:21:29+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 105.9,
+        "seconds": 45.6,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.3,
+        "seconds": 21.2,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.2,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -196,8 +196,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -215,7 +216,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -280,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.0,
+        "seconds": 1.1,
         "cadence": "continuous"
       }
     ]
@@ -290,21 +291,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-05T04:23:58-05:00",
+      "updated_at": "2026-12-06T04:21:29-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-05T04:26:13-05:00",
+      "updated_at": "2026-12-06T04:22:40-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-05T04:26:21-05:00",
+      "updated_at": "2026-12-06T04:22:47-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -381,10 +382,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-05T10:23:36+00:00",
-  "full_fetch_at": "2026-12-05T09:28:56+00:00",
-  "data_bytes": 4709149,
-  "data_bytes_added": 1980375,
+  "last_good_at": "2026-12-06T09:25:36+00:00",
+  "full_fetch_at": "2026-12-06T09:25:36+00:00",
+  "data_bytes": 5016157,
+  "data_bytes_added": 1972475,
   "activity": {
     "boards": 36,
     "meetings_by_date": {
@@ -399,10 +400,10 @@
     }
   },
   "fact_checks": {
-    "summaries": 97,
-    "ok": 77,
+    "summaries": 108,
+    "ok": 87,
     "failed": 18,
-    "weak": 2,
+    "weak": 3,
     "unchecked": 0,
     "not_yet": 0,
     "held_back": 18,
@@ -410,8 +411,8 @@
     "vote_counts_left_out": 45
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -428,8 +429,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 87,
     "boards": 29,
     "counts": {
@@ -492,11 +493,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 53,
-    "with_agenda": 47,
-    "share": 0.887,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 51,
+    "with_agenda": 45,
+    "share": 0.882,
     "boards_without_agendas": [
       {
         "board": "Bangor Water District Board of Trustees",
@@ -512,7 +513,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T02:24:01-05:00",
+    "at": "2026-12-06T02:23:53-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T08:24:01-05:00"
@@ -542,34 +543,32 @@
     }
   },
   "agenda_actions": {
-    "agendas": 3,
-    "given": 1,
+    "agendas": 14,
+    "given": 29,
     "taken_away": 0,
-    "grouped": 0,
-    "counted": 1,
+    "grouped": 5,
+    "counted": 8,
     "one_action": 0,
     "shown": {
-      "vote": 0,
+      "vote": 15,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
-      "information": 0,
-      "unstated": 0
+      "information": 10,
+      "unstated": 10
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 0,
+        "vote": 15,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 0,
-        "unstated": 0
+        "information": 10,
+        "unstated": 10
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:23:36+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
