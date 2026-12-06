@@ -1,46 +1,46 @@
 {
   "town": "malden",
   "folder": "malden-ma",
-  "started_at": "2026-12-05T09:29:32+00:00",
-  "finished_at": "2026-12-05T09:35:53+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-06T09:24:45+00:00",
+  "finished_at": "2026-12-06T09:32:37+00:00",
+  "engine": "v1.121.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 59.6
+      "seconds": 105.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 206.0
+      "seconds": 206.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 61.9
+      "seconds": 90.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.0
+      "seconds": 67.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "malden",
     "sources": "all",
-    "started_at": "2026-12-05T09:29:33+00:00",
+    "started_at": "2026-12-06T09:24:45+00:00",
     "ok": true,
     "steps": [
       {
@@ -59,7 +59,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -166,7 +166,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.7,
+        "seconds": 14.3,
         "cadence": "continuous"
       },
       {
@@ -174,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.9,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -184,7 +184,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 7 days ago; checked every 30 days"
+        "skipped": "checked 8 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -211,16 +211,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 7 days ago; checked every 30 days"
+        "skipped": "checked 8 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 24.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -252,7 +251,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -260,7 +259,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -268,7 +267,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.7,
+        "seconds": 41.4,
         "cadence": "continuous"
       },
       {
@@ -285,7 +284,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 4.3,
+        "seconds": 5.2,
         "cadence": "continuous"
       }
     ]
@@ -302,14 +301,14 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-05T04:30:18-05:00",
+      "updated_at": "2026-12-06T04:25:44-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-05T04:30:28-05:00",
+      "updated_at": "2026-12-06T04:26:25-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -364,7 +363,7 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-11-29T04:13:59-05:00",
+      "updated_at": "2026-12-06T04:25:18-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -401,9 +400,9 @@
   ],
   "ok": true,
   "last_good_at": "2026-12-02T09:51:29+00:00",
-  "full_fetch_at": "2026-12-05T09:35:53+00:00",
-  "data_bytes": 20731238,
-  "data_bytes_added": 16240845,
+  "full_fetch_at": "2026-12-06T09:32:37+00:00",
+  "data_bytes": 20738973,
+  "data_bytes_added": 16248256,
   "activity": {
     "boards": 59,
     "meetings_by_date": {
@@ -427,8 +426,8 @@
     "vote_counts_left_out": 109
   },
   "recordings": {
-    "since": "2026-11-28",
-    "until": "2026-12-04",
+    "since": "2026-11-29",
+    "until": "2026-12-05",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -445,8 +444,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-06",
-    "until": "2026-12-04",
+    "since": "2026-09-07",
+    "until": "2026-12-05",
     "held": 121,
     "boards": 47,
     "counts": {
@@ -480,11 +479,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-06",
-    "until": "2026-12-04",
-    "held": 82,
-    "with_agenda": 79,
-    "share": 0.963,
+    "since": "2026-10-07",
+    "until": "2026-12-05",
+    "held": 79,
+    "with_agenda": 76,
+    "share": 0.962,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -495,7 +494,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-05T04:24:10-05:00",
+    "at": "2026-12-06T04:24:08-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:24:09-05:00"
@@ -542,7 +541,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-05T10:29:32+00:00",
-  "published_engine": "v1.120.1"
+  "count_errors": null
 }
