@@ -1,46 +1,46 @@
 {
   "town": "south-kingstown",
   "folder": "south-kingstown-ri",
-  "started_at": "2026-12-06T09:22:43+00:00",
-  "finished_at": "2026-12-06T09:26:13+00:00",
-  "engine": "v1.121.0",
+  "started_at": "2026-12-07T09:11:05+00:00",
+  "finished_at": "2026-12-07T09:13:39+00:00",
+  "engine": "v1.122.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 84.5
+      "seconds": 87.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 13.9
+      "seconds": 12.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 52.6
+      "seconds": 50.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 35.5
+      "seconds": 2.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "south-kingstown",
     "sources": "all",
-    "started_at": "2026-12-06T09:22:43+00:00",
+    "started_at": "2026-12-07T09:11:05+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 39.6,
+        "seconds": 40.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.9,
+        "seconds": 8.3,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -178,7 +178,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -197,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 23 days ago; checked every 30 days"
+        "skipped": "checked 24 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -215,14 +215,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -230,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -247,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -255,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -263,7 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.4,
+        "seconds": 7.6,
         "cadence": "continuous"
       },
       {
@@ -280,7 +280,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 0.7,
+        "seconds": 1.0,
         "cadence": "continuous"
       }
     ]
@@ -290,28 +290,28 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-06T04:22:43-05:00",
+      "updated_at": "2026-12-07T04:11:06-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-06T04:23:23-05:00",
+      "updated_at": "2026-12-07T04:11:46-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-06T04:24:00-05:00",
+      "updated_at": "2026-12-07T04:12:24-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-06T04:24:07-05:00",
+      "updated_at": "2026-12-07T04:12:31-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -388,10 +388,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T09:12:41+00:00",
-  "full_fetch_at": "2026-12-06T09:26:13+00:00",
-  "data_bytes": 2569137,
-  "data_bytes_added": 399563,
+  "last_good_at": "2026-12-07T09:13:39+00:00",
+  "full_fetch_at": "2026-12-07T09:13:39+00:00",
+  "data_bytes": 2579172,
+  "data_bytes_added": 409571,
   "activity": {
     "boards": 21,
     "meetings_by_date": {
@@ -415,8 +415,8 @@
     "vote_counts_left_out": 6
   },
   "recordings": {
-    "since": "2026-11-29",
-    "until": "2026-12-05",
+    "since": "2026-11-30",
+    "until": "2026-12-06",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -439,8 +439,8 @@
     ]
   },
   "documents": {
-    "since": "2026-09-07",
-    "until": "2026-12-05",
+    "since": "2026-09-08",
+    "until": "2026-12-06",
     "held": 72,
     "boards": 18,
     "counts": {
@@ -474,11 +474,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-07",
-    "until": "2026-12-05",
-    "held": 47,
-    "with_agenda": 46,
-    "share": 0.979,
+    "since": "2026-10-08",
+    "until": "2026-12-06",
+    "held": 46,
+    "with_agenda": 45,
+    "share": 0.978,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -489,7 +489,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-06T02:24:05-05:00",
+    "at": "2026-12-07T02:24:06-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-10T12:23:56-05:00"
@@ -535,7 +535,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T09:12:41+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
