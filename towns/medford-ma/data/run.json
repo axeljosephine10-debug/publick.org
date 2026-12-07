@@ -1,46 +1,46 @@
 {
   "town": "medford",
   "folder": "medford-ma",
-  "started_at": "2026-12-06T09:07:07+00:00",
-  "finished_at": "2026-12-06T09:16:08+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-07T09:14:25+00:00",
+  "finished_at": "2026-12-07T09:15:50+00:00",
+  "engine": "v1.122.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 423.6
+      "seconds": 31.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 11.1
+      "seconds": 6.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.9
+      "seconds": 39.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 9.4
+      "seconds": 6.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "medford",
     "sources": "all",
-    "started_at": "2026-12-06T09:07:08+00:00",
+    "started_at": "2026-12-07T09:14:25+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mps02155.org/about/school-committee/meetings; exited with status 1",
-        "seconds": 6.8,
+        "seconds": 6.5,
         "browser_check": [
           "https://www.mps02155.org/about/school-committee/meetings"
         ],
@@ -59,7 +59,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mps02155.org/about/school-committee/meetings; exited with status 1",
-        "seconds": 0.5,
+        "seconds": 0.4,
         "browser_check": [
           "https://www.mps02155.org/about/school-committee/meetings"
         ],
@@ -168,7 +168,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.9,
+        "seconds": 7.3,
         "cadence": "continuous"
       },
       {
@@ -176,7 +176,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -186,7 +186,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -195,7 +195,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -204,7 +204,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 9 days ago; checked every 30 days"
+        "skipped": "checked 10 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -213,7 +213,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 9 days ago; checked every 30 days"
+        "skipped": "checked 10 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -222,14 +222,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -237,7 +237,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -251,10 +251,15 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.4,
+        "error": "answered with a browser check: https://www.medfordma.org/citycouncil, https://www.medfordma.org/departments/mayors-office, https://www.mps02155.org/about/school-committee",
+        "seconds": 4.4,
+        "browser_check": [
+          "https://www.medfordma.org/citycouncil",
+          "https://www.medfordma.org/departments/mayors-office",
+          "https://www.mps02155.org/about/school-committee"
+        ],
         "cadence": "continuous"
       },
       {
@@ -262,7 +267,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -270,7 +275,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 400.5,
+        "seconds": 8.6,
         "cadence": "continuous"
       },
       {
@@ -287,7 +292,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.3,
+        "seconds": 1.7,
         "cadence": "continuous"
       }
     ]
@@ -311,14 +316,14 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-06T04:07:28-05:00",
+      "updated_at": "2026-12-07T04:14:47-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-06T04:14:09-05:00",
+      "updated_at": "2026-12-07T04:14:55-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -408,9 +413,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-03T06:06:41+00:00",
-  "full_fetch_at": "2026-12-06T09:16:08+00:00",
-  "data_bytes": 7999542,
-  "data_bytes_added": 6450469,
+  "full_fetch_at": "2026-12-07T09:15:50+00:00",
+  "data_bytes": 8013291,
+  "data_bytes_added": 6464217,
   "activity": {
     "boards": 11,
     "meetings_by_date": {
@@ -433,8 +438,8 @@
     "vote_counts_left_out": 196
   },
   "recordings": {
-    "since": "2026-11-29",
-    "until": "2026-12-05",
+    "since": "2026-11-30",
+    "until": "2026-12-06",
     "held": 2,
     "next_day": 0,
     "steps": {
@@ -457,8 +462,8 @@
     ]
   },
   "documents": {
-    "since": "2026-09-07",
-    "until": "2026-12-05",
+    "since": "2026-09-08",
+    "until": "2026-12-06",
     "held": 26,
     "boards": 8,
     "counts": {
@@ -475,10 +480,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-07",
-    "until": "2026-12-05",
-    "held": 19,
-    "with_agenda": 19,
+    "since": "2026-10-08",
+    "until": "2026-12-06",
+    "held": 18,
+    "with_agenda": 18,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -490,13 +495,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-06T02:25:28-05:00",
+    "at": "2026-12-07T02:26:16-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-24T11:00:40-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-30T04:11:11-05:00",
+    "checked_at": "2026-12-07T04:14:42-05:00",
     "leads": []
   },
   "filed_by_title": null,
@@ -528,7 +533,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T09:09:34+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
