@@ -1,46 +1,46 @@
 {
   "town": "biddeford",
   "folder": "biddeford-me",
-  "started_at": "2026-12-06T09:10:32+00:00",
-  "finished_at": "2026-12-06T09:16:40+00:00",
-  "engine": "v1.121.0",
+  "started_at": "2026-12-07T09:09:19+00:00",
+  "finished_at": "2026-12-07T09:14:18+00:00",
+  "engine": "v1.122.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 250.7
+      "seconds": 260.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 12.5
+      "seconds": 8.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 43.5
+      "seconds": 26.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 23.1
+      "seconds": 2.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.4
     }
   ],
   "update": {
     "town": "biddeford",
     "sources": "all",
-    "started_at": "2026-12-06T09:10:32+00:00",
+    "started_at": "2026-12-07T09:09:19+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 200.8,
+        "seconds": 195.7,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.2,
+        "seconds": 16.0,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.1,
+        "seconds": 8.5,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.4,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -186,8 +186,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -196,24 +197,24 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 0.3,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -245,7 +246,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 37.1,
         "cadence": "continuous"
       },
       {
@@ -290,14 +291,14 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-06T04:10:32-05:00",
+      "updated_at": "2026-12-07T04:09:19-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-06T04:13:54-05:00",
+      "updated_at": "2026-12-07T04:12:36-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -374,10 +375,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T09:05:22+00:00",
-  "full_fetch_at": "2026-12-06T09:16:40+00:00",
-  "data_bytes": 1777029,
-  "data_bytes_added": 7602,
+  "last_good_at": "2026-12-07T09:14:18+00:00",
+  "full_fetch_at": "2026-12-07T09:14:18+00:00",
+  "data_bytes": 1858774,
+  "data_bytes_added": 11760,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
@@ -391,8 +392,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 117,
-    "ok": 101,
+    "summaries": 123,
+    "ok": 107,
     "failed": 16,
     "weak": 0,
     "unchecked": 0,
@@ -402,8 +403,8 @@
     "vote_counts_left_out": 7
   },
   "recordings": {
-    "since": "2026-11-29",
-    "until": "2026-12-05",
+    "since": "2026-11-30",
+    "until": "2026-12-06",
     "held": 2,
     "next_day": 2,
     "steps": {
@@ -420,8 +421,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-07",
-    "until": "2026-12-05",
+    "since": "2026-09-08",
+    "until": "2026-12-06",
     "held": 76,
     "boards": 26,
     "counts": {
@@ -467,10 +468,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-07",
-    "until": "2026-12-05",
-    "held": 48,
-    "with_agenda": 47,
+    "since": "2026-10-08",
+    "until": "2026-12-06",
+    "held": 47,
+    "with_agenda": 46,
     "share": 0.979,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -482,45 +483,49 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-06T02:24:20-05:00",
+    "at": "2026-12-07T02:24:14-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-19T08:24:52-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-29T04:22:26-05:00",
-    "leads": []
+    "checked_at": "2026-12-07T04:13:02-05:00",
+    "leads": [
+      {
+        "name": "School Committee",
+        "url": "https://www.biddefordschools.me/o/biddeford/page/members",
+        "none": true
+      }
+    ]
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 17,
-    "given": 27,
+    "agendas": 19,
+    "given": 35,
     "taken_away": 0,
-    "grouped": 4,
-    "counted": 6,
+    "grouped": 5,
+    "counted": 8,
     "one_action": 0,
     "shown": {
-      "vote": 14,
+      "vote": 19,
       "hearing": 1,
       "continued": 0,
       "referred": 0,
-      "information": 7,
+      "information": 8,
       "unstated": 5
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 8,
+        "vote": 13,
         "hearing": 1,
         "continued": 0,
         "referred": 0,
-        "information": 4,
+        "information": 5,
         "unstated": 4
       }
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T09:05:22+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_012kJF6YTu9eFpgDYo5pdrJt",
-  "sent_at": "2026-12-06T09:38:35+00:00",
+  "id": "msgbatch_017kUQZkQLc3UvWiLHWViofJ",
+  "sent_at": "2026-12-07T09:12:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,59 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "284afc55338bf2560aa9f6daed8e97eefafe470ac3aa833f10a35096170e8a34",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-09",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-8cef1c14",
-        "sha256": "8cef1c14c9dba3582885808b1dc6592dbc65aabd0bbdf383ad491469d28822db"
-      }
-    },
-    {
-      "custom_id": "tr-1",
       "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "b99a33601e7c9954a490b394cf76444df1fdde50c6a38b7350584637e054ef62",
+      "source_hash": "ad5a04cd4ad98eb08970e8fadbe8ece033013d2edfb55163d1e32f51b6734b6e",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-10",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1NRaifC-xCMcU9GdQP_fGLSsmqEm_20Isz-dICMj-WR8-6d8363c5",
-        "sha256": "6d8363c58163f06e53ca3fc3331a265c25394d5702866858caa4a351cdcbc3bc"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "ad5a04cd4ad98eb08970e8fadbe8ece033013d2edfb55163d1e32f51b6734b6e",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee Meeting",
