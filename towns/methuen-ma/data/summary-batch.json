@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Vy7oGYYEUuMaDNLSXske3u",
-  "sent_at": "2026-12-07T09:18:17+00:00",
+  "id": "msgbatch_01DND2nQPyPy3GmSW52SrAtd",
+  "sent_at": "2026-12-07T09:20:05+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a63551786e84f83808f4f8345e2c8f1fbbc835bd1b5aed8445b822a2d1983efe",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Meeting",
