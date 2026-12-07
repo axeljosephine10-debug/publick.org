@@ -1,46 +1,46 @@
 {
   "town": "holyoke",
   "folder": "holyoke-ma",
-  "started_at": "2026-12-07T05:31:42+00:00",
-  "finished_at": "2026-12-07T05:33:57+00:00",
-  "engine": "v1.121.0",
+  "started_at": "2026-12-07T09:07:16+00:00",
+  "finished_at": "2026-12-07T09:09:08+00:00",
+  "engine": "v1.122.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 17.3
+      "seconds": 31.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 16.2
+      "seconds": 17.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 50.1
+      "seconds": 59.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 45.9
+      "seconds": 3.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "holyoke",
-    "sources": "meetings",
-    "started_at": "2026-12-07T05:31:42+00:00",
+    "sources": "all",
+    "started_at": "2026-12-07T09:07:17+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -127,7 +127,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.8,
+        "seconds": 2.9,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.0,
+        "seconds": 14.6,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -258,6 +258,31 @@
         "error": null,
         "seconds": 0.4,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 7.5,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 1.1,
+        "cadence": "continuous"
       }
     ]
   },
@@ -266,21 +291,21 @@
     {
       "label": "Meetings (city website)",
       "file": "meetings/proudcity_status.json",
-      "updated_at": "2026-12-07T00:31:43-05:00",
+      "updated_at": "2026-12-07T04:07:18-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-06T04:11:10-05:00",
+      "updated_at": "2026-12-07T04:07:39-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-06T04:11:18-05:00",
+      "updated_at": "2026-12-07T04:07:47-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -370,9 +395,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": null,
-  "full_fetch_at": "2026-12-06T09:13:25+00:00",
-  "data_bytes": 4604382,
-  "data_bytes_added": 976127,
+  "full_fetch_at": "2026-12-07T09:09:08+00:00",
+  "data_bytes": 4648530,
+  "data_bytes_added": 1000848,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
@@ -387,15 +412,15 @@
     }
   },
   "fact_checks": {
-    "summaries": 191,
+    "summaries": 193,
     "ok": 176,
-    "failed": 11,
+    "failed": 13,
     "weak": 4,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 11,
-    "entries_not_shown": 12,
-    "vote_counts_left_out": 37
+    "held_back": 13,
+    "entries_not_shown": 21,
+    "vote_counts_left_out": 40
   },
   "recordings": {
     "since": "2026-11-30",
@@ -403,9 +428,9 @@
     "held": 2,
     "next_day": 0,
     "steps": {
-      "summarized": 0,
+      "summarized": 1,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -414,12 +439,6 @@
       "no_recordings": 0
     },
     "misses": [
-      {
-        "date": "2026-12-01",
-        "board": "City Council",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      },
       {
         "date": "2026-12-01",
         "board": "Planning Board",
@@ -506,9 +525,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T00:24:10-05:00",
+    "at": "2026-12-07T02:24:10-05:00",
     "refused": 0,
-    "transcribed": 2,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-07T00:24:10-05:00"
   },
   "officials": {
@@ -554,7 +573,5 @@
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T09:08:09+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
