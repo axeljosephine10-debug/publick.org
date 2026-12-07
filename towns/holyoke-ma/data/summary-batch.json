@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019o5iNfrWsKzDqiW12kifNP",
-  "sent_at": "2026-12-07T09:07:34+00:00",
+  "id": "msgbatch_019GrCPtBqYwFvRF1qDaRCDX",
+  "sent_at": "2026-12-07T09:14:48+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "d3f783ff515f7c2b38fc4742cb659a25a538fdceb293a72bc8edca018f7cb8fb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "City Council Charter and Rules Committee Meeting",
@@ -30,28 +30,6 @@
       "doc": {
         "id": "youtube-CdHvz9boZKk",
         "sha256": "de90a4e927f66b53e05d78a5845a1d6f387d66dc413216fd037a1200f9d07840"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "cecac65b9fcaf718f3278fede5993bdbd13b40f2cce04f73f18aab9524037a71",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-01",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "youtube-7LaxxOrh5GA",
-        "sha256": "354804baac77bc7bcc7bd215f398f94c8dcefc3f504e8b20f56725f18b8dff56"
       }
     }
   ]
