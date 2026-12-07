@@ -7,20 +7,24 @@
     },
     "Somerville Public Schools": {
       "listed": 16,
-      "updated_at": "2026-12-06T04:17:28-05:00"
+      "updated_at": "2026-12-07T04:08:45-05:00"
     }
   },
-  "errors": [],
-  "event_pages_checked": 6,
-  "failed_calendars": [],
+  "errors": [
+    "Legistar: https://webapi.legistar.com/v1/somervillema/events?$filter=EventDate%20ge%20datetime'2026-10-08'&$orderby=EventDate,EventId&$top=1000: HTTP 500"
+  ],
+  "event_pages_checked": 0,
+  "failed_calendars": [
+    "Legistar"
+  ],
   "filed_with_meeting": {
     "count": 0,
     "listings": []
   },
-  "listed_in_feed": 49,
+  "listed_in_feed": 16,
   "new_meetings": 0,
   "renamed": 0,
-  "requests": 2,
+  "requests": 5,
   "seen_once_beside_another": [],
   "updated_at": "2026-12-06T04:17:28-05:00"
 }
