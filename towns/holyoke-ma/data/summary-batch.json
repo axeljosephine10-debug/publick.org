@@ -1,0 +1,86 @@
+{
+  "id": "msgbatch_01CLo3B2fpPzdy4XVFh2G3hu",
+  "sent_at": "2026-12-07T05:31:55+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "City Council Charter and Rules Committee Meeting",
+        "date": "2026-12-02",
+        "body": "City Council Charter and Rules Committee",
+        "agendas": [
+          {
+            "sha256": "4a48a99602ace7940c21638d7b122703be84cf2c5c2b77dd0afc91eb0292dd1d"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-CdHvz9boZKk",
+        "sha256": "de90a4e927f66b53e05d78a5845a1d6f387d66dc413216fd037a1200f9d07840",
+        "file": "youtube-CdHvz9boZKk.txt",
+        "source_url": "https://www.youtube.com/watch?v=CdHvz9boZKk"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "9af44d7a05622164e0dc58c736f625b80943ac1cdf155a7814095234813779fa"
+          },
+          {
+            "sha256": "99218cd9b311f1e39de06dff542c33aa4024c93b13827411a4a5ec19e7bc179e"
+          },
+          {
+            "sha256": "3c5a0a2461339eb99e59f503b43f5c79be66fd5ea01177edb852b8b6f6d15e38"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-7LaxxOrh5GA",
+        "sha256": "354804baac77bc7bcc7bd215f398f94c8dcefc3f504e8b20f56725f18b8dff56",
+        "file": "youtube-7LaxxOrh5GA.txt",
+        "source_url": "https://www.youtube.com/watch?v=7LaxxOrh5GA"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "186db7095f9a8ea2c728a5bbe0a0a2ab10f9583207fbc20c5278d81ebf721972",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Development and Governmental Relations Committee Meeting",
+        "date": "2026-12-03",
+        "body": "City Council Development and Governmental Relations Committee"
+      },
+      "doc": {
+        "id": "proudcity-50969-1aa8ada1",
+        "sha256": "1aa8ada1ad3281c449b1197c4e15eafef2d4cd36b05fd9da7c14245625910e4a"
+      }
+    }
+  ]
+}
