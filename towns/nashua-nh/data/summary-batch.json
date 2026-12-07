@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01SyC1Sw3FtVPSsMEPpmkBes",
-  "sent_at": "2026-12-06T09:34:37+00:00",
+  "id": "msgbatch_01KLXBAKrfiT6Mdu7rr1XhkQ",
+  "sent_at": "2026-12-07T09:18:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -16,33 +16,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "ce89008c210e311eacc163935dad0966eb70dc7ea08af08d9d1a28b31aeeef5e",
+      "source_hash": "2f77a821c22c181878d396dd9df2edb493e472a019b6b16333dc6a77f72b3575",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Aldermen",
-        "date": "2026-12-08",
-        "body": "Board of Aldermen"
-      },
-      "doc": {
-        "id": "civicclerk-15202",
-        "sha256": "300abf0164236ac9b9cb8aa71f414761aa22cc0789c8badb2fbecbe171342ca8"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "2f77a821c22c181878d396dd9df2edb493e472a019b6b16333dc6a77f72b3575",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Special Board of Aldermen - 12/08/26 - Budget Discussion",
@@ -55,16 +33,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "9453bb00b4a9a0327051b247e3864d5cfd5b7d43f11c37b131c0a010f6c71b47",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Homeless Services Gap Analysis Committee",
