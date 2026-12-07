@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01RTbZgUopgz6evbkTqgYE9D",
-  "sent_at": "2026-12-06T09:32:26+00:00",
+  "id": "msgbatch_014TSxCWr6VyPNaFn8NCPBTd",
+  "sent_at": "2026-12-07T09:14:13+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "cc58a4f2f8c77eaafc5ed2faa58dca0793b3eab534bd5cc2a9114c795f4e80eb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Business & Economic Development Committee",
