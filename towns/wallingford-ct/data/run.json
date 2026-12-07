@@ -1,46 +1,46 @@
 {
   "town": "wallingford",
   "folder": "wallingford-ct",
-  "started_at": "2026-12-06T09:09:13+00:00",
-  "finished_at": "2026-12-06T09:11:15+00:00",
-  "engine": "v1.120.1",
+  "started_at": "2026-12-07T09:10:07+00:00",
+  "finished_at": "2026-12-07T09:11:43+00:00",
+  "engine": "v1.122.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 21.5
+      "seconds": 31.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 55.8
+      "seconds": 10.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 25.5
+      "seconds": 38.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.9
+      "seconds": 15.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "wallingford",
     "sources": "all",
-    "started_at": "2026-12-06T09:09:13+00:00",
+    "started_at": "2026-12-07T09:10:07+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.7,
+        "seconds": 8.0,
         "cadence": "continuous"
       },
       {
@@ -165,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.3,
+        "seconds": 8.6,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -192,7 +192,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -201,16 +201,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 6.5,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch housing figures",
@@ -219,14 +218,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -234,7 +233,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -248,10 +247,13 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.3,
+        "error": "answered with a browser check: https://www.wallingford.k12.ct.us/board-of-education",
+        "seconds": 4.4,
+        "browser_check": [
+          "https://www.wallingford.k12.ct.us/board-of-education"
+        ],
         "cadence": "continuous"
       },
       {
@@ -296,7 +298,7 @@
     {
       "label": "Meetings (town website)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-06T04:09:13-05:00",
+      "updated_at": "2026-12-07T04:10:07-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -322,7 +324,7 @@
     {
       "label": "City budget",
       "file": "finance/budget.json",
-      "updated_at": "2026-11-30T04:27:05-05:00",
+      "updated_at": "2026-12-07T04:10:27-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -393,9 +395,9 @@
   "corrections": [],
   "ok": true,
   "last_good_at": "2026-12-01T17:31:47+00:00",
-  "full_fetch_at": "2026-12-06T09:11:15+00:00",
-  "data_bytes": 2916528,
-  "data_bytes_added": 2,
+  "full_fetch_at": "2026-12-07T09:11:43+00:00",
+  "data_bytes": 2930628,
+  "data_bytes_added": 14106,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
@@ -420,8 +422,8 @@
     "vote_counts_left_out": 149
   },
   "recordings": {
-    "since": "2026-11-29",
-    "until": "2026-12-05",
+    "since": "2026-11-30",
+    "until": "2026-12-06",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -438,8 +440,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-07",
-    "until": "2026-12-05",
+    "since": "2026-09-08",
+    "until": "2026-12-06",
     "held": 71,
     "boards": 23,
     "counts": {
@@ -456,10 +458,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-07",
-    "until": "2026-12-05",
-    "held": 46,
-    "with_agenda": 46,
+    "since": "2026-10-08",
+    "until": "2026-12-06",
+    "held": 44,
+    "with_agenda": 44,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -471,13 +473,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-06T02:24:09-05:00",
+    "at": "2026-12-07T02:24:10-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-03T12:24:13-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-29T04:20:26-05:00",
+    "checked_at": "2026-12-07T04:10:34-05:00",
     "leads": []
   },
   "filed_by_title": null,
@@ -509,7 +511,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T04:12:36+00:00",
-  "published_engine": "v1.121.0"
+  "count_errors": null
 }
