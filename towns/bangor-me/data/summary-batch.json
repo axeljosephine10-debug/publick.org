@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01McGnDCYs87bnpcFT54h1tZ",
-  "sent_at": "2026-12-08T23:43:57+00:00",
+  "id": "msgbatch_01SVEMWivHDyV5YTSWKn6F2k",
+  "sent_at": "2026-12-08T23:54:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,112 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Advisory Committee on Homelessness",
-        "date": "2026-12-08",
-        "body": "Advisory Committee on Homelessness"
+      "source_hash": "f3f72e1a5d17fb8c6a974f8d7ca31c54bbb4003585eb82f118bfbacadc92675e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "999",
-        "sha256": "a1f6bda61e5c4b81874cd749f69e1cc618274d71fedaaa86c8ae326c75633265",
-        "file": "999.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12082026-999"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Board of Appeals Hearing",
-        "date": "2026-12-08",
-        "body": "Board of Appeals"
+      "tries_as": {
+        "key": "7 22cce8937292d052 f3f72e1a5d17fb8c6a974f8d7ca31c54bbb4003585eb82f118bfbacadc92675e",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "1000",
-        "sha256": "ad17e55822f1b8354aab52bfbff4a61c5f177bce192fd04ed0d7237aebcae718",
-        "file": "1000.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12082026-1000"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Special City Council Workshop",
-        "date": "2026-12-09",
-        "body": "City Council Workshop"
-      },
-      "doc": {
-        "id": "1001",
-        "sha256": "6676841eadc7cd8fda3bb1887b90eb9f4b27681eae18b06fe2ed6d0a01bf15c1",
-        "file": "1001.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12092026-1001"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "School Committee",
-        "date": "2026-12-09",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1002",
-        "sha256": "e27ed64b9cff5c3afd3a4b5d4b25539535971f4d53088b3dda8d6fb14cfe1eae",
-        "file": "1002.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12092026-1002"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Historic Preservation Commission",
-        "date": "2026-12-10",
-        "body": "Historic Preservation Commission"
-      },
-      "doc": {
-        "id": "1004",
-        "sha256": "5dfbcedc549c32bd921fb2b3a0ec76d847dc5878f06a792452233f69a7a9a410",
-        "file": "1004.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12102026-1004"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Parks, Recreation & Harbor Advisory Committee",
-        "date": "2026-12-10",
-        "body": "Parks, Recreation & Harbor Advisory Committee"
-      },
-      "doc": {
-        "id": "1003",
-        "sha256": "5af413b2e19c0f232742157ea41eee9c65cd72c7234d58771e7c9e11bf4822f8",
-        "file": "1003.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12102026-1003"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Special City Council Workshop",
         "date": "2026-12-11",
@@ -124,141 +33,319 @@
       },
       "doc": {
         "id": "1005",
-        "sha256": "7749ed3d932b40d48bbcfa600f2a0508194392ee09b4a4ac6edb34dfcc2f6957",
-        "file": "1005.pdf",
-        "source_url": "https://www.bangormaine.gov/AgendaCenter/ViewFile/Agenda/_12112026-1005"
+        "sha256": "7749ed3d932b40d48bbcfa600f2a0508194392ee09b4a4ac6edb34dfcc2f6957"
       }
     },
     {
-      "custom_id": "doc-7",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "cd69df92d8ab49252ea52f9d1ff7958e7b6591aea5198894b1d1c7f56bb02abf",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 cd69df92d8ab49252ea52f9d1ff7958e7b6591aea5198894b1d1c7f56bb02abf",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Historic Preservation Commission",
+        "date": "2026-12-10",
+        "body": "Historic Preservation Commission"
+      },
+      "doc": {
+        "id": "1004",
+        "sha256": "5dfbcedc549c32bd921fb2b3a0ec76d847dc5878f06a792452233f69a7a9a410"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "aa74c031f9ceef5951d70fa062f53f3f7bb52fd9d24c8f5a49951a81dee35e08",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 aa74c031f9ceef5951d70fa062f53f3f7bb52fd9d24c8f5a49951a81dee35e08",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Parks, Recreation & Harbor Advisory Committee",
+        "date": "2026-12-10",
+        "body": "Parks, Recreation & Harbor Advisory Committee"
+      },
+      "doc": {
+        "id": "1003",
+        "sha256": "5af413b2e19c0f232742157ea41eee9c65cd72c7234d58771e7c9e11bf4822f8"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8e14238d94a53d9c5a2e916d781a90c895da60e67f4e42619708f6ee10a0f86e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 8e14238d94a53d9c5a2e916d781a90c895da60e67f4e42619708f6ee10a0f86e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Special City Council Workshop",
+        "date": "2026-12-09",
+        "body": "City Council Workshop"
+      },
+      "doc": {
+        "id": "1001",
+        "sha256": "6676841eadc7cd8fda3bb1887b90eb9f4b27681eae18b06fe2ed6d0a01bf15c1"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "85766f3ce2954a2466c34c8d32fb5e4bb3dccc5101a5e03931fa74a48a3f85c3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 85766f3ce2954a2466c34c8d32fb5e4bb3dccc5101a5e03931fa74a48a3f85c3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee",
+        "date": "2026-12-09",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1002",
+        "sha256": "e27ed64b9cff5c3afd3a4b5d4b25539535971f4d53088b3dda8d6fb14cfe1eae"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "967c8725ba6115ea8292f9709b073653899ff61ca8a03ac850d924338d28a053",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 967c8725ba6115ea8292f9709b073653899ff61ca8a03ac850d924338d28a053",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Advisory Committee on Homelessness",
+        "date": "2026-12-08",
+        "body": "Advisory Committee on Homelessness"
+      },
+      "doc": {
+        "id": "999",
+        "sha256": "a1f6bda61e5c4b81874cd749f69e1cc618274d71fedaaa86c8ae326c75633265"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2508b65d016ac9fd2073325011ea711ec6521551fd6e1895b35ecf99ccb2f5cc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 2508b65d016ac9fd2073325011ea711ec6521551fd6e1895b35ecf99ccb2f5cc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Appeals Hearing",
+        "date": "2026-12-08",
+        "body": "Board of Appeals"
+      },
+      "doc": {
+        "id": "1000",
+        "sha256": "ad17e55822f1b8354aab52bfbff4a61c5f177bce192fd04ed0d7237aebcae718"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "67c3dbd3484f5fad6a78e14f962ae006da6ad149bde6db59eafdd136ee9220d6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 67c3dbd3484f5fad6a78e14f962ae006da6ad149bde6db59eafdd136ee9220d6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Business & Economic Development Committee",
         "date": "2026-12-07",
-        "body": "City Council Business and Economic Development Committee",
-        "agendas": [
-          {
-            "sha256": "fc711a1b0d223c6d4047584c43d0bf9e3fba7622df972a85eb510c22a160b1e7"
-          }
-        ]
+        "body": "City Council Business and Economic Development Committee"
       },
       "doc": {
         "id": "youtube-gQgC5KASlEY",
-        "sha256": "a141946f8fc0a9dc11cd915e6dfeed2f798238091840ecf58c0429470eec031a",
-        "file": "youtube-gQgC5KASlEY.txt",
-        "source_url": "https://www.youtube.com/watch?v=gQgC5KASlEY"
+        "sha256": "a141946f8fc0a9dc11cd915e6dfeed2f798238091840ecf58c0429470eec031a"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "5ab1d3bb87c5e0ede635417354010499338ce4eba05401f8535e4a7cd6fa5162",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 5ab1d3bb87c5e0ede635417354010499338ce4eba05401f8535e4a7cd6fa5162",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Finance Committee",
         "date": "2026-12-07",
-        "body": "City Council Finance Committee",
-        "agendas": [
-          {
-            "sha256": "99a9c9e04e1af2af8852b315e68ec55af7dc533cef3c94ff3f0c6a5694659dbf"
-          }
-        ]
+        "body": "City Council Finance Committee"
       },
       "doc": {
         "id": "youtube-d0_7KmLcmro",
-        "sha256": "bec632f0a93e81b1812540d463509e5dd34c2d12ea64debd3a80fd57c4608c20",
-        "file": "youtube-d0_7KmLcmro.txt",
-        "source_url": "https://www.youtube.com/watch?v=d0_7KmLcmro"
+        "sha256": "bec632f0a93e81b1812540d463509e5dd34c2d12ea64debd3a80fd57c4608c20"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "21edad5748cdadcd26c8689f08d3b79e579d4b82e8cf120f7f7ec28b0dbc0ee5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 21edad5748cdadcd26c8689f08d3b79e579d4b82e8cf120f7f7ec28b0dbc0ee5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Government Operations Committee",
         "date": "2026-12-07",
-        "body": "City Council Government Operations Committee",
-        "agendas": [
-          {
-            "sha256": "b8278be37cd983559fb36a5f4ab2f553a6f245997b7bdd4547094d2993ad63e8"
-          }
-        ]
+        "body": "City Council Government Operations Committee"
       },
       "doc": {
         "id": "youtube-02EUGK0EQ9E",
-        "sha256": "5d5d7472b637e2aa30b952db7cc1bd8bf6217791ab581d28706dad25bc3a1f8f",
-        "file": "youtube-02EUGK0EQ9E.txt",
-        "source_url": "https://www.youtube.com/watch?v=02EUGK0EQ9E"
+        "sha256": "5d5d7472b637e2aa30b952db7cc1bd8bf6217791ab581d28706dad25bc3a1f8f"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "bf5c21080b8b5899f5dc0dc9a2edb4fac79e564e4a71b67c19d92fd2bb25cb38",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 bf5c21080b8b5899f5dc0dc9a2edb4fac79e564e4a71b67c19d92fd2bb25cb38",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Infrastructure Committee",
         "date": "2026-12-07",
-        "body": "City Council Infrastructure Committee",
-        "agendas": [
-          {
-            "sha256": "b60e07dc573842444262defd69a088df0cc9c306c85d33a86272b754fc641bdb"
-          }
-        ]
+        "body": "City Council Infrastructure Committee"
       },
       "doc": {
         "id": "youtube-E1k0adml0-0",
-        "sha256": "7c806d49e04ba9b0e62517f497c583f911544b155832f3cafbe8f529c0363fee",
-        "file": "youtube-E1k0adml0-0.txt",
-        "source_url": "https://www.youtube.com/watch?v=E1k0adml0-0"
+        "sha256": "7c806d49e04ba9b0e62517f497c583f911544b155832f3cafbe8f529c0363fee"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "db3af2181c0ed6c99033f2bc77814b292ed0a143963c47ce531a5ffbe03e4363",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 db3af2181c0ed6c99033f2bc77814b292ed0a143963c47ce531a5ffbe03e4363",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board",
         "date": "2026-12-01",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "82ee6374c67f7d778ffbfee75b1df7b7ad18720f8b8e6590c498b4e3be3033aa"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-vtKFh7R5Wvc",
-        "sha256": "35a500201cd7eb812afbc3d018c627129875d318e81595fc83ed62a2c79f5b6e",
-        "file": "youtube-vtKFh7R5Wvc.txt",
-        "source_url": "https://www.youtube.com/watch?v=vtKFh7R5Wvc"
+        "sha256": "35a500201cd7eb812afbc3d018c627129875d318e81595fc83ed62a2c79f5b6e"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "1564e870483709a3b1eec352fc1245936116f32495de3ac60200a7b95e8dc61f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 1564e870483709a3b1eec352fc1245936116f32495de3ac60200a7b95e8dc61f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Advisory Committee on Homelessness",
         "date": "2026-11-24",
-        "body": "Advisory Committee on Homelessness",
-        "agendas": [
-          {
-            "sha256": "ea14d901433819c37d539fb3510a217644130c6e6845b271f17c7070b1bdacae"
-          }
-        ]
+        "body": "Advisory Committee on Homelessness"
       },
       "doc": {
         "id": "youtube-h1G7YdshHUQ",
-        "sha256": "04e3d8b4d32f905a2a8880549127f6d9dc37bff296d7d3adfa07eb4e80eedebe",
-        "file": "youtube-h1G7YdshHUQ.txt",
-        "source_url": "https://www.youtube.com/watch?v=h1G7YdshHUQ"
+        "sha256": "04e3d8b4d32f905a2a8880549127f6d9dc37bff296d7d3adfa07eb4e80eedebe"
       }
     }
   ]
