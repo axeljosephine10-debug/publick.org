@@ -1,0 +1,116 @@
+{
+  "id": "msgbatch_01LGwsWWbzwNHjgQp4JHaiJb",
+  "sent_at": "2026-12-08T02:19:21+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Nashua Public Library Board of Trustees",
+        "date": "2026-12-09",
+        "body": "Nashua Public Library Board of Trustees"
+      },
+      "doc": {
+        "id": "civicclerk-15229",
+        "sha256": "7a39ec40c6bc6169640130011d40bf4e8650542c4d3d68a0ad79fb6e5d21a35c",
+        "file": "civicclerk-15229.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15229,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "201 Main St Real Estate Meeting",
+        "date": "2026-12-01",
+        "body": "201 Main St Real Estate"
+      },
+      "doc": {
+        "id": "civicclerk-15220",
+        "sha256": "0e6ec61457a8979ec22a4f8fb7f66cd40109a9055e33674305d38caa6a173cc4",
+        "file": "civicclerk-15220.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15220,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-01",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "civicclerk-15227",
+        "sha256": "2f7b3d6d1056a1e10954e02126dec8adfc0522d4134c7186baa8dfa6d9da8028",
+        "file": "civicclerk-15227.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15227,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "NPAC Corp Meeting",
+        "date": "2026-12-01",
+        "body": "NPAC Corp."
+      },
+      "doc": {
+        "id": "civicclerk-15221",
+        "sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0",
+        "file": "civicclerk-15221.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15221,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "SITE VISIT of L PINE STREET (NIMCO DOG PARK)",
+        "date": "2026-11-23",
+        "body": "SITE VISIT of L PINE STREET"
+      },
+      "doc": {
+        "id": "civicclerk-15228",
+        "sha256": "f030aefabc145372af07f5011733913e765077e86d1340e4ba52d0f24b08cec4",
+        "file": "civicclerk-15228.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15228,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Nashua Center for the Arts Board of Trustees Meeting",
+        "date": "2026-11-13",
+        "body": "Nashua Center for the Arts Board of Trustees"
+      },
+      "doc": {
+        "id": "civicclerk-15222",
+        "sha256": "636ec06f76b0ab939e2e0efcddb5214194cad972bf52a2f9bfd6a72e89fc0203",
+        "file": "civicclerk-15222.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15222,plainText=false)"
+      }
+    }
+  ]
+}
