@@ -1,8 +1,8 @@
 {
   "town": "burlington",
   "folder": "burlington-vt",
-  "started_at": "2026-12-07T09:07:17+00:00",
-  "finished_at": "2026-12-07T09:10:08+00:00",
+  "started_at": "2026-12-08T02:10:42+00:00",
+  "finished_at": "2026-12-08T02:13:41+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 79.5
+      "seconds": 89.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 16.6
+      "seconds": 16.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 52.1
+      "seconds": 64.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.9
+      "seconds": 6.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.2
     }
   ],
   "update": {
     "town": "burlington",
     "sources": "all",
-    "started_at": "2026-12-07T09:07:17+00:00",
+    "started_at": "2026-12-08T02:10:42+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 36.8,
+        "seconds": 40.4,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 4.1,
         "cadence": "continuous"
       },
       {
@@ -91,7 +91,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.6,
+        "seconds": 16.7,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.3,
+        "seconds": 13.9,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -180,15 +180,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -197,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -206,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 30 days"
+        "skipped": "checked 3 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -215,7 +216,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -247,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -263,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.0,
+        "seconds": 9.1,
         "cadence": "continuous"
       },
       {
@@ -280,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.5,
         "cadence": "continuous"
       }
     ]
@@ -290,28 +291,28 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:07:18-05:00",
+      "updated_at": "2026-12-07T21:10:43-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (Diligent Community)",
       "file": "meetings/diligent_status.json",
-      "updated_at": "2026-12-07T04:07:55-05:00",
+      "updated_at": "2026-12-07T21:11:27-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-07T04:08:27-05:00",
+      "updated_at": "2026-12-07T21:12:01-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-07T04:08:35-05:00",
+      "updated_at": "2026-12-07T21:12:10-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -400,21 +401,21 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:28:01+00:00",
-  "full_fetch_at": "2026-12-07T09:10:08+00:00",
-  "data_bytes": 7735671,
-  "data_bytes_added": 3232653,
+  "last_good_at": "2026-12-08T02:13:41+00:00",
+  "full_fetch_at": "2026-12-08T02:13:41+00:00",
+  "data_bytes": 7755473,
+  "data_bytes_added": 3233154,
   "activity": {
     "boards": 62,
     "meetings_by_date": {
-      "2026-12-07": 5,
       "2026-12-08": 5,
       "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-14": 3,
       "2026-12-15": 2,
       "2026-12-16": 1,
-      "2026-12-17": 2
+      "2026-12-17": 2,
+      "2026-12-21": 2
     }
   },
   "fact_checks": {
@@ -447,8 +448,8 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
+    "since": "2026-09-09",
+    "until": "2026-12-07",
     "held": 155,
     "boards": 50,
     "counts": {
@@ -460,12 +461,12 @@
     "no_documents": [],
     "no_minutes": [
       {
-        "board": "Design Advisory Board",
+        "board": "Tax Fairness Ad Hoc Committee",
         "meetings": 3
       },
       {
-        "board": "Tax Fairness Ad Hoc Committee",
-        "meetings": 3
+        "board": "Design Advisory Board",
+        "meetings": 2
       }
     ],
     "pairs": [],
@@ -495,7 +496,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T02:24:25-05:00",
+    "at": "2026-12-07T12:24:30-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T08:24:27-05:00"
@@ -549,7 +550,5 @@
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:28:01+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
