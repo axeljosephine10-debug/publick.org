@@ -1,8 +1,8 @@
 {
   "town": "westford",
   "folder": "westford-ma",
-  "started_at": "2026-12-07T09:13:25+00:00",
-  "finished_at": "2026-12-07T09:15:05+00:00",
+  "started_at": "2026-12-08T02:13:32+00:00",
+  "finished_at": "2026-12-08T02:16:09+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 40.7
+      "seconds": 95.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.0
+      "seconds": 12.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 31.4
+      "seconds": 43.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.4
+      "seconds": 4.8
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "westford",
     "sources": "all",
-    "started_at": "2026-12-07T09:13:25+00:00",
+    "started_at": "2026-12-08T02:13:32+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 30.9,
+        "seconds": 55.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 26.0,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.2,
+        "seconds": 9.2,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (town calendar and Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:13:26-05:00",
+      "updated_at": "2026-12-07T21:13:32-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,19 +383,19 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:33:48+00:00",
-  "full_fetch_at": "2026-12-07T09:15:05+00:00",
-  "data_bytes": 1418122,
-  "data_bytes_added": 6239,
+  "last_good_at": "2026-12-08T02:16:09+00:00",
+  "full_fetch_at": "2026-12-08T02:16:09+00:00",
+  "data_bytes": 1436090,
+  "data_bytes_added": 17970,
   "activity": {
     "boards": 62,
     "meetings_by_date": {
-      "2026-12-07": 6,
       "2026-12-08": 3,
-      "2026-12-09": 2,
+      "2026-12-09": 4,
       "2026-12-10": 2,
       "2026-12-16": 1,
-      "2026-12-17": 1
+      "2026-12-17": 1,
+      "2026-12-21": 1
     }
   },
   "fact_checks": {
@@ -428,13 +428,13 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
-    "held": 158,
+    "since": "2026-09-09",
+    "until": "2026-12-07",
+    "held": 161,
     "boards": 53,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 14,
+      "no_minutes": 13,
       "pairs": 0,
       "beside": 0
     },
@@ -449,16 +449,8 @@
         "meetings": 3
       },
       {
-        "board": "Robinson School Building Committee",
-        "meetings": 3
-      },
-      {
         "board": "School Committee Policy Subcommittee",
         "meetings": 3
-      },
-      {
-        "board": "Affordable Housing Trust",
-        "meetings": 2
       },
       {
         "board": "Commission on Disability",
@@ -486,6 +478,10 @@
       },
       {
         "board": "Planning Board",
+        "meetings": 2
+      },
+      {
+        "board": "Robinson School Building Committee",
         "meetings": 2
       },
       {
@@ -525,7 +521,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 3,
-      "listed": 590,
+      "listed": 593,
       "baseline": 3,
       "rows": [
         "agendacenter-7074 (2026-12-08): Select Board -> Select Board, School Committee and Finance Committee",
@@ -562,7 +558,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:33:48+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
