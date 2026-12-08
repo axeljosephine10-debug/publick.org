@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Hh75UCkL56CyRLZfNKFS3T",
-  "sent_at": "2026-12-08T23:42:31+00:00",
+  "id": "msgbatch_0113kYQHbHK1mVFD2TuvYc7G",
+  "sent_at": "2026-12-08T23:50:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "eee55fb052fbb806bfa0dae154f9db2f4478f03c9c9dd6c3f673a5c30328cfed",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c eee55fb052fbb806bfa0dae154f9db2f4478f03c9c9dd6c3f673a5c30328cfed",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Caucus",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "26ab1637d160f4525c1d91ccacc1df232cd51aa24c789e4114879ce7ce5763bb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 26ab1637d160f4525c1d91ccacc1df232cd51aa24c789e4114879ce7ce5763bb",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Confirmation of Appointments and Personnel Matters Committee",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "aa7e6abb562901e97edd10b57ed54e8cd736f00f1e8b074f9146576ed268e8c6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c aa7e6abb562901e97edd10b57ed54e8cd736f00f1e8b074f9146576ed268e8c6",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee",
@@ -142,19 +130,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a8e47b8e66c7f54163eebb2be402161c30eedafe579b31b4cbcf6aefb866415d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c a8e47b8e66c7f54163eebb2be402161c30eedafe579b31b4cbcf6aefb866415d",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -220,19 +204,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
