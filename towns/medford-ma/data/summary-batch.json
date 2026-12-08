@@ -1,0 +1,76 @@
+{
+  "id": "msgbatch_01Huv8VET1SmzBreiUDj68iG",
+  "sent_at": "2026-12-08T17:51:22+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-07",
+        "body": "School Committee",
+        "agendas": []
+      },
+      "doc": {
+        "id": "youtube-yCfdMOWVIeg",
+        "sha256": "913a73792cf9d05ca9eacb57dbe484f3f4c800f6ef4671e71a59c18abe194c44",
+        "file": "youtube-yCfdMOWVIeg.txt",
+        "source_url": "https://www.youtube.com/watch?v=yCfdMOWVIeg"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Facilities & Capital Planning Subcommittee Meeting",
+        "date": "2026-12-04",
+        "body": "School Committee Facilities & Capital Planning Subcommittee",
+        "agendas": [
+          {
+            "sha256": "51a06db9b74bd47c82ae51c1e57371f074aea7b9e0428dc37a146bd1e7bc82b7"
+          }
+        ]
+      },
+      "doc": {
+        "id": "castus-6b133988e01e2100025e4078",
+        "sha256": "2efa76c9a0628606f7261bd8ac122afca56e91cb3d42db9f8b12ef1fe1470bd3",
+        "file": "castus-6b133988e01e2100025e4078.txt",
+        "source_url": "https://cloud.castus.tv/vod/#/medford/video/6b133988e01e2100025e4078"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "21be61fdf61e11f3c179962bcc5ddcf169570de87bbd95fcc2849174806f9e11"
+          }
+        ]
+      },
+      "doc": {
+        "id": "castus-6b107c05f94864000262e2fb",
+        "sha256": "60a87332b7c7dd1c189de6bfd1e8f0a21ecbfbb9fe805b2affafab9cecf943c4",
+        "file": "castus-6b107c05f94864000262e2fb.txt",
+        "source_url": "https://cloud.castus.tv/vod/#/medford/video/6b107c05f94864000262e2fb"
+      }
+    }
+  ]
+}
