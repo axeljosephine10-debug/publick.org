@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EiMiUMZm1yj2t7N28WpXtN",
-  "sent_at": "2026-12-07T09:29:56+00:00",
+  "id": "msgbatch_01LPKzuD3uYRFCyeXnbMANUF",
+  "sent_at": "2026-12-08T02:22:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,101 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "TPAC - Public Transportation Subcommittee Meeting",
+        "date": "2026-12-09",
+        "body": "TPAC Public Transportation Subcommittee"
+      },
+      "doc": {
+        "id": "9795",
+        "sha256": "d07ec43d90bd6794962ba8c82bb8d951c5cf0ede3b2117370d56361b7c2dc90a",
+        "file": "9795.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9795"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Everett Arena Advisory Committee Meeting",
+        "date": "2026-12-15",
+        "body": "Everett Arena Advisory Committee"
+      },
+      "doc": {
+        "id": "9793",
+        "sha256": "ac5b692ca644b419e563b22f6b0d8a7430dbddd1d326c62652240a4d52c13e2b",
+        "file": "9793.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9793"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Architectural Design Review Committee",
+        "date": "2026-12-01",
+        "body": "Architectural Design Review Committee"
+      },
+      "doc": {
+        "id": "9796",
+        "sha256": "32440686a5451b69c999d426cd213ddb06ff2625a969dc61a76354b192222d70",
+        "file": "9796.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9796"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Rules Committee Meeting",
+        "date": "2026-11-30",
+        "body": "Rules Committee"
+      },
+      "doc": {
+        "id": "9794",
+        "sha256": "3347f1c9fe32a1e5453944774e74d39e4ac7ee0bcedf9ca61696ecbcba27053f",
+        "file": "9794.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9794"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "TPAC - Public Transportation Subcommittee",
+        "date": "2026-10-14",
+        "body": "TPAC Public Transportation Subcommittee"
+      },
+      "doc": {
+        "id": "9797",
+        "sha256": "1ad5116728e14c6c966bb9a060314b723d8b16faaa143a5ccd0b9f29cc59cd58",
+        "file": "9797.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9797"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "618ca33423dbe2983648a086ff08103e836d9e511933f3e7d035399951a07100",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Golf Course Advisory Committee Meeting",
@@ -30,6 +115,50 @@
       "doc": {
         "id": "9791",
         "sha256": "d31afd6bcccf3cf5dc62c31e95c3a7a7c9a5cb9c5c6884de6fc82b8a50e0900b"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1c9b22b4943995c2048e1531169bbc074935aeba7711d4c992346faa06378ff7",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Economic Development Advisory Committee",
+        "date": "2026-08-25",
+        "body": "Economic Development Advisory Committee"
+      },
+      "doc": {
+        "id": "9610",
+        "sha256": "2b514653a07d0a8b7e344674b5cd49ff3b5ec522a7c52cb5546e2e824921ab2c"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "review",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "c2064986a3ccf34d4b41f62e27f28342d7a89d15fe30ceedcaf2093b2f439bb5",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Economic Development Advisory Committee",
+        "date": "2026-08-25",
+        "body": "Economic Development Advisory Committee"
+      },
+      "doc": {
+        "id": "9658",
+        "sha256": "c01692181cbbc39494406af5a3ecc72e2cc3fe34716955965923f18eb6e35eb3"
       }
     }
   ]
