@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Huv8VET1SmzBreiUDj68iG",
-  "sent_at": "2026-12-08T17:51:22+00:00",
+  "id": "msgbatch_0184z5New29q1cfxgbbUqJmC",
+  "sent_at": "2026-12-08T17:54:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,65 +11,81 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "0c660ff5b04c4cb6060983843a833a81f23f9479f64f1e7c33284d0ad0ffe8b3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0c660ff5b04c4cb6060983843a833a81f23f9479f64f1e7c33284d0ad0ffe8b3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-07",
-        "body": "School Committee",
-        "agendas": []
+        "body": "School Committee"
       },
       "doc": {
         "id": "youtube-yCfdMOWVIeg",
-        "sha256": "913a73792cf9d05ca9eacb57dbe484f3f4c800f6ef4671e71a59c18abe194c44",
-        "file": "youtube-yCfdMOWVIeg.txt",
-        "source_url": "https://www.youtube.com/watch?v=yCfdMOWVIeg"
+        "sha256": "913a73792cf9d05ca9eacb57dbe484f3f4c800f6ef4671e71a59c18abe194c44"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "a8cc08f191de3234d550b32b16b91371a74ce4f8d16d2a2684a39930536f353f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a8cc08f191de3234d550b32b16b91371a74ce4f8d16d2a2684a39930536f353f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Facilities & Capital Planning Subcommittee Meeting",
         "date": "2026-12-04",
-        "body": "School Committee Facilities & Capital Planning Subcommittee",
-        "agendas": [
-          {
-            "sha256": "51a06db9b74bd47c82ae51c1e57371f074aea7b9e0428dc37a146bd1e7bc82b7"
-          }
-        ]
+        "body": "School Committee Facilities & Capital Planning Subcommittee"
       },
       "doc": {
         "id": "castus-6b133988e01e2100025e4078",
-        "sha256": "2efa76c9a0628606f7261bd8ac122afca56e91cb3d42db9f8b12ef1fe1470bd3",
-        "file": "castus-6b133988e01e2100025e4078.txt",
-        "source_url": "https://cloud.castus.tv/vod/#/medford/video/6b133988e01e2100025e4078"
+        "sha256": "2efa76c9a0628606f7261bd8ac122afca56e91cb3d42db9f8b12ef1fe1470bd3"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "862ec8d31da3a3ea4625851b846cb1a4d2a2766fd08d3c532eb5769ea0c5a2e2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 862ec8d31da3a3ea4625851b846cb1a4d2a2766fd08d3c532eb5769ea0c5a2e2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Regular Meeting",
         "date": "2026-12-01",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "21be61fdf61e11f3c179962bcc5ddcf169570de87bbd95fcc2849174806f9e11"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "castus-6b107c05f94864000262e2fb",
-        "sha256": "60a87332b7c7dd1c189de6bfd1e8f0a21ecbfbb9fe805b2affafab9cecf943c4",
-        "file": "castus-6b107c05f94864000262e2fb.txt",
-        "source_url": "https://cloud.castus.tv/vod/#/medford/video/6b107c05f94864000262e2fb"
+        "sha256": "60a87332b7c7dd1c189de6bfd1e8f0a21ecbfbb9fe805b2affafab9cecf943c4"
       }
     }
   ]
