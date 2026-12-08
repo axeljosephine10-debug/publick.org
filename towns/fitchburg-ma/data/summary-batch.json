@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01KUuSRJYcjp4VgToYzWALHV",
-  "sent_at": "2026-12-08T05:45:56+00:00",
+  "id": "msgbatch_01QjkGi7QcSXui9Soo5b4Wm6",
+  "sent_at": "2026-12-08T23:36:49+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,367 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "e20737779f46e1466dd0e443cd0cbbb8049b7cc7567a8def3ddb0c9a0fff572f",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Human Rights Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Human Rights Commission"
       },
+      "doc": {
+        "id": "5503-202611300914",
+        "sha256": "7f7e454293d6b04f3d5a43847749b63b74698dd1733e208dd1719c5f98b28312",
+        "file": "5503-202611300914.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12082026-5503"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-12-08",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "5495-202611191406",
+        "sha256": "10903f40965d402e25f5025b429f5d2e0e8745b072a1038b30c35545a0c4a6da",
+        "file": "5495-202611191406.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12082026-5495"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "City Council Finance Committee Meeting",
+        "date": "2026-12-09",
+        "body": "City Council Finance Committee"
+      },
+      "doc": {
+        "id": "5511-202612031047",
+        "sha256": "c399bf4b461df1ebae1c790ca549664658c1a49f60ca6574b47264e41cc0fb45",
+        "file": "5511-202612031047.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5511"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-09",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5509-202612030846",
+        "sha256": "e8f70ec782ddf9f460d8e23d49d45ce08a9399bc0aa3e9ec1779ba6162ccf250",
+        "file": "5509-202612030846.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5509"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Disability Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Disability Commission"
+      },
+      "doc": {
+        "id": "5518",
+        "sha256": "a7743b42437670c7091f2359961e0ddfd38953acc058bcf3d01a170d80e0ffc5",
+        "file": "5518.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5518"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-12-09",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "5516-202612040908",
+        "sha256": "46ed28344b92c1fadb509570303137360d955c0e88e58c85d4ce76dcb5f36cb3",
+        "file": "5516-202612040908.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5516"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-12-10",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "5515-202612031529",
+        "sha256": "5144fcb289c3c7174547413391756b0ff8d0a5c3d4186b4279a3efa838445f1a",
+        "file": "5515-202612031529.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5515"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-10",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5510-202612030846",
+        "sha256": "e7510347502a3a2aace57e7a56f5831050fcabb72a4dd38dd915c1993fe85aa6",
+        "file": "5510-202612030846.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5510"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-12-10",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "5519-202612071210",
+        "sha256": "ae76107745cf1a68e3a8d31b9a8a253ea362e0911b26a586a5c50c04492acc63",
+        "file": "5519-202612071210.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5519"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "City Council Economic Development Committee Meeting",
+        "date": "2026-12-15",
+        "body": "City Council Economic Development Committee"
+      },
+      "doc": {
+        "id": "5517-202612041409",
+        "sha256": "865e28f7f9ea4df3f4f6be42cd15ca1da402177ea66400ec75caaef114ac2381",
+        "file": "5517-202612041409.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12152026-5517"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Water & Wastewater Commission Meeting",
+        "date": "2026-12-16",
+        "body": "Water & Wastewater Commission"
+      },
+      "doc": {
+        "id": "5500-202611240930",
+        "sha256": "79876b548e4f372a533ed1511240f560e65880b856ac3371790e2a9d0b41f0d9",
+        "file": "5500-202611240930.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12162026-5500"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-07",
-        "body": "School Committee"
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "a8958d1f7b64d0a3cca5e8fca8874684ab883b58fa3653bd319996b20c94663c"
+          }
+        ]
       },
       "doc": {
         "id": "telvue-1072172",
-        "sha256": "97fa46eaacd18622ac7eb9fa9ae712e5ba3e8179974333f054da4dafcff91722"
+        "sha256": "97fa46eaacd18622ac7eb9fa9ae712e5ba3e8179974333f054da4dafcff91722",
+        "file": "telvue-1072172.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1072172"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-03",
+        "body": "Cultural Council",
+        "agendas": [
+          {
+            "sha256": "d8e97e7858d6ddf88b01e85d7818919b001a4269f9c891e4b0037949537713b0"
+          },
+          {
+            "sha256": "8e07aeca26f46b29b9c12872b997071f5776784da6072cf63ffab00e4763a729"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071701",
+        "sha256": "0798b847c87e9fdbf7e73fc85e11c25d4ae8c07c661d7f0ce9065fab6cf960c7",
+        "file": "telvue-1071701.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071701"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Agricultural Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Agricultural Commission",
+        "agendas": [
+          {
+            "sha256": "9ec354b7f596f97a6c77a8e5d456bc3232645e7e13435eb50a3ee0e9c8c42f34"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071651",
+        "sha256": "2465a0ecf0c02b8be74d749104184eb4bedcae51db44a3bdf1ad0500a9207070",
+        "file": "telvue-1071651.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071651"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Conservation Commission",
+        "agendas": [
+          {
+            "sha256": "18eb902686e99ab4c1761eabf6e90e43e11f058a950c1e2b638b500746365a08"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071459",
+        "sha256": "ca61d1c1792757fd6141ee0d68b203df2d7ee0c547b5e3b26d90dfcbb951c9b9",
+        "file": "telvue-1071459.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071459"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "cc18b3f8df149b275c08bbf6bfb74097648a9ed65958dced3b0fbaead14654a7"
+          },
+          {
+            "sha256": "70c93a8c636037407af2ad22c952f3163c1cb575340a651d7b9c2895831ea961"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1070972",
+        "sha256": "af1fa85f514c3e67d9600f7b7a1c80badc5df82a9ec4a71218a5e98c4ebeb8a1",
+        "file": "telvue-1070972.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1070972"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "City Council Finance Committee Meeting",
+        "date": "2026-11-25",
+        "body": "City Council Finance Committee",
+        "agendas": [
+          {
+            "sha256": "994aa43d45b73b785dc7a2d4fd87e5ec5cbd9b57e8b31c5a6808ea19a6a71421"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1070391",
+        "sha256": "ea70e297cf5b4128a19308047bda70a420f8b38f9a9f49c05dcf332d0b2af93e",
+        "file": "telvue-1070391.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1070391"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-11-24",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "675f610b4e72815d4b4e1319ce2006ae5eef713c1b98cb3f2b2e62d9072e8a62"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1070230",
+        "sha256": "aac9749b9b8d2b3bfd6c80510f90d16516d7658d70a216c9634005aced218d4e",
+        "file": "telvue-1070230.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1070230"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-11-16",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "agendacenter-5487",
+        "sha256": "15d7828817fb606e5a838da883c6e4959d146b21fbf2f9914d0d2f2c17dedad9",
+        "file": "agendacenter-5487.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_11162026-5487"
       }
     }
   ]
