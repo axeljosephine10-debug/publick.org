@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01JmfmmAqEvHBBteZzyFGW8H",
-  "sent_at": "2026-12-08T02:24:41+00:00",
+  "id": "msgbatch_01UucR1JmeE3u1qM8GMDYcYU",
+  "sent_at": "2026-12-08T13:38:35+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,91 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 6,
       "older": false,
-      "source_hash": "8306d0bbe1977e35f8b73a1d751de669b9991b5bad0d47586e7c81853bca60df",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Board of Police Commissioners",
-        "date": "2026-12-09",
-        "body": "Board of Police Commissioners"
+        "title": "City Council Regular Meeting",
+        "date": "2026-12-07",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "f9f63a204b4e172263a7582cee88c757f0699d34c370cc58c2d8e89a8153881d"
+          }
+        ]
       },
       "doc": {
-        "id": "civicclerk-25851",
-        "sha256": "160464937eb434b028c9750df72fc4b9c9d120aa6c0a1eb59454bafeeb2b344a"
+        "id": "youtube-ahfC0rK9bpE",
+        "sha256": "a5838d84f2092bb318e9c9f72c42eeafe65a441b861d3f90bb26fb0401698bfb",
+        "file": "youtube-ahfC0rK9bpE.txt",
+        "source_url": "https://www.youtube.com/watch?v=ahfC0rK9bpE"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 6,
       "older": false,
-      "source_hash": "de7df3532d812871d216ac6717a661d080ecc394ba358c23390297b4a52ca323",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Retirement Board Meeting",
-        "date": "2026-12-09",
-        "body": "Retirement Board"
+        "title": "Springfield School Committee - Special Meeting",
+        "date": "2026-11-30",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "b4fb8052434197897953322eacb9722df6f0f2850f160285a8301f8c93f8ba8d"
+          }
+        ]
       },
       "doc": {
-        "id": "civicclerk-25852",
-        "sha256": "a9721b5b175472dba62b95490727e777cf157b37ce2e2adc5094ed961d47a1fb"
+        "id": "youtube-x_aNSHPWxTY",
+        "sha256": "419126f2fb88306683fd3ef47d24d728d8f5aebef6b25eab9992d0b629badf7a",
+        "file": "youtube-x_aNSHPWxTY.txt",
+        "source_url": "https://www.youtube.com/watch?v=x_aNSHPWxTY"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
       "older": false,
-      "source_hash": "42ed547b708e4d6ac7bfcb19899f69c5a7c514e83d318cebdddffc42d1649101",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Springfield School Committee - Joint Subcommittee Meeting",
-        "date": "2026-12-09",
-        "body": "School Committee"
+        "title": "License Commission Hearing - November 25th, 2026",
+        "date": "2026-11-25",
+        "body": "License Commission",
+        "agendas": [
+          {
+            "sha256": "1410fe0a5f68c71613f98e8f55c9a636c96648024e0e0e6ff6f0093fe076c576"
+          }
+        ]
       },
       "doc": {
-        "id": "civicclerk-25853",
-        "sha256": "25a9ca97dc0dad83b5c2ca9216dd18239be6da8e2406fbcb5a3e251d3417821d"
+        "id": "youtube-VqBGmD9mxGc",
+        "sha256": "f0f83967db835df9397a272e40d72cea89914b925c02d9c214621fdc92b35d43",
+        "file": "youtube-VqBGmD9mxGc.txt",
+        "source_url": "https://www.youtube.com/watch?v=VqBGmD9mxGc"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Special Public Hearing /Tax Rate",
+        "date": "2026-11-24",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "f34938ee1ed75700ebb5b26980b9d4276447f7b123cc5b7042321a37b05b4324"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-4ih2rhfQ9DM",
+        "sha256": "4fbecaaadedca7cbf6efa077f621b1e1859497193c9db1e750ff68ced41ab39c",
+        "file": "youtube-4ih2rhfQ9DM.txt",
+        "source_url": "https://www.youtube.com/watch?v=4ih2rhfQ9DM"
       }
     }
   ]
