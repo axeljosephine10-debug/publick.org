@@ -1,0 +1,99 @@
+{
+  "id": "msgbatch_016uByrR4mpYucXJKdbftGqt",
+  "sent_at": "2026-12-08T02:29:23+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Historic Districts Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "3035-202612071305",
+        "sha256": "5f384d420e4312aac1ae11d1daca3c884a836638fddcc0d2943bde6431509a34",
+        "file": "3035-202612071305.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3035"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Northeast Massachusetts Mosquito Control Meeting",
+        "date": "2026-12-10",
+        "body": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District"
+      },
+      "doc": {
+        "id": "3034-202612070900",
+        "sha256": "5f75cea962c2e83453b697e5b1c967b0b32bf18cc592ebc35f8591c2a138aabc",
+        "file": "3034-202612070900.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3034"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Community Preservation Committee Meeting",
+        "date": "2026-12-17",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "3036-202612071307",
+        "sha256": "e32e5171423f84ba1a2287382a32b07af7f2f535a12401525ea63709d3a25463",
+        "file": "3036-202612071307.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3036"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Budget Analyst Screening Committee Meeting Agenda",
+        "date": "2026-11-09",
+        "body": "City Council Budget Analyst Screening Committee"
+      },
+      "doc": {
+        "id": "agendacenter-2978",
+        "sha256": "dd4fc88e37bc9954ab146fceb0af83aa9f1e47bb5262ce40f73cf50e0525aa84",
+        "file": "agendacenter-2978.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11092026-2978"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": true,
+      "meeting": {
+        "title": "Joint City Council and School Committee Meeting",
+        "date": "2026-03-18",
+        "body": "Joint City Council and School Committee"
+      },
+      "doc": {
+        "id": "agendacenter-2675",
+        "sha256": "27f191bdaa6a0864cc6d9e2b6f41d50b64088c0259f1d2e9a0552a02b5b697df",
+        "file": "agendacenter-2675.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03182026-2675"
+      }
+    }
+  ]
+}
