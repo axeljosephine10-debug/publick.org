@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LB2LTnuuTaUGjmmepZG3E1",
-  "sent_at": "2026-12-08T13:37:53+00:00",
+  "id": "msgbatch_0115v7viePv1EHmqbduqwbHd",
+  "sent_at": "2026-12-08T13:40:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,53 +11,55 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "3e5a855d08e54e68a7f5b84c5848df02a776e25603fef34c771e0046342cc908",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 3e5a855d08e54e68a7f5b84c5848df02a776e25603fef34c771e0046342cc908",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Finance Meeting",
         "date": "2026-12-07",
-        "body": "Board of Finance",
-        "agendas": [
-          {
-            "sha256": "54c86cfa4d8efe844dca7554d5206a202c06fc4d823965e3e80575f6ccec57a8"
-          }
-        ]
+        "body": "Board of Finance"
       },
       "doc": {
         "id": "youtube-a6Ems7j839k",
-        "sha256": "f48dcd95d11166a547cf43acc3055dedce2d03779cf01b7eba31f5ee677c6297",
-        "file": "youtube-a6Ems7j839k.txt",
-        "source_url": "https://www.youtube.com/watch?v=a6Ems7j839k"
+        "sha256": "f48dcd95d11166a547cf43acc3055dedce2d03779cf01b7eba31f5ee677c6297"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "2fe24e09f9e5b41747dd5b416f6045af89016d365e2ee0cbc143d348089620a1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 2fe24e09f9e5b41747dd5b416f6045af89016d365e2ee0cbc143d348089620a1",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-07",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "b05c21945f7e1103921e1852a19702d38bd88a325994afa8bfa868a18b7b06f7"
-          },
-          {
-            "sha256": "1b17558be332afc6bbaf174e6c7f228dfd6baaa5ff0adf6c7aae831b0ff2f0ab"
-          },
-          {
-            "sha256": "4f577080cdb0c7c877960a97473870f1b433a3dae599cd2a32830b6b5303d876"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "youtube-u4Jk27Htcx8",
-        "sha256": "15a9d6d578736c7f092da749ace3999fdd4451c0d5d61b96d0516f25de91256c",
-        "file": "youtube-u4Jk27Htcx8.txt",
-        "source_url": "https://www.youtube.com/watch?v=u4Jk27Htcx8"
+        "sha256": "15a9d6d578736c7f092da749ace3999fdd4451c0d5d61b96d0516f25de91256c"
       }
     }
   ]
