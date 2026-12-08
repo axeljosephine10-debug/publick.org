@@ -1,0 +1,90 @@
+{
+  "headline": "Approved 2025 financial report and accepted March and June 2026 minutes; court case status was reviewed.",
+  "summary": "Two sets of minutes were accepted, and the June minutes drew two abstentions. The 2025 financial report, which shows a net loss of $110,633.01, was reviewed by Deb Novotny and approved. Members also reviewed the status of a court case with Ortolano.",
+  "is_minutes": true,
+  "decisions": [
+    "Approved March 2026 minutes unanimously.",
+    "Approved June 2026 minutes; William Barry and Lisa Bissonnette abstained.",
+    "Approved the 2025 financial report unanimously."
+  ],
+  "decision_evidence": [
+    {
+      "outcome": "approved",
+      "quote": "Motion by Lisa Bissionnette, second by William Barry, to accept March 2026 minutes. Unanimous approval."
+    },
+    {
+      "outcome": "approved",
+      "quote": "Motion by Deb Novotny, second by Marylou Blaisdell to accept minutes of June 2026, William Barry and Lisa Bissonnette abstained to vote."
+    },
+    {
+      "outcome": "approved",
+      "quote": "Financials of 2025 for approval – reviewed by Deb Novotny (attached with minutes). Motion to accept report Marylou Blaisdell, second by Lisa Bissonnette. Unanimous approval."
+    }
+  ],
+  "decision_titles": [
+    "March 2026 minutes",
+    "June 2026 minutes",
+    "2025 financial report"
+  ],
+  "decision_main": [
+    false,
+    true,
+    false
+  ],
+  "decision_topics": [
+    "government",
+    "government",
+    "budget"
+  ],
+  "kind": "minutes",
+  "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15221,plainText=false)",
+  "source_sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0",
+  "model": "claude-haiku-5-5",
+  "prompt_version": 6,
+  "generated_at": "2026-12-07T21:25:39-05:00",
+  "text_version": 2,
+  "plain_text": "NPAC Corpora\non \nBoard of Directors Mee\nng \nDecember 2, 2026 \n \nCall to order at Richard Lannan at 8:34 a.m., quorum conﬁrmed by Marylou Blaisdell, Secretary. \nMo\non by Lisa Bissionne+e, second by William Barry, to accept March 2026 minutes. \nUnanimous approval. \nMo\non by Deb Novotny, second by Marylou Blaisdell to accept minutes of June 2026, William \nBarry and Lisa Bissonne+e abstained to vote.  \nFinancials of 2025 for approval – reviewed by Deb Novotny (a+ached with minutes). Mo\non to \naccept report Marylou Blaisdell, second by Lisa Bissonne+e.  Unanimous approval. \nReview of status of court case with Ortolano (a+ached). \nAdjourned at 8:50 a.m.",
+  "text_note": "not a supported style",
+  "needs_transcript": false,
+  "fact_check": {
+    "version": 11,
+    "source": "partial",
+    "result": "weak",
+    "problems": [
+      {
+        "field": "summary",
+        "kind": "number",
+        "what": "110,633.01"
+      },
+      {
+        "field": "decisions",
+        "entry": 2,
+        "kind": "name",
+        "what": "Bissonnette"
+      },
+      {
+        "field": "decisions",
+        "entry": 1,
+        "kind": "quote",
+        "what": "Motion by Lisa Bissionnette, second by William Barry, to accept March 2026 minutes. Unanimous approval."
+      },
+      {
+        "field": "decisions",
+        "entry": 2,
+        "kind": "quote",
+        "what": "Motion by Deb Novotny, second by Marylou Blaisdell to accept minutes of June 2026, William Barry and Lisa Bissonnette abstained to vote."
+      },
+      {
+        "field": "decisions",
+        "entry": 3,
+        "kind": "quote",
+        "what": "Financials of 2025 for approval – reviewed by Deb Novotny (attached with minutes). Motion to accept report Marylou Blaisdell, second by Lisa Bissonnette. Unanimous approval."
+      }
+    ],
+    "pages": [
+      null,
+      null,
+      null
+    ]
+  }
+}

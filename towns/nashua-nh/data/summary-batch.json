@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LGwsWWbzwNHjgQp4JHaiJb",
-  "sent_at": "2026-12-08T02:19:21+00:00",
+  "id": "msgbatch_01Gndwe4pimEtNhDp1JPgWZP",
+  "sent_at": "2026-12-08T02:25:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "746bccd61eb076cc02a1c355fafd86fd7a252cac61d03f5ebc9c87f01de86751",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",
         "date": "2026-12-09",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "civicclerk-15229",
-        "sha256": "7a39ec40c6bc6169640130011d40bf4e8650542c4d3d68a0ad79fb6e5d21a35c",
-        "file": "civicclerk-15229.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15229,plainText=false)"
+        "sha256": "7a39ec40c6bc6169640130011d40bf4e8650542c4d3d68a0ad79fb6e5d21a35c"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "150c498e9fa0e9b7e03c8e37187c17488a8bb4c34f3da4f04d0f2a4400c91bcb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "201 Main St Real Estate Meeting",
         "date": "2026-12-01",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "civicclerk-15220",
-        "sha256": "0e6ec61457a8979ec22a4f8fb7f66cd40109a9055e33674305d38caa6a173cc4",
-        "file": "civicclerk-15220.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15220,plainText=false)"
+        "sha256": "0e6ec61457a8979ec22a4f8fb7f66cd40109a9055e33674305d38caa6a173cc4"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "8e80a3eeb02bd98f3bd2d3cee70b82cc2e3ef7cc99486520678607eaa366b7fd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-12-01",
@@ -56,16 +73,21 @@
       },
       "doc": {
         "id": "civicclerk-15227",
-        "sha256": "2f7b3d6d1056a1e10954e02126dec8adfc0522d4134c7186baa8dfa6d9da8028",
-        "file": "civicclerk-15227.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15227,plainText=false)"
+        "sha256": "2f7b3d6d1056a1e10954e02126dec8adfc0522d4134c7186baa8dfa6d9da8028"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "e9421b50d472e1e86c2249ff16daa3547da284c99a2da8ddd4e53c13b75c4beb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "NPAC Corp Meeting",
         "date": "2026-12-01",
@@ -73,16 +95,21 @@
       },
       "doc": {
         "id": "civicclerk-15221",
-        "sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0",
-        "file": "civicclerk-15221.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15221,plainText=false)"
+        "sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "fc9453b751a42fe20cc8bd1f392a46cd4b4d92bcb75c14ee9e989bd7d84e04cf",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "SITE VISIT of L PINE STREET (NIMCO DOG PARK)",
         "date": "2026-11-23",
@@ -90,16 +117,21 @@
       },
       "doc": {
         "id": "civicclerk-15228",
-        "sha256": "f030aefabc145372af07f5011733913e765077e86d1340e4ba52d0f24b08cec4",
-        "file": "civicclerk-15228.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15228,plainText=false)"
+        "sha256": "f030aefabc145372af07f5011733913e765077e86d1340e4ba52d0f24b08cec4"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "de83d13b8b20b1574c386a34ad61a08d5b3134cc87b583019f1cd8085ceb1c19",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Nashua Center for the Arts Board of Trustees Meeting",
         "date": "2026-11-13",
@@ -107,9 +139,7 @@
       },
       "doc": {
         "id": "civicclerk-15222",
-        "sha256": "636ec06f76b0ab939e2e0efcddb5214194cad972bf52a2f9bfd6a72e89fc0203",
-        "file": "civicclerk-15222.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15222,plainText=false)"
+        "sha256": "636ec06f76b0ab939e2e0efcddb5214194cad972bf52a2f9bfd6a72e89fc0203"
       }
     }
   ]
