@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MNPN9WjYN6uoTUeDRCENN4",
-  "sent_at": "2026-12-08T02:24:06+00:00",
+  "id": "msgbatch_01XMBmyprf8xa93iayvXFEwJ",
+  "sent_at": "2026-12-08T02:32:13+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0763e7b871bd004dfeffa05be6b4c7c2ecec200af96271a564163579b684e2aa",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-09",
@@ -22,9 +29,7 @@
       },
       "doc": {
         "id": "opengov-573317-a5bd16c2",
-        "sha256": "a5bd16c2181e26f8381d4c229e47cb975abf81f85d28451e1d78425b75d5dc11",
-        "file": "opengov-573317-a5bd16c2.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C3984%5C2026%5C573317.pdf"
+        "sha256": "a5bd16c2181e26f8381d4c229e47cb975abf81f85d28451e1d78425b75d5dc11"
       }
     }
   ]
