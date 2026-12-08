@@ -1,0 +1,461 @@
+{
+  "id": "msgbatch_014J6qXnbTnujQ1VSHPuVBD4",
+  "sent_at": "2026-12-08T20:55:29+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-12-08",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12289",
+        "sha256": "50765ebe59ad078bbe151a6ee80298ee0b3b1aa221e65a0b590f8f46e1a5f5eb",
+        "file": "filelist-12289.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12289"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Quinnipiac River Linear Trail Advisory Committee Meeting",
+        "date": "2027-01-07",
+        "body": "Quinnipiac River Linear Trail Advisory Committee"
+      },
+      "doc": {
+        "id": "filelist-12279",
+        "sha256": "b2865097005de6fccc7338722ac3a2ed787e517c9d7cbaa400d75dd2d341fa64",
+        "file": "filelist-12279.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12279"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Economic Development Commission Meeting",
+        "date": "2026-12-07",
+        "body": "Economic Development Commission"
+      },
+      "doc": {
+        "id": "filelist-12302",
+        "sha256": "28127fa152121853616dd2659377e64f503ca3975e7b493e08f3916cb21afda2",
+        "file": "filelist-12302.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12302"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Inland Wetlands & Watercourses Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands & Watercourses Commission",
+        "agendas": [
+          {
+            "sha256": "635dcd30f1bed37dfdd1260aedd9f0eb695071449ba32e73807d62db80de241d"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-IAunxnkIU1k",
+        "sha256": "5d821de9c651e5c1d5541fffcb3b23531abd8fae40de4ef778dc2faade306465",
+        "file": "youtube-IAunxnkIU1k.txt",
+        "source_url": "https://www.youtube.com/watch?v=IAunxnkIU1k"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Ordinance Committee Meeting",
+        "date": "2026-12-01",
+        "body": "Ordinance Committee"
+      },
+      "doc": {
+        "id": "filelist-12299",
+        "sha256": "88b448d435231f399229d660caff186cfa1f94d012a4face82fe2244d2305a6b",
+        "file": "filelist-12299.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12299"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Special Meeting",
+        "date": "2026-11-25",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik-0ad5a376",
+        "sha256": "0ad5a376d0cba89bc3eabd4de8e881f1623c0fe77ddc95c898d51e94a308dda4",
+        "file": "1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik-0ad5a376.pdf",
+        "source_url": "https://docs.google.com/document/d/1jZtb161HZK4WgpTsGCNax4R45o7Xd51BNbmngW7qSik/edit?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-11-24",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12286",
+        "sha256": "dc1d1de597ed2ae2ab18c209403aa96e6e8b010392ff844f2d2639b18d407474",
+        "file": "filelist-12286.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12286"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Public Celebrations Committee Meeting",
+        "date": "2026-11-23",
+        "body": "Public Celebrations Committee"
+      },
+      "doc": {
+        "id": "filelist-12300",
+        "sha256": "a49ae64d9b72e09ebd973fc4b5ab2299b3a5e8ceaf771b8dcc822aa4916fe97c",
+        "file": "filelist-12300.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12300"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Economic Development Commission Meeting",
+        "date": "2026-12-07",
+        "body": "Economic Development Commission"
+      },
+      "doc": {
+        "id": "filelist-12297",
+        "sha256": "4cb42c6518792136ea9c9800ac2ddc28f05bfcb41d6e4392037eed8586e94a9f",
+        "file": "filelist-12297.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12297"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-11-10",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12248",
+        "sha256": "fd2506890f20a4e72f826712b8578d8ba555c6800ff49ab1f0a5af9019794bc1",
+        "file": "filelist-12248.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12248"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Veterans Memorial Committee Meeting",
+        "date": "2026-11-02",
+        "body": "Veterans Memorial Committee"
+      },
+      "doc": {
+        "id": "filelist-12242",
+        "sha256": "df32da4baf67ab65c53eebb5fac38e5d503135123543ce42d34dc1bafc87515a",
+        "file": "filelist-12242.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12242"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-10-27",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12231",
+        "sha256": "12f9aaabea2f390cd1b9c6fd1f1b7d6391d13753317238d1fa38919cd4c4a6d3",
+        "file": "filelist-12231.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12231"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-10-13",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12209",
+        "sha256": "c46f727c05554b66905e55e403704c95c837b74ed2183d78ed60ed1b035fcae9",
+        "file": "filelist-12209.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12209"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Plan of Conservation & Development Implementation Committee Special Meeting",
+        "date": "2026-09-23",
+        "body": "Plan of Conservation & Development Implementation Committee"
+      },
+      "doc": {
+        "id": "filelist-12183",
+        "sha256": "ed887de3728fc66a6f2cb97ea2a68e38af34cd00c80236dfe0a986efaee4fdf5",
+        "file": "filelist-12183.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12183"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Town Council Meeting",
+        "date": "2026-09-22",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "filelist-12184",
+        "sha256": "365df20495c864552ddf74b264a507df23ad82e3c887355a3279adb66675681c",
+        "file": "filelist-12184.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12184"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Wallingford Celebrates America 250 Special Meeting",
+        "date": "2026-09-22",
+        "body": "Wallingford Celebrates America 250"
+      },
+      "doc": {
+        "id": "filelist-12155",
+        "sha256": "c3fc8d98e64b7af1d6ecfbb9fb96132a44778061a6d7f799cc244598c9b2a44f",
+        "file": "filelist-12155.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12155"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-09-22",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "filelist-12179",
+        "sha256": "2d0c0b2370c5ae9970c38b94f49ed22a4f94a69338c956630d2ae320e5aa5a52",
+        "file": "filelist-12179.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12179"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Board of Ethics Special Meeting",
+        "date": "2026-09-21",
+        "body": "Board of Ethics"
+      },
+      "doc": {
+        "id": "filelist-12178",
+        "sha256": "6809aee7111cad0aa8b03d078d37ddb5772b73ca2b8e69a37bf68ae3a4621ccc",
+        "file": "filelist-12178.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12178"
+      }
+    },
+    {
+      "custom_id": "doc-18",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Public Celebrations Committee Meeting",
+        "date": "2026-09-21",
+        "body": "Public Celebrations Committee"
+      },
+      "doc": {
+        "id": "filelist-12154",
+        "sha256": "61bb0b9e9273eea31f40d90058d4e549730c1596a6bec9b144dab385694dc5dd",
+        "file": "filelist-12154.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12154"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Veterans Memorial Committee Meeting",
+        "date": "2026-09-21",
+        "body": "Veterans Memorial Committee"
+      },
+      "doc": {
+        "id": "filelist-12180",
+        "sha256": "278c47c8e96233a0357e1f516c974beeb9baf3fd67d38f1e6108aadc120c70d5",
+        "file": "filelist-12180.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12180"
+      }
+    },
+    {
+      "custom_id": "doc-20",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Committee on Aging Meeting",
+        "date": "2026-09-18",
+        "body": "Committee on Aging"
+      },
+      "doc": {
+        "id": "filelist-12171",
+        "sha256": "2f0e2acd0a8176c033a6627c53a8462936eb597913144de0f948b9890d1f67d2",
+        "file": "filelist-12171.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12171"
+      }
+    },
+    {
+      "custom_id": "doc-21",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Pension Commission Meeting",
+        "date": "2026-09-17",
+        "body": "Pension Commission"
+      },
+      "doc": {
+        "id": "filelist-12165",
+        "sha256": "dc20da781278c263c5deb37b1bcc771411e795996b9f1d8bc5cb54f142ece71f",
+        "file": "filelist-12165.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12165"
+      }
+    },
+    {
+      "custom_id": "doc-22",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Economic Development Commission Meeting",
+        "date": "2026-09-14",
+        "body": "Economic Development Commission"
+      },
+      "doc": {
+        "id": "filelist-12169",
+        "sha256": "795ebac64f15bbbdad696a3a7d5f848e1d1ab7ac58234d3544d48c367b951cd4",
+        "file": "filelist-12169.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12169"
+      }
+    },
+    {
+      "custom_id": "doc-23",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Planning & Zoning Commission Meeting",
+        "date": "2026-09-14",
+        "body": "Planning & Zoning Commission"
+      },
+      "doc": {
+        "id": "filelist-12173",
+        "sha256": "56739786e8ef6584d696f6f565542c27ed128978a0ae708ab5e9340f41710b97",
+        "file": "filelist-12173.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12173"
+      }
+    },
+    {
+      "custom_id": "doc-24",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Board of Assessment Appeals Meeting",
+        "date": "2026-09-10",
+        "body": "Board of Assessment Appeals"
+      },
+      "doc": {
+        "id": "filelist-12152",
+        "sha256": "11d75973b3e2fc592fd949b6f8ba0d83437350c03cf2c67dee5f3baf6d4de05b",
+        "file": "filelist-12152.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12152"
+      }
+    },
+    {
+      "custom_id": "doc-25",
+      "kind": "agenda",
+      "version": 11,
+      "older": true,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-09-10",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "filelist-12160",
+        "sha256": "cfed1e8ee3871adffcd52c4bcb788da216f350b11cde07cdb65cdcc263b590be",
+        "file": "filelist-12160.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12160"
+      }
+    }
+  ]
+}
