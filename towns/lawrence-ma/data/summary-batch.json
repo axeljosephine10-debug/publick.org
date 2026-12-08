@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01JcbM3TpUXujE82JLatQV2K",
-  "sent_at": "2026-12-08T02:09:46+00:00",
+  "id": "msgbatch_019TpzbU6cdbijeLg91DrFnH",
+  "sent_at": "2026-12-08T02:12:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "945849a83d3d84b3a7be49aabc42a1196ddd373b3b3a49b14916f4431f3bd793",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Commission on Disability",
         "date": "2026-12-09",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "2032-202612070901",
-        "sha256": "a790a2af88a6af07392b8d397e676598b4505716024003df7a5d1745dc04a58a",
-        "file": "2032-202612070901.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2032"
+        "sha256": "a790a2af88a6af07392b8d397e676598b4505716024003df7a5d1745dc04a58a"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "62b2ed9e4879ce026170c50717bf20c81df61c68f59a24a6f2be61695be8012c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Licensing Board Meeting",
         "date": "2026-12-09",
@@ -39,9 +51,7 @@
       },
       "doc": {
         "id": "2033-202612071714",
-        "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070",
-        "file": "2033-202612071714.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2033"
+        "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070"
       }
     }
   ]
