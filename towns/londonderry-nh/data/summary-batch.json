@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MTPgBrqKobwZLVokcpNYcD",
-  "sent_at": "2026-12-08T13:37:34+00:00",
+  "id": "msgbatch_01EtqsnaYYPExqTZ3vuYkgjW",
+  "sent_at": "2026-12-08T13:42:11+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,60 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-12-02",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "feec08a69f57301468e70fa32e3055e6360fcc3cd9786e455e489381c12283a9"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-WC9t4MLlwY8",
-        "sha256": "88f83b4e40cf723e412bcb028571ce7b3e69e4c4c852438efe3f48828d4536b6",
-        "file": "youtube-WC9t4MLlwY8.txt",
-        "source_url": "https://www.youtube.com/watch?v=WC9t4MLlwY8"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "recording",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Town Council Meeting / Budget Workshop",
-        "date": "2026-11-30",
-        "body": "Town Council",
-        "agendas": [
-          {
-            "sha256": "2b0e17fbbdfc3ab82cfa4c53c5a930c5c0194ae60f376fdadabd3b34240f4486"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-MvgxcNACTF4",
-        "sha256": "90963ec907b3d033562f286c384c4f2d04d11f4a03858fc77a6659d603cde203",
-        "file": "youtube-MvgxcNACTF4.txt",
-        "source_url": "https://www.youtube.com/watch?v=MvgxcNACTF4"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "9806c4dbe4d155247f307364812d019b9dbb3f1111ae0dbeb8f4ec8948ad50c0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 9806c4dbe4d155247f307364812d019b9dbb3f1111ae0dbeb8f4ec8948ad50c0",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Town Council Meeting / Budget Workshop",
@@ -78,15 +38,19 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "844d71dff2bfcb30a145413689ea1983521299a85a68b91617e9f247d8b5bbad",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 844d71dff2bfcb30a145413689ea1983521299a85a68b91617e9f247d8b5bbad",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Trustees of the Trust Fund Meeting",
@@ -100,24 +64,54 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
-      "source_hash": "8dd4c8aed9f3675b6c5005ed0f15d53e790e59c17fa1d60e37eac253d826604b",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "101b6f5c51c6b0106eda218896f9244f1577d3112fda0fc240bfaad44f945ad7",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 101b6f5c51c6b0106eda218896f9244f1577d3112fda0fc240bfaad44f945ad7",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Utilities Committee Meeting",
-        "date": "2026-12-01",
-        "body": "Utilities Committee"
+        "title": "Planning Board Meeting",
+        "date": "2026-12-02",
+        "body": "Planning Board"
       },
       "doc": {
-        "id": "youtube-6vUu-EbUFPw",
-        "sha256": "40f2408b8820bf3bf3dbcadd8b64cd2de5a06054bd35c44e3423873bfb94cffe"
+        "id": "youtube-WC9t4MLlwY8",
+        "sha256": "88f83b4e40cf723e412bcb028571ce7b3e69e4c4c852438efe3f48828d4536b6"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "6d1238160ac59c5dd07e73e62e05f7658ae51da0341648392d8491bb4a3d68e6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 6d1238160ac59c5dd07e73e62e05f7658ae51da0341648392d8491bb4a3d68e6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Town Council Meeting / Budget Workshop",
+        "date": "2026-11-30",
+        "body": "Town Council"
+      },
+      "doc": {
+        "id": "youtube-MvgxcNACTF4",
+        "sha256": "90963ec907b3d033562f286c384c4f2d04d11f4a03858fc77a6659d603cde203"
       }
     }
   ]
