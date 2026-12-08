@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0182Rsc1yrHgBfk7p8rJ1uqn",
-  "sent_at": "2026-12-08T02:08:54+00:00",
+  "id": "msgbatch_01Sy76vNRYMKrgNnRwCPDJCo",
+  "sent_at": "2026-12-08T02:17:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Retirement Board Meeting",
-        "date": "2026-12-09",
-        "body": "Retirement Board"
+      "source_hash": "770fd44a9dc3a09793cdacb67db6684be66095d46b20807035167296df83f125",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "proudcity-51475-bbed66da",
-        "sha256": "bbed66dae241fac7723e38313c7458469565a835eff80f71098b170794841d75",
-        "file": "proudcity-51475-bbed66da.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/12/dec-9-2026-meeting-posting-ecea9a50.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-12-10",
@@ -39,9 +29,29 @@
       },
       "doc": {
         "id": "proudcity-46080-819a9e08",
-        "sha256": "819a9e081de81c7e7eaf3dc284653c7be8146c548c0f02a260c2c9bb41c6fd32",
-        "file": "proudcity-46080-819a9e08.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2025/12/scan-5-541e7d3d.pdf"
+        "sha256": "819a9e081de81c7e7eaf3dc284653c7be8146c548c0f02a260c2c9bb41c6fd32"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1d25a798d29e61f0179132f111adcc9db3f833b4670bb2e9f97bc7cc476c38f7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Retirement Board Meeting",
+        "date": "2026-12-09",
+        "body": "Retirement Board"
+      },
+      "doc": {
+        "id": "proudcity-51475-bbed66da",
+        "sha256": "bbed66dae241fac7723e38313c7458469565a835eff80f71098b170794841d75"
       }
     }
   ]
