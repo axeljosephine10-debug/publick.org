@@ -1,0 +1,53 @@
+{
+  "id": "msgbatch_01UyQwLFf7UGdgaqKgF2Spao",
+  "sent_at": "2026-12-08T02:15:51+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "ZBA Public Hearing",
+        "date": "2026-10-08",
+        "body": "Zoning Board of Adjustment"
+      },
+      "doc": {
+        "id": "10fd63689acd60e5-e0140f7d",
+        "sha256": "e0140f7dc54dc371a7e6416eefc8ef7ebb3be133f8798cc324a620641093aa12",
+        "file": "10fd63689acd60e5-e0140f7d.pdf",
+        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/pcd/BoardsCommissions/ZBA/Minutes/2026-10-08_ZBA_MINUTES_APPROVED.PDF"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e44065a9d7cfc5a1dfb94193a312c8f8c6ad33fa2d7cb5988017107b6e7ea93c",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Trustees of Trust Funds",
+        "date": "2026-12-08",
+        "body": "Trustees of Trust Funds"
+      },
+      "doc": {
+        "id": "dnn-6f55de4612dec71e",
+        "sha256": "a52320316a028d15e5fe7fa13f357c782983da42774066078c5815e06c9a7bb2"
+      }
+    }
+  ]
+}
