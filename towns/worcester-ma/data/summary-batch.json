@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01YX82iZQBM96WoA6NvDoCcP",
-  "sent_at": "2026-12-08T13:37:07+00:00",
+  "id": "msgbatch_011gjNsoUVEtZtNBXcFw7Scz",
+  "sent_at": "2026-12-08T13:42:13+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,113 +11,107 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "129740e7baf879a39b9ddb09c86352ea058ef8689ca808a6036cb91f30b3d0d8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 129740e7baf879a39b9ddb09c86352ea058ef8689ca808a6036cb91f30b3d0d8",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Standing Committee on Public Health and Human Services",
         "date": "2026-12-07",
-        "body": "Standing Committee on Public Health and Human Services",
-        "agendas": [
-          {
-            "sha256": "df3f34e4fbc0ff8d4856ed38a6a514974e7de31c74d3292bfd8a8c05dbb5be2a"
-          }
-        ]
+        "body": "Standing Committee on Public Health and Human Services"
       },
       "doc": {
         "id": "youtube-oensipVzoNw",
-        "sha256": "a85f3007147480f8264c34040284652d3ce518b114ae0f0a2149b0c4ccf29f01",
-        "file": "youtube-oensipVzoNw.txt",
-        "source_url": "https://www.youtube.com/watch?v=oensipVzoNw"
+        "sha256": "a85f3007147480f8264c34040284652d3ce518b114ae0f0a2149b0c4ccf29f01"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "ee6a3d2e7fd6959ae1b2d6a9554319c079c8e757dae07b7768e388fb069e66d6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ee6a3d2e7fd6959ae1b2d6a9554319c079c8e757dae07b7768e388fb069e66d6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-12-07",
-        "body": "Zoning Board of Appeals",
-        "agendas": [
-          {
-            "sha256": "a1af6fdf4a411facf1cf490360ed610421d018bef6631b67fd473028f5c1e3bb"
-          }
-        ]
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "youtube-L56jJTO0M9k",
-        "sha256": "4b2ad8b6d87e6eb08ff5c8ca5b0d1f09619bc45e7306cad7fc9eff88f79e946e",
-        "file": "youtube-L56jJTO0M9k.txt",
-        "source_url": "https://www.youtube.com/watch?v=L56jJTO0M9k"
+        "sha256": "4b2ad8b6d87e6eb08ff5c8ca5b0d1f09619bc45e7306cad7fc9eff88f79e946e"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "c6c21ca2fc976c6fc61237409e4066c6c23eec8926ef8a9d1751295b119805c8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c6c21ca2fc976c6fc61237409e4066c6c23eec8926ef8a9d1751295b119805c8",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "License Commission",
         "date": "2026-12-03",
-        "body": "License Commission",
-        "agendas": [
-          {
-            "sha256": "53f757d6d7568ec0a09ba16d4f96ddee3ca4b63fa7f503d430f0a2c889864523"
-          }
-        ]
+        "body": "License Commission"
       },
       "doc": {
         "id": "youtube-hgUb_hlwkAo",
-        "sha256": "c9f30e73fa3dd1b73d51d744611b110564b4d280be60a06ac31bb5db3a1c94f1",
-        "file": "youtube-hgUb_hlwkAo.txt",
-        "source_url": "https://www.youtube.com/watch?v=hgUb_hlwkAo"
+        "sha256": "c9f30e73fa3dd1b73d51d744611b110564b4d280be60a06ac31bb5db3a1c94f1"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "37f308ae85d88ec5ff5d7d6209303a6af9466ec4a92702eae7df292d6c74c1f9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 37f308ae85d88ec5ff5d7d6209303a6af9466ec4a92702eae7df292d6c74c1f9",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-11-30",
-        "body": "Zoning Board of Appeals",
-        "agendas": [
-          {
-            "sha256": "337c936c8bc3ab361d1f10cb5f7fbaaaf7edb72440deff89a7975a66b57e932d"
-          }
-        ]
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "youtube-KkryaXp_Dm4",
-        "sha256": "bc4e77a17e756e53ca7c5d2555fac786a453d4d38cf10d923c2c226830a7cff8",
-        "file": "youtube-KkryaXp_Dm4.txt",
-        "source_url": "https://www.youtube.com/watch?v=KkryaXp_Dm4"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "37c4aca095f3f8aefd13b396230be7cffe3713db604767400ef1065f4f071c67",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Schools Standing Committee on Teaching, Learning and Student Success",
-        "date": "2026-12-09",
-        "body": "School Committee Standing Committee on Teaching, Learning and Student Success"
-      },
-      "doc": {
-        "id": "primegov-22888-20261207140503",
-        "sha256": "91738cdac3863cae8d8198fbf1ac9cf65bb6afc4e0f4f35d25c7f8caaddfb42f"
+        "sha256": "bc4e77a17e756e53ca7c5d2555fac786a453d4d38cf10d923c2c226830a7cff8"
       }
     }
   ]
