@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015iBHcbp9rjRHUbTt19AFkx",
-  "sent_at": "2026-12-08T17:49:01+00:00",
+  "id": "msgbatch_01GoNry1pnK8mmp9zR6Y61rH",
+  "sent_at": "2026-12-08T17:51:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,81 +11,46 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Legislative/Nominating Committee Meeting - December 8, 2026",
-        "date": "2026-12-08",
-        "body": "City Council Legislative and Nominating Committee",
-        "agendas": [
-          {
-            "sha256": "57f1da8bcdd43f4d1987d5a69513f474e8a4d32796200d05ae86cd19af0379f0"
-          }
-        ]
-      },
-      "doc": {
-        "id": "civicclerk-video-9868",
-        "sha256": "1c268ab0ad80a7401d021384d447ba6d918e5e9fb58f4dedbbcfece6574f6030",
-        "file": "civicclerk-video-9868.txt",
-        "source_url": "https://portlandme.portal.civicclerk.com/event/9868/media"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Hybrid Zoning Board of Appeals Meeting",
-        "date": "2026-12-03",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "civicclerk-20755",
-        "sha256": "4e5e7081649d0d55d0f09b22c4e32820573aa0e33ea8e8823b33835b6a2e0152",
-        "file": "civicclerk-20755.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20755,plainText=false)"
-      }
-    },
-    {
       "custom_id": "tr-0",
       "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
-      "source_hash": "f86a1257c502f58be33fb4a0bde550956db868ab06efefff5d5b049ed86299d9",
+      "source_hash": "cb205a8e6b09fd839adc64a376be5121cd4fc499d398a362c97b6abac785301a",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 f1a0d42b68045571 f86a1257c502f58be33fb4a0bde550956db868ab06efefff5d5b049ed86299d9",
+        "key": "7 f1a0d42b68045571 cb205a8e6b09fd839adc64a376be5121cd4fc499d398a362c97b6abac785301a",
         "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "City Council Meeting - December 7, 2026",
-        "date": "2026-12-07",
-        "body": "City Council"
+        "title": "Legislative/Nominating Committee Meeting - December 8, 2026",
+        "date": "2026-12-08",
+        "body": "City Council Legislative and Nominating Committee"
       },
       "doc": {
-        "id": "civicclerk-video-9580",
-        "sha256": "a0009350f731c6e517d9ffb5eb2cf12bc25e235c96cbf9cd53c7283c4a8f4776"
+        "id": "civicclerk-video-9868",
+        "sha256": "1c268ab0ad80a7401d021384d447ba6d918e5e9fb58f4dedbbcfece6574f6030"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "7dbc0498570cd65903b77ee2065c743d120ee388f25188c4d9cb8dd10e7de514",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 7dbc0498570cd65903b77ee2065c743d120ee388f25188c4d9cb8dd10e7de514",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Inaugural City Council Meeting - December 7, 2026 at 6:00 PM",
@@ -99,19 +64,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "7d0ff127e7bfb5c425b07bb5440c9d317d4fd5e03e4e6be45429dcd1f0cdad99",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 7d0ff127e7bfb5c425b07bb5440c9d317d4fd5e03e4e6be45429dcd1f0cdad99",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Parks Commission",
@@ -125,37 +86,45 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
-      "kind": "recording",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "5f98ea34f23d2bb13e8850370ebc9f2d0a2f823b6c164206bec755967368ced9",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "cf604fc88b44e3f1a541dd2ff3c1099252275faa74f8620dd140b00ad5e736dd",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 cf604fc88b44e3f1a541dd2ff3c1099252275faa74f8620dd140b00ad5e736dd",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Special Portland Fish Pier Authority Board Meeting",
+        "title": "Hybrid Zoning Board of Appeals Meeting",
         "date": "2026-12-03",
-        "body": "Portland Fish Pier Authority"
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
-        "id": "civicclerk-video-9860",
-        "sha256": "b661923f76118973b85091b47c4d7a010ad86a491a07dc98d0fed5d1227ccbb4"
+        "id": "civicclerk-20755",
+        "sha256": "4e5e7081649d0d55d0f09b22c4e32820573aa0e33ea8e8823b33835b6a2e0152"
       }
     },
     {
       "custom_id": "tr-4",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "3ed7690f611b53dc546dce0a8e690f56294931debfe9b068d8db2b75deb6cfc4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 3ed7690f611b53dc546dce0a8e690f56294931debfe9b068d8db2b75deb6cfc4",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Public Education Policy Committee Meeting",
@@ -169,15 +138,19 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "1b7acb38559382e144b8c2490fbc64d1f0bcf6c2ac3201454ed44886b09be766",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 1b7acb38559382e144b8c2490fbc64d1f0bcf6c2ac3201454ed44886b09be766",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Hybrid Historic Preservation Board Meeting 12-2-2026",
@@ -191,15 +164,19 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "47c52ea83ca6f4c337ccc6a35b3514de81a94cbb0bb9f0a4e962234994221948",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 47c52ea83ca6f4c337ccc6a35b3514de81a94cbb0bb9f0a4e962234994221948",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Public Education Meeting",
@@ -209,32 +186,6 @@
       "doc": {
         "id": "youtube-rQSdFztZh7o",
         "sha256": "a4d65ed7db6d7d8c5b9866df610fdf5d98d2197196fb430a9e0b76bf7e4e9b7d"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "84f4017f852320dca40b13936b1400e203204e4d8615e59695131102e9771403",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 84f4017f852320dca40b13936b1400e203204e4d8615e59695131102e9771403",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Board of Public Education Meeting",
-        "date": "2026-11-24",
-        "body": "Board of Public Education"
-      },
-      "doc": {
-        "id": "youtube-PjszYI6sbHg",
-        "sha256": "b44e58a39c1711493e1b2fc1a4b342750cc2aec504515e05ea2cc2b4c4fde80e"
       }
     }
   ]
