@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VA8foe3NkK2n1NwtPwtvuf",
-  "sent_at": "2026-12-08T23:39:03+00:00",
+  "id": "msgbatch_015vt3xqtRgdaaYHD2rk7dZU",
+  "sent_at": "2026-12-08T23:46:19+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,95 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Finance Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Finance Commission"
+      "source_hash": "8d9a95dbc1f2909be189cf85cd745bf7d46931e59c027a6463b3fc128e0c4d08",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "1734",
-        "sha256": "de902e789808d49b648263e97b86d4716b752a549508128d1263f5a35a530df0",
-        "file": "1734.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12082026-1734"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Safe, Healthy, Connected People Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Safe, Healthy, Connected People Commission"
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 8d9a95dbc1f2909be189cf85cd745bf7d46931e59c027a6463b3fc128e0c4d08",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "1736",
-        "sha256": "a299937ed797220b2a1ebd69c911a264eb934e4e19ab7b486853fb1a57b971eb",
-        "file": "1736.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12082026-1736"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Board of Civil Authority Meeting",
-        "date": "2026-12-10",
-        "body": "Board of Civil Authority"
-      },
-      "doc": {
-        "id": "1735",
-        "sha256": "77429307c0e12c540e7fbedf4bd143890c1309e9040ff926119cc8cc5f7899f9",
-        "file": "1735.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12102026-1735"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-10",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "1726",
-        "sha256": "8a85c995c51b4a0202b27807be1467cff681194d0ef398f20fbd72b8bfdde2c0",
-        "file": "1726.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12102026-1726"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Planning Commission Meeting",
-        "date": "2026-12-10",
-        "body": "Planning Commission"
-      },
-      "doc": {
-        "id": "1738",
-        "sha256": "0da1d5d57caa3912897417ff9e0618c4b81c6843b1625d43ae577ee085ac75dd",
-        "file": "1738.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12102026-1738"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-11",
@@ -107,16 +33,155 @@
       },
       "doc": {
         "id": "1732",
-        "sha256": "afaffc93db100e3e63998c63860d00033865012bad05acf573f1e38c8ed7a2d8",
-        "file": "1732.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Agenda/_12112026-1732"
+        "sha256": "afaffc93db100e3e63998c63860d00033865012bad05acf573f1e38c8ed7a2d8"
       }
     },
     {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "9d09b31e845284a027587dbdee827a3dbed64810e8a658ab7707f2c0f194b2a7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 9d09b31e845284a027587dbdee827a3dbed64810e8a658ab7707f2c0f194b2a7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Civil Authority Meeting",
+        "date": "2026-12-10",
+        "body": "Board of Civil Authority"
+      },
+      "doc": {
+        "id": "1735",
+        "sha256": "77429307c0e12c540e7fbedf4bd143890c1309e9040ff926119cc8cc5f7899f9"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "17af99f478cfbb70aa228df085ac5c224b1b169d6254181d31d9ade206ecf5d1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 17af99f478cfbb70aa228df085ac5c224b1b169d6254181d31d9ade206ecf5d1",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-10",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "1726",
+        "sha256": "8a85c995c51b4a0202b27807be1467cff681194d0ef398f20fbd72b8bfdde2c0"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "56cdd0d3cbbae25f9af746233fd46424c9833291d5c110c7ba7ea7be4be99b49",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 56cdd0d3cbbae25f9af746233fd46424c9833291d5c110c7ba7ea7be4be99b49",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Planning Commission Meeting",
+        "date": "2026-12-10",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "1738",
+        "sha256": "0da1d5d57caa3912897417ff9e0618c4b81c6843b1625d43ae577ee085ac75dd"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "774694b816e34fa413e32598848c601a26ce421e1d02aa4c483b2e27a952d1bb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 774694b816e34fa413e32598848c601a26ce421e1d02aa4c483b2e27a952d1bb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Finance Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Finance Commission"
+      },
+      "doc": {
+        "id": "1734",
+        "sha256": "de902e789808d49b648263e97b86d4716b752a549508128d1263f5a35a530df0"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d12a1ff6b29f64ce92d64162615acbba834fd883a53f3a1332a73c0cd3e86ec4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 d12a1ff6b29f64ce92d64162615acbba834fd883a53f3a1332a73c0cd3e86ec4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Safe, Healthy, Connected People Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Safe, Healthy, Connected People Commission"
+      },
+      "doc": {
+        "id": "1736",
+        "sha256": "a299937ed797220b2a1ebd69c911a264eb934e4e19ab7b486853fb1a57b971eb"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "8f2ddd8c66009094cf586af8df008bdd9941c710a14ef90746c8897d846a2619",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 8f2ddd8c66009094cf586af8df008bdd9941c710a14ef90746c8897d846a2619",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Special Meeting",
         "date": "2026-11-25",
@@ -124,9 +189,7 @@
       },
       "doc": {
         "id": "agendacenter-1730",
-        "sha256": "8f91b60f0a119ce2dd0f5c819ce27638452738b34b41bc133b4e31149627a0ba",
-        "file": "agendacenter-1730.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Minutes/_11252026-1730"
+        "sha256": "8f91b60f0a119ce2dd0f5c819ce27638452738b34b41bc133b4e31149627a0ba"
       }
     }
   ]
