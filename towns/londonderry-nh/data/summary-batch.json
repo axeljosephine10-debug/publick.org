@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Jr6dPRpgZa45S2XvbDjC8V",
-  "sent_at": "2026-12-08T23:43:31+00:00",
+  "id": "msgbatch_01PSS3ocHuG1dZsLa7nrbdGw",
+  "sent_at": "2026-12-08T23:54:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,112 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Budget Committee Meeting - Budget Workshop",
-        "date": "2026-12-08",
-        "body": "Budget Committee"
+      "source_hash": "908441706b5f82332543b01d1e766f91d5f3d1be100a789532c2ebc6fc1c874c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "1351",
-        "sha256": "5ff94b9bb71c5a0e9e371cc5d6cbd16d88a0fdb45a3d6313cfce74f91d90f76e",
-        "file": "1351.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1351"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Conservation Commission"
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 908441706b5f82332543b01d1e766f91d5f3d1be100a789532c2ebc6fc1c874c",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "1359",
-        "sha256": "74fccc6cca15e4eaa19bc5001d6a97b1a8b503910f045e9e70e2da3ddcbb2963",
-        "file": "1359.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1359"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-12-09",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "1358",
-        "sha256": "86b93806e6338cb9ef19a60465fc80f88299c699c9a6290ed0c21640dc1c73f8",
-        "file": "1358.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12092026-1358"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Arts Council Meeting",
-        "date": "2026-12-10",
-        "body": "Arts Council"
-      },
-      "doc": {
-        "id": "1361",
-        "sha256": "ad0cef3c52373193a408d3932aaf5ca5bdbc70fe1eac86468293bd2a18098724",
-        "file": "1361.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1361"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Zoning Board of Adjustment Meeting",
-        "date": "2026-12-16",
-        "body": "Zoning Board of Adjustment"
-      },
-      "doc": {
-        "id": "1363",
-        "sha256": "60612b54a69ec2fda5aefcf0878f35b3cce372f43e4efd78332501b75129b1d6",
-        "file": "1363.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12162026-1363"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Traffic Safety Committee Meeting",
-        "date": "2027-01-11",
-        "body": "Traffic Safety Committee"
-      },
-      "doc": {
-        "id": "1325",
-        "sha256": "f1aaf7a870b62c7c97659cba3ceb6c66dac851f6a90c338ce55887eee1b49bed",
-        "file": "1325.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01112027-1325"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Supervisors of the Checklist Meeting",
         "date": "2027-01-19",
@@ -124,78 +33,259 @@
       },
       "doc": {
         "id": "1321",
-        "sha256": "d5d22e0bbd4fb20a4932226f8c18ba2a889a57f6dcdba8fc2affb017e32bce2b",
-        "file": "1321.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01192027-1321"
+        "sha256": "d5d22e0bbd4fb20a4932226f8c18ba2a889a57f6dcdba8fc2affb017e32bce2b"
       }
     },
     {
-      "custom_id": "doc-7",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "c84901bd66969eb89de1377ebb192c2c9c893a607cde753e14b71054c2fde070",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c c84901bd66969eb89de1377ebb192c2c9c893a607cde753e14b71054c2fde070",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Traffic Safety Committee Meeting",
+        "date": "2027-01-11",
+        "body": "Traffic Safety Committee"
+      },
+      "doc": {
+        "id": "1325",
+        "sha256": "f1aaf7a870b62c7c97659cba3ceb6c66dac851f6a90c338ce55887eee1b49bed"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1ee45e69769dff5f3398d370f08ea9f09da10227f4b00f2cf4cce9643765f504",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 1ee45e69769dff5f3398d370f08ea9f09da10227f4b00f2cf4cce9643765f504",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Zoning Board of Adjustment Meeting",
+        "date": "2026-12-16",
+        "body": "Zoning Board of Adjustment"
+      },
+      "doc": {
+        "id": "1363",
+        "sha256": "60612b54a69ec2fda5aefcf0878f35b3cce372f43e4efd78332501b75129b1d6"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "3fd51f0572b02ae730e54f9c68726acd4d188dd414a1323b3566e70b5b6d7fc5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 3fd51f0572b02ae730e54f9c68726acd4d188dd414a1323b3566e70b5b6d7fc5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Arts Council Meeting",
+        "date": "2026-12-10",
+        "body": "Arts Council"
+      },
+      "doc": {
+        "id": "1361",
+        "sha256": "ad0cef3c52373193a408d3932aaf5ca5bdbc70fe1eac86468293bd2a18098724"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f2bafd32b917625de06b16119fadef3477301522f8679193d60862cf7d202a3c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c f2bafd32b917625de06b16119fadef3477301522f8679193d60862cf7d202a3c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-09",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "1358",
+        "sha256": "86b93806e6338cb9ef19a60465fc80f88299c699c9a6290ed0c21640dc1c73f8"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "5a08d1bec5e67b150f268cfce66ff0db1fdaf24545e34606be3588dd9e81a509",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 5a08d1bec5e67b150f268cfce66ff0db1fdaf24545e34606be3588dd9e81a509",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Budget Committee Meeting - Budget Workshop",
+        "date": "2026-12-08",
+        "body": "Budget Committee"
+      },
+      "doc": {
+        "id": "1351",
+        "sha256": "5ff94b9bb71c5a0e9e371cc5d6cbd16d88a0fdb45a3d6313cfce74f91d90f76e"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "199f5ff5a7dac69263c5422ddafe6dfe43c880a32ecfbbd6eae55b4d3718d8e5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 199f5ff5a7dac69263c5422ddafe6dfe43c880a32ecfbbd6eae55b4d3718d8e5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "1359",
+        "sha256": "74fccc6cca15e4eaa19bc5001d6a97b1a8b503910f045e9e70e2da3ddcbb2963"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "4722a28724be16461af0086a5ac7fdf9be315064d3f9dac5fa126f5ca93b8b51",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 4722a28724be16461af0086a5ac7fdf9be315064d3f9dac5fa126f5ca93b8b51",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Town Council Meeting / Budget Workshop",
         "date": "2026-12-07",
-        "body": "Town Council",
-        "agendas": [
-          {
-            "sha256": "efb643d0e3130800b8ed0e193955ef492765c27c4a066d3a4bcf1c08a6ae1294"
-          }
-        ]
+        "body": "Town Council"
       },
       "doc": {
         "id": "youtube-Ndg79snxNOA",
-        "sha256": "0c43ca9aeb4050052e493fbc705e99e3c451ad0a39a1b61182351cf8e4b3b5b9",
-        "file": "youtube-Ndg79snxNOA.txt",
-        "source_url": "https://www.youtube.com/watch?v=Ndg79snxNOA"
+        "sha256": "0c43ca9aeb4050052e493fbc705e99e3c451ad0a39a1b61182351cf8e4b3b5b9"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "b4f6688ca198dc2662d56342f132cf1fcc5fc0365ee0e2ba5dbe73aae52863d4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c b4f6688ca198dc2662d56342f132cf1fcc5fc0365ee0e2ba5dbe73aae52863d4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Trustees of the Trust Fund Meeting",
         "date": "2026-12-03",
-        "body": "Trustees of the Trust Fund",
-        "agendas": []
+        "body": "Trustees of the Trust Fund"
       },
       "doc": {
         "id": "youtube-FMjfh0fHhF4",
-        "sha256": "36f6765c0fab6f973ff48bc80da3b6e750d39aebea70461df7a8a5d91ba0728f",
-        "file": "youtube-FMjfh0fHhF4.txt",
-        "source_url": "https://www.youtube.com/watch?v=FMjfh0fHhF4"
+        "sha256": "36f6765c0fab6f973ff48bc80da3b6e750d39aebea70461df7a8a5d91ba0728f"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "7f3279b90b32ce9410953e91ad507e2f6689d6b0f44b9db04b1b5e6869293859",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 7f3279b90b32ce9410953e91ad507e2f6689d6b0f44b9db04b1b5e6869293859",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-12-02",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "feec08a69f57301468e70fa32e3055e6360fcc3cd9786e455e489381c12283a9"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-WC9t4MLlwY8",
-        "sha256": "88f83b4e40cf723e412bcb028571ce7b3e69e4c4c852438efe3f48828d4536b6",
-        "file": "youtube-WC9t4MLlwY8.txt",
-        "source_url": "https://www.youtube.com/watch?v=WC9t4MLlwY8"
+        "sha256": "88f83b4e40cf723e412bcb028571ce7b3e69e4c4c852438efe3f48828d4536b6"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "2ff5e739bf92e6bf009226f26e220c4a868284b7e57c3024e450fa49c87a09c9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 2ff5e739bf92e6bf009226f26e220c4a868284b7e57c3024e450fa49c87a09c9",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Budget Committee Meeting - Budget Workshop",
         "date": "2026-12-01",
@@ -203,60 +293,77 @@
       },
       "doc": {
         "id": "agendacenter-1343",
-        "sha256": "f06832f79ecdf165f51f1a527769ddc892911ee11f60cab596117f0db3b3d7c3",
-        "file": "agendacenter-1343.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_12012026-1343"
+        "sha256": "f06832f79ecdf165f51f1a527769ddc892911ee11f60cab596117f0db3b3d7c3"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "099443bb712d45de938ebd19cf38abd3775f7eccfcb9c301264c41ca6ded9e4c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 099443bb712d45de938ebd19cf38abd3775f7eccfcb9c301264c41ca6ded9e4c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Utilities Committee Meeting",
         "date": "2026-12-01",
-        "body": "Utilities Committee",
-        "agendas": [
-          {
-            "sha256": "fd84a6f190702224ce50ca4a630f62a67b2b7193a75fc3e902c153ef10ef4f9c"
-          }
-        ]
+        "body": "Utilities Committee"
       },
       "doc": {
         "id": "youtube-6vUu-EbUFPw",
-        "sha256": "40f2408b8820bf3bf3dbcadd8b64cd2de5a06054bd35c44e3423873bfb94cffe",
-        "file": "youtube-6vUu-EbUFPw.txt",
-        "source_url": "https://www.youtube.com/watch?v=6vUu-EbUFPw"
+        "sha256": "40f2408b8820bf3bf3dbcadd8b64cd2de5a06054bd35c44e3423873bfb94cffe"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "ab85e84a3399e838ec9ab1ef4eb06b2b668fc8bcac2c5dde4e9f8b43e2ba8bbc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c ab85e84a3399e838ec9ab1ef4eb06b2b668fc8bcac2c5dde4e9f8b43e2ba8bbc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Town Council Meeting / Budget Workshop",
         "date": "2026-11-30",
-        "body": "Town Council",
-        "agendas": [
-          {
-            "sha256": "2b0e17fbbdfc3ab82cfa4c53c5a930c5c0194ae60f376fdadabd3b34240f4486"
-          }
-        ]
+        "body": "Town Council"
       },
       "doc": {
         "id": "youtube-MvgxcNACTF4",
-        "sha256": "90963ec907b3d033562f286c384c4f2d04d11f4a03858fc77a6659d603cde203",
-        "file": "youtube-MvgxcNACTF4.txt",
-        "source_url": "https://www.youtube.com/watch?v=MvgxcNACTF4"
+        "sha256": "90963ec907b3d033562f286c384c4f2d04d11f4a03858fc77a6659d603cde203"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "25c90886ba412918beea4bd3ebea0972ac46491a332ddeba0f9b87c1cd23dfea",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 25c90886ba412918beea4bd3ebea0972ac46491a332ddeba0f9b87c1cd23dfea",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Utilities Committee Sewer & Solid Waste Subcommittee Meeting",
         "date": "2026-11-28",
@@ -264,16 +371,25 @@
       },
       "doc": {
         "id": "agendacenter-1356",
-        "sha256": "b814dd4fae47a5ee08fa54def3aebac1ee07ef72f94f4c0d1e7df20fa446859b",
-        "file": "agendacenter-1356.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11282026-1356"
+        "sha256": "b814dd4fae47a5ee08fa54def3aebac1ee07ef72f94f4c0d1e7df20fa446859b"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "6e23fd1dc57ece4d96b9b801604bf3c5a805b63d94c8c1aaeb562ca1cdf36ef4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 6e23fd1dc57ece4d96b9b801604bf3c5a805b63d94c8c1aaeb562ca1cdf36ef4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-11-24",
@@ -281,9 +397,7 @@
       },
       "doc": {
         "id": "agendacenter-1346",
-        "sha256": "4066eb0109767c50b6eaba93ebeb4386b4e74fabadcc5e9491a81e5f02f93147",
-        "file": "agendacenter-1346.pdf",
-        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11242026-1346"
+        "sha256": "4066eb0109767c50b6eaba93ebeb4386b4e74fabadcc5e9491a81e5f02f93147"
       }
     }
   ]
