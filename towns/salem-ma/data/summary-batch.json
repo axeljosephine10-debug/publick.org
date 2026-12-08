@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01N4P1ay8jTT43pDL6AHP8RP",
-  "sent_at": "2026-12-08T17:53:57+00:00",
+  "id": "msgbatch_016wJswSePYUeg1BzbfwYCWK",
+  "sent_at": "2026-12-08T17:59:30+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Tree Commission Site Visit - December 11, 2026",
-        "date": "2026-12-11",
-        "body": "Tree Commission Site Visit"
+      "source_hash": "3c36fe0d0f2cd74fb2fddfb18a5888739398299ee7d2d066d05362ed9a99aeec",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "8558-202612081141",
-        "sha256": "252cf5cb3d11dda8b6e3fdd9e637f86b841091e9c17574224eb2c59f6b914f1d",
-        "file": "8558-202612081141.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12112026-8558"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meetings",
-        "date": "2026-12-15",
-        "body": "Conservation Commission"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 3c36fe0d0f2cd74fb2fddfb18a5888739398299ee7d2d066d05362ed9a99aeec",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "8559-202612081156",
-        "sha256": "90f18884274d8ec4f89014600993d454f2fbb6a92b2f5f1038f7d12ad90d222e",
-        "file": "8559-202612081156.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12152026-8559"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Salem City Council City Seal Ad Hoc Committee",
         "date": "2026-12-16",
@@ -56,41 +33,77 @@
       },
       "doc": {
         "id": "8560-202612081244",
-        "sha256": "4891ccfc7c1f9ef765a0aaf969eb0bf464ed7513f0b9f4378b72be226f406e4e",
-        "file": "8560-202612081244.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12162026-8560"
+        "sha256": "4891ccfc7c1f9ef765a0aaf969eb0bf464ed7513f0b9f4378b72be226f406e4e"
       }
     },
     {
-      "custom_id": "doc-3",
-      "kind": "recording",
-      "version": 6,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "86f85261dbb71841655db6b81cf12b7f480f7418ae5f36ff2cfd5d6093f2500b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 86f85261dbb71841655db6b81cf12b7f480f7418ae5f36ff2cfd5d6093f2500b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
-        "title": "Salem City Council Regular Meeting December 3, 2026",
-        "date": "2026-12-03",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "e6d995bd920dbeff837eabc2941e849799688a3515afd5dd6a91087a785cf57a"
-          },
-          {
-            "sha256": "8cfbf82c2062c292f98ccd793d704d7dbee71bee64cc752e387f348d33e005c1"
-          }
-        ]
+        "title": "Conservation Commission Meetings",
+        "date": "2026-12-15",
+        "body": "Conservation Commission"
       },
       "doc": {
-        "id": "youtube-zX87YNV3I20",
-        "sha256": "abee48b4b998909f97f18f25d5eb4ad88c62f91b7a67c631a717784ff093f7ef",
-        "file": "youtube-zX87YNV3I20.txt",
-        "source_url": "https://www.youtube.com/watch?v=zX87YNV3I20"
+        "id": "8559-202612081156",
+        "sha256": "90f18884274d8ec4f89014600993d454f2fbb6a92b2f5f1038f7d12ad90d222e"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "minutes",
-      "version": 6,
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "b172190381644deee34477632eb23446f00a65bce6ad072283d912c338b06028",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b172190381644deee34477632eb23446f00a65bce6ad072283d912c338b06028",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Tree Commission Site Visit - December 11, 2026",
+        "date": "2026-12-11",
+        "body": "Tree Commission Site Visit"
+      },
+      "doc": {
+        "id": "8558-202612081141",
+        "sha256": "252cf5cb3d11dda8b6e3fdd9e637f86b841091e9c17574224eb2c59f6b914f1d"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "730f1c8359f4711607065d92b0daf11e7129dcfc1797df79b64451b49713dfc3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 730f1c8359f4711607065d92b0daf11e7129dcfc1797df79b64451b49713dfc3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board Meeting, December 3, 2026",
         "date": "2026-12-03",
@@ -98,38 +111,51 @@
       },
       "doc": {
         "id": "agendacenter-8534",
-        "sha256": "a7e13a7bf2d6654b89e27e2ecb046e9ed244b9226d3793e3ba171341fe5446a6",
-        "file": "agendacenter-8534.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_12032026-8534"
+        "sha256": "a7e13a7bf2d6654b89e27e2ecb046e9ed244b9226d3793e3ba171341fe5446a6"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "80318d6c5cc2d72832cdd0ba6a93ba5f5b4b5757286a19ba7cea6740742e9737",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 80318d6c5cc2d72832cdd0ba6a93ba5f5b4b5757286a19ba7cea6740742e9737",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs co-posted with the Committee of the Whole December 2, 2026",
         "date": "2026-12-02",
-        "body": "City Council Committee on Ordinances, Licenses and Legal Affairs",
-        "agendas": [
-          {
-            "sha256": "d74beb7aeb2af23e569a158cfd577add57d0c8089cff1fe8a8df2ac56b11390d"
-          }
-        ]
+        "body": "City Council Committee on Ordinances, Licenses and Legal Affairs"
       },
       "doc": {
         "id": "youtube-f1o4FXiT_y8",
-        "sha256": "288337769ab9ef62f64a777dd1331dc0ff370ca99ceb276ec1647c7437df0916",
-        "file": "youtube-f1o4FXiT_y8.txt",
-        "source_url": "https://www.youtube.com/watch?v=f1o4FXiT_y8"
+        "sha256": "288337769ab9ef62f64a777dd1331dc0ff370ca99ceb276ec1647c7437df0916"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "e2e44eb55a868a38549ecd26565af2c5a5d2b508104621ee54390e4d50a9148c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e2e44eb55a868a38549ecd26565af2c5a5d2b508104621ee54390e4d50a9148c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
         "date": "2026-11-18",
@@ -137,87 +163,24 @@
       },
       "doc": {
         "id": "agendacenter-8514",
-        "sha256": "cc1f51342e2720f6dd1c9894af15a6d6256ee3fe61ceb9f6c0e8d64dcd26857e",
-        "file": "agendacenter-8514.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11182026-8514"
+        "sha256": "cc1f51342e2720f6dd1c9894af15a6d6256ee3fe61ceb9f6c0e8d64dcd26857e"
       }
     },
     {
-      "custom_id": "doc-7",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Salem School Committee - Regular Session",
-        "date": "2026-11-09",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "agendacenter-8497",
-        "sha256": "e3531c63afd9fd21007e787fccc38f1fa26a7ba4e2048824622da125b56a1053",
-        "file": "agendacenter-8497.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11092026-8497"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "132350540ccaf3bdb0c5bd6336a606d601f3f831145b2f93c9f7dd8f6cf901c3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors Meeting 12-03-2026",
-        "date": "2026-12-03",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "agendacenter-8545",
-        "sha256": "3f691eecf287f799dbeaa3956e772534fdda5368e109de379afc4a278ade0497"
-      }
-    },
-    {
-      "custom_id": "tr-1",
+      "custom_id": "tr-6",
       "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "d2561ab9387b65329f7407eb13e479ef26512d4f07b8d8095b4fece6c42dd274",
+      "source_hash": "7e7442eff17c523b3b9160288ac55a9c8bf8f102d3e37db16968ea103229eb54",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d2561ab9387b65329f7407eb13e479ef26512d4f07b8d8095b4fece6c42dd274",
+        "key": "7 7f8b3bb0bfba9e5c 7e7442eff17c523b3b9160288ac55a9c8bf8f102d3e37db16968ea103229eb54",
         "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Historical Commission meeting",
-        "date": "2026-12-02",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "agendacenter-8530",
-        "sha256": "fb9411c71fca7f3e346bd7fd45a4103cc3f9869513eb617ecbe0fd378c94a63f"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "7e7442eff17c523b3b9160288ac55a9c8bf8f102d3e37db16968ea103229eb54",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting 11/10/2026",
@@ -227,6 +190,32 @@
       "doc": {
         "id": "agendacenter-8492",
         "sha256": "392bc8b9319d880bddee61276c3ba9d389e3218797cb01131c9ef642020f7401"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "565e60d8a184bbda951560afc7c9ab2bc4cdebcc2a22edf1b34e8653d975f3ad",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 565e60d8a184bbda951560afc7c9ab2bc4cdebcc2a22edf1b34e8653d975f3ad",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Salem School Committee - Regular Session",
+        "date": "2026-11-09",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "agendacenter-8497",
+        "sha256": "e3531c63afd9fd21007e787fccc38f1fa26a7ba4e2048824622da125b56a1053"
       }
     }
   ]
