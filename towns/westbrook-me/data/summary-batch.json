@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BxraLuMAS7ma7VPJQTTfDr",
-  "sent_at": "2026-12-08T23:41:52+00:00",
+  "id": "msgbatch_0182k7NTJFQrdfu4NFUFyce3",
+  "sent_at": "2026-12-08T23:45:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2e33622ecab7c637f811562ecccacdfc8c6dac3948fabb3f08d3d90de4ee3925",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 2e33622ecab7c637f811562ecccacdfc8c6dac3948fabb3f08d3d90de4ee3925",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bec27e5ad2bf573d454d0f19dd1fa79b37e52b81d3753c8fae2c619665855107",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 bec27e5ad2bf573d454d0f19dd1fa79b37e52b81d3753c8fae2c619665855107",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Educational Programs Committee Meeting",
