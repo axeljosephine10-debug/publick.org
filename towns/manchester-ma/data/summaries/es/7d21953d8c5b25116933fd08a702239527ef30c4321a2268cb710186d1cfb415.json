@@ -11,10 +11,16 @@
   "source_sha256": "7d21953d8c5b25116933fd08a702239527ef30c4321a2268cb710186d1cfb415",
   "source_hash": "fb2c92be0948756568fa992a84521de4901dec46ab46a1261eb45125f1b2e3b7",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 2: \"retirarla\" has a feminine object pronoun that points to a feminine noun, but the sentence has none; the only noun nearby is \"variaciones\" (plural), so it should be \"retirarlas\" or \"retirar la solicitud\". The reader can't tell what is withdrawn. Also \"el solicitante\" gives a gender for an applicant whose gender the English doesn't state.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:52:12-05:00"
+  "generated_at": "2026-12-08T18:56:24-05:00",
+  "reviewed": [
+    "32594dc244f4a957",
+    "3b2b62e95cb1bae1",
+    "608fe5512c1c1e13",
+    "ec01decc2b5161db"
+  ]
 }

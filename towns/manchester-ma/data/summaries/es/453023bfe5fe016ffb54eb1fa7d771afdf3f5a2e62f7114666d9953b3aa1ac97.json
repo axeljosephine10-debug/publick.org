@@ -14,10 +14,18 @@
   "source_sha256": "453023bfe5fe016ffb54eb1fa7d771afdf3f5a2e62f7114666d9953b3aa1ac97",
   "source_hash": "4aa06f3a917dd7c5f2f147924389e3c2e638db3f5b61dc6f1487ddba197e6373",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 1: \"Secretary\" is translated as \"del Secretario\", which gives the person a male gender that the English doesn't state. It should use the office instead, for example \"Informe de la secretaría\".; short_headline: \"budget review\" was shortened to \"presupuesto\", leaving out \"revisión\" (review). The text should say \"revisión del presupuesto\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:52:12-05:00"
+  "generated_at": "2026-12-08T18:56:24-05:00",
+  "reviewed": [
+    "31f49a84aac76533",
+    "54fa7437fab1e7a8",
+    "63ed74d65079a0c7",
+    "702fc52624e4868e",
+    "92ec0b287c6ea4a4",
+    "eaffa9639a1fd38d"
+  ]
 }
