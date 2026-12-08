@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Gndwe4pimEtNhDp1JPgWZP",
-  "sent_at": "2026-12-08T02:25:58+00:00",
+  "id": "msgbatch_01BRvxXHuPFwEKrSVxJjHnor",
+  "sent_at": "2026-12-08T23:45:17+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,112 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "746bccd61eb076cc02a1c355fafd86fd7a252cac61d03f5ebc9c87f01de86751",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Arts Commission meeting",
+        "date": "2026-12-08",
+        "body": "Arts Commission"
       },
+      "doc": {
+        "id": "civicclerk-15217",
+        "sha256": "035cc084e595373f9484cce96c75c23f0ebabead3f1277962d811f2e7a5305fe",
+        "file": "civicclerk-15217.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15217,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Board of Aldermen",
+        "date": "2026-12-08",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15202",
+        "sha256": "300abf0164236ac9b9cb8aa71f414761aa22cc0789c8badb2fbecbe171342ca8",
+        "file": "civicclerk-15202.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15202,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Special Board of Aldermen - 12/08/26 - Budget Discussion",
+        "date": "2026-12-08",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15211",
+        "sha256": "de76dda5fc40d078f4676ed3388fab9c38392949b76f9f3e63ef68c410232c22",
+        "file": "civicclerk-15211.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15211,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Joint Meeting - Committee on Infrastructure and Board of Public Works",
+        "date": "2026-12-08",
+        "body": "Joint Board of Public Works and Committee on Infrastructure"
+      },
+      "doc": {
+        "id": "civicclerk-15213",
+        "sha256": "254cdf3c47423c663f5b6af714832415be8c9c4c551a6007c78a2682f5c163f2",
+        "file": "civicclerk-15213.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15213,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Adjustment",
+        "date": "2026-12-08",
+        "body": "Zoning Board of Adjustment"
+      },
+      "doc": {
+        "id": "civicclerk-15127",
+        "sha256": "44abb9eb666e04dc4224c9567bccc8c2cf0dbf29422f454b3cdb981fc6955cc6",
+        "file": "civicclerk-15127.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15127,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Greeley Park Advisory Committee",
+        "date": "2026-12-09",
+        "body": "Greeley Park Advisory Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15246",
+        "sha256": "1cfd85b7d264080b16b87345d891499aaf6ffb8c9ce9527461383f3c032bef6e",
+        "file": "civicclerk-15246.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15246,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",
         "date": "2026-12-09",
@@ -29,21 +124,186 @@
       },
       "doc": {
         "id": "civicclerk-15229",
-        "sha256": "7a39ec40c6bc6169640130011d40bf4e8650542c4d3d68a0ad79fb6e5d21a35c"
+        "sha256": "7a39ec40c6bc6169640130011d40bf4e8650542c4d3d68a0ad79fb6e5d21a35c",
+        "file": "civicclerk-15229.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15229,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "150c498e9fa0e9b7e03c8e37187c17488a8bb4c34f3da4f04d0f2a4400c91bcb",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Cable Television Advisory Board",
+        "date": "2026-12-11",
+        "body": "Cable Television Advisory Board"
       },
+      "doc": {
+        "id": "civicclerk-15240",
+        "sha256": "1c5744cd0a790f1dd69198e364c2cc31cfa2572b8381a3c042345c2a6770f26f",
+        "file": "civicclerk-15240.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15240,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Arts Commission meeting",
+        "date": "2026-12-08",
+        "body": "Arts Commission"
+      },
+      "doc": {
+        "id": "civicclerk-15243",
+        "sha256": "37ca9a90a29d8c05ce2b02003f659d2968d9bb17b03ac7713980f128acfbf626",
+        "file": "civicclerk-15243.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15243,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Greater Nashua Revolving Loan Fund",
+        "date": "2026-12-07",
+        "body": "Greater Nashua Revolving Loan Fund"
+      },
+      "doc": {
+        "id": "civicclerk-15249",
+        "sha256": "0e1a9b0231d22f3d2b99f6920c31f580ffd95377db603671c988c8a0e1bf4a86",
+        "file": "civicclerk-15249.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15249,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Mine Falls Advisory Committee",
+        "date": "2026-12-07",
+        "body": "Mine Falls Park Advisory Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15248",
+        "sha256": "766ecb2eb12c826e4befaba2381bc95719d4902f0c6a4da0014eed794f83d468",
+        "file": "civicclerk-15248.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15248,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Personnel/Administrative Affairs Committee",
+        "date": "2026-12-07",
+        "body": "Personnel/Administrative Affairs Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15245",
+        "sha256": "aa359f64c2242c4289a2cc92f480e3a380a999cc2c929521810a2f464f7b85ef",
+        "file": "civicclerk-15245.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15245,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-12-03",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "civicclerk-15194",
+        "sha256": "7ffacb17733262e2a6382937db256469dc4a106d474b2ef4346ea1ac4bb5508b",
+        "file": "civicclerk-15194.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15194,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Homeless Services Gap Analysis Committee",
+        "date": "2026-12-03",
+        "body": "Homeless Services Gap Analysis Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15197",
+        "sha256": "d8e89c324a7c9b780bb9c46ab6baec27378a1f1c5da1c3d8d272d3ff6dfb359a",
+        "file": "civicclerk-15197.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15197,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-14",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "civicclerk-15218",
+        "sha256": "5cab97252031996119687afa676b08d608919a095c0ced67b8546aa8839904bd",
+        "file": "civicclerk-15218.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15218,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-15",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Fire Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Fire Commissioners"
+      },
+      "doc": {
+        "id": "civicclerk-15216",
+        "sha256": "5da7e1cf1082f883f0a44efbe12d04e3cf1f5122c40a7817627761c9eeeab3f0",
+        "file": "civicclerk-15216.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15216,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-16",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Finance Committee",
+        "date": "2026-12-02",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "civicclerk-15192",
+        "sha256": "5fc680129da54b6af8c131b3b6ad5d9a35d174e356f7b6f351244cef10d1c8ee",
+        "file": "civicclerk-15192.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15192,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-17",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
       "meeting": {
         "title": "201 Main St Real Estate Meeting",
         "date": "2026-12-01",
@@ -51,21 +311,33 @@
       },
       "doc": {
         "id": "civicclerk-15220",
-        "sha256": "0e6ec61457a8979ec22a4f8fb7f66cd40109a9055e33674305d38caa6a173cc4"
+        "sha256": "0e6ec61457a8979ec22a4f8fb7f66cd40109a9055e33674305d38caa6a173cc4",
+        "file": "civicclerk-15220.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15220,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-18",
       "kind": "minutes",
+      "version": 7,
       "older": false,
-      "source_hash": "8e80a3eeb02bd98f3bd2d3cee70b82cc2e3ef7cc99486520678607eaa366b7fd",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Committee on Infrastructure",
+        "date": "2026-12-01",
+        "body": "Committee on Infrastructure"
       },
+      "doc": {
+        "id": "civicclerk-15173",
+        "sha256": "dd0a4e4e1d8cd66631992e442bf119cfb05520fbbc74a15985e45a1721820457",
+        "file": "civicclerk-15173.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15173,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-19",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-12-01",
@@ -73,21 +345,33 @@
       },
       "doc": {
         "id": "civicclerk-15227",
-        "sha256": "2f7b3d6d1056a1e10954e02126dec8adfc0522d4134c7186baa8dfa6d9da8028"
+        "sha256": "2f7b3d6d1056a1e10954e02126dec8adfc0522d4134c7186baa8dfa6d9da8028",
+        "file": "civicclerk-15227.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15227,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-20",
       "kind": "minutes",
+      "version": 7,
       "older": false,
-      "source_hash": "e9421b50d472e1e86c2249ff16daa3547da284c99a2da8ddd4e53c13b75c4beb",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Edgewood/Suburban Trustees",
+        "date": "2026-12-01",
+        "body": "Edgewood/Suburban Cemetery Trustees"
       },
+      "doc": {
+        "id": "civicclerk-15189",
+        "sha256": "d70f50e2512fa31b913656acc707418dfd745c2e004d18cb46d0bb8a7ec3816c",
+        "file": "civicclerk-15189.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15189,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-21",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
       "meeting": {
         "title": "NPAC Corp Meeting",
         "date": "2026-12-01",
@@ -95,20 +379,56 @@
       },
       "doc": {
         "id": "civicclerk-15221",
-        "sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0"
+        "sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0",
+        "file": "civicclerk-15221.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15221,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "doc-22",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Aldermen",
+        "date": "2026-11-24",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15146",
+        "sha256": "63f637006b66c418d1cf13a7e278a1b7319677fdcee9067747a06dc6c54b1a4f",
+        "file": "civicclerk-15146.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15146,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-23",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Special Board of Aldermen - School Finances - 11/24/26",
+        "date": "2026-11-24",
+        "body": "Board of Aldermen"
+      },
+      "doc": {
+        "id": "civicclerk-15145",
+        "sha256": "712e0e6cb3d6ce36e9f3f6fb4bff9ca4ecc504195f4ef79bbe7220036f948f54",
+        "file": "civicclerk-15145.pdf",
+        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15145,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "fc9453b751a42fe20cc8bd1f392a46cd4b4d92bcb75c14ee9e989bd7d84e04cf",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "SITE VISIT of L PINE STREET (NIMCO DOG PARK)",
@@ -121,16 +441,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "de83d13b8b20b1574c386a34ad61a08d5b3134cc87b583019f1cd8085ceb1c19",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Nashua Center for the Arts Board of Trustees Meeting",
