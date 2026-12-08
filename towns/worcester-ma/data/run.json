@@ -1,46 +1,46 @@
 {
   "town": "worcester",
   "folder": "worcester-ma",
-  "started_at": "2026-12-08T02:18:10+00:00",
-  "finished_at": "2026-12-08T02:21:57+00:00",
-  "engine": "v1.122.0",
+  "started_at": "2026-12-08T13:36:43+00:00",
+  "finished_at": "2026-12-08T13:39:48+00:00",
+  "engine": "v1.123.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 66.9
+      "seconds": 29.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 24.0
+      "seconds": 21.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 134.4
+      "seconds": 130.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.6
+      "seconds": 2.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "worcester",
-    "sources": "all",
-    "started_at": "2026-12-08T02:18:10+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-08T13:36:44+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.4,
+        "seconds": 3.9,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.9,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.4,
+        "seconds": 19.4,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -180,7 +180,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +198,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 11 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 11 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -216,14 +216,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -231,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -248,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -256,32 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 14.3,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 23.1,
+        "seconds": 0.4,
         "cadence": "continuous"
       }
     ]
@@ -291,14 +266,14 @@
     {
       "label": "Meetings (PrimeGov)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T21:18:11-05:00",
+      "updated_at": "2026-12-08T08:36:44-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-07T21:18:19-05:00",
+      "updated_at": "2026-12-08T08:36:48-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -401,10 +376,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-08T12:36:22+00:00",
+  "last_good_at": "2026-12-08T13:39:48+00:00",
   "full_fetch_at": "2026-12-08T02:21:57+00:00",
-  "data_bytes": 32386819,
-  "data_bytes_added": 27683508,
+  "data_bytes": 32396536,
+  "data_bytes_added": 27683214,
   "activity": {
     "boards": 23,
     "meetings_by_date": {
@@ -417,8 +392,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 134,
-    "ok": 110,
+    "summaries": 135,
+    "ok": 111,
     "failed": 24,
     "weak": 0,
     "unchecked": 0,
@@ -428,14 +403,14 @@
     "vote_counts_left_out": 98
   },
   "recordings": {
-    "since": "2026-11-30",
-    "until": "2026-12-06",
+    "since": "2026-12-01",
+    "until": "2026-12-07",
     "held": 2,
-    "next_day": 1,
+    "next_day": 0,
     "steps": {
-      "summarized": 1,
+      "summarized": 0,
       "minutes": 0,
-      "transcribed": 0,
+      "transcribed": 1,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -448,8 +423,31 @@
         "date": "2026-12-03",
         "board": "School Committee",
         "step": "not_found"
+      },
+      {
+        "date": "2026-12-07",
+        "board": "Zoning Board of Appeals",
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
+  },
+  "recording_share": {
+    "since": "2026-11-10",
+    "until": "2026-12-07",
+    "governing_body": "City Council",
+    "all": {
+      "held": 22,
+      "found": 16
+    },
+    "governing": {
+      "held": 3,
+      "found": 3
+    },
+    "main": {
+      "held": 9,
+      "found": 7
+    }
   },
   "documents": {
     "since": "2026-09-09",
@@ -479,10 +477,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-08",
-    "until": "2026-12-06",
-    "held": 44,
-    "with_agenda": 44,
+    "since": "2026-10-09",
+    "until": "2026-12-07",
+    "held": 45,
+    "with_agenda": 45,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -494,10 +492,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T12:24:20-05:00",
+    "at": "2026-12-08T08:24:58-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-04T00:27:54-05:00"
+    "transcribed": 2,
+    "last_transcribed_at": "2026-12-08T08:24:58-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T04:16:35-05:00",
@@ -505,8 +503,8 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 15,
-    "given": 168,
+    "agendas": 16,
+    "given": 171,
     "taken_away": 15,
     "grouped": 7,
     "counted": 12,
@@ -543,6 +541,6 @@
     }
   },
   "count_errors": null,
-  "published_at": "2026-12-08T12:36:22+00:00",
-  "published_engine": "v1.123.1"
+  "platforms": {},
+  "problems_since": {}
 }
