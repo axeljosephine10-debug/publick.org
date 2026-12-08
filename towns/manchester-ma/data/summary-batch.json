@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01UvDuNWuExtrVfC1hCCNETK",
-  "sent_at": "2026-12-08T05:44:31+00:00",
+  "id": "msgbatch_017q6rExrzBYSQjaF3NeioLK",
+  "sent_at": "2026-12-08T05:46:06+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,57 +11,69 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "3dd1251abb1968b5e01f52cf18abb843d427d930c1e07a5d6c81e7bde2ad3c39",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Finance Committee",
         "date": "2026-11-12",
-        "body": "Finance Committee",
-        "agendas": []
+        "body": "Finance Committee"
       },
       "doc": {
         "id": "youtube-Y-pFhWqnD2M",
-        "sha256": "c91eccf91acc984c8565be03c7b29e6d3e9b8c0cb7437603cce832359a30f734",
-        "file": "youtube-Y-pFhWqnD2M.txt",
-        "source_url": "https://www.youtube.com/watch?v=Y-pFhWqnD2M"
+        "sha256": "c91eccf91acc984c8565be03c7b29e6d3e9b8c0cb7437603cce832359a30f734"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "2c1d7c1f4a8ff19d95c6461c5cee97889465ec70b81c5db6206eba3fd783554f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board",
         "date": "2026-11-09",
-        "body": "Planning Board",
-        "agendas": []
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-32YTwoVohhI",
-        "sha256": "6ddc54b074912d8b2f0a3cb95aa8068c381546fa54fee5f95a7bb11c7dec3cc3",
-        "file": "youtube-32YTwoVohhI.txt",
-        "source_url": "https://www.youtube.com/watch?v=32YTwoVohhI"
+        "sha256": "6ddc54b074912d8b2f0a3cb95aa8068c381546fa54fee5f95a7bb11c7dec3cc3"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "63e2323d41a318de136fd2a74f00ffc4ee1a534b228dd2957bf99f339566a8c6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-11-04",
-        "body": "Conservation Commission",
-        "agendas": []
+        "body": "Conservation Commission"
       },
       "doc": {
         "id": "youtube-PS0nQpV9nXs",
-        "sha256": "136d892f822cf277e1b2d731259f3b06baca4f3a6f822d6d69ccf15cb7bfb833",
-        "file": "youtube-PS0nQpV9nXs.txt",
-        "source_url": "https://www.youtube.com/watch?v=PS0nQpV9nXs"
+        "sha256": "136d892f822cf277e1b2d731259f3b06baca4f3a6f822d6d69ccf15cb7bfb833"
       }
     }
   ]
