@@ -14,10 +14,16 @@
   "source_sha256": "3347f1c9fe32a1e5453944774e74d39e4ac7ee0bcedf9ca61696ecbcba27053f",
   "source_hash": "0490de4a57ce25cfc95867e469ed5c13fdaa2ea0681afa317dc8de9921e2452d",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: 'City Manager' is rendered 'gerente de la ciudad' with a masculine article and adjective ('un nuevo gerente'). The English doesn't give the gender of the future manager. 'Gerente' is gender-neutral, but 'un nuevo gerente' states masculine. It should be neutral, e.g., 'una nueva gerencia de la ciudad'.; decisions 1: 'el nuevo City Manager' is translated as 'un nuevo gerente de la ciudad', which gives a masculine gender. It also changes 'the' to 'a'. It should be neutral, e.g., 'la nueva gerencia de la ciudad'.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-08T08:41:16-05:00"
+  "generated_at": "2026-12-08T08:42:47-05:00",
+  "reviewed": [
+    "0e39d8bbda3b29b9",
+    "2dd04a37c94b74fc",
+    "54ceb3ae24b50c83",
+    "8e3c84d9330f0c3c"
+  ]
 }

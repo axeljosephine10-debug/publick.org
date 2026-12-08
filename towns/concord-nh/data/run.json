@@ -16,7 +16,7 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 14.3
+      "seconds": 14.5
     },
     {
       "name": "Check site",
@@ -28,13 +28,13 @@
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.4
+      "seconds": 3.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
@@ -551,5 +551,7 @@
   "platforms": {},
   "problems_since": {
     "step:Fetch meetings|http": "2026-12-08T12:28:19+00:00"
-  }
+  },
+  "published_at": "2026-12-08T13:48:48+00:00",
+  "published_engine": "v1.123.1"
 }
