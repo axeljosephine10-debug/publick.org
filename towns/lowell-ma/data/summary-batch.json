@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01NRukSF5SDJKtY3Bbne9y9g",
-  "sent_at": "2026-12-08T02:25:30+00:00",
+  "id": "msgbatch_013ZPyfDXgniQra37MV7nk3N",
+  "sent_at": "2026-12-08T02:29:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f658f3ea2b1c13019e062ba3936ec291cdbbb8df7ecfc9e2ea1c341272eba113",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic Board Meeting",
@@ -30,50 +30,6 @@
       "doc": {
         "id": "4119-202612070926",
         "sha256": "f1d395ee6e3c3483e672a9bfdf51f0d472ce7d68ca6e2dc39f2c5fb8dc802eda"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "377f1d102e139ea00c70c7c3c51ce80f27d642ef34bf2c41c9ddce8e0e029d42",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-12-14",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "4120-202612071129",
-        "sha256": "a0a5cc1eecb680fe3c76713d90bd64c433f91e9a7571d0b8a18bd34b2ec1b7d9"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8da67157bd7fe5bba9540979fd30827f32626bd9e15e95031539a11986363c63",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-12-09",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "4121-202612071620",
-        "sha256": "287701bf5994c667c52611dadc37fa92bbc8cbff21f53ea9ae143da9e55ea069"
       }
     }
   ]
