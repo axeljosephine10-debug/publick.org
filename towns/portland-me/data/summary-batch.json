@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Q4bcnqdjgy3kvHM6ECKVZL",
-  "sent_at": "2026-12-08T02:16:20+00:00",
+  "id": "msgbatch_01334vxR7n6vVGrFi6ABdL26",
+  "sent_at": "2026-12-08T02:22:30+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "City Council Meeting - December 7, 2026",
-        "date": "2026-12-07",
-        "body": "City Council"
+      "source_hash": "c55f76a33cea41316f694f07bedd61ee03608db2c0b0b27c19ba7dca853fc3ef",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-20751",
-        "sha256": "070a86774bf79d96d176de7c776330c7bfdb2612b443a631597bb751e2f11a77",
-        "file": "civicclerk-20751.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20751,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Portland Fish Pier Authority Board - Portland Fish Exchange Subcommittee",
         "date": "2026-12-10",
@@ -39,9 +29,29 @@
       },
       "doc": {
         "id": "civicclerk-20753",
-        "sha256": "fd156e436b0dc707962fca177f922f75b92f18d82fd69ec8613d0c1a9ac6bb09",
-        "file": "civicclerk-20753.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20753,plainText=false)"
+        "sha256": "fd156e436b0dc707962fca177f922f75b92f18d82fd69ec8613d0c1a9ac6bb09"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0934374bcd68779b17a531fb07ac5d8cc4cd5c3ab1005798102d2fe44f39340c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "City Council Meeting - December 7, 2026",
+        "date": "2026-12-07",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "civicclerk-20751",
+        "sha256": "070a86774bf79d96d176de7c776330c7bfdb2612b443a631597bb751e2f11a77"
       }
     }
   ]
