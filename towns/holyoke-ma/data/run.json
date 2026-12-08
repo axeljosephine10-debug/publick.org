@@ -1,46 +1,46 @@
 {
   "town": "holyoke",
   "folder": "holyoke-ma",
-  "started_at": "2026-12-08T05:43:45+00:00",
-  "finished_at": "2026-12-08T05:44:52+00:00",
-  "engine": "v1.122.0",
+  "started_at": "2026-12-08T19:57:00+00:00",
+  "finished_at": "2026-12-08T19:58:30+00:00",
+  "engine": "v1.123.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 17.4
+      "seconds": 36.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 21.6
+      "seconds": 14.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 54.4
+      "seconds": 34.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 2.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "holyoke",
     "sources": "meetings",
-    "started_at": "2026-12-08T05:43:45+00:00",
+    "started_at": "2026-12-08T19:57:01+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -127,7 +127,10 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.7,
+        "seconds": 10.8,
+        "platforms": {
+          "www.holyoke.org": "ProudCity"
+        },
         "cadence": "continuous"
       },
       {
@@ -162,7 +165,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.0,
+        "seconds": 21.9,
         "cadence": "continuous"
       },
       {
@@ -189,7 +192,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -198,7 +201,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 20 days ago; checked every 30 days"
+        "skipped": "checked 21 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -207,7 +210,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -216,7 +219,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -266,7 +269,7 @@
     {
       "label": "Meetings (city website)",
       "file": "meetings/proudcity_status.json",
-      "updated_at": "2026-12-08T00:43:46-05:00",
+      "updated_at": "2026-12-08T14:57:02-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -371,24 +374,24 @@
   "ok": true,
   "last_good_at": null,
   "full_fetch_at": "2026-12-08T02:10:24+00:00",
-  "data_bytes": 4668535,
-  "data_bytes_added": 975029,
+  "data_bytes": 4690935,
+  "data_bytes_added": 988797,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
       "2026-12-08": 2,
       "2026-12-09": 2,
-      "2026-12-10": 3,
+      "2026-12-10": 4,
       "2026-12-14": 1,
-      "2026-12-15": 1,
+      "2026-12-15": 2,
       "2026-12-16": 1,
       "2026-12-17": 1,
       "2026-12-21": 1
     }
   },
   "fact_checks": {
-    "summaries": 195,
-    "ok": 178,
+    "summaries": 197,
+    "ok": 180,
     "failed": 13,
     "weak": 4,
     "unchecked": 0,
@@ -403,9 +406,9 @@
     "held": 2,
     "next_day": 0,
     "steps": {
-      "summarized": 1,
+      "summarized": 2,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -413,14 +416,24 @@
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-12-01",
-        "board": "Planning Board",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      }
-    ]
+    "misses": []
+  },
+  "recording_share": {
+    "since": "2026-11-10",
+    "until": "2026-12-07",
+    "governing_body": "City Council",
+    "all": {
+      "held": 35,
+      "found": 9
+    },
+    "governing": {
+      "held": 2,
+      "found": 2
+    },
+    "main": {
+      "held": 5,
+      "found": 4
+    }
   },
   "documents": {
     "since": "2026-09-09",
@@ -489,10 +502,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T00:24:32-05:00",
+    "at": "2026-12-08T14:37:34-05:00",
     "refused": 0,
-    "transcribed": 2,
-    "last_transcribed_at": "2026-12-08T00:24:32-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-08T14:37:34-05:00"
   },
   "officials": {
     "checked_at": "2026-12-02T04:11:55-05:00",
@@ -538,6 +551,10 @@
     }
   },
   "count_errors": null,
-  "published_at": "2026-12-08T12:29:46+00:00",
-  "published_engine": "v1.123.1"
+  "platforms": {
+    "www.holyoke.org": "ProudCity"
+  },
+  "problems_since": {
+    "figure:finance/budget.json|figure_due": "2026-12-08T19:58:30+00:00"
+  }
 }
