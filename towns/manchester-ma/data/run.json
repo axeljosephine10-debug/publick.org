@@ -1,54 +1,68 @@
 {
   "town": "manchester-by-the-sea",
   "folder": "manchester-ma",
-  "started_at": "2026-12-08T05:43:54+00:00",
-  "finished_at": "2026-12-08T05:45:21+00:00",
-  "engine": "v1.122.0",
+  "started_at": "2026-12-08T09:35:59+00:00",
+  "finished_at": "2026-12-08T09:54:01+00:00",
+  "engine": "v1.123.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 41.4
+      "seconds": 1022.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 9.7
+      "seconds": 12.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 32.7
+      "seconds": 44.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.4
+      "seconds": 1.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "manchester-by-the-sea",
     "sources": "meetings",
-    "started_at": "2026-12-08T05:43:55+00:00",
+    "started_at": "2026-12-08T09:35:59+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 16.8,
+        "error": "exited with status 1",
+        "seconds": 501.3,
+        "error_kind": "timeout",
+        "error_status": null,
+        "fetch_errors": [
+          {
+            "kind": "timeout",
+            "status": null,
+            "url": "https://www.manchester.ma.us/Calendar.aspx"
+          },
+          {
+            "kind": "timeout",
+            "status": null,
+            "url": "https://www.manchester.ma.us/AgendaCenter/Search/"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -56,7 +70,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.7,
+        "seconds": 501.2,
         "cadence": "continuous"
       },
       {
@@ -82,10 +96,24 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mersd.org/school-committee/meeting-agendas, https://www.mersd.org/school-committee/meeting-minutes; exited with status 1",
-        "seconds": 3.4,
+        "seconds": 3.5,
         "browser_check": [
           "https://www.mersd.org/school-committee/meeting-agendas",
           "https://www.mersd.org/school-committee/meeting-minutes"
+        ],
+        "error_kind": "browser_check",
+        "error_status": 403,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.mersd.org/school-committee/meeting-minutes"
+          },
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.mersd.org/school-committee/meeting-agendas"
+          }
         ],
         "cadence": "continuous"
       },
@@ -166,7 +194,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.9,
+        "seconds": 12.4,
         "cadence": "continuous"
       },
       {
@@ -174,7 +202,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -184,7 +212,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -193,7 +221,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -220,7 +248,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -368,8 +396,8 @@
   "ok": true,
   "last_good_at": "2026-12-02T09:35:26+00:00",
   "full_fetch_at": "2026-12-08T02:11:19+00:00",
-  "data_bytes": 1775978,
-  "data_bytes_added": 922,
+  "data_bytes": 1803018,
+  "data_bytes_added": 13517,
   "activity": {
     "boards": 41,
     "meetings_by_date": {
@@ -381,14 +409,14 @@
     }
   },
   "fact_checks": {
-    "summaries": 86,
-    "ok": 79,
-    "failed": 6,
+    "summaries": 89,
+    "ok": 81,
+    "failed": 7,
     "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 6,
-    "entries_not_shown": 7,
+    "held_back": 7,
+    "entries_not_shown": 9,
     "vote_counts_left_out": 46
   },
   "recordings": {
@@ -414,6 +442,23 @@
         "step": "not_found"
       }
     ]
+  },
+  "recording_share": {
+    "since": "2026-11-10",
+    "until": "2026-12-07",
+    "governing_body": "Select Board",
+    "all": {
+      "held": 28,
+      "found": 7
+    },
+    "governing": {
+      "held": 3,
+      "found": 1
+    },
+    "main": {
+      "held": 7,
+      "found": 4
+    }
   },
   "documents": {
     "since": "2026-09-09",
@@ -474,10 +519,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T00:23:59-05:00",
+    "at": "2026-12-08T04:24:04-05:00",
     "refused": 0,
-    "transcribed": 3,
-    "last_transcribed_at": "2026-12-08T00:23:59-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-08T04:24:04-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T21:10:30-05:00",
@@ -520,6 +565,11 @@
     "baseline": null
   },
   "count_errors": null,
-  "published_at": "2026-12-08T09:35:22+00:00",
-  "published_engine": "v1.123.0"
+  "platforms": {
+    "www.mersd.org": "Finalsite"
+  },
+  "problems_since": {
+    "platform:civicplus|timeout": "2026-12-02T09:35:26+00:00",
+    "platform:finalsite|browser_check": "2026-12-02T09:35:26+00:00"
+  }
 }

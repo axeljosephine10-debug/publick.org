@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017q6rExrzBYSQjaF3NeioLK",
-  "sent_at": "2026-12-08T05:46:06+00:00",
+  "id": "msgbatch_01JjVS926KXeQHYuPXx8dNrq",
+  "sent_at": "2026-12-08T09:52:57+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,74 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-01",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "4f50e64a6c84a6a7249b8bd593a0b29ed94ead585d90e0db3eb5790ecb3d7df3"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-O_mQvC3rifU",
+        "sha256": "c9c166046d51c3b979e5c6bc2c7dfe40142b43c91f0c32302f9b96069c3bf58a",
+        "file": "youtube-O_mQvC3rifU.txt",
+        "source_url": "https://www.youtube.com/watch?v=O_mQvC3rifU"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-11-24",
+        "body": "Conservation Commission",
+        "agendas": []
+      },
+      "doc": {
+        "id": "youtube-ZJeaqy7-9xs",
+        "sha256": "c9f3672426e673ecbd5e223b8471929b11a22b4aac3d53aa76c4618eb15f393c",
+        "file": "youtube-ZJeaqy7-9xs.txt",
+        "source_url": "https://www.youtube.com/watch?v=ZJeaqy7-9xs"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Special Town Meeting",
+        "date": "2026-11-16",
+        "body": "Town Meeting",
+        "agendas": []
+      },
+      "doc": {
+        "id": "youtube--0rh0VR8pUE",
+        "sha256": "943815d98fa018ad42883fa1414bbfef026d4cd925b0b4b8d8b64762b01c321c",
+        "file": "youtube--0rh0VR8pUE.txt",
+        "source_url": "https://www.youtube.com/watch?v=-0rh0VR8pUE"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "3dd1251abb1968b5e01f52cf18abb843d427d930c1e07a5d6c81e7bde2ad3c39",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee",
@@ -34,15 +92,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2c1d7c1f4a8ff19d95c6461c5cee97889465ec70b81c5db6206eba3fd783554f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board",
@@ -56,15 +114,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "63e2323d41a318de136fd2a74f00ffc4ee1a534b228dd2957bf99f339566a8c6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission",
