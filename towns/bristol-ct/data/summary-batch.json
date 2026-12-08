@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013RU1QmKZDtGkJmbEo2rEPM",
-  "sent_at": "2026-12-08T23:46:17+00:00",
+  "id": "msgbatch_01C3b1Ljj79sqcr5z8RGUcxg",
+  "sent_at": "2026-12-08T23:52:52+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fc8207cbd5ad08f5eb41347670e2a9d467b6ada7b97e0546c8dab823276e5488",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 fc8207cbd5ad08f5eb41347670e2a9d467b6ada7b97e0546c8dab823276e5488",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education Finance and Operations Committee Meeting",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c2737d44097ccee46ae407b8f0c6f1df7b8d96aa8db45110aa63a9e037a6bbd7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 c2737d44097ccee46ae407b8f0c6f1df7b8d96aa8db45110aa63a9e037a6bbd7",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education Policy Committee Meeting",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "4207eefec2503f1d560d008e77470899f0f5405f1ad0a859fddf4350599d151b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 4207eefec2503f1d560d008e77470899f0f5405f1ad0a859fddf4350599d151b",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education School Safety Committee Meeting",
