@@ -1,8 +1,8 @@
 {
   "town": "lawrence",
   "folder": "lawrence-ma",
-  "started_at": "2026-12-07T09:10:12+00:00",
-  "finished_at": "2026-12-07T09:11:48+00:00",
+  "started_at": "2026-12-08T02:08:55+00:00",
+  "finished_at": "2026-12-08T02:10:28+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 42.4
+      "seconds": 54.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.9
+      "seconds": 9.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 30.2
+      "seconds": 24.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.3
+      "seconds": 3.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "lawrence",
     "sources": "all",
-    "started_at": "2026-12-07T09:10:13+00:00",
+    "started_at": "2026-12-08T02:08:55+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 31.0,
+        "seconds": 40.9,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.0,
+        "seconds": 10.1,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -190,7 +190,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -217,14 +217,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -232,7 +232,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -257,7 +257,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:10:13-05:00",
+      "updated_at": "2026-12-07T21:08:55-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,15 +383,15 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:27:42+00:00",
-  "full_fetch_at": "2026-12-07T09:11:48+00:00",
-  "data_bytes": 1554400,
-  "data_bytes_added": 10691,
+  "last_good_at": "2026-12-08T02:10:28+00:00",
+  "full_fetch_at": "2026-12-08T02:10:28+00:00",
+  "data_bytes": 1560097,
+  "data_bytes_added": 5695,
   "activity": {
     "boards": 34,
     "meetings_by_date": {
       "2026-12-08": 3,
-      "2026-12-09": 2,
+      "2026-12-09": 3,
       "2026-12-10": 2,
       "2026-12-15": 1
     }
@@ -442,13 +442,13 @@
     ]
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
-    "held": 89,
+    "since": "2026-09-09",
+    "until": "2026-12-07",
+    "held": 85,
     "boards": 30,
     "counts": {
       "no_documents": 2,
-      "no_minutes": 12,
+      "no_minutes": 11,
       "pairs": 1,
       "beside": 0
     },
@@ -469,10 +469,6 @@
       },
       {
         "board": "School Committee",
-        "meetings": 5
-      },
-      {
-        "board": "City Council Ordinance and Intergovernmental Relations Committee",
         "meetings": 4
       },
       {
@@ -480,7 +476,7 @@
         "meetings": 3
       },
       {
-        "board": "City Council Budget and Finance Committee",
+        "board": "City Council Ordinance and Intergovernmental Relations Committee",
         "meetings": 3
       },
       {
@@ -489,6 +485,10 @@
       },
       {
         "board": "Bellevue Cemetery Board",
+        "meetings": 2
+      },
+      {
+        "board": "City Council Budget and Finance Committee",
         "meetings": 2
       },
       {
@@ -501,10 +501,6 @@
       },
       {
         "board": "Conservation Commission",
-        "meetings": 2
-      },
-      {
-        "board": "Lawrence Housing Authority",
         "meetings": 2
       },
       {
@@ -548,7 +544,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T02:24:13-05:00",
+    "at": "2026-12-07T12:24:24-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T12:25:28-05:00"
@@ -560,7 +556,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 2,
-      "listed": 328,
+      "listed": 330,
       "baseline": 2,
       "rows": [
         "agendacenter-2006 (2026-11-10): School Committee -> Lawrence School Committee Superintendent Search Committee",
@@ -596,7 +592,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:27:42+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
