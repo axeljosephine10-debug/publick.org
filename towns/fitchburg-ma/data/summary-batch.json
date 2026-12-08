@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_016UHtBFy3DaoW8nM8A6dpqf",
-  "sent_at": "2026-12-08T02:12:18+00:00",
+  "id": "msgbatch_01KbgKSdrY6TJeHk2unr2UMR",
+  "sent_at": "2026-12-08T02:16:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a28f56719ccd978265e55d61973843892511ad6943ae8f4a2d14fb9f3d722937",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historical Commission Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ffc380f7bbb18207f9dbea2a08e90f96b1e12438df9ca0fbc1c5d2ecd8dc0e91",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Trustees Finance Subcommittee Meeting",
