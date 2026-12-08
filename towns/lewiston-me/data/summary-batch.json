@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Tiify1ocJUDUjjh23sbBp7",
-  "sent_at": "2026-12-08T02:34:45+00:00",
+  "id": "msgbatch_01JRrgn27agokkt3qdFL6wrx",
+  "sent_at": "2026-12-08T23:38:24+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,76 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "8ecc3424e08615e6740149b6f3636556e505f60afc5e148d8569e6b893dac0bd",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "School Committee",
-        "date": "2026-12-07",
-        "body": "School Committee"
+        "title": "City Council Workshop & Meeting",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "cec4c440df4717bd55e8605a58e9c252f4bf254743b5dd1466a2515583a6a14d"
+          }
+        ]
       },
       "doc": {
-        "id": "1i-VOCJiGIjdWselD1BwBHm0MZTZ8Xbf4",
-        "sha256": "56c1028e1bfa0d0142a863004beac9885964d4065d05ed74739c3bc32c4f37d7"
+        "id": "youtube-3MMlaGpNlw4",
+        "sha256": "b1b38c3042475baaed0c892d1a1fa4b7b7fff8d8e490e5f0b593affbf80e5411",
+        "file": "youtube-3MMlaGpNlw4.txt",
+        "source_url": "https://www.youtube.com/watch?v=3MMlaGpNlw4"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "City Council Special Meeting",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "7048",
+        "sha256": "d7a4cb856ac766f2ab2c2b12b12b85022039c02a9cd81b74d42085602ec9664f",
+        "file": "7048.pdf",
+        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=7048"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "meeting": {
+        "title": "Historic Preservation Review Board",
+        "date": "2026-10-01",
+        "body": "Historic Preservation Review Board"
+      },
+      "doc": {
+        "id": "7050",
+        "sha256": "a7c2475f7a833b66626ed6a6c3b3329a278cdeb10cf3d8c24ae9ec8c140195a1",
+        "file": "7050.pdf",
+        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=7050"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "meeting": {
+        "title": "Historic Preservation Review Board",
+        "date": "2026-09-03",
+        "body": "Historic Preservation Review Board"
+      },
+      "doc": {
+        "id": "6945",
+        "sha256": "b252607a4827fbb431bcfed23fbee19041f334874bcd55a6cc2bf232197c9610",
+        "file": "6945.pdf",
+        "source_url": "https://www.lewistonmaine.gov/Archive.aspx?ADID=6945"
       }
     }
   ]
