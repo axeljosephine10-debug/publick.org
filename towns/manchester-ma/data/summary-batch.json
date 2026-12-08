@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0125LAhyBen2RB2QsygxboVL",
-  "sent_at": "2026-12-08T09:57:48+00:00",
+  "id": "msgbatch_014v3xAmtNtytroaau8s5kf5",
+  "sent_at": "2026-12-08T17:48:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,89 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Affordable Housing Trust",
+        "date": "2026-12-15",
+        "body": "Affordable Housing Trust"
+      },
+      "doc": {
+        "id": "4814-202612081125",
+        "sha256": "9c7698cb2b5b3bd989329a4af96246e93cbbed822dcc6872306eb929a5e4f82d",
+        "file": "4814-202612081125.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12152026-4814"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-12-15",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "4815-202612081150",
+        "sha256": "e25b91cd6630acf9d7c77218903ea2640a7e40825d7ff6c6947440886024024e",
+        "file": "4815-202612081150.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12152026-4815"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Select Board",
+        "date": "2026-12-07",
+        "body": "Select Board",
+        "agendas": [
+          {
+            "sha256": "62f3ca8c01c43c14864f5c8e0e2d4b7bac1d663cf563d3c4dd65a0a543552235"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-bq5Tab7ME3U",
+        "sha256": "f24c16529b01547d6053f952710edf6198ed02229ff71dc1b04544810e933b4b",
+        "file": "youtube-bq5Tab7ME3U.txt",
+        "source_url": "https://www.youtube.com/watch?v=bq5Tab7ME3U"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Select Board",
+        "date": "2026-11-23",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "agendacenter-4800",
+        "sha256": "c7115d95889dc103a90faf569011506dba9f4cf2c43e6bc28b44f077cc968902",
+        "file": "agendacenter-4800.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_11232026-4800"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "d075e04ba1da1e25e74b520f4cabf8deda98d4837f6182b4f0822fb616fadb70",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d075e04ba1da1e25e74b520f4cabf8deda98d4837f6182b4f0822fb616fadb70",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -38,19 +107,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "5480b729b5febddc7f51a985e462fd209f771bf7cfa0b5de2ffec7cb2b8e3145",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 5480b729b5febddc7f51a985e462fd209f771bf7cfa0b5de2ffec7cb2b8e3145",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission",
@@ -64,19 +129,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "527103d24186b49a92b37c4ec6878874a2228f60430829d159d9f938c0654085",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 527103d24186b49a92b37c4ec6878874a2228f60430829d159d9f938c0654085",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Town Meeting",
@@ -90,19 +151,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "3dd1251abb1968b5e01f52cf18abb843d427d930c1e07a5d6c81e7bde2ad3c39",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 3dd1251abb1968b5e01f52cf18abb843d427d930c1e07a5d6c81e7bde2ad3c39",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee",
@@ -116,19 +173,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2c1d7c1f4a8ff19d95c6461c5cee97889465ec70b81c5db6206eba3fd783554f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 2c1d7c1f4a8ff19d95c6461c5cee97889465ec70b81c5db6206eba3fd783554f",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board",
