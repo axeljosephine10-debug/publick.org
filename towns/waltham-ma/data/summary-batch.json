@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01C1VfB1rCPN51Qh2ajqFV42",
-  "sent_at": "2026-12-08T02:31:16+00:00",
+  "id": "msgbatch_01ALCjcibry3G2rCAXbAYiVc",
+  "sent_at": "2026-12-08T23:45:55+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,44 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "66ddf9c2c72d6905cf3512716fa4f70971ab94cf8fa7838fe55f3baa85d5ab68",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Recreation Board Meeting",
+        "date": "2026-12-09",
+        "body": "Recreation Board"
       },
+      "doc": {
+        "id": "788",
+        "sha256": "d8196f3ff2458950780164678940dbe5a298d59b81579ed71165759d59951fdf",
+        "file": "788.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12092026-788"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-09",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q-a22b1129",
+        "sha256": "a22b11295a8f8e97111626eb9014ca40050c6aaeb23186669397c1a27bf07a78",
+        "file": "1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q-a22b1129.pdf",
+        "source_url": "https://drive.google.com/file/d/1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q/view?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
       "meeting": {
         "title": "Waltham Historical Commission Meeting",
         "date": "2026-12-14",
@@ -29,29 +56,136 @@
       },
       "doc": {
         "id": "792",
-        "sha256": "6f709839e8f519df8e820f76ccb49013b40c19c4a04e8ed85c4e9619a9e6bfd7"
+        "sha256": "6f709839e8f519df8e820f76ccb49013b40c19c4a04e8ed85c4e9619a9e6bfd7",
+        "file": "792.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12142026-792"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-3",
       "kind": "minutes",
+      "version": 7,
       "older": false,
-      "source_hash": "dcd80d6753ba9631b325506d75d21733f1a6f3c1814309332ea33824611a8b69",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Board of Survey & Planning Meeting",
-        "date": "2026-11-04",
-        "body": "Board of Survey and Planning"
+        "title": "Disability Services Commission Meeting",
+        "date": "2026-12-04",
+        "body": "Disability Services Commission"
       },
       "doc": {
-        "id": "agendacenter-766",
-        "sha256": "5dab5ae7e45945bfca61f8042305c90be8b5ee0bbe7a249c8d827a1a04215dc0"
+        "id": "agendacenter-791",
+        "sha256": "d58908ceb77ecd76a5fa951b41ec1a717d2db3c641a7e98e45e89f341718d2d0",
+        "file": "agendacenter-791.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Minutes/_12042026-791"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Survey & Planning Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Survey and Planning",
+        "agendas": [
+          {
+            "sha256": "be737190cfc405968c15b6358b2f66937f568ea42373eb614a71da1bd0147c35"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071545",
+        "sha256": "d7ffdd2e27650acc98f8637599dc2273851191ad1ff6c6ca08e6c013b778dc50",
+        "file": "telvue-1071545.txt",
+        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071545",
+        "parts": [
+          {
+            "file": "telvue-1071545.txt",
+            "title": "Board of Survey & Planning 12-2-26 Part 1",
+            "url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071545",
+            "part": 1
+          },
+          {
+            "file": "telvue-1071546.txt",
+            "title": "Board of Survey & Planning 12-2-26 Part 2",
+            "url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071546",
+            "part": 2
+          }
+        ]
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Waltham School Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "d1b8d9713cc55eb0304fa1485b26801ab9d742b570c9c2387284fcab48cfda5c"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1071547",
+        "sha256": "fe2c61619231690ac437e580061bcfe75efcc6bdbf8d838af047ec8d2468eec6",
+        "file": "telvue-1071547.txt",
+        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071547"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals Public Meeting",
+        "date": "2026-12-01",
+        "body": "Zoning Board of Appeals",
+        "agendas": []
+      },
+      "doc": {
+        "id": "telvue-1071204",
+        "sha256": "bf732567b42fce4ab50eef52ab9315e73d3a5b507a306aaa82c07f98bb0f7103",
+        "file": "telvue-1071204.txt",
+        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1071204"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-11-19",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-782",
+        "sha256": "10eff3a1a5efd70abd78e15268d537f54d318a0a06d4a5a9de9e9b9a32be77e7",
+        "file": "agendacenter-782.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Minutes/_11192026-782"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Traffic Commission Meeting",
+        "date": "2026-11-19",
+        "body": "Traffic Commission"
+      },
+      "doc": {
+        "id": "agendacenter-776",
+        "sha256": "d5982e921f5819f904a6bd0df2fa14641336361215db6629a64793cfe6a0f265",
+        "file": "agendacenter-776.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Minutes/_11192026-776"
       }
     }
   ]
