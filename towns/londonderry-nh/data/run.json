@@ -1,8 +1,8 @@
 {
   "town": "londonderry",
   "folder": "londonderry-nh",
-  "started_at": "2026-12-07T09:09:32+00:00",
-  "finished_at": "2026-12-07T09:11:33+00:00",
+  "started_at": "2026-12-08T02:11:30+00:00",
+  "finished_at": "2026-12-08T02:13:37+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,25 +10,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 65.2
+      "seconds": 72.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.9
+      "seconds": 9.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.7
+      "seconds": 38.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.5
+      "seconds": 4.6
     },
     {
       "name": "Check live site",
@@ -40,7 +40,7 @@
   "update": {
     "town": "londonderry",
     "sources": "all",
-    "started_at": "2026-12-07T09:09:32+00:00",
+    "started_at": "2026-12-08T02:11:31+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 50.8,
+        "seconds": 51.0,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.4,
+        "seconds": 10.9,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.2,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -179,9 +179,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 1.6,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
@@ -197,18 +196,16 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch housing figures",
@@ -224,7 +221,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -232,7 +229,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -249,7 +246,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 2.6,
         "cadence": "continuous"
       },
       {
@@ -257,7 +254,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -294,14 +291,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:09:33-05:00",
+      "updated_at": "2026-12-07T21:11:31-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Tax bill (calculated)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-30T21:13:39-05:00",
+      "updated_at": "2026-12-07T21:12:36-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -313,7 +310,7 @@
     {
       "label": "City budget",
       "file": "finance/budget.json",
-      "updated_at": "2026-11-30T21:13:42-05:00",
+      "updated_at": "2026-12-07T21:12:38-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -325,7 +322,7 @@
     {
       "label": "School figures",
       "file": "schools/schools.json",
-      "updated_at": "2026-11-30T21:13:42-05:00",
+      "updated_at": "2026-12-07T21:12:38-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -383,21 +380,21 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:30:15+00:00",
-  "full_fetch_at": "2026-12-07T09:11:33+00:00",
-  "data_bytes": 1824737,
-  "data_bytes_added": 11691,
+  "last_good_at": "2026-12-08T02:13:37+00:00",
+  "full_fetch_at": "2026-12-08T02:13:37+00:00",
+  "data_bytes": 1833273,
+  "data_bytes_added": 8539,
   "activity": {
     "boards": 33,
     "meetings_by_date": {
-      "2026-12-07": 2,
-      "2026-12-08": 2,
+      "2026-12-08": 1,
       "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-11": 1,
       "2026-12-14": 1,
       "2026-12-16": 1,
-      "2026-12-19": 1
+      "2026-12-19": 1,
+      "2026-12-21": 1
     }
   },
   "fact_checks": {
@@ -437,10 +434,10 @@
     ]
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
-    "held": 59,
-    "boards": 23,
+    "since": "2026-09-09",
+    "until": "2026-12-07",
+    "held": 61,
+    "boards": 24,
     "counts": {
       "no_documents": 0,
       "no_minutes": 0,
@@ -457,8 +454,8 @@
   "agendas": {
     "since": "2026-10-08",
     "until": "2026-12-06",
-    "held": 37,
-    "with_agenda": 37,
+    "held": 38,
+    "with_agenda": 38,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -470,19 +467,19 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T02:24:15-05:00",
+    "at": "2026-12-07T12:24:26-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-03T12:24:11-05:00"
   },
   "officials": {
-    "checked_at": "2026-11-30T04:11:59-05:00",
+    "checked_at": "2026-12-07T21:12:40-05:00",
     "leads": []
   },
   "filed_by_title": {
     "Agenda Center": {
       "count": 1,
-      "listed": 266,
+      "listed": 270,
       "baseline": 1,
       "rows": [
         "agendacenter-1337 (2026-11-18): Leach Library Trustees -> Leach Library Trustees Non-Public"
@@ -517,7 +514,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:30:15+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }

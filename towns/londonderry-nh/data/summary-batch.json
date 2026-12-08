@@ -1,0 +1,82 @@
+{
+  "id": "msgbatch_01W8wKqaP4JQbo6LiUcTdLXR",
+  "sent_at": "2026-12-08T02:12:33+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Housing & Redevelopment Authority Meeting",
+        "date": "2026-12-07",
+        "body": "Housing & Redevelopment Authority"
+      },
+      "doc": {
+        "id": "1362",
+        "sha256": "b5652847bfb6a6408d34e624237f6af91a09881bbce22af83fc62fdd5c3334ba",
+        "file": "1362.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1362"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "1359",
+        "sha256": "74fccc6cca15e4eaa19bc5001d6a97b1a8b503910f045e9e70e2da3ddcbb2963",
+        "file": "1359.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1359"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Arts Council Meeting",
+        "date": "2026-12-10",
+        "body": "Arts Council"
+      },
+      "doc": {
+        "id": "1361",
+        "sha256": "ad0cef3c52373193a408d3932aaf5ca5bdbc70fe1eac86468293bd2a18098724",
+        "file": "1361.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1361"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Housing & Redevelopment Authority Meeting",
+        "date": "2026-11-02",
+        "body": "Housing & Redevelopment Authority"
+      },
+      "doc": {
+        "id": "agendacenter-1328",
+        "sha256": "e01d2fdb56d6c83e011c98cecf5aca91b4a718319889fee90747780dabfc279a",
+        "file": "agendacenter-1328.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11022026-1328"
+      }
+    }
+  ]
+}
