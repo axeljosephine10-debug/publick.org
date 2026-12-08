@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017AzdQfh1z6R1gSt3MD5JHw",
-  "sent_at": "2026-12-08T17:58:10+00:00",
+  "id": "msgbatch_0172byLwKeVBHCihaTrDYzJu",
+  "sent_at": "2026-12-08T23:37:45+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,81 +11,154 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "9d695f543782724321c31ebfc509a90094d866d5e0077a406aa92eb89cd33456",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Planning Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Planning Commission"
       },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 9d695f543782724321c31ebfc509a90094d866d5e0077a406aa92eb89cd33456",
-        "how": "claude-haiku-5-5 high 32000"
+      "doc": {
+        "id": "495",
+        "sha256": "07f9e3c96cf844f82a0667c896729021fe4f2ef096ede8dfa9ea6a616cccdab6",
+        "file": "495.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12082026-495"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Sextons Committee Meeting",
+        "date": "2026-12-08",
+        "body": "Sextons Committee"
       },
+      "doc": {
+        "id": "276",
+        "sha256": "5fa9e2978b0266198adc2e67584e955a95170039879dd7f6465a74fbd4b48c2a",
+        "file": "276.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12082026-276"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Bicycle & Pedestrian Committee",
+        "date": "2026-12-09",
+        "body": "Bicycle & Pedestrian Committee"
+      },
+      "doc": {
+        "id": "493",
+        "sha256": "1efe94f17c3863d0865d5427df785e7b5a51d8d4668674990d240098679d8bc1",
+        "file": "493.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12092026-493"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Housing Committee Meeting",
+        "date": "2026-12-09",
+        "body": "Housing Committee"
+      },
+      "doc": {
+        "id": "494",
+        "sha256": "b5b01aea7e1816ee1eeef07c73a55db881ebc663c60a714b2a89415d0dfe1e17",
+        "file": "494.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12092026-494"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-07",
-        "body": "City Council"
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "d5dfb94d4c72b4a4699ca2882d2d81c9c68c8b21ae7d87c549935c7594eafb19"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-bJHxUNo5v6Q",
-        "sha256": "8bbcfcb896fa8d9d36074a0035bcb8fcb343c08606368044c42c48b0e97b109f"
+        "sha256": "8bbcfcb896fa8d9d36074a0035bcb8fcb343c08606368044c42c48b0e97b109f",
+        "file": "youtube-bJHxUNo5v6Q.txt",
+        "source_url": "https://www.youtube.com/watch?v=bJHxUNo5v6Q"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-5",
       "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "7161ef7dec53ff6b4ee18bbcece1795c5b4dbb7d95862ded61a35483334f48c2",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 7161ef7dec53ff6b4ee18bbcece1795c5b4dbb7d95862ded61a35483334f48c2",
-        "how": "claude-haiku-5-5 high 32000"
-      },
       "meeting": {
         "title": "School Board Meeting",
         "date": "2026-12-02",
-        "body": "School Board"
+        "body": "School Board",
+        "agendas": [
+          {
+            "sha256": "0e51495ca69ea37eb5987972bd095a75deeb48b4dbe81c6c40cfd1d8335478b8"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-daVTD9ZUqrk",
-        "sha256": "284dea2ec7d94f89deac418c94c1e51eda5949057201d50a6f782bba53a9f837"
+        "sha256": "284dea2ec7d94f89deac418c94c1e51eda5949057201d50a6f782bba53a9f837",
+        "file": "youtube-daVTD9ZUqrk.txt",
+        "source_url": "https://www.youtube.com/watch?v=daVTD9ZUqrk"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-6",
       "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "af78f653e81c9a8afbf81937179ad99cb1b21a717a1a86772c2c422a912cd9ea",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 af78f653e81c9a8afbf81937179ad99cb1b21a717a1a86772c2c422a912cd9ea",
-        "how": "claude-haiku-5-5 high 32000"
-      },
       "meeting": {
         "title": "Development Review Board Meeting",
         "date": "2026-12-01",
-        "body": "Development Review Board"
+        "body": "Development Review Board",
+        "agendas": [
+          {
+            "sha256": "9ba22b2d0ebf40b37e5367a2ee5fb94cb36103994ab8c396de7a403278789091"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-4wABBAE84B8",
-        "sha256": "e4106334b6fb794ed417f493ad51c321d13e8c0696d4bc4bf81d415fdd220bdf"
+        "sha256": "e4106334b6fb794ed417f493ad51c321d13e8c0696d4bc4bf81d415fdd220bdf",
+        "file": "youtube-4wABBAE84B8.txt",
+        "source_url": "https://www.youtube.com/watch?v=4wABBAE84B8"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Planning Commission Meeting",
+        "date": "2026-11-24",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "agendacenter-490",
+        "sha256": "3b8c0f480d792143b6fb10946ee319291db419f970000e68f13272a2cae1a0f0",
+        "file": "agendacenter-490.pdf",
+        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Minutes/_11242026-490"
       }
     }
   ]
