@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01T3KvfyPbdKy73GE3UZGo73",
-  "sent_at": "2026-12-08T09:38:42+00:00",
+  "id": "msgbatch_01LnMpJzHnrdMnVLRTU3yPtX",
+  "sent_at": "2026-12-08T23:39:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,81 +11,120 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "3ac5576433e495d1faf170c672462874875f16ac902f7174fae8f850b08f5aac",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Derry School Board Meeting",
+        "date": "2026-12-08",
+        "body": "Derry School Board"
       },
-      "tries_as": {
-        "key": "7 a9a7f5f92f46ed4c 3ac5576433e495d1faf170c672462874875f16ac902f7174fae8f850b08f5aac",
-        "how": "claude-haiku-5-5 high 32000"
+      "doc": {
+        "id": "12lERbBpRfrYO1elyX6ZZkI40ohdA_lhd-91a34333",
+        "sha256": "91a34333f62cab9ed16a3df852974ecb8b07349b452c5b72ab78c60c7112c723",
+        "file": "12lERbBpRfrYO1elyX6ZZkI40ohdA_lhd-91a34333.pdf",
+        "source_url": "https://drive.google.com/file/d/12lERbBpRfrYO1elyX6ZZkI40ohdA_lhd/view?usp=sharing"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Highway Safety Committee",
+        "date": "2026-12-17",
+        "body": "Highway Safety Committee"
       },
+      "doc": {
+        "id": "398",
+        "sha256": "3aa8b09487942fb6ee171feb1c1ef572a92ba78b731a63d394a9412bee3cb59f",
+        "file": "398.pdf",
+        "source_url": "https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-398"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
       "meeting": {
         "title": "Zoning Board of Adjustment",
-        "date": "2026-12-03",
+        "date": "2026-12-17",
         "body": "Zoning Board of Adjustment"
       },
       "doc": {
-        "id": "youtube-xEeHtehbhCQ",
-        "sha256": "4ae4d0540711945a380cbcaf03fcbebef44716d1e0b2f6cb3f10c068b039ad32"
+        "id": "399",
+        "sha256": "2adde6d891d0c7049a7cff03858c81a033985d73df487f4d4b5bdf133d7abb0d",
+        "file": "399.pdf",
+        "source_url": "https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-399"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-3",
       "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "7ae30f578c5beddde506a964e9e8c8c786116939bbdc41a8dc89838982ea54c2",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Zoning Board of Adjustment",
+        "date": "2026-12-03",
+        "body": "Zoning Board of Adjustment",
+        "agendas": [
+          {
+            "sha256": "0d47568614c395809e8df09fcc073b5f084a57c09dd810c3403d639036422aa4"
+          }
+        ]
       },
-      "tries_as": {
-        "key": "7 a9a7f5f92f46ed4c 7ae30f578c5beddde506a964e9e8c8c786116939bbdc41a8dc89838982ea54c2",
-        "how": "claude-haiku-5-5 high 32000"
-      },
+      "doc": {
+        "id": "youtube-xEeHtehbhCQ",
+        "sha256": "4ae4d0540711945a380cbcaf03fcbebef44716d1e0b2f6cb3f10c068b039ad32",
+        "file": "youtube-xEeHtehbhCQ.txt",
+        "source_url": "https://www.youtube.com/watch?v=xEeHtehbhCQ"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
       "meeting": {
         "title": "Planning Board",
         "date": "2026-12-02",
-        "body": "Planning Board"
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "65b059dfe5ea2350e1ebc05aaf076170bf828261735ac22b0c201f454441bad1"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-Iz6ArV6VTrw",
-        "sha256": "4ddb8ab2b6a2d33e23656dcd1fc298607e78bdfda172325ed33744d408dde932"
+        "sha256": "4ddb8ab2b6a2d33e23656dcd1fc298607e78bdfda172325ed33744d408dde932",
+        "file": "youtube-Iz6ArV6VTrw.txt",
+        "source_url": "https://www.youtube.com/watch?v=Iz6ArV6VTrw"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-5",
       "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "3842a229768cadded9dcc87ee9704d03d132fdc5c0083dd83be8f348865225c5",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 a9a7f5f92f46ed4c 3842a229768cadded9dcc87ee9704d03d132fdc5c0083dd83be8f348865225c5",
-        "how": "claude-haiku-5-5 high 32000"
-      },
       "meeting": {
         "title": "Town Council",
         "date": "2026-12-01",
-        "body": "Town Council"
+        "body": "Town Council",
+        "agendas": [
+          {
+            "sha256": "a9a3831e5d7583a4cb51497b66767f9a7964b23cb747e5847f543948dbf00bd0"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-knrlrMKYk9I",
-        "sha256": "61d1b3a847d4f48f1de2d68e1ed5a1ac86b2eadd0f854d65128eef7e22acfe25"
+        "sha256": "61d1b3a847d4f48f1de2d68e1ed5a1ac86b2eadd0f854d65128eef7e22acfe25",
+        "file": "youtube-knrlrMKYk9I.txt",
+        "source_url": "https://www.youtube.com/watch?v=knrlrMKYk9I"
       }
     }
   ]
