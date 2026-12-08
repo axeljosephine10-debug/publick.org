@@ -1,0 +1,82 @@
+{
+  "id": "msgbatch_01E4DKg7JzRD5PfanW2Zx1LD",
+  "sent_at": "2026-12-08T02:18:47+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Commission on Climate Action and Sustainability Meeting",
+        "date": "2026-12-07",
+        "body": "Commission on Climate Action and Sustainability"
+      },
+      "doc": {
+        "id": "4556-202612070844",
+        "sha256": "702150c39057c994c116b1d9875f70f34ca88363a960a0ce70be2bea33e9768a",
+        "file": "4556-202612070844.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12072026-4556"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Parks and Recreation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Parks and Recreation Commission"
+      },
+      "doc": {
+        "id": "4559-202612071536",
+        "sha256": "03007c0a2bcbc1f8a9b404eba74f490d6f2a35e5f56aae834b3e9c8f40c1b199",
+        "file": "4559-202612071536.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12092026-4559"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Disability Commission Meeting",
+        "date": "2026-12-10",
+        "body": "Disability Commission"
+      },
+      "doc": {
+        "id": "4558-202612071449",
+        "sha256": "43a0ce9ea2b0d80f6c0c0ac340c3f1f274a7ac070e35fd6e6dc3ff072240917d",
+        "file": "4558-202612071449.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12102026-4558"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Cemetery Trustees Meeting",
+        "date": "2026-12-16",
+        "body": "Cemetery Trustees"
+      },
+      "doc": {
+        "id": "4557-202612071104",
+        "sha256": "5eb3c1980a863927c89ee88a25cfdf4d9392d3f42ad077640f77990b4472e508",
+        "file": "4557-202612071104.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12162026-4557"
+      }
+    }
+  ]
+}
