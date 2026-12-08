@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01RDuwPffd1xNs7o9aXk6VQj",
-  "sent_at": "2026-12-08T23:53:35+00:00",
+  "id": "msgbatch_011EjdpQnSU6Stj8SRuyvfsd",
+  "sent_at": "2026-12-08T23:57:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,19 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7431e50324599497089cb1d64103bfdb8a3276fbe77736d416fecaf82f6eb42b",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 7431e50324599497089cb1d64103bfdb8a3276fbe77736d416fecaf82f6eb42b",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Highway Safety Committee",
@@ -34,15 +38,19 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4f7c9bad5bf811ccdd15c4a045e37caef9def3ea1cb1b6973419c75c23679922",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 4f7c9bad5bf811ccdd15c4a045e37caef9def3ea1cb1b6973419c75c23679922",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Zoning Board of Adjustment",
@@ -56,15 +64,19 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "57ba1146bf1064fa057373749c5a844077aaf3fb80231f66380e64be133c6550",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 57ba1146bf1064fa057373749c5a844077aaf3fb80231f66380e64be133c6550",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Derry School Board Meeting",
@@ -78,37 +90,19 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "56991f50029278368c352f87f02647a188bd84ceb59dec7ea2ef8966d4a8659a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Adjustment",
-        "date": "2026-12-03",
-        "body": "Zoning Board of Adjustment"
-      },
-      "doc": {
-        "id": "youtube-xEeHtehbhCQ",
-        "sha256": "4ae4d0540711945a380cbcaf03fcbebef44716d1e0b2f6cb3f10c068b039ad32"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "cb253b3905cfe97b278547b68af648af46166251e316019b40403b4404be5668",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c cb253b3905cfe97b278547b68af648af46166251e316019b40403b4404be5668",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Planning Board",
@@ -118,28 +112,6 @@
       "doc": {
         "id": "youtube-Iz6ArV6VTrw",
         "sha256": "4ddb8ab2b6a2d33e23656dcd1fc298607e78bdfda172325ed33744d408dde932"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "c0b79f8bec5c3985530fed01e94355f2d94e5f823f06b3ce7af0d54ce74e9ed9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Town Council",
-        "date": "2026-12-01",
-        "body": "Town Council"
-      },
-      "doc": {
-        "id": "youtube-knrlrMKYk9I",
-        "sha256": "61d1b3a847d4f48f1de2d68e1ed5a1ac86b2eadd0f854d65128eef7e22acfe25"
       }
     }
   ]
