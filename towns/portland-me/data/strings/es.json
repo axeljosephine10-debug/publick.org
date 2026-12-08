@@ -137,20 +137,20 @@
    "generated_at": "2026-10-18T05:18:08-04:00"
   },
   "Board Chair": {
-   "text": "Presidente de la Junta",
-   "check": "review: Gender added: 'Presidente de la Junta' and 'Vicepresidente' are masculine, but 'Board Chair' gives no gender. A neutral form such as 'Presidencia de la Junta' is needed.",
-   "model": "claude-sonnet-5-5",
+   "text": "Presidente de la junta",
+   "check": "ok",
+   "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 2,
-   "generated_at": "2026-10-13T10:01:33-04:00"
+   "attempts": 1,
+   "generated_at": "2026-12-08T04:36:41-05:00"
   },
   "Board Vice Chair": {
-   "text": "Vicepresidente de la Junta",
-   "check": "review: Gender added: 'Vicepresidente' is masculine, but the English gives no gender. A neutral form such as 'Vicepresidencia de la Junta' is needed.",
-   "model": "claude-sonnet-5-5",
+   "text": "Vicepresidente de la junta",
+   "check": "ok",
+   "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 2,
-   "generated_at": "2026-10-13T10:01:33-04:00"
+   "attempts": 1,
+   "generated_at": "2026-12-08T04:36:41-05:00"
   },
   "Board of Assessment Review": {
    "text": "Junta de Revisión de Tasaciones",
@@ -1349,6 +1349,10 @@
   {
    "generated_at": "2026-11-17T00:56:09-05:00",
    "texts": 1
+  },
+  {
+   "generated_at": "2026-12-08T04:36:41-05:00",
+   "texts": 2
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Tsja6HHbqQdAUgY3kNTy2t",
-  "sent_at": "2026-12-08T05:49:38+00:00",
+  "id": "msgbatch_01F93Bgw9bK7LCMUzZD5Mref",
+  "sent_at": "2026-12-08T09:37:11+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,235 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting - December 7, 2026",
+        "date": "2026-12-07",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "d68b9cbaa9d9bc72a76b59b057bcf18cb720a91983833e12b869b91017131ad2"
+          },
+          {
+            "sha256": "070a86774bf79d96d176de7c776330c7bfdb2612b443a631597bb751e2f11a77"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-9580",
+        "sha256": "a0009350f731c6e517d9ffb5eb2cf12bc25e235c96cbf9cd53c7283c4a8f4776",
+        "file": "civicclerk-video-9580.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/9580/media"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Inaugural City Council Meeting - December 7, 2026 at 6:00 PM",
+        "date": "2026-12-07",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "1a395e7694c8e5ef43e519a2075eccc1743c1e03695db098f2b17803d7ff7053"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-9826",
+        "sha256": "272c8e5fa397c440abf82a6ac104d87ee48f91d28a01c1a7c61c544853ab4f88",
+        "file": "civicclerk-video-9826.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/9826/media"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Parks Commission",
+        "date": "2026-12-03",
+        "body": "Parks Commission",
+        "agendas": [
+          {
+            "sha256": "03db44ec8f02888953cdba78d54d329c0fd7842150c841ed6254764e53692611"
+          },
+          {
+            "sha256": "fbe9ed19aeb1420cfdef03a4ea5c5753971dc455471c437cdb0151d2816d2d38"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-8268",
+        "sha256": "c6728cb9f25cbda2cce3a05481f76343c9d377403c6f88ef93c20ec8c90480de",
+        "file": "civicclerk-video-8268.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/8268/media"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Special Portland Fish Pier Authority Board Meeting",
+        "date": "2026-12-03",
+        "body": "Portland Fish Pier Authority",
+        "agendas": [
+          {
+            "sha256": "a88fe65a310a3d0faf323c3da978a541a47ff1ba8d442e45839f7f0e636eca2e"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-9860",
+        "sha256": "b661923f76118973b85091b47c4d7a010ad86a491a07dc98d0fed5d1227ccbb4",
+        "file": "civicclerk-video-9860.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/9860/media"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Hybrid Zoning Board of Appeals Meeting",
+        "date": "2026-12-03",
+        "body": "Zoning Board of Appeals",
+        "agendas": [
+          {
+            "sha256": "f7347a5c00315a479cb1db83c621a9cfcc636e15491c827c515d97bc3139ef89"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-8403",
+        "sha256": "5a06f623c843913f178c47b48becc6c6961c627a35ec1319da16dec0440c5422",
+        "file": "civicclerk-video-8403.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/8403/media"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Education Policy Committee Meeting",
+        "date": "2026-12-02",
+        "body": "Board of Public Education Policy Committee",
+        "agendas": [
+          {
+            "sha256": "1b0619c672a80136bc7c4261fa96d6291ace009a0dc57d64c53283bbecdf30e8"
+          },
+          {
+            "sha256": "b80219371a0d1e3605925bf3a5b2c1097a62671dd4e6e941821496a630b135c0"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-olzHNczMDB0",
+        "sha256": "7e703764c7fa7ac8d36302fcb80c7474193a3541ebb65660e59066fedd378d88",
+        "file": "youtube-olzHNczMDB0.txt",
+        "source_url": "https://www.youtube.com/watch?v=olzHNczMDB0"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Hybrid Historic Preservation Board Meeting 12-2-2026",
+        "date": "2026-12-02",
+        "body": "Historic Preservation Board",
+        "agendas": [
+          {
+            "sha256": "18e49cf592f1442081911f2b9bc9790ddf860ab057db090a35b7d16175645642"
+          }
+        ]
+      },
+      "doc": {
+        "id": "civicclerk-video-8465",
+        "sha256": "dac0df81f8e8b394b8c464adbd1d11e33f5ae690b94c9d35467fbf3943d689e5",
+        "file": "civicclerk-video-8465.txt",
+        "source_url": "https://portlandme.portal.civicclerk.com/event/8465/media"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Education Meeting",
+        "date": "2026-12-01",
+        "body": "Board of Public Education",
+        "agendas": [
+          {
+            "sha256": "8fd1950f06872aae65524aeaeab7ef7da5d297e5b54f69b5a32cb779964481ff"
+          },
+          {
+            "sha256": "8586fb8bca4312fccef024642eb4971cbe5b6a9dc9b1551ab66acdfeeb22cd3c"
+          },
+          {
+            "sha256": "caa7da9ff7070db7644f9820db17c8f282f096282a0cf6dd9f34ef18b45be3ae"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-rQSdFztZh7o",
+        "sha256": "a4d65ed7db6d7d8c5b9866df610fdf5d98d2197196fb430a9e0b76bf7e4e9b7d",
+        "file": "youtube-rQSdFztZh7o.txt",
+        "source_url": "https://www.youtube.com/watch?v=rQSdFztZh7o"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Public Education Meeting",
+        "date": "2026-11-24",
+        "body": "Board of Public Education",
+        "agendas": [
+          {
+            "sha256": "498ddd560bb2d0f347386972293c0a6b9e15d0f086c4cdcfcf570f46cc1ea897"
+          },
+          {
+            "sha256": "a272d53b677f49268f17ed98b41c56c5c14b12177902430481b545284ba9b4a4"
+          },
+          {
+            "sha256": "9ea72700cee4322cf11589a70664a2b15a790780957798c9469060dafbf5d323"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-PjszYI6sbHg",
+        "sha256": "b44e58a39c1711493e1b2fc1a4b342750cc2aec504515e05ea2cc2b4c4fde80e",
+        "file": "youtube-PjszYI6sbHg.txt",
+        "source_url": "https://www.youtube.com/watch?v=PjszYI6sbHg"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c55f76a33cea41316f694f07bedd61ee03608db2c0b0b27c19ba7dca853fc3ef",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Portland Fish Pier Authority Board - Portland Fish Exchange Subcommittee",
@@ -30,28 +249,6 @@
       "doc": {
         "id": "civicclerk-20753",
         "sha256": "fd156e436b0dc707962fca177f922f75b92f18d82fd69ec8613d0c1a9ac6bb09"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "df72a17b6073c5d5ecf0577677806323b081f911be294023d642c7300e1ffbc4",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Inaugural City Council Meeting - December 7, 2026 at 6:00 PM",
-        "date": "2026-12-07",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "civicclerk-video-9826",
-        "sha256": "272c8e5fa397c440abf82a6ac104d87ee48f91d28a01c1a7c61c544853ab4f88"
       }
     }
   ]
