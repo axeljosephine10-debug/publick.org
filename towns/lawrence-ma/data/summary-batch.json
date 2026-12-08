@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01SMyBBRsL1pX59cQKGzEGYD",
-  "sent_at": "2026-12-08T02:19:16+00:00",
+  "id": "msgbatch_0172Ln51AWyUVbFt6Leu3yPC",
+  "sent_at": "2026-12-08T23:37:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,17 +11,61 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "62b2ed9e4879ce026170c50717bf20c81df61c68f59a24a6f2be61695be8012c",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "City Council Ordinance and Intergovernmental Relations Committee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Ordinance and Intergovernmental Relations Committee"
       },
+      "doc": {
+        "id": "2034-202612081821",
+        "sha256": "0923ec8a1cafed10a320a4009a34e3e68a41fd31d940a83cef8469fcf18c4f32",
+        "file": "2034-202612081821.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12082026-2034"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "City Council Budget and Finance Committee Meeting",
+        "date": "2026-12-09",
+        "body": "City Council Budget and Finance Committee"
+      },
+      "doc": {
+        "id": "2031-202612040927",
+        "sha256": "cbe929cb278c97124108103698e7df8c9fc9ab166359850257db244eff89d300",
+        "file": "2031-202612040927.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2031"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Commission on Disability",
+        "date": "2026-12-09",
+        "body": "Commission on Disability"
+      },
+      "doc": {
+        "id": "2032-202612070901",
+        "sha256": "a790a2af88a6af07392b8d397e676598b4505716024003df7a5d1745dc04a58a",
+        "file": "2032-202612070901.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2032"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
       "meeting": {
         "title": "Licensing Board Meeting",
         "date": "2026-12-09",
@@ -29,7 +73,68 @@
       },
       "doc": {
         "id": "2033-202612071714",
-        "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070"
+        "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070",
+        "file": "2033-202612071714.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2033"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "City Council Personnel and Administration Committee Meeting",
+        "date": "2026-12-10",
+        "body": "City Council Personnel and Administration Committee"
+      },
+      "doc": {
+        "id": "2028-202612021241",
+        "sha256": "4aaf2de669c5d8acec9b0ad0fe579f780ae017e2d4fb4be36ea086d2f071dc60",
+        "file": "2028-202612021241.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12102026-2028"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Lawrence Housing Authority [LHA] - Public Hearing",
+        "date": "2027-01-12",
+        "body": "Lawrence Housing Authority"
+      },
+      "doc": {
+        "id": "2017-202611181808",
+        "sha256": "072a04d22c04b57a3edc39369cad69f1765de643d6706e793f792730d64f95e6",
+        "file": "2017-202611181808.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_01122027-2017"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "City Council Regular Meeting",
+        "date": "2026-12-01",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "4ce93337668799514d3a68b4e43bcc56a05520f07e1ce11ecc48b6ed539dd989"
+          },
+          {
+            "sha256": "95cd50a57155c6bc6eeb7e453d586f2db23f9ebfc0920cd8cec1439c434805bb"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-nygs2niuYlM",
+        "sha256": "8b049abd91e188f62bc6c2b9423d04a494636be26f63abbd63a61cdbb82242e1",
+        "file": "youtube-nygs2niuYlM.txt",
+        "source_url": "https://www.youtube.com/watch?v=nygs2niuYlM"
       }
     }
   ]
