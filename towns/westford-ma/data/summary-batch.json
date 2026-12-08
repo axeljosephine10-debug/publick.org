@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VGVpYJaK2A3XrHdUrgorVx",
-  "sent_at": "2026-12-08T23:43:58+00:00",
+  "id": "msgbatch_01XsYeK2EW3ixEuG6Qg5vaG3",
+  "sent_at": "2026-12-08T23:54:45+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,197 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "J.A. Crisafulli School Advisory Council",
-        "date": "2026-12-08",
-        "body": "J.A. Crisafulli School Advisory Council"
+      "source_hash": "2d01a465cc38217ff23c08554b7eda89e8e6bde7e8428eb29e210b3add7586a9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "7057-202611160814",
-        "sha256": "c11f8515cfee59ff8354f78225014e462670f4bd37c6ec88ac75a49e45aeb2db",
-        "file": "7057-202611160814.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7057"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Policy Subcommittee",
-        "date": "2026-12-08",
-        "body": "School Committee Policy Subcommittee"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 2d01a465cc38217ff23c08554b7eda89e8e6bde7e8428eb29e210b3add7586a9",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "7080-202612030819",
-        "sha256": "75c65e0ca9dbe773caafa76fd1a18b2a915b40adaf95b992773cae577504897b",
-        "file": "7080-202612030819.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7080"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Select Board, School Committee and Finance Committee",
-        "date": "2026-12-08",
-        "body": "Select Board, School Committee and Finance Committee"
-      },
-      "doc": {
-        "id": "7074-202612011358",
-        "sha256": "89e1856053e7cba0413056509b53dcc314bcdc61eb4d4c89a24116843e99a445",
-        "file": "7074-202612011358.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7074"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Board of Water Commissioners Monthly Meeting",
-        "date": "2026-12-09",
-        "body": "Board of Water Commissioners"
-      },
-      "doc": {
-        "id": "7086",
-        "sha256": "21ffcb62d30e81191a82cb5c5f780d529036cacdd649bd14ce8985cb7e629a3d",
-        "file": "7086.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7086"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Clean Energy and Sustainability Committee",
-        "date": "2026-12-09",
-        "body": "Clean Energy and Sustainability Committee"
-      },
-      "doc": {
-        "id": "7082-202612030944",
-        "sha256": "2ea1b65480a6e958c07176fa81add215b1053c66f89c41c84c8bea5f6df0e4bd",
-        "file": "7082-202612030944.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7082"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Day School Advisory Council Meeting",
-        "date": "2026-12-09",
-        "body": "Day School Advisory Council"
-      },
-      "doc": {
-        "id": "7089-202612071027",
-        "sha256": "70e9c73ef90a6707d21a9f4544cfc2b1e33305d0a472f000955b09045fbe7ccf",
-        "file": "7089-202612071027.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7089"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Historical Commission",
-        "date": "2026-12-09",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "7088-202612070807",
-        "sha256": "9e5fb28717a714dedec0449bf3966479e5836cee18be1e3e96ec41e592f13245",
-        "file": "7088-202612070807.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7088"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Board of Cemetery Commissioners",
-        "date": "2026-12-10",
-        "body": "Board of Cemetery Commissioners"
-      },
-      "doc": {
-        "id": "7087-202612041128",
-        "sha256": "15f828482c620b4c26542d2c8cdfe9c7f1b86bd921853b9a702369710894f580",
-        "file": "7087-202612041128.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7087"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Commission on Disability****** Please see agenda for details",
-        "date": "2026-12-10",
-        "body": "Commission on Disability"
-      },
-      "doc": {
-        "id": "7090-202612071211",
-        "sha256": "b4a3abc18bebf1f5ab912d7a726a248d8ec181dd4203f7314c3bba74ba3d1c4f",
-        "file": "7090-202612071211.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7090"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Housing Authority",
-        "date": "2026-12-10",
-        "body": "Housing Authority"
-      },
-      "doc": {
-        "id": "7085",
-        "sha256": "9a9f39e16e2dcf0261d1b7b4a6409483e97f0b7f30e45c4cbc5e34ea30d6853e",
-        "file": "7085.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7085"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "TREAD Committee",
-        "date": "2026-12-17",
-        "body": "TREAD Committee"
-      },
-      "doc": {
-        "id": "7091-202612081140",
-        "sha256": "91d1d66dee6e1ae39ceb04032bcfb64201afe91f7d7ac0ff5fe6674f515ffe97",
-        "file": "7091-202612081140.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12172026-7091"
-      }
-    },
-    {
-      "custom_id": "doc-11",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Parkerville Schoolhouse Committee",
         "date": "2027-01-20",
@@ -209,16 +33,311 @@
       },
       "doc": {
         "id": "7067",
-        "sha256": "5fc2a79347ea224d0c3d9fe2c632a0fed790e494f808861a5bb3276640699799",
-        "file": "7067.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_01202027-7067"
+        "sha256": "5fc2a79347ea224d0c3d9fe2c632a0fed790e494f808861a5bb3276640699799"
       }
     },
     {
-      "custom_id": "doc-12",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "c2e67e65848c6c6de2a5397474ae003aa40aca08cdcc5f739f465f2ea1043194",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c2e67e65848c6c6de2a5397474ae003aa40aca08cdcc5f739f465f2ea1043194",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "TREAD Committee",
+        "date": "2026-12-17",
+        "body": "TREAD Committee"
+      },
+      "doc": {
+        "id": "7091-202612081140",
+        "sha256": "91d1d66dee6e1ae39ceb04032bcfb64201afe91f7d7ac0ff5fe6674f515ffe97"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "11070f47808dbeae9c275e71f722eded95aa59f942d6194249a6820a404561da",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 11070f47808dbeae9c275e71f722eded95aa59f942d6194249a6820a404561da",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Cemetery Commissioners",
+        "date": "2026-12-10",
+        "body": "Board of Cemetery Commissioners"
+      },
+      "doc": {
+        "id": "7087-202612041128",
+        "sha256": "15f828482c620b4c26542d2c8cdfe9c7f1b86bd921853b9a702369710894f580"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f68f85e53bebec606dd9d0a6dae0217002302509090342f651e56f07613897bc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f68f85e53bebec606dd9d0a6dae0217002302509090342f651e56f07613897bc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Commission on Disability****** Please see agenda for details",
+        "date": "2026-12-10",
+        "body": "Commission on Disability"
+      },
+      "doc": {
+        "id": "7090-202612071211",
+        "sha256": "b4a3abc18bebf1f5ab912d7a726a248d8ec181dd4203f7314c3bba74ba3d1c4f"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e642488f289a65217429821390a07854b65d1eb5f4198ae7b176b956745af175",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e642488f289a65217429821390a07854b65d1eb5f4198ae7b176b956745af175",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Housing Authority",
+        "date": "2026-12-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "7085",
+        "sha256": "9a9f39e16e2dcf0261d1b7b4a6409483e97f0b7f30e45c4cbc5e34ea30d6853e"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "efc1babcd31ff6791212cb18421db50cd1b84d813db9056a34547478708c438f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c efc1babcd31ff6791212cb18421db50cd1b84d813db9056a34547478708c438f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Water Commissioners Monthly Meeting",
+        "date": "2026-12-09",
+        "body": "Board of Water Commissioners"
+      },
+      "doc": {
+        "id": "7086",
+        "sha256": "21ffcb62d30e81191a82cb5c5f780d529036cacdd649bd14ce8985cb7e629a3d"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "230f885e3bf7c4cdf8b81e0b0d0285a333540eee57a07742050a70f040d696ac",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 230f885e3bf7c4cdf8b81e0b0d0285a333540eee57a07742050a70f040d696ac",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Clean Energy and Sustainability Committee",
+        "date": "2026-12-09",
+        "body": "Clean Energy and Sustainability Committee"
+      },
+      "doc": {
+        "id": "7082-202612030944",
+        "sha256": "2ea1b65480a6e958c07176fa81add215b1053c66f89c41c84c8bea5f6df0e4bd"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "be5eb2bcdb803c4ea722a365c29bbca3d713b4748237d546a3bf83c79f70020c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c be5eb2bcdb803c4ea722a365c29bbca3d713b4748237d546a3bf83c79f70020c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Day School Advisory Council Meeting",
+        "date": "2026-12-09",
+        "body": "Day School Advisory Council"
+      },
+      "doc": {
+        "id": "7089-202612071027",
+        "sha256": "70e9c73ef90a6707d21a9f4544cfc2b1e33305d0a472f000955b09045fbe7ccf"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "5c9c7fd2bc0dc99357aab77160c454133ed31c58a29d904c1e95f0b901afb42d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5c9c7fd2bc0dc99357aab77160c454133ed31c58a29d904c1e95f0b901afb42d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Historical Commission",
+        "date": "2026-12-09",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "7088-202612070807",
+        "sha256": "9e5fb28717a714dedec0449bf3966479e5836cee18be1e3e96ec41e592f13245"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "6938a4663a3926052546f6826594a9907fb5e2e6d011c0c5277469a8d956779b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6938a4663a3926052546f6826594a9907fb5e2e6d011c0c5277469a8d956779b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "J.A. Crisafulli School Advisory Council",
+        "date": "2026-12-08",
+        "body": "J.A. Crisafulli School Advisory Council"
+      },
+      "doc": {
+        "id": "7057-202611160814",
+        "sha256": "c11f8515cfee59ff8354f78225014e462670f4bd37c6ec88ac75a49e45aeb2db"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "543e3008251b3e2abf4c83d26e78bf564d9bf47bf8031729f8c5c61773bb258e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 543e3008251b3e2abf4c83d26e78bf564d9bf47bf8031729f8c5c61773bb258e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Policy Subcommittee",
+        "date": "2026-12-08",
+        "body": "School Committee Policy Subcommittee"
+      },
+      "doc": {
+        "id": "7080-202612030819",
+        "sha256": "75c65e0ca9dbe773caafa76fd1a18b2a915b40adaf95b992773cae577504897b"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0554742bb6e405abd8fac9b8e072cf58eccb87a412893018251dd6590a6ba454",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0554742bb6e405abd8fac9b8e072cf58eccb87a412893018251dd6590a6ba454",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Select Board, School Committee and Finance Committee",
+        "date": "2026-12-08",
+        "body": "Select Board, School Committee and Finance Committee"
+      },
+      "doc": {
+        "id": "7074-202612011358",
+        "sha256": "89e1856053e7cba0413056509b53dcc314bcdc61eb4d4c89a24116843e99a445"
+      }
+    },
+    {
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "0fa6ff8e3e9303a8d1d092adb912c242acc6d6bf62d2445d3955f51ea164fc23",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0fa6ff8e3e9303a8d1d092adb912c242acc6d6bf62d2445d3955f51ea164fc23",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Parks & Recreation Commission Meeting",
         "date": "2026-11-02",
@@ -226,16 +345,25 @@
       },
       "doc": {
         "id": "agendacenter-7018",
-        "sha256": "155b75e7653bc06c4df283a836a3bcab132efa1b2f837d87750b060b3a347c85",
-        "file": "agendacenter-7018.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_11022026-7018"
+        "sha256": "155b75e7653bc06c4df283a836a3bcab132efa1b2f837d87750b060b3a347c85"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
-      "older": true,
+      "older": false,
+      "source_hash": "526ec5732bbef78a2dfa1e723ddc4b50f4db7029aed7f1df9493a5a5b7c5c314",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 526ec5732bbef78a2dfa1e723ddc4b50f4db7029aed7f1df9493a5a5b7c5c314",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Parks & Recreation Commission Meeting",
         "date": "2026-09-28",
@@ -243,31 +371,7 @@
       },
       "doc": {
         "id": "agendacenter-6929",
-        "sha256": "49c8c893e5a4ebfb29730ca385c77fde1e7f55a4b1e135cbf80dae487b5614f5",
-        "file": "agendacenter-6929.pdf",
-        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09282026-6929"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "3356b5c280af384e78fc4596e64765371f5064d895fc93f9c53ff9f4edf43333",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Community Preservation Committee Meeting",
-        "date": "2026-09-15",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "agendacenter-6910",
-        "sha256": "11e8cd03d3f1416a9d30c1d521f6f44d63e9a3631daeabe4b56f78f406811311"
+        "sha256": "49c8c893e5a4ebfb29730ca385c77fde1e7f55a4b1e135cbf80dae487b5614f5"
       }
     }
   ]
