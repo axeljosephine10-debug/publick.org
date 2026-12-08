@@ -1,46 +1,46 @@
 {
   "town": "methuen",
   "folder": "methuen-ma",
-  "started_at": "2026-12-08T02:13:27+00:00",
-  "finished_at": "2026-12-08T02:15:48+00:00",
-  "engine": "v1.122.0",
+  "started_at": "2026-12-08T17:47:17+00:00",
+  "finished_at": "2026-12-08T17:49:24+00:00",
+  "engine": "v1.123.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 78.6
+      "seconds": 63.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 9.6
+      "seconds": 11.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.5
+      "seconds": 48.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 2.9
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.1
     }
   ],
   "update": {
     "town": "methuen",
-    "sources": "all",
-    "started_at": "2026-12-08T02:13:27+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-08T17:47:17+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 50.8,
+        "seconds": 40.8,
         "cadence": "continuous"
       },
       {
@@ -82,9 +82,18 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.methuen.k12.ma.us/school-community/meetings-documents; exited with status 1",
-        "seconds": 0.8,
+        "seconds": 0.9,
         "browser_check": [
           "https://www.methuen.k12.ma.us/school-community/meetings-documents"
+        ],
+        "error_kind": "browser_check",
+        "error_status": 403,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.methuen.k12.ma.us/school-community/meetings-documents"
+          }
         ],
         "cadence": "continuous"
       },
@@ -165,7 +174,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.0,
+        "seconds": 12.5,
         "cadence": "continuous"
       },
       {
@@ -173,7 +182,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -181,17 +190,17 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.7,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -200,7 +209,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 25 days ago; checked every 30 days"
+        "skipped": "checked 26 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -209,7 +218,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 25 days ago; checked every 30 days"
+        "skipped": "checked 26 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -218,14 +227,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -233,7 +242,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -247,10 +256,22 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.3,
+        "error": "answered with a browser check: https://www.methuen.k12.ma.us/school-community/directory",
+        "seconds": 4.4,
+        "browser_check": [
+          "https://www.methuen.k12.ma.us/school-community/directory"
+        ],
+        "error_kind": "browser_check",
+        "error_status": 403,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.methuen.k12.ma.us/school-community/directory"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -260,31 +281,6 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 8.7,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 1.6,
-        "cadence": "continuous"
       }
     ]
   },
@@ -293,7 +289,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T21:13:27-05:00",
+      "updated_at": "2026-12-08T12:47:18-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -357,13 +353,13 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-12-01T04:12:33-05:00",
+      "updated_at": "2026-12-08T12:48:14-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
@@ -405,12 +401,12 @@
   "ok": true,
   "last_good_at": "2026-12-02T09:54:34+00:00",
   "full_fetch_at": "2026-12-08T02:15:48+00:00",
-  "data_bytes": 5906127,
-  "data_bytes_added": 3453143,
+  "data_bytes": 5920290,
+  "data_bytes_added": 3453778,
   "activity": {
     "boards": 27,
     "meetings_by_date": {
-      "2026-12-09": 5,
+      "2026-12-09": 4,
       "2026-12-14": 1,
       "2026-12-16": 1,
       "2026-12-17": 2,
@@ -418,8 +414,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 115,
-    "ok": 103,
+    "summaries": 117,
+    "ok": 105,
     "failed": 12,
     "weak": 0,
     "unchecked": 0,
@@ -429,14 +425,14 @@
     "vote_counts_left_out": 38
   },
   "recordings": {
-    "since": "2026-11-30",
-    "until": "2026-12-06",
-    "held": 0,
+    "since": "2026-12-01",
+    "until": "2026-12-07",
+    "held": 1,
     "next_day": 0,
     "steps": {
       "summarized": 0,
       "minutes": 0,
-      "transcribed": 0,
+      "transcribed": 1,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -444,7 +440,31 @@
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": []
+    "misses": [
+      {
+        "date": "2026-12-07",
+        "board": "City Council",
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
+      }
+    ]
+  },
+  "recording_share": {
+    "since": "2026-11-10",
+    "until": "2026-12-07",
+    "governing_body": "City Council",
+    "all": {
+      "held": 19,
+      "found": 4
+    },
+    "governing": {
+      "held": 2,
+      "found": 2
+    },
+    "main": {
+      "held": 5,
+      "found": 4
+    }
   },
   "documents": {
     "since": "2026-09-09",
@@ -487,11 +507,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-08",
-    "until": "2026-12-06",
-    "held": 45,
-    "with_agenda": 40,
-    "share": 0.889,
+    "since": "2026-10-09",
+    "until": "2026-12-07",
+    "held": 47,
+    "with_agenda": 42,
+    "share": 0.894,
     "boards_without_agendas": [
       {
         "board": "Methuen Retirement Board",
@@ -507,19 +527,19 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T12:29:01-05:00",
+    "at": "2026-12-08T12:32:34-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-11-19T04:26:55-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-08T12:32:34-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-07T04:12:52-05:00",
+    "checked_at": "2026-12-08T12:48:15-05:00",
     "leads": []
   },
   "filed_by_title": {
     "Agenda Center": {
       "count": 1,
-      "listed": 190,
+      "listed": 191,
       "baseline": 1,
       "rows": [
         "agendacenter-1176 (2026-11-09): City Council -> City Council Workshop"
@@ -527,34 +547,36 @@
     }
   },
   "agenda_actions": {
-    "agendas": 9,
-    "given": 16,
+    "agendas": 11,
+    "given": 20,
     "taken_away": 0,
-    "grouped": 1,
-    "counted": 7,
+    "grouped": 2,
+    "counted": 8,
     "one_action": 2,
     "shown": {
-      "vote": 3,
-      "hearing": 0,
+      "vote": 5,
+      "hearing": 1,
       "continued": 0,
       "referred": 0,
       "information": 0,
-      "unstated": 3
+      "unstated": 4
     },
     "mix": {
       "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 3,
-        "hearing": 0,
+        "vote": 5,
+        "hearing": 1,
         "continued": 0,
         "referred": 0,
         "information": 0,
-        "unstated": 3
+        "unstated": 4
       }
     },
     "baseline": null
   },
   "count_errors": null,
-  "published_at": "2026-12-08T12:30:38+00:00",
-  "published_engine": "v1.123.1"
+  "platforms": {},
+  "problems_since": {
+    "reader:page_meetings|browser_check": "2026-12-02T09:54:34+00:00"
+  }
 }
