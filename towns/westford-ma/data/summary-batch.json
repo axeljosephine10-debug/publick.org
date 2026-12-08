@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DzHbATsoaUgJDETV6BcHNB",
-  "sent_at": "2026-12-08T02:26:52+00:00",
+  "id": "msgbatch_01VGVpYJaK2A3XrHdUrgorVx",
+  "sent_at": "2026-12-08T23:43:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,39 +11,61 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "5eafe2ff777bc6bec659fafff7886c1e6fd46a9f45f01780819879f61af55e7d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Commission on Disability****** Please see agenda for details",
-        "date": "2026-12-10",
-        "body": "Commission on Disability"
+        "title": "J.A. Crisafulli School Advisory Council",
+        "date": "2026-12-08",
+        "body": "J.A. Crisafulli School Advisory Council"
       },
       "doc": {
-        "id": "7090-202612071211",
-        "sha256": "b4a3abc18bebf1f5ab912d7a726a248d8ec181dd4203f7314c3bba74ba3d1c4f"
+        "id": "7057-202611160814",
+        "sha256": "c11f8515cfee59ff8354f78225014e462670f4bd37c6ec88ac75a49e45aeb2db",
+        "file": "7057-202611160814.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7057"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "9ca65eea9b1c2e8cf13712bebef76f45c8d0e542f5fcbe938b2695166725ff05",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "School Committee Policy Subcommittee",
+        "date": "2026-12-08",
+        "body": "School Committee Policy Subcommittee"
       },
+      "doc": {
+        "id": "7080-202612030819",
+        "sha256": "75c65e0ca9dbe773caafa76fd1a18b2a915b40adaf95b992773cae577504897b",
+        "file": "7080-202612030819.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7080"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Select Board, School Committee and Finance Committee",
+        "date": "2026-12-08",
+        "body": "Select Board, School Committee and Finance Committee"
+      },
+      "doc": {
+        "id": "7074-202612011358",
+        "sha256": "89e1856053e7cba0413056509b53dcc314bcdc61eb4d4c89a24116843e99a445",
+        "file": "7074-202612011358.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12082026-7074"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
       "meeting": {
         "title": "Board of Water Commissioners Monthly Meeting",
         "date": "2026-12-09",
@@ -51,21 +73,33 @@
       },
       "doc": {
         "id": "7086",
-        "sha256": "21ffcb62d30e81191a82cb5c5f780d529036cacdd649bd14ce8985cb7e629a3d"
+        "sha256": "21ffcb62d30e81191a82cb5c5f780d529036cacdd649bd14ce8985cb7e629a3d",
+        "file": "7086.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7086"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-4",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "188e96b0a85957be5c16228de4675b5dcbf7954140a70e0aad14967aea98c715",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "meeting": {
+        "title": "Clean Energy and Sustainability Committee",
+        "date": "2026-12-09",
+        "body": "Clean Energy and Sustainability Committee"
       },
+      "doc": {
+        "id": "7082-202612030944",
+        "sha256": "2ea1b65480a6e958c07176fa81add215b1053c66f89c41c84c8bea5f6df0e4bd",
+        "file": "7082-202612030944.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7082"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
       "meeting": {
         "title": "Day School Advisory Council Meeting",
         "date": "2026-12-09",
@@ -73,21 +107,16 @@
       },
       "doc": {
         "id": "7089-202612071027",
-        "sha256": "70e9c73ef90a6707d21a9f4544cfc2b1e33305d0a472f000955b09045fbe7ccf"
+        "sha256": "70e9c73ef90a6707d21a9f4544cfc2b1e33305d0a472f000955b09045fbe7ccf",
+        "file": "7089-202612071027.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7089"
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-6",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "00fb452167da98ce01a8011fd734402211aef95af050c8637e14b25b9ad40623",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
         "title": "Historical Commission",
         "date": "2026-12-09",
@@ -95,64 +124,141 @@
       },
       "doc": {
         "id": "7088-202612070807",
-        "sha256": "9e5fb28717a714dedec0449bf3966479e5836cee18be1e3e96ec41e592f13245"
+        "sha256": "9e5fb28717a714dedec0449bf3966479e5836cee18be1e3e96ec41e592f13245",
+        "file": "7088-202612070807.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12092026-7088"
       }
     },
     {
-      "custom_id": "tr-4",
+      "custom_id": "doc-7",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Board of Cemetery Commissioners",
+        "date": "2026-12-10",
+        "body": "Board of Cemetery Commissioners"
+      },
+      "doc": {
+        "id": "7087-202612041128",
+        "sha256": "15f828482c620b4c26542d2c8cdfe9c7f1b86bd921853b9a702369710894f580",
+        "file": "7087-202612041128.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7087"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Commission on Disability****** Please see agenda for details",
+        "date": "2026-12-10",
+        "body": "Commission on Disability"
+      },
+      "doc": {
+        "id": "7090-202612071211",
+        "sha256": "b4a3abc18bebf1f5ab912d7a726a248d8ec181dd4203f7314c3bba74ba3d1c4f",
+        "file": "7090-202612071211.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7090"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Housing Authority",
+        "date": "2026-12-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "7085",
+        "sha256": "9a9f39e16e2dcf0261d1b7b4a6409483e97f0b7f30e45c4cbc5e34ea30d6853e",
+        "file": "7085.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12102026-7085"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "TREAD Committee",
+        "date": "2026-12-17",
+        "body": "TREAD Committee"
+      },
+      "doc": {
+        "id": "7091-202612081140",
+        "sha256": "91d1d66dee6e1ae39ceb04032bcfb64201afe91f7d7ac0ff5fe6674f515ffe97",
+        "file": "7091-202612081140.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_12172026-7091"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Parkerville Schoolhouse Committee",
+        "date": "2027-01-20",
+        "body": "Parkerville Schoolhouse Committee"
+      },
+      "doc": {
+        "id": "7067",
+        "sha256": "5fc2a79347ea224d0c3d9fe2c632a0fed790e494f808861a5bb3276640699799",
+        "file": "7067.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Agenda/_01202027-7067"
+      }
+    },
+    {
+      "custom_id": "doc-12",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Parks & Recreation Commission Meeting",
+        "date": "2026-11-02",
+        "body": "Parks and Recreation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-7018",
+        "sha256": "155b75e7653bc06c4df283a836a3bcab132efa1b2f837d87750b060b3a347c85",
+        "file": "agendacenter-7018.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_11022026-7018"
+      }
+    },
+    {
+      "custom_id": "doc-13",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "meeting": {
+        "title": "Parks & Recreation Commission Meeting",
+        "date": "2026-09-28",
+        "body": "Parks and Recreation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-6929",
+        "sha256": "49c8c893e5a4ebfb29730ca385c77fde1e7f55a4b1e135cbf80dae487b5614f5",
+        "file": "agendacenter-6929.pdf",
+        "source_url": "https://www.westfordma.gov/AgendaCenter/ViewFile/Minutes/_09282026-6929"
+      }
+    },
+    {
+      "custom_id": "tr-0",
       "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "0dabbccb48a8ea59f9ce6dc1a07f32f69219de7767af35caefedac9908b46fb7",
+      "source_hash": "3356b5c280af384e78fc4596e64765371f5064d895fc93f9c53ff9f4edf43333",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-11-04",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "agendacenter-7021",
-        "sha256": "b7e1eeec6807844ea62aad661cb0da0fdb3533e5ba5be35e1f696cd87293e5bd"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "d447ba6d036a2bbdfd4fa71e7fd0933b8798d1bcd86d1e40368292f1aab641d2",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-10-07",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "agendacenter-6973",
-        "sha256": "9e00983d4fbddf9c071903564629a8a711502e5c1f2bb904bf4c2e8a9d94a86f"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "3356b5c280af384e78fc4596e64765371f5064d895fc93f9c53ff9f4edf43333",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
       },
       "meeting": {
         "title": "Community Preservation Committee Meeting",
@@ -162,28 +268,6 @@
       "doc": {
         "id": "agendacenter-6910",
         "sha256": "11e8cd03d3f1416a9d30c1d521f6f44d63e9a3631daeabe4b56f78f406811311"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "708ac5763d9c5d45861c89786d9d06e71bec42b3bb32aa71d4423b2c4a608b72",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-09-02",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "agendacenter-6897",
-        "sha256": "c2a433790bf2670ad3c8d6afaed2f85df30dc8f0daa54dd9476c9e3d1ea3f285"
       }
     }
   ]
