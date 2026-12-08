@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01ToyUojvNgC3cnekF1VXi9Y",
-  "sent_at": "2026-12-08T23:40:17+00:00",
+  "id": "msgbatch_01WiCDaXZXiS7kepXnGGs1cB",
+  "sent_at": "2026-12-08T23:57:11+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,180 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-08",
-        "body": "City Council"
+      "source_hash": "805535a097161240b41b90c10f079328f36ae5fb9c1b4d21c6d6aeef80e42c83",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "4551-202612031549",
-        "sha256": "5f4ede289e03c132deb7a6db746c4bfadd0fb6cc71035f296e766cf6a31a6d9f",
-        "file": "4551-202612031549.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12082026-4551"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Code of Conduct Committee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Code of Conduct Committee"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 805535a097161240b41b90c10f079328f36ae5fb9c1b4d21c6d6aeef80e42c83",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "4549-202612031316",
-        "sha256": "3c6cc864f19817f6a9d791d81053e99c2ee0ea097e7aee519cc9f40bbc2915ee",
-        "file": "4549-202612031316.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12082026-4549"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Rules & Ordinance Committee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Rules and Ordinance Committee"
-      },
-      "doc": {
-        "id": "4552-202612031550",
-        "sha256": "692a5add8923b17a9318217fc5fc5e6919cd6efdcce536ce8985927e3762198d",
-        "file": "4552-202612031550.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12082026-4552"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Public Works Commission Public Hearing",
-        "date": "2026-12-08",
-        "body": "Public Works Commission"
-      },
-      "doc": {
-        "id": "4553-202612031612",
-        "sha256": "e5e70e8749b3f1ea0483fde77159f804af2a2c235fb882063b8f27efb092ed3e",
-        "file": "4553-202612031612.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12082026-4553"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Parks and Recreation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Parks and Recreation Commission"
-      },
-      "doc": {
-        "id": "4559-202612071536",
-        "sha256": "03007c0a2bcbc1f8a9b404eba74f490d6f2a35e5f56aae834b3e9c8f40c1b199",
-        "file": "4559-202612071536.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12092026-4559"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Subcommittee Meeting",
-        "date": "2026-12-09",
-        "body": "School Committee Subcommittee"
-      },
-      "doc": {
-        "id": "4543",
-        "sha256": "f9b1aaaa4d86745cac8c04042573491cf4638ba8b021ef4307232f10f0a33174",
-        "file": "4543.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12092026-4543"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Disability Commission Meeting",
-        "date": "2026-12-10",
-        "body": "Disability Commission"
-      },
-      "doc": {
-        "id": "4558-202612071449",
-        "sha256": "43a0ce9ea2b0d80f6c0c0ac340c3f1f274a7ac070e35fd6e6dc3ff072240917d",
-        "file": "4558-202612071449.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12102026-4558"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Northeast Metropolitan Regional Vocational School District",
-        "date": "2026-12-10",
-        "body": "Northeast Metropolitan Regional Vocational School District"
-      },
-      "doc": {
-        "id": "4554-202612031643",
-        "sha256": "c8711b425004abb12ff1df2f9128ec53f978e1e294f75912dc48f54caedcfa51",
-        "file": "4554-202612031643.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12102026-4554"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Northeast Metropolitan Regional Vocational School District Subcommittee Meeting",
-        "date": "2026-12-10",
-        "body": "Northeast Metropolitan Regional Vocational School District Subcommittee"
-      },
-      "doc": {
-        "id": "4555-202612031650",
-        "sha256": "10045c907fc90a87099fe244eb437fcc02af7f44b7a09db072af399d9186fe87",
-        "file": "4555-202612031650.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12102026-4555"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Malden Housing Authority",
-        "date": "2026-12-15",
-        "body": "Malden Housing Authority"
-      },
-      "doc": {
-        "id": "4529-202611101744",
-        "sha256": "fa18ff063f91f430b77e3dbcda229eee832fb814deac3b5c1cbf2c6d4be2e2de",
-        "file": "4529-202611101744.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4529"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Board of Appeal Public Meeting",
         "date": "2026-12-16",
@@ -192,16 +33,25 @@
       },
       "doc": {
         "id": "4548-202612011310",
-        "sha256": "e7a8033c1a89db0d5638be2f8723fdd340bac4a5432ccad68cab4a4cc6177916",
-        "file": "4548-202612011310.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12162026-4548"
+        "sha256": "e7a8033c1a89db0d5638be2f8723fdd340bac4a5432ccad68cab4a4cc6177916"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
+      "source_hash": "db348d766d7329c785eb8ab93bba3427aaf861c0bdb096517280a928076eb422",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c db348d766d7329c785eb8ab93bba3427aaf861c0bdb096517280a928076eb422",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Cemetery Trustees Meeting",
         "date": "2026-12-16",
@@ -209,88 +59,336 @@
       },
       "doc": {
         "id": "4557-202612071104",
-        "sha256": "5eb3c1980a863927c89ee88a25cfdf4d9392d3f42ad077640f77990b4472e508",
-        "file": "4557-202612071104.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12162026-4557"
+        "sha256": "5eb3c1980a863927c89ee88a25cfdf4d9392d3f42ad077640f77990b4472e508"
       }
     },
     {
-      "custom_id": "doc-12",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-07",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "80debfa0dfd2f3677d7ff00e230c627487076dd13f5fe51cff1a117a2684b462"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-vomIhKZoiB8",
-        "sha256": "b189431d0648cff612d92795d4b8f1f54e0955581b047f39a2ddc73ac481e32e",
-        "file": "youtube-vomIhKZoiB8.txt",
-        "source_url": "https://www.youtube.com/watch?v=vomIhKZoiB8"
-      }
-    },
-    {
-      "custom_id": "doc-13",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "ecf93684cabb0f4c0319ccf0c8d31c3af34583e6376924fa2315e3379c5fdb01"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-GRz0vwPyzFo",
-        "sha256": "63cd533fdee71e077d0df78b7b09ba5a484f9ee566144c736a26f44fe28b8e9e",
-        "file": "youtube-GRz0vwPyzFo.txt",
-        "source_url": "https://www.youtube.com/watch?v=GRz0vwPyzFo"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "db27a73fd90a8bc30b783418ad7fcf090208724c93f904fa356ca64cc816c5a0",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "532bf64ea7bd8600c03637d2d6b64f93edbfc5877c7723f42043c857dde7a92b",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 532bf64ea7bd8600c03637d2d6b64f93edbfc5877c7723f42043c857dde7a92b",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Commission on Climate Action and Sustainability Meeting",
-        "date": "2026-12-07",
-        "body": "Commission on Climate Action and Sustainability"
+        "title": "Malden Housing Authority",
+        "date": "2026-12-15",
+        "body": "Malden Housing Authority"
       },
       "doc": {
-        "id": "4556-202612070844",
-        "sha256": "702150c39057c994c116b1d9875f70f34ca88363a960a0ce70be2bea33e9768a"
+        "id": "4529-202611101744",
+        "sha256": "fa18ff063f91f430b77e3dbcda229eee832fb814deac3b5c1cbf2c6d4be2e2de"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "dda5253150958362b0d3fe71fdadfd9d9cc39fa06063144f9b9923cab52c9144",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c dda5253150958362b0d3fe71fdadfd9d9cc39fa06063144f9b9923cab52c9144",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Disability Commission Meeting",
+        "date": "2026-12-10",
+        "body": "Disability Commission"
+      },
+      "doc": {
+        "id": "4558-202612071449",
+        "sha256": "43a0ce9ea2b0d80f6c0c0ac340c3f1f274a7ac070e35fd6e6dc3ff072240917d"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "bd60314fdd0a0e630399a4842fef533418fe5ddc68ed651ee9bac12c3cc6da9a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c bd60314fdd0a0e630399a4842fef533418fe5ddc68ed651ee9bac12c3cc6da9a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Northeast Metropolitan Regional Vocational School District",
+        "date": "2026-12-10",
+        "body": "Northeast Metropolitan Regional Vocational School District"
+      },
+      "doc": {
+        "id": "4554-202612031643",
+        "sha256": "c8711b425004abb12ff1df2f9128ec53f978e1e294f75912dc48f54caedcfa51"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "4ba735134a1a7357f02f7282770d3af111b263691c887f90974e77947cd0c5fc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 4ba735134a1a7357f02f7282770d3af111b263691c887f90974e77947cd0c5fc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Northeast Metropolitan Regional Vocational School District Subcommittee Meeting",
+        "date": "2026-12-10",
+        "body": "Northeast Metropolitan Regional Vocational School District Subcommittee"
+      },
+      "doc": {
+        "id": "4555-202612031650",
+        "sha256": "10045c907fc90a87099fe244eb437fcc02af7f44b7a09db072af399d9186fe87"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2363a5e0a688bdd52dce340c1b05c8db604e678e57866af03b8f28b3110aa1ba",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 2363a5e0a688bdd52dce340c1b05c8db604e678e57866af03b8f28b3110aa1ba",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Parks and Recreation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Parks and Recreation Commission"
+      },
+      "doc": {
+        "id": "4559-202612071536",
+        "sha256": "03007c0a2bcbc1f8a9b404eba74f490d6f2a35e5f56aae834b3e9c8f40c1b199"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "6afeba34547c6c0f7cc1e3b652d54fa9b8da34f1f882a7bfa8ffcedd6447e8c7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6afeba34547c6c0f7cc1e3b652d54fa9b8da34f1f882a7bfa8ffcedd6447e8c7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Subcommittee Meeting",
+        "date": "2026-12-09",
+        "body": "School Committee Subcommittee"
+      },
+      "doc": {
+        "id": "4543",
+        "sha256": "f9b1aaaa4d86745cac8c04042573491cf4638ba8b021ef4307232f10f0a33174"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e844c9ca1af88ccd6c144386f2ba43130df8c4854143f71c1ccdd7ddb6535665",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e844c9ca1af88ccd6c144386f2ba43130df8c4854143f71c1ccdd7ddb6535665",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-08",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "4551-202612031549",
+        "sha256": "5f4ede289e03c132deb7a6db746c4bfadd0fb6cc71035f296e766cf6a31a6d9f"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "b1cd4dcc1f7c2efd00b3b6d3c6066ffa846657e1de680d9664289e5da0059b84",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b1cd4dcc1f7c2efd00b3b6d3c6066ffa846657e1de680d9664289e5da0059b84",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Code of Conduct Committee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Code of Conduct Committee"
+      },
+      "doc": {
+        "id": "4549-202612031316",
+        "sha256": "3c6cc864f19817f6a9d791d81053e99c2ee0ea097e7aee519cc9f40bbc2915ee"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "a8aaa1db6356df28882ce07657e3e2658561491f71acd54f03ddbdab4807a601",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a8aaa1db6356df28882ce07657e3e2658561491f71acd54f03ddbdab4807a601",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Rules & Ordinance Committee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Rules and Ordinance Committee"
+      },
+      "doc": {
+        "id": "4552-202612031550",
+        "sha256": "692a5add8923b17a9318217fc5fc5e6919cd6efdcce536ce8985927e3762198d"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d1527b9fa6e8d2034a0b46b7c5e099b33d1056af1ed6aff6271302f23225553e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d1527b9fa6e8d2034a0b46b7c5e099b33d1056af1ed6aff6271302f23225553e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Public Works Commission Public Hearing",
+        "date": "2026-12-08",
+        "body": "Public Works Commission"
+      },
+      "doc": {
+        "id": "4553-202612031612",
+        "sha256": "e5e70e8749b3f1ea0483fde77159f804af2a2c235fb882063b8f27efb092ed3e"
+      }
+    },
+    {
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "6f9a365a3caa7e8c0f300fc5cd90d482b9fd4383c6c51579963f6a2254350700",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6f9a365a3caa7e8c0f300fc5cd90d482b9fd4383c6c51579963f6a2254350700",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "youtube-vomIhKZoiB8",
+        "sha256": "b189431d0648cff612d92795d4b8f1f54e0955581b047f39a2ddc73ac481e32e"
+      }
+    },
+    {
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "c13557fef1417bf5ea550124ab13fcc4293eaa1596eb6b16633f75b7ac0545da",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c13557fef1417bf5ea550124ab13fcc4293eaa1596eb6b16633f75b7ac0545da",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "youtube-GRz0vwPyzFo",
+        "sha256": "63cd533fdee71e077d0df78b7b09ba5a484f9ee566144c736a26f44fe28b8e9e"
+      }
+    },
+    {
+      "custom_id": "tr-14",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "15bbbcef59db7d0b3424c0727966fbfc2a3a1d907bf4b809761de0558b3f335c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 15bbbcef59db7d0b3424c0727966fbfc2a3a1d907bf4b809761de0558b3f335c",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Council on Aging Meeting",
@@ -303,16 +401,20 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-15",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f27c9ff6ff60fe11cbddc04118c9dabc85f5e3d9b11eefd6b8ba2e7b2548c12c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f27c9ff6ff60fe11cbddc04118c9dabc85f5e3d9b11eefd6b8ba2e7b2548c12c",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Council on Aging Meeting",
