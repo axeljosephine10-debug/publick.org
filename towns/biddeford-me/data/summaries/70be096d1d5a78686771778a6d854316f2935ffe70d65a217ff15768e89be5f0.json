@@ -1,20 +1,21 @@
 {
-  "headline": "Cherry Lane: no parking for 175 feet on odd-numbered side recommended to city council.",
-  "summary": "Cherry Lane is a 250-foot dead-end street, 20 feet wide, and residents who spoke had mixed views, with some saying visitors and medical visits need the parking. The City Council will take it up, probably in January, and would hold two readings and then wait 30 days before any change takes effect. Sketches were also shown for a traffic calming demonstration project on Outer Main Street next summer.",
+  "headline": "No parking on the odd-numbered side of Cherry Lane for 175 feet is recommended to City Council.",
+  "summary": "Public speakers were divided, with some saying visitors and medical care need the spots and others saying the back-out space is too tight. The street is 250 feet long and 20 feet wide, and the no-parking section would start at Elm Street. City Council will take it up, with two readings and then 30 days before any change takes effect. Sketches for a summer traffic calming test on Outer Main Street were also presented, with the next step a proposal to MDOT.",
   "decisions": [
-    "Recommended to the City Council a no-parking rule on the odd-numbered side of Cherry Lane for 175 feet from Elm Street."
+    "Recommended to City Council no parking on the odd-numbered side of Cherry Lane for 175 feet."
   ],
   "discussion": [
-    "Cherry Lane parking options: Three options were put forward: leave parking as is, ban it on the odd-numbered side for the full dead end, or ban it for 175 feet from Elm Street. Members favored the 175-foot option as a compromise, noting a code guide that 20-foot streets should have no parking on either side.",
-    "Resident comments on Cherry Lane: Several residents spoke for keeping parking because visitors and home health staff need it. Others wanted a ban, saying backing out is hard, and one said she hit a parked car while backing out.",
-    "Other parking ideas: Members suggested a delivery or visitor spot near the Elm Street entrance. They also said the building manager would be asked to tell tenants about the meeting.",
-    "Outer Main Street demonstration: Sketches showed flex posts, curb extensions, and a northbound bike lane toward Rotary Park. Members asked whether a southbound lane fits the road, and next steps include a meeting with public works and MDOT, probably in mid or late December.",
-    "Parkview Court parking request: A presenter said the owner plans to add about a dozen spots off Main Street, with 20 more when new construction starts next year. The presenter recommended keeping the street parking ban, citing plowing and fire truck access."
+    "Cherry Lane parking limits: Public speakers were divided, with some saying visitors and medical care need the spots and others saying the back-out space is too tight. Members discussed a shorter 175-foot no-parking section from Elm Street and the 20-foot street width.",
+    "Outer Main Street traffic calming: Sketches for a summer demonstration project showed flex posts, curb extensions, and a northbound bike lane toward Rotary Park. Members asked about a southbound lane, and the next step is a proposal to MDOT after a meeting with Jeff and Dakota in mid or late December.",
+    "Parkview Court parking: A request for on-street parking was discussed. The property owner plans about a dozen spaces now and 20 more with new construction planned for next year, and the road is 24 feet wide.",
+    "Washington Street CSO project: A traffic control plan was presented for the CSO project on Washington and Main Street. Work may not start until late March or early April, depending on the winter and bond funding.",
+    "Delivery truck loading zone: Members discussed a UPS truck parked in a no-parking zone that blocked a crosswalk. Ideas included a loading zone and moving the ADA spaces near the bank."
   ],
   "decision_evidence": [
     {
       "outcome": "recommended",
-      "quote": "move that we advance the draft council order with the 175 foot language to council. ... So what's gonna happen now is we made a recommendation that there be no parking on the left side of the street, the odd numbered side of the street, for a distance of a hundred and seventy-five feet."
+      "quote": "I'd be happy to move the draft, move that we advance the draft council order with the 175 foot language to council. Motion's been made. Any second? Second. Motion's been made and seconded. further discussion. All those in favor? Got that?",
+      "time": "0:41:30"
     }
   ],
   "decision_titles": [
@@ -30,20 +31,33 @@
   "source_url": "https://biddefordme.portal.civicclerk.com/event/3273/media",
   "source_sha256": "70be096d1d5a78686771778a6d854316f2935ffe70d65a217ff15768e89be5f0",
   "model": "claude-haiku-5-5",
-  "prompt_version": 5,
-  "generated_at": "2026-11-24T20:48:19-05:00",
+  "prompt_version": 6,
+  "generated_at": "2026-12-08T12:51:12-05:00",
   "transcript_source": "recording",
   "fact_check": {
     "version": 11,
     "source": "recording",
-    "result": "ok",
-    "problems": [],
+    "result": "failed",
+    "problems": [
+      {
+        "field": "decisions",
+        "entry": 1,
+        "kind": "outcome",
+        "what": "recommended, but the decision or the minutes don't say so"
+      }
+    ],
     "pages": [
       null
     ],
     "recording_version": 2,
     "agendas": [
       "970490249865d42510a5a0f3019480c81306e93d202451634caaf401b024e329"
+    ],
+    "times": [
+      [
+        2490,
+        1
+      ]
     ]
   }
 }
