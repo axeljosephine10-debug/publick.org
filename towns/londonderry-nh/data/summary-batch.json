@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Ek9SCrPCHqZEEgZJqQuKhk",
-  "sent_at": "2026-12-08T02:32:04+00:00",
+  "id": "msgbatch_01MTSHSMENrxWpLP4baCwbaS",
+  "sent_at": "2026-12-08T02:35:50+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -14,79 +14,13 @@
       "custom_id": "tr-0",
       "type": "review",
       "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ea1c0519021459ec65ff1cedf760758b5902d743f9f5e52d7f58670a8558ac92",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Arts Council Meeting",
-        "date": "2026-12-10",
-        "body": "Arts Council"
-      },
-      "doc": {
-        "id": "1361",
-        "sha256": "ad0cef3c52373193a408d3932aaf5ca5bdbc70fe1eac86468293bd2a18098724"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "429c8bbdb9140fe67d87e1b223fc0b2a90f5fdb9e5654ae4c5758d8561f0a638",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "1359",
-        "sha256": "74fccc6cca15e4eaa19bc5001d6a97b1a8b503910f045e9e70e2da3ddcbb2963"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e59dfa00154f5638c7a67f0df1ed32bd38d484f3d197730c5ca09752fa902121",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Housing & Redevelopment Authority Meeting",
-        "date": "2026-12-07",
-        "body": "Housing & Redevelopment Authority"
-      },
-      "doc": {
-        "id": "1362",
-        "sha256": "b5652847bfb6a6408d34e624237f6af91a09881bbce22af83fc62fdd5c3334ba"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "translation",
-      "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ca6a0a896d505036636db112651bfc947940a00d91bd7c208274b300af7eed6f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Housing & Redevelopment Authority Meeting",
