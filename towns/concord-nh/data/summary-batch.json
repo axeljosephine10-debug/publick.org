@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HYPaGj3QRdAwG4AGow8dff",
-  "sent_at": "2026-12-08T02:26:44+00:00",
+  "id": "msgbatch_014BaqWiKRj9V1Y1n3ihUm8A",
+  "sent_at": "2026-12-08T13:41:30+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,38 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Meeting",
+        "date": "2026-12-07",
+        "body": "Board of Education",
+        "agendas": [
+          {
+            "sha256": "e3d8e032f7488a7bd602340b722177df6e8095fda1fa04061be222316b14f517"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-78FqioRKrok",
+        "sha256": "d87262abd6352bfefa8e77dddc994c678939bff2d078d8bc7404375fccf50332",
+        "file": "youtube-78FqioRKrok.txt",
+        "source_url": "https://www.youtube.com/watch?v=78FqioRKrok"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a5140b98d1bd8e83cefc986fcba2522e269206a82484a4aa8933025ba9e30779",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Everett Arena Advisory Committee Meeting",
@@ -34,15 +56,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d3dda9547fae252c2a8017b2b92168ee5526aff04b5408b7895b4f83c8da2a84",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "TPAC - Public Transportation Subcommittee Meeting",
@@ -56,15 +78,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2b0db897c77bc0a35b1728f92dd07e974a205624928ca270dc752b7301d5c1a7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Architectural Design Review Committee",
@@ -78,15 +100,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "0490de4a57ce25cfc95867e469ed5c13fdaa2ea0681afa317dc8de9921e2452d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Rules Committee Meeting",
@@ -100,15 +122,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2c14cdd56b5b7a84590b277842858bd829306908b4a131cb012d25dc96767bb8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "TPAC - Public Transportation Subcommittee",
