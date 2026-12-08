@@ -1,26 +1,28 @@
 {
-  "headline": "Standing committees, rules committee and library trustee appointed for 2026 to 2027 on 7-2 vote.",
-  "summary": "Mayor Mark Dion sponsored the committee order. Councillor Pius-L. Lee was appointed mayor pro tem earlier by a unanimous vote.",
+  "headline": "Standing committees for 2026 to 2027 approved 7-2; Pius-L. Lee named mayor pro tem.",
+  "summary": "The committee order also sets up a rules committee and a library trustee. Under the mayor pro tem order, the most senior council member acts when the mayor is absent.",
   "decisions": [
-    "Approved order 86-26-27 appointing Councillor Pius-L. Lee as mayor pro tem, unanimously.",
-    "Approved order 87-26-27 appointing standing committees, rules committee, and library trustee for 2026 to 2027, 7-2."
+    "Approved appointing Councillor Pius-L. Lee as mayor pro tem, unanimously.",
+    "Approved 2026 to 2027 standing committee, rules committee, and library trustee appointments, 7-2."
   ],
   "discussion": [
-    "Committee makeup: A member called the vote a token vote and said it reflects a larger issue with committee makeup and division. Another member said they were largely happy with the committees."
+    "Standing committee makeup: One member said the vote was a token one and pointed to a larger issue with committee makeup and division."
   ],
   "decision_evidence": [
     {
       "outcome": "approved",
-      "quote": "moved by Councillor Phillips seconded by Councillor Pelletier any comment from the council seeing then all those in favor please signify by hand. It's unanimous."
+      "quote": "moved by Councillor Phillips seconded by Councillor Pelletier any comment from the council seeing then all those in favor please signify by hand. It's unanimous.",
+      "time": "0:00:55"
     },
     {
       "outcome": "approved",
-      "quote": "chair would seek a motion a second for passage so moved again moved by Councilman never seconded by Councillor Ali...four, five, six, seven. Those opposed? Two. Motion passes."
+      "quote": "so moved again moved by Councilman never seconded by Councillor Ali ... Seeing none, all those in favor, please signify by hand, four, five, six, seven. Those opposed? Two. Motion passes.",
+      "time": "0:02:44"
     }
   ],
   "decision_titles": [
-    "Order 86-26-27 appointing Councillor Pius-L. Lee as mayor pro tem",
-    "Order 87-26-27 appointing standing committees, rules committee, and library trustee"
+    "Appointing Councillor Pius-L. Lee as mayor pro tem",
+    "Standing committee appointments for 2026 to 2027"
   ],
   "decision_main": [
     false,
@@ -34,13 +36,13 @@
   "source_url": "https://portlandme.portal.civicclerk.com/event/9826/media",
   "source_sha256": "272c8e5fa397c440abf82a6ac104d87ee48f91d28a01c1a7c61c544853ab4f88",
   "model": "claude-haiku-5-5",
-  "prompt_version": 5,
-  "generated_at": "2026-12-08T00:47:27-05:00",
+  "prompt_version": 6,
+  "generated_at": "2026-12-08T04:38:34-05:00",
   "transcript_source": "recording",
   "fact_check": {
     "version": 11,
     "source": "recording",
-    "result": "ok",
+    "result": "failed",
     "problems": [
       {
         "field": "headline",
@@ -52,6 +54,12 @@
         "entry": 2,
         "kind": "tally",
         "what": "7-2"
+      },
+      {
+        "field": "decisions",
+        "entry": 2,
+        "kind": "quote",
+        "what": "so moved again moved by Councilman never seconded by Councillor Ali ... Seeing none, all those in favor, please signify by hand, four, five, six, seven. Those opposed? Two. Motion passes."
       }
     ],
     "pages": [
@@ -61,6 +69,13 @@
     "recording_version": 2,
     "agendas": [
       "1a395e7694c8e5ef43e519a2075eccc1743c1e03695db098f2b17803d7ff7053"
+    ],
+    "times": [
+      [
+        55,
+        1
+      ],
+      null
     ]
   }
 }

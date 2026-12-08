@@ -1,73 +1,85 @@
 {
-  "headline": "Four-story building with seven units at 57 St. Lawrence Street gets conditional approval",
-  "summary": "The site is a paved parking lot at 55 St. Lawrence Street, and the building has seven parking spaces in a rear garage. The approval requires staff to review exterior light fixtures. Two new buildings with nine units at 101 to 105 Winter Street were also approved. A new chair and vice chair were elected.",
+  "headline": "Conditional approval for new four-story building at 57 St. Lawrence Street in Montjoy Hill.",
+  "summary": "The building would have seven units and seven garage spaces at the back, with a side entrance and an open roof deck. Changes since the July 1 workshop include a new front porch area and an entrance moved to the side. The approval requires staff to review exterior light fixtures. The board also approved two townhouse buildings with nine units at 101 to 105 Winter Street, and elected new officers.",
   "decisions": [
-    "Conditionally approved new construction at 57 St. Lawrence Street, with exterior light fixtures to be reviewed by staff, and all members in favor.",
-    "Approved two new residential buildings with nine units at 101 to 105 Winter Street, with all members voting yes.",
-    "Elected a new chair.",
-    "Elected a new vice chair."
+    "Elected Valerie Baikwin-Gould as chair by roll call vote.",
+    "Elected Cardi as vice chair by roll call vote.",
+    "Conditionally approved new construction at 57 St. Lawrence Street, with staff to review exterior light fixtures.",
+    "Approved two new residential buildings with nine units at 101 to 105 Winter Street."
   ],
   "discussion": [
-    "57 St. Lawrence Street design: Members questioned the width of the garage doors and the elevator overrun, and some said the overrun adds a lot of mass. The applicant's team said wide doors are needed to fit the cars, and a speaker from Greater Portland Landmarks said the elevator overrun is the main remaining concern.",
-    "Winter Street gutters: The applicant's team said recessed gutters are the preferred option and that exposed gutters were shown as an alternative. Members said the choice was not a deciding factor."
+    "Garage doors: Members said the long garage doors are out of scale for Montjoy Hill and debated glass, color, and a lighter material. The applicant said four smaller doors would not fit the cars the owners want to park.",
+    "Elevator overrun: Members said the elevator top adds mass and asked whether it could be lighter or a different color. The applicant said it was moved toward the back and its cornice was removed.",
+    "Public comment: A speaker said most earlier concerns were addressed, and questioned how visible the elevator overrun would be from the street.",
+    "Gutters on Winter Street: Members looked at recessed and exposed gutter options. The applicant preferred recessed gutters, and members said the choice was not a deciding factor."
   ],
   "decision_evidence": [
     {
       "outcome": "approved",
-      "quote": "I move to conditionally approve application HP 89 2026 for new construction at 57 St. Lawrence Street ... And the condition being that all light pictures will exterior light pictures will be reviewed by the staff. I second. ... And Carrie's all in favor."
+      "quote": "Yes. Congratulations to our new chair, Valerie Piqueville.",
+      "time": "0:09:03"
     },
     {
       "outcome": "approved",
-      "quote": "I moved to approve application HP 123, 2026 for the construction of two new residential buildings with a total of nine units at 101 to 105 Winter Street. ... Great. Well, congratulations on your approval."
+      "quote": "Congratulations, Vice Chair, Cardi.",
+      "time": "0:10:59"
     },
     {
-      "outcome": "other",
-      "quote": "Congratulations to our new chair, Valerie Piqueville. Thank you."
+      "outcome": "approved",
+      "quote": "I move to conditionally approve application HP 89 2026 for new construction at 57 St. Lawrence Street ... And Carrie's all in favor.",
+      "time": "1:13:13"
     },
     {
-      "outcome": "other",
-      "quote": "Congratulations, Vice Chair, Cardi. Thank you."
+      "outcome": "approved",
+      "quote": "I moved to approve application HP 123, 2026 for the construction of two new residential buildings with a total of nine units at 101 to 105 Winter Street. ... Congratulations on your approval.",
+      "time": "1:49:15"
     }
   ],
   "decision_titles": [
-    "New four-story building at 57 St. Lawrence Street",
-    "Nine units at 101 to 105 Winter Street",
     "Election of chair",
-    "Election of vice chair"
+    "Election of vice chair",
+    "New construction at 57 St. Lawrence Street",
+    "Nine-unit townhouse project at 101 to 105 Winter Street"
   ],
   "decision_main": [
-    true,
-    true,
     false,
-    false
+    false,
+    true,
+    true
   ],
   "decision_topics": [
-    "housing",
-    "housing",
     "government",
-    "government"
+    "government",
+    "housing",
+    "housing"
   ],
   "kind": "recording",
   "source_url": "https://portlandme.portal.civicclerk.com/event/8465/media",
   "source_sha256": "dac0df81f8e8b394b8c464adbd1d11e33f5ae690b94c9d35467fbf3943d689e5",
   "model": "claude-haiku-5-5",
-  "prompt_version": 5,
-  "generated_at": "2026-12-03T01:04:04-05:00",
+  "prompt_version": 6,
+  "generated_at": "2026-12-08T04:38:34-05:00",
   "transcript_source": "recording",
   "fact_check": {
     "version": 11,
     "source": "recording",
-    "result": "failed",
+    "result": "ok",
     "problems": [
       {
-        "field": "summary",
-        "kind": "agenda",
-        "what": "55 St. Lawrence Street",
-        "agenda": "57 St. Lawrence Street"
+        "field": "decisions",
+        "entry": 1,
+        "kind": "unanchored",
+        "what": "the minutes don't say how the motion ended near the quote"
       },
       {
         "field": "decisions",
         "entry": 2,
+        "kind": "unanchored",
+        "what": "the minutes don't say how the motion ended near the quote"
+      },
+      {
+        "field": "decisions",
+        "entry": 4,
         "kind": "unanchored",
         "what": "the minutes don't say how the motion ended near the quote"
       }
@@ -81,6 +93,24 @@
     "recording_version": 2,
     "agendas": [
       "18e49cf592f1442081911f2b9bc9790ddf860ab057db090a35b7d16175645642"
+    ],
+    "times": [
+      [
+        543,
+        1
+      ],
+      [
+        659,
+        1
+      ],
+      [
+        4393,
+        1
+      ],
+      [
+        6555,
+        1
+      ]
     ]
   }
 }
