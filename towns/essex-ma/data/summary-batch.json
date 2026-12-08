@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LgEdRQ78cUga9HFkCKRSwy",
-  "sent_at": "2026-12-08T23:52:34+00:00",
+  "id": "msgbatch_01S8TikbwZxzCUWqYqcK8XAB",
+  "sent_at": "2026-12-08T23:56:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ce75707860b8c7939bca9b76aaab3864ff1483ff9b3ba62af65fde51b67ae2f6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ce75707860b8c7939bca9b76aaab3864ff1483ff9b3ba62af65fde51b67ae2f6",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Safety Committee",
@@ -38,15 +34,19 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "280c717fc7fc9d2e3fd26fff797dacec4a52ca3c96d8518e84f20aabdf39fb41",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 280c717fc7fc9d2e3fd26fff797dacec4a52ca3c96d8518e84f20aabdf39fb41",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Fire Engineers Meeting",
@@ -60,15 +60,19 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9a60dbaf22a638c0682256524ca8dd3539ddc10db146ea5727e3473513766229",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 9a60dbaf22a638c0682256524ca8dd3539ddc10db146ea5727e3473513766229",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Essex Fire Chief Preliminary Screening Committee",
@@ -82,37 +86,19 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e1da85c63a17a4e6db647b4e3479fbd236fdac89ce9e957fba99bcb58232665e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Library Trustees Meeting",
-        "date": "2026-12-14",
-        "body": "Board of Library Trustees"
-      },
-      "doc": {
-        "id": "2119",
-        "sha256": "a6275231ef8caf775ac8a4cfb3a74a89a1287a7428af8aea759e2ce604513709"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "46f2426e8977201de3d98827e42911f140985c7516a9564dbf71910874460585",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 46f2426e8977201de3d98827e42911f140985c7516a9564dbf71910874460585",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Selectmen",
@@ -125,156 +111,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
+      "custom_id": "tr-4",
       "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "14a57a95d4873274df3ef27d2c8a3831a772adb97d95b3ebdd3d336c53e1675a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cape Ann Joint Cable Advisory Committee",
-        "date": "2026-12-14",
-        "body": "Cape Ann Regional Cable Advisory Committee"
-      },
-      "doc": {
-        "id": "2102",
-        "sha256": "ff3db0bd03a5195bebe77e500fe51552aab902f057ae7fcb9dbb8801f91245c3"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "eb1df843b6ce54ec44d026980daa79b623878384a163592f58c814f3018b70ec",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c eb1df843b6ce54ec44d026980daa79b623878384a163592f58c814f3018b70ec",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Board of Health",
-        "date": "2026-12-10",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "2120",
-        "sha256": "be52a442a8292cbdd84c9f0a3e777cb9ec4e7db96e49213d34e6d793553b7748"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "26bb62db7f5302cabdba1db203aa4f8266dded4665a59ee77b0fd3c896bfdb1d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Fire Engineers Meeting",
-        "date": "2026-12-09",
-        "body": "Board of Fire Engineers"
-      },
-      "doc": {
-        "id": "2095",
-        "sha256": "93b852aa9b8fc3f87e94a03bc5153a459cd0056bb72dfcada20e8c9c82d9a284"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6df6f495f7aa03ccd5749f2aab863920c69ee177eb7c7627d74e3816a967ce53",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Selectmen",
-        "date": "2026-12-09",
-        "body": "Board of Selectmen"
-      },
-      "doc": {
-        "id": "2107",
-        "sha256": "d645bec420cb345764766cb96b4b59882aac9cbf72495e3022d2431368e84d00"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8eb31eacb4a542c1f4f2267241bca43dd5c8902d886a460c953710a10a42dc0d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee Public Hearing",
-        "date": "2026-12-09",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "2108",
-        "sha256": "f0b684150bc6938963d0016224fd2e640a7c8c14baf9e2a52ceee4e3b2e5b685"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "62a357da351ee8fdc2e3d0daf512def7ab13121189931e0ae44647381554c39b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "2117",
-        "sha256": "bdc95d19cefd4822089a88e1811712de11aba6f41f48a5496f18d3601bed2ec1"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1ed0ffac3a4932ced605974bb90d4b032041c3b7a45cfc444539a0dd293424f3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 1ed0ffac3a4932ced605974bb90d4b032041c3b7a45cfc444539a0dd293424f3",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Essex Fire Chief Preliminary Screening Committee",
@@ -287,16 +133,20 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "68c14e7f1376f8a2b12e03b2d3bd16a3d7540a806f2d45f41b4940c044713a13",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 68c14e7f1376f8a2b12e03b2d3bd16a3d7540a806f2d45f41b4940c044713a13",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Housing Authority Meeting",
@@ -306,32 +156,6 @@
       "doc": {
         "id": "2118",
         "sha256": "0ca060b603da340b80d2ff9389fd24f9d0e9452402f4cad8fe052c672ef689d9"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "748dc88983048b05bdde5d66af9f500d9b3d4f88b5adf40e3238abd9fa4b4411",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 748dc88983048b05bdde5d66af9f500d9b3d4f88b5adf40e3238abd9fa4b4411",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "youtube-O_mQvC3rifU",
-        "sha256": "ccfc9134748d179b91195b92c582fe6c3c5a9a3592c26a3cd8df2d42fafb737d"
       }
     }
   ]
