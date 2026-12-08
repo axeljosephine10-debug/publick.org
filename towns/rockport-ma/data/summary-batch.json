@@ -1,0 +1,65 @@
+{
+  "id": "msgbatch_014oYWoLs4pm7QonoDMbzH5x",
+  "sent_at": "2026-12-08T23:37:49+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "DPW Commissioners Meeting",
+        "date": "2026-12-08",
+        "body": "DPW Commissioners"
+      },
+      "doc": {
+        "id": "laserfiche-373883-ece12cb9",
+        "sha256": "ece12cb90f2e300d050c317ff4a94fa452b31c7e482403efbe3684f8619e771d",
+        "file": "laserfiche-373883-ece12cb9.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6540/DPW-Commissioners-Agenda-12-8-26-4pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Rockport Housing Authority Meeting",
+        "date": "2026-12-10",
+        "body": "Housing Authority"
+      },
+      "doc": {
+        "id": "laserfiche-374378-48596e47",
+        "sha256": "48596e47e498a733585db038e87b845adb268423db7931ea01433669458c9822",
+        "file": "laserfiche-374378-48596e47.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6545/Housing-Authority-Agenda-12102026-530pm-PDF"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-16",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "laserfiche-373884-81064e3e",
+        "sha256": "81064e3e990f30a2785e76d9cb7325c1bd572ec4d04b3d8a87464652a6d296d6",
+        "file": "laserfiche-373884-81064e3e.pdf",
+        "source_url": "https://www.rockportma.gov/DocumentCenter/View/6541/Conservation-Commission-Agenda-12-16-2026-630PM-PDF"
+      }
+    }
+  ]
+}
