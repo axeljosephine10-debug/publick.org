@@ -1,0 +1,48 @@
+{
+  "id": "msgbatch_01DHeRRZJEgw4DboCHBYee7r",
+  "sent_at": "2026-12-08T02:08:44+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-12-10",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "5519-202612071210",
+        "sha256": "ae76107745cf1a68e3a8d31b9a8a253ea362e0911b26a586a5c50c04492acc63",
+        "file": "5519-202612071210.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5519"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Library Trustees Finance Subcommittee Meeting",
+        "date": "2026-10-14",
+        "body": "Library Trustees Finance Subcommittee"
+      },
+      "doc": {
+        "id": "agendacenter-5434",
+        "sha256": "329ea2828e86cbf0ff9096e89daf51b5a04ed07e38b9c27abe58da8e3b55e2ad",
+        "file": "agendacenter-5434.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_10142026-5434"
+      }
+    }
+  ]
+}
