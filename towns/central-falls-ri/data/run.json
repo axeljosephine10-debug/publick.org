@@ -1,46 +1,46 @@
 {
   "town": "central-falls",
   "folder": "central-falls-ri",
-  "started_at": "2026-12-08T02:08:20+00:00",
-  "finished_at": "2026-12-08T02:10:43+00:00",
-  "engine": "v1.122.0",
+  "started_at": "2026-12-08T17:48:33+00:00",
+  "finished_at": "2026-12-08T17:51:38+00:00",
+  "engine": "v1.123.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 112.7
+      "seconds": 153.8
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 4.9
+      "seconds": 4.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 25.1
+      "seconds": 22.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.5
+      "seconds": 3.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "central-falls",
-    "sources": "all",
-    "started_at": "2026-12-08T02:08:21+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-08T17:48:34+00:00",
     "ok": true,
     "steps": [
       {
@@ -109,7 +109,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 103.3,
+        "seconds": 102.3,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.3,
+        "seconds": 7.4,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -188,7 +188,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -197,7 +197,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -206,7 +206,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -215,7 +215,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -244,10 +244,27 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.3,
+        "error": "answered with a browser check: https://centralfallsri.gov",
+        "seconds": 39.9,
+        "browser_check": [
+          "https://centralfallsri.gov"
+        ],
+        "error_kind": "browser_check",
+        "error_status": 403,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://centralfallsri.gov"
+          },
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://centralfallsri.gov"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -257,33 +274,6 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] in the config"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -292,7 +282,7 @@
     {
       "label": "Meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-07T21:08:22-05:00",
+      "updated_at": "2026-12-08T12:48:35-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -369,10 +359,10 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-08T14:17:42+00:00",
+  "last_good_at": "2026-12-08T17:51:38+00:00",
   "full_fetch_at": "2026-12-08T02:10:43+00:00",
-  "data_bytes": 949860,
-  "data_bytes_added": -72,
+  "data_bytes": 953683,
+  "data_bytes_added": 3100,
   "activity": {
     "boards": 8,
     "meetings_by_date": {}
@@ -389,18 +379,18 @@
     "vote_counts_left_out": 6
   },
   "recordings": {
-    "since": "2026-11-30",
-    "until": "2026-12-06",
+    "since": "2026-12-01",
+    "until": "2026-12-07",
     "held": 1,
     "next_day": 0,
     "steps": {
       "summarized": 0,
       "minutes": 0,
-      "transcribed": 0,
+      "transcribed": 1,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
@@ -408,9 +398,27 @@
       {
         "date": "2026-12-04",
         "board": "City Council",
-        "step": "not_found"
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
+  },
+  "recording_share": {
+    "since": "2026-11-10",
+    "until": "2026-12-07",
+    "governing_body": "City Council",
+    "all": {
+      "held": 5,
+      "found": 3
+    },
+    "governing": {
+      "held": 1,
+      "found": 1
+    },
+    "main": {
+      "held": 3,
+      "found": 2
+    }
   },
   "documents": {
     "since": "2026-09-09",
@@ -431,8 +439,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-08",
-    "until": "2026-12-06",
+    "since": "2026-10-09",
+    "until": "2026-12-07",
     "held": 13,
     "with_agenda": 13,
     "share": 1.0,
@@ -446,13 +454,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T12:24:17-05:00",
+    "at": "2026-12-08T12:26:03-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-02T12:24:04-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-08T12:26:03-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-07T04:09:28-05:00",
+    "checked_at": "2026-12-08T12:50:27-05:00",
     "leads": [
       {
         "name": "Mayor",
@@ -498,6 +506,8 @@
     "baseline": null
   },
   "count_errors": null,
-  "published_at": "2026-12-08T14:17:42+00:00",
-  "published_engine": "v1.123.1"
+  "platforms": {},
+  "problems_since": {
+    "step:Check officials|browser_check": "2026-12-08T17:51:38+00:00"
+  }
 }
