@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QjkGi7QcSXui9Soo5b4Wm6",
-  "sent_at": "2026-12-08T23:36:49+00:00",
+  "id": "msgbatch_01TyNrysqLhwjzeeP4qfLQn4",
+  "sent_at": "2026-12-08T23:40:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,180 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Human Rights Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Human Rights Commission"
+      "source_hash": "daa4f7b00c43be14be22cd9faac5aff83d02c07c060b9cca266430b9e0c6f656",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "5503-202611300914",
-        "sha256": "7f7e454293d6b04f3d5a43847749b63b74698dd1733e208dd1719c5f98b28312",
-        "file": "5503-202611300914.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12082026-5503"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-12-08",
-        "body": "Zoning Board of Appeals"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c daa4f7b00c43be14be22cd9faac5aff83d02c07c060b9cca266430b9e0c6f656",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "5495-202611191406",
-        "sha256": "10903f40965d402e25f5025b429f5d2e0e8745b072a1038b30c35545a0c4a6da",
-        "file": "5495-202611191406.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12082026-5495"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-12-09",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "5511-202612031047",
-        "sha256": "c399bf4b461df1ebae1c790ca549664658c1a49f60ca6574b47264e41cc0fb45",
-        "file": "5511-202612031047.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5511"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-09",
-        "body": "Cultural Council"
-      },
-      "doc": {
-        "id": "5509-202612030846",
-        "sha256": "e8f70ec782ddf9f460d8e23d49d45ce08a9399bc0aa3e9ec1779ba6162ccf250",
-        "file": "5509-202612030846.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5509"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Disability Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Disability Commission"
-      },
-      "doc": {
-        "id": "5518",
-        "sha256": "a7743b42437670c7091f2359961e0ddfd38953acc058bcf3d01a170d80e0ffc5",
-        "file": "5518.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5518"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Library Trustees Meeting",
-        "date": "2026-12-09",
-        "body": "Library Trustees"
-      },
-      "doc": {
-        "id": "5516-202612040908",
-        "sha256": "46ed28344b92c1fadb509570303137360d955c0e88e58c85d4ce76dcb5f36cb3",
-        "file": "5516-202612040908.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12092026-5516"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-12-10",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "5515-202612031529",
-        "sha256": "5144fcb289c3c7174547413391756b0ff8d0a5c3d4186b4279a3efa838445f1a",
-        "file": "5515-202612031529.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5515"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-10",
-        "body": "Cultural Council"
-      },
-      "doc": {
-        "id": "5510-202612030846",
-        "sha256": "e7510347502a3a2aace57e7a56f5831050fcabb72a4dd38dd915c1993fe85aa6",
-        "file": "5510-202612030846.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5510"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Historical Commission Meeting",
-        "date": "2026-12-10",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "5519-202612071210",
-        "sha256": "ae76107745cf1a68e3a8d31b9a8a253ea362e0911b26a586a5c50c04492acc63",
-        "file": "5519-202612071210.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5519"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Economic Development Committee Meeting",
-        "date": "2026-12-15",
-        "body": "City Council Economic Development Committee"
-      },
-      "doc": {
-        "id": "5517-202612041409",
-        "sha256": "865e28f7f9ea4df3f4f6be42cd15ca1da402177ea66400ec75caaef114ac2381",
-        "file": "5517-202612041409.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12152026-5517"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Water & Wastewater Commission Meeting",
         "date": "2026-12-16",
@@ -192,176 +33,467 @@
       },
       "doc": {
         "id": "5500-202611240930",
-        "sha256": "79876b548e4f372a533ed1511240f560e65880b856ac3371790e2a9d0b41f0d9",
-        "file": "5500-202611240930.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12162026-5500"
+        "sha256": "79876b548e4f372a533ed1511240f560e65880b856ac3371790e2a9d0b41f0d9"
       }
     },
     {
-      "custom_id": "doc-11",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "00d8d45f66aea60152e0deba7be6337b36ac013907c10b819fc1753652ead32d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 00d8d45f66aea60152e0deba7be6337b36ac013907c10b819fc1753652ead32d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Economic Development Committee Meeting",
+        "date": "2026-12-15",
+        "body": "City Council Economic Development Committee"
+      },
+      "doc": {
+        "id": "5517-202612041409",
+        "sha256": "865e28f7f9ea4df3f4f6be42cd15ca1da402177ea66400ec75caaef114ac2381"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "db14fbed1a684f74c73ee831f4cb9ae0c7dc6a4264815f04149b2a1e586c6556",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c db14fbed1a684f74c73ee831f4cb9ae0c7dc6a4264815f04149b2a1e586c6556",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-12-10",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "5515-202612031529",
+        "sha256": "5144fcb289c3c7174547413391756b0ff8d0a5c3d4186b4279a3efa838445f1a"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "95636c120a878dd79ca15f664e693032dcb3b739fb79b5f9907bdbdeb751a6d6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 95636c120a878dd79ca15f664e693032dcb3b739fb79b5f9907bdbdeb751a6d6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-10",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5510-202612030846",
+        "sha256": "e7510347502a3a2aace57e7a56f5831050fcabb72a4dd38dd915c1993fe85aa6"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1c40a251a34f82216d6e4eedc2e964ae8f53fec902ab96a51c6db241a441ac1b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1c40a251a34f82216d6e4eedc2e964ae8f53fec902ab96a51c6db241a441ac1b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-12-10",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "5519-202612071210",
+        "sha256": "ae76107745cf1a68e3a8d31b9a8a253ea362e0911b26a586a5c50c04492acc63"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "4e1d1c8937bad10d659baaab2521798e5d0ff624f9acac46bdf87fd9e6e03562",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 4e1d1c8937bad10d659baaab2521798e5d0ff624f9acac46bdf87fd9e6e03562",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Finance Committee Meeting",
+        "date": "2026-12-09",
+        "body": "City Council Finance Committee"
+      },
+      "doc": {
+        "id": "5511-202612031047",
+        "sha256": "c399bf4b461df1ebae1c790ca549664658c1a49f60ca6574b47264e41cc0fb45"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "ad63d61ab6e48aaa1043d2ea71d909c5c93470d232eb00bb7bef5e8fdc8c42a8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ad63d61ab6e48aaa1043d2ea71d909c5c93470d232eb00bb7bef5e8fdc8c42a8",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-09",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5509-202612030846",
+        "sha256": "e8f70ec782ddf9f460d8e23d49d45ce08a9399bc0aa3e9ec1779ba6162ccf250"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "76d89cb2a3fde912c67efe162a2a263df11796e4ba651990572e6aeb226a012a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 76d89cb2a3fde912c67efe162a2a263df11796e4ba651990572e6aeb226a012a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Disability Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Disability Commission"
+      },
+      "doc": {
+        "id": "5518",
+        "sha256": "a7743b42437670c7091f2359961e0ddfd38953acc058bcf3d01a170d80e0ffc5"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "13e8152e35edea8e31c018d43370756572823d2b89522c323b3edb66e8abc177",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 13e8152e35edea8e31c018d43370756572823d2b89522c323b3edb66e8abc177",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-12-09",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "5516-202612040908",
+        "sha256": "46ed28344b92c1fadb509570303137360d955c0e88e58c85d4ce76dcb5f36cb3"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7ba88ee751f3754794d6d57c93fd42b3483f6d95d1ae33a7b3cb2174df9215a4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7ba88ee751f3754794d6d57c93fd42b3483f6d95d1ae33a7b3cb2174df9215a4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Human Rights Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Human Rights Commission"
+      },
+      "doc": {
+        "id": "5503-202611300914",
+        "sha256": "7f7e454293d6b04f3d5a43847749b63b74698dd1733e208dd1719c5f98b28312"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7bd0257bd36682636e180e18212aaedf0040310d2c2295473d44d6be61b54209",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7bd0257bd36682636e180e18212aaedf0040310d2c2295473d44d6be61b54209",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-12-08",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "5495-202611191406",
+        "sha256": "10903f40965d402e25f5025b429f5d2e0e8745b072a1038b30c35545a0c4a6da"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "5a009462d74fc338781d3066f0f7c7f70f8e331868ba49f5e351115e0b1aa8f7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5a009462d74fc338781d3066f0f7c7f70f8e331868ba49f5e351115e0b1aa8f7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-07",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "a8958d1f7b64d0a3cca5e8fca8874684ab883b58fa3653bd319996b20c94663c"
-          }
-        ]
+        "body": "School Committee"
       },
       "doc": {
         "id": "telvue-1072172",
-        "sha256": "97fa46eaacd18622ac7eb9fa9ae712e5ba3e8179974333f054da4dafcff91722",
-        "file": "telvue-1072172.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1072172"
+        "sha256": "97fa46eaacd18622ac7eb9fa9ae712e5ba3e8179974333f054da4dafcff91722"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "c0065d4c6782753a6f07ff173d41a925ae2d78b3be6e0bb396684a8ad6023eba",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c0065d4c6782753a6f07ff173d41a925ae2d78b3be6e0bb396684a8ad6023eba",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Cultural Council Meeting",
         "date": "2026-12-03",
-        "body": "Cultural Council",
-        "agendas": [
-          {
-            "sha256": "d8e97e7858d6ddf88b01e85d7818919b001a4269f9c891e4b0037949537713b0"
-          },
-          {
-            "sha256": "8e07aeca26f46b29b9c12872b997071f5776784da6072cf63ffab00e4763a729"
-          }
-        ]
+        "body": "Cultural Council"
       },
       "doc": {
         "id": "telvue-1071701",
-        "sha256": "0798b847c87e9fdbf7e73fc85e11c25d4ae8c07c661d7f0ce9065fab6cf960c7",
-        "file": "telvue-1071701.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071701"
+        "sha256": "0798b847c87e9fdbf7e73fc85e11c25d4ae8c07c661d7f0ce9065fab6cf960c7"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "0f10e24faa480ac673aaa8fb2ac12e9440565faa6eb2bcd9dfce27bcca9b4358",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0f10e24faa480ac673aaa8fb2ac12e9440565faa6eb2bcd9dfce27bcca9b4358",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Agricultural Commission Meeting",
         "date": "2026-12-02",
-        "body": "Agricultural Commission",
-        "agendas": [
-          {
-            "sha256": "9ec354b7f596f97a6c77a8e5d456bc3232645e7e13435eb50a3ee0e9c8c42f34"
-          }
-        ]
+        "body": "Agricultural Commission"
       },
       "doc": {
         "id": "telvue-1071651",
-        "sha256": "2465a0ecf0c02b8be74d749104184eb4bedcae51db44a3bdf1ad0500a9207070",
-        "file": "telvue-1071651.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071651"
+        "sha256": "2465a0ecf0c02b8be74d749104184eb4bedcae51db44a3bdf1ad0500a9207070"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "7d043a09d111e0f9653052ad993139a37496296b7154bbe72c8b659c092b653a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7d043a09d111e0f9653052ad993139a37496296b7154bbe72c8b659c092b653a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-12-02",
-        "body": "Conservation Commission",
-        "agendas": [
-          {
-            "sha256": "18eb902686e99ab4c1761eabf6e90e43e11f058a950c1e2b638b500746365a08"
-          }
-        ]
+        "body": "Conservation Commission"
       },
       "doc": {
         "id": "telvue-1071459",
-        "sha256": "ca61d1c1792757fd6141ee0d68b203df2d7ee0c547b5e3b26d90dfcbb951c9b9",
-        "file": "telvue-1071459.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1071459"
+        "sha256": "ca61d1c1792757fd6141ee0d68b203df2d7ee0c547b5e3b26d90dfcbb951c9b9"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "7c92b273904cc982149d6234b3ee54ec179694fc214e815154e79b085303e712",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7c92b273904cc982149d6234b3ee54ec179694fc214e815154e79b085303e712",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-01",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "cc18b3f8df149b275c08bbf6bfb74097648a9ed65958dced3b0fbaead14654a7"
-          },
-          {
-            "sha256": "70c93a8c636037407af2ad22c952f3163c1cb575340a651d7b9c2895831ea961"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "telvue-1070972",
-        "sha256": "af1fa85f514c3e67d9600f7b7a1c80badc5df82a9ec4a71218a5e98c4ebeb8a1",
-        "file": "telvue-1070972.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1070972"
+        "sha256": "af1fa85f514c3e67d9600f7b7a1c80badc5df82a9ec4a71218a5e98c4ebeb8a1"
       }
     },
     {
-      "custom_id": "doc-16",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "c8a621118cfca3d425b0b4355c443d311e714665ca67e2942f1859ac61bc4c1c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c8a621118cfca3d425b0b4355c443d311e714665ca67e2942f1859ac61bc4c1c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
         "date": "2026-11-25",
-        "body": "City Council Finance Committee",
-        "agendas": [
-          {
-            "sha256": "994aa43d45b73b785dc7a2d4fd87e5ec5cbd9b57e8b31c5a6808ea19a6a71421"
-          }
-        ]
+        "body": "City Council Finance Committee"
       },
       "doc": {
         "id": "telvue-1070391",
-        "sha256": "ea70e297cf5b4128a19308047bda70a420f8b38f9a9f49c05dcf332d0b2af93e",
-        "file": "telvue-1070391.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1070391"
+        "sha256": "ea70e297cf5b4128a19308047bda70a420f8b38f9a9f49c05dcf332d0b2af93e"
       }
     },
     {
-      "custom_id": "doc-17",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "9c564e50507b42cf7ac4c84af4bf841147dfed940ce83aa202ce2d729ec25a96",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 9c564e50507b42cf7ac4c84af4bf841147dfed940ce83aa202ce2d729ec25a96",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-11-24",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "675f610b4e72815d4b4e1319ce2006ae5eef713c1b98cb3f2b2e62d9072e8a62"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "telvue-1070230",
-        "sha256": "aac9749b9b8d2b3bfd6c80510f90d16516d7658d70a216c9634005aced218d4e",
-        "file": "telvue-1070230.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1070230"
+        "sha256": "aac9749b9b8d2b3bfd6c80510f90d16516d7658d70a216c9634005aced218d4e"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "49678c36a76a883950f724719817ba0bb5c20ac8d01a3546f25b28a4872bd401",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 49678c36a76a883950f724719817ba0bb5c20ac8d01a3546f25b28a4872bd401",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "License Commission Meeting",
         "date": "2026-11-16",
@@ -369,9 +501,7 @@
       },
       "doc": {
         "id": "agendacenter-5487",
-        "sha256": "15d7828817fb606e5a838da883c6e4959d146b21fbf2f9914d0d2f2c17dedad9",
-        "file": "agendacenter-5487.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_11162026-5487"
+        "sha256": "15d7828817fb606e5a838da883c6e4959d146b21fbf2f9914d0d2f2c17dedad9"
       }
     }
   ]
