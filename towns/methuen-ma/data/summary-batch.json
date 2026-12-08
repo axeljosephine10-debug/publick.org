@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01NXRry5v3THLBjdWzvz4Hto",
-  "sent_at": "2026-12-08T17:48:11+00:00",
+  "id": "msgbatch_01XbueTLneRPhXJ2sNjN6mhj",
+  "sent_at": "2026-12-08T17:52:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "1d2a13cb7db694ef5ce2bd4d0d6beb5708c42a72e115b0b77425816c52f2523f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1d2a13cb7db694ef5ce2bd4d0d6beb5708c42a72e115b0b77425816c52f2523f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Cultural Council Meeting",
         "date": "2026-12-14",
@@ -22,31 +33,7 @@
       },
       "doc": {
         "id": "1199",
-        "sha256": "d861ddb2ec9f6b65fff0d9a3e0ee22b0023b7e13278b10f068610a4a2c8c5a5e",
-        "file": "1199.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12142026-1199"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "recording",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "City Council Regular Meeting",
-        "date": "2026-12-07",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "2ea956828d3df71deed7c52fc26832154f7b15ac1dbaaea1c7fcc3974a13cc4b"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-3vXXvUa9aBQ",
-        "sha256": "1b456ba386c559a40a6f22705e272150256ecfe63ffb6b6d4033e1cd2d82b8c8",
-        "file": "youtube-3vXXvUa9aBQ.txt",
-        "source_url": "https://www.youtube.com/watch?v=3vXXvUa9aBQ"
+        "sha256": "d861ddb2ec9f6b65fff0d9a3e0ee22b0023b7e13278b10f068610a4a2c8c5a5e"
       }
     }
   ]
