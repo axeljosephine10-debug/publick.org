@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TANpjVCnQM2KBryBqSvB3R",
-  "sent_at": "2026-12-08T17:52:05+00:00",
+  "id": "msgbatch_0168PUQNGcnJtMmupjAwJ8ui",
+  "sent_at": "2026-12-08T23:38:19+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,47 +11,32 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "953e7da4585f5686caa38a89eabf2544eac5edacfd38e817204643d5a51b7db6",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 953e7da4585f5686caa38a89eabf2544eac5edacfd38e817204643d5a51b7db6",
-        "how": "claude-haiku-5-5 high 32000"
-      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-04",
-        "body": "City Council"
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "398c9cde4e915f771b9f8fa3b25a46f2182bd808821a848e3db00d495e46ebd2"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-i9w5dAYRJl8",
-        "sha256": "ec7bfb98f42f6a052f9171fc481d9e79134f98a6329c1f456fd9e912cbfc6340"
+        "sha256": "ec7bfb98f42f6a052f9171fc481d9e79134f98a6329c1f456fd9e912cbfc6340",
+        "file": "youtube-i9w5dAYRJl8.txt",
+        "source_url": "https://www.youtube.com/watch?v=i9w5dAYRJl8"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "minutes",
+      "version": 7,
       "older": false,
-      "source_hash": "cddcc11ac16c1da4eff0b2683597693877e836ed35e2004ed79aeee0c099678b",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a cddcc11ac16c1da4eff0b2683597693877e836ed35e2004ed79aeee0c099678b",
-        "how": "claude-haiku-5-5 high 32000"
-      },
       "meeting": {
         "title": "Board of Canvassers Meeting",
         "date": "2026-12-03",
@@ -59,33 +44,31 @@
       },
       "doc": {
         "id": "opengov-573396-b6349eb0",
-        "sha256": "b6349eb0c46a3d9307ece85bd572ba2a25315f88aba2d22ede7f265905d7bb53"
+        "sha256": "b6349eb0c46a3d9307ece85bd572ba2a25315f88aba2d22ede7f265905d7bb53",
+        "file": "opengov-573396-b6349eb0.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4049%5C2026%5C573396.pdf"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-2",
       "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "d8d98f002d1b9ba67cb5f4785c9b2ad7707c045069d455a7af863bc2f7ed0ce7",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a d8d98f002d1b9ba67cb5f4785c9b2ad7707c045069d455a7af863bc2f7ed0ce7",
-        "how": "claude-haiku-5-5 high 32000"
-      },
       "meeting": {
         "title": "School Building Committee Meeting",
         "date": "2026-12-02",
-        "body": "School Building Committee"
+        "body": "School Building Committee",
+        "agendas": [
+          {
+            "sha256": "ac2c50ed0c070d1d0f5e4ad2b9df8d9dcd82a7aa733b687c04ba45ed9fa74328"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-mztuYfqMUBg",
-        "sha256": "90ad1aa9516be13f39cb0003175a870300dfba8b11546129ba6d42954ea2b2f0"
+        "sha256": "90ad1aa9516be13f39cb0003175a870300dfba8b11546129ba6d42954ea2b2f0",
+        "file": "youtube-mztuYfqMUBg.txt",
+        "source_url": "https://www.youtube.com/watch?v=mztuYfqMUBg"
       }
     }
   ]
