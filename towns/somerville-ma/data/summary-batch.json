@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QxteCNE6cMRc5stsTfvXok",
-  "sent_at": "2026-12-08T23:37:24+00:00",
+  "id": "msgbatch_01Hh75UCkL56CyRLZfNKFS3T",
+  "sent_at": "2026-12-08T23:42:31+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Confirmation of Appointments and Personnel Matters Committee",
-        "date": "2026-12-08",
-        "body": "Confirmation of Appointments and Personnel Matters Committee"
+      "source_hash": "eee55fb052fbb806bfa0dae154f9db2f4478f03c9c9dd6c3f673a5c30328cfed",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "legistar-4111-agenda-20261201134559",
-        "sha256": "05cef6b263d7489b97147d9197fbd7a8386ab1a16f42640f875c8c098ccf3e80",
-        "file": "legistar-4111-agenda-20261201134559.pdf",
-        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/12/4111_A_Confirmation_of_Appointments_and_Personnel_Matters_Committee_26-12-08_Regular_Meeting_Agenda.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Finance Committee",
-        "date": "2026-12-08",
-        "body": "Finance Committee"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c eee55fb052fbb806bfa0dae154f9db2f4478f03c9c9dd6c3f673a5c30328cfed",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "legistar-4118-agenda-20261202121212",
-        "sha256": "c932d75fcfff43787df4d3c55a9ee5028cebcca63d6cb3d59a346248c025850e",
-        "file": "legistar-4118-agenda-20261202121212.pdf",
-        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/12/4118_A_Finance_Committee_26-12-08_Regular_Meeting_Agenda.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "City Council Caucus",
         "date": "2026-12-10",
@@ -56,33 +33,77 @@
       },
       "doc": {
         "id": "legistar-4116-agenda-20261204165546",
-        "sha256": "35d8e1b8578b97f5175f7b9f31c08fd1ce639fb177341b83d166f7844023634f",
-        "file": "legistar-4116-agenda-20261204165546.pdf",
-        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/12/4116_A_City_Council_Caucus_26-12-10_Caucus_Agenda.pdf"
+        "sha256": "35d8e1b8578b97f5175f7b9f31c08fd1ce639fb177341b83d166f7844023634f"
       }
     },
     {
-      "custom_id": "doc-3",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "26ab1637d160f4525c1d91ccacc1df232cd51aa24c789e4114879ce7ce5763bb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 26ab1637d160f4525c1d91ccacc1df232cd51aa24c789e4114879ce7ce5763bb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
-        "title": "City Council",
-        "date": "2026-11-24",
-        "body": "City Council"
+        "title": "Confirmation of Appointments and Personnel Matters Committee",
+        "date": "2026-12-08",
+        "body": "Confirmation of Appointments and Personnel Matters Committee"
       },
       "doc": {
-        "id": "legistar-4085-minutes-20261130165214",
-        "sha256": "71582a8593e24ff16d94c21d70036ec87c481e69e7c8fbe68e19c0efe44d3ea0",
-        "file": "legistar-4085-minutes-20261130165214.pdf",
-        "source_url": "https://somervillema.legistar1.com/somervillema/meetings/2026/11/4085_M_City_Council_26-11-24_Meeting_Minutes.pdf"
+        "id": "legistar-4111-agenda-20261201134559",
+        "sha256": "05cef6b263d7489b97147d9197fbd7a8386ab1a16f42640f875c8c098ccf3e80"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
+      "source_hash": "aa7e6abb562901e97edd10b57ed54e8cd736f00f1e8b074f9146576ed268e8c6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c aa7e6abb562901e97edd10b57ed54e8cd736f00f1e8b074f9146576ed268e8c6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Finance Committee",
+        "date": "2026-12-08",
+        "body": "Finance Committee"
+      },
+      "doc": {
+        "id": "legistar-4118-agenda-20261202121212",
+        "sha256": "c932d75fcfff43787df4d3c55a9ee5028cebcca63d6cb3d59a346248c025850e"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e928ed110ea10ab826ce3f2df506a6360d8c09131570b063e8839f31c2f511bc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e928ed110ea10ab826ce3f2df506a6360d8c09131570b063e8839f31c2f511bc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-07",
@@ -90,16 +111,51 @@
       },
       "doc": {
         "id": "meetingdocs-202612041108-54718075",
-        "sha256": "54718075bc4b009ae188e0dd5b395138027d5109a7e5b00edcc0fcdeb1369539",
-        "file": "meetingdocs-202612041108-54718075.pdf",
-        "source_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/Amended%20Regular%20SC%20Agenda%2012-7-26.pdf"
+        "sha256": "54718075bc4b009ae188e0dd5b395138027d5109a7e5b00edcc0fcdeb1369539"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
       "older": false,
+      "source_hash": "c367a2d21a04d7c08c8465576ce3d0ad206720f953a62ce4ff351a3d6ab872fd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c367a2d21a04d7c08c8465576ce3d0ad206720f953a62ce4ff351a3d6ab872fd",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "legistar-4085-minutes-20261130165214",
+        "sha256": "71582a8593e24ff16d94c21d70036ec87c481e69e7c8fbe68e19c0efe44d3ea0"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "a8e47b8e66c7f54163eebb2be402161c30eedafe579b31b4cbcf6aefb866415d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a8e47b8e66c7f54163eebb2be402161c30eedafe579b31b4cbcf6aefb866415d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-11-16",
@@ -107,16 +163,25 @@
       },
       "doc": {
         "id": "meetingdocs-202611131535-34932069",
-        "sha256": "3493206955f7e20fdc5355b706eac5aadc0c4a378eeb5d57d4d0ec2d6858954a",
-        "file": "meetingdocs-202611131535-34932069.pdf",
-        "source_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-11/Amended%20Regular%20SC%20Agenda%20Nov%2016%2C%202026.pdf"
+        "sha256": "3493206955f7e20fdc5355b706eac5aadc0c4a378eeb5d57d4d0ec2d6858954a"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
-      "older": true,
+      "older": false,
+      "source_hash": "37ffd33607a063e1644d65c9a8d89d615c05e4cfba08d31bf09e3cda8bc1f801",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 37ffd33607a063e1644d65c9a8d89d615c05e4cfba08d31bf09e3cda8bc1f801",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-10-05",
@@ -124,16 +189,25 @@
       },
       "doc": {
         "id": "meetingdocs-202612031111-32f97519",
-        "sha256": "32f9751973c5ee3c9efa1c8f6ede9e1189d9f50e6bf087b3767d3b96115e8e1c",
-        "file": "meetingdocs-202612031111-32f97519.pdf",
-        "source_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/Regular%20SC%20Minutes%20October%2005%2C%202026%20.pdf"
+        "sha256": "32f9751973c5ee3c9efa1c8f6ede9e1189d9f50e6bf087b3767d3b96115e8e1c"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
-      "older": true,
+      "older": false,
+      "source_hash": "26f3748f054d8fed87219f41d32033f7995e6c58f21ec83891e2d1b6c47cf968",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 26f3748f054d8fed87219f41d32033f7995e6c58f21ec83891e2d1b6c47cf968",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-09-28",
@@ -141,16 +215,25 @@
       },
       "doc": {
         "id": "meetingdocs-202612031109-2f106bb8",
-        "sha256": "2f106bb8be74bc04aa8eb0c13764bc9f6068cb8ccfe4610360870bd64ddb164d",
-        "file": "meetingdocs-202612031109-2f106bb8.pdf",
-        "source_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/Regular%20SC%20Minutes%209-28-26.pdf"
+        "sha256": "2f106bb8be74bc04aa8eb0c13764bc9f6068cb8ccfe4610360870bd64ddb164d"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
-      "older": true,
+      "older": false,
+      "source_hash": "0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-09-14",
@@ -158,9 +241,7 @@
       },
       "doc": {
         "id": "meetingdocs-202612031113-15eda699",
-        "sha256": "15eda699d5eb1266c3a9a876df30e2bec1ba769c2bbcfa250decb7da2fd5a716",
-        "file": "meetingdocs-202612031113-15eda699.pdf",
-        "source_url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-12/Regular%20SC%20Minutes%20September%2014%2C%202026_0.pdf"
+        "sha256": "15eda699d5eb1266c3a9a876df30e2bec1ba769c2bbcfa250decb7da2fd5a716"
       }
     }
   ]
