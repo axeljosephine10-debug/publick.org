@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011HUNWJWZeNZmsXm6weJcjk",
-  "sent_at": "2026-12-08T05:44:36+00:00",
+  "id": "msgbatch_017JJM4G6UNBBxQwrTNkRcGW",
+  "sent_at": "2026-12-08T05:47:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 5,
       "older": false,
+      "source_hash": "ef0c7f5620710224184a74c6028d4d1121eda7d9e1d7d758722b619945b12711",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-12-02",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "feec08a69f57301468e70fa32e3055e6360fcc3cd9786e455e489381c12283a9"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-Ndg79snxNOA",
-        "sha256": "0c43ca9aeb4050052e493fbc705e99e3c451ad0a39a1b61182351cf8e4b3b5b9",
-        "file": "youtube-Ndg79snxNOA.txt",
-        "source_url": "https://www.youtube.com/watch?v=Ndg79snxNOA"
+        "sha256": "0c43ca9aeb4050052e493fbc705e99e3c451ad0a39a1b61182351cf8e4b3b5b9"
       }
     }
   ]
