@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013NwPzHAqGifvZ7uREwUqyb",
-  "sent_at": "2026-12-08T23:37:37+00:00",
+  "id": "msgbatch_015v27KwzecEg8VNEqp2Egju",
+  "sent_at": "2026-12-08T23:44:19+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,129 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Board of Assessors Meeting",
-        "date": "2026-12-08",
-        "body": "Board of Assessors"
+      "source_hash": "4a202e54a72f2fb05cc98071c3e8e1d41c0a9a9ae5d76225d9737a83e76bcd2e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "4129-202612081426",
-        "sha256": "91a48789f932294d8d5b8a675843aee0a4a8b68f7ae77c30ce9e153de12c426f",
-        "file": "4129-202612081426.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12082026-4129"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-08",
-        "body": "City Council"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 4a202e54a72f2fb05cc98071c3e8e1d41c0a9a9ae5d76225d9737a83e76bcd2e",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "4109-202612041143",
-        "sha256": "04ebfd153b01fbaa4ef1cc045fd1b891e7174b6adfe29a3e882ff8bb0a3a6e74",
-        "file": "4109-202612041143.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12082026-4109"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Public Safety Subcommittee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Public Safety Subcommittee"
-      },
-      "doc": {
-        "id": "4116-202612040959",
-        "sha256": "c98f4dd35e741153cf215e5eedb3cd341ec39b599ee6c02b26d72e937a4397e8",
-        "file": "4116-202612040959.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12082026-4116"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-12-09",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "4121-202612071620",
-        "sha256": "287701bf5994c667c52611dadc37fa92bbc8cbff21f53ea9ae143da9e55ea069",
-        "file": "4121-202612071620.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12092026-4121"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "4117-202612021425",
-        "sha256": "e2c796e1cff93dd917850aaf0f1e4b95ca6e6eae33cfad06fc3f4eeace6179cc",
-        "file": "4117-202612021425.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12092026-4117"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Pollard Memorial Library Board of Trustees Meeting",
-        "date": "2026-12-09",
-        "body": "Pollard Memorial Library Board of Trustees"
-      },
-      "doc": {
-        "id": "4118-202612041037",
-        "sha256": "26d885fa58b2c3dd7749e665e6e533bceb136f6bf060082f470e5a86ab278a2d",
-        "file": "4118-202612041037.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12092026-4118"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Veteran's Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Veteran's Commission"
-      },
-      "doc": {
-        "id": "4123-202612081003",
-        "sha256": "478b8cc4d638c267ff06ee609613f753f48d594e98651fb20a57df0e4fc99495",
-        "file": "4123-202612081003.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12092026-4123"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Historic Board Meeting",
         "date": "2026-12-14",
@@ -141,16 +33,25 @@
       },
       "doc": {
         "id": "4119-202612070926",
-        "sha256": "f1d395ee6e3c3483e672a9bfdf51f0d472ce7d68ca6e2dc39f2c5fb8dc802eda",
-        "file": "4119-202612070926.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12142026-4119"
+        "sha256": "f1d395ee6e3c3483e672a9bfdf51f0d472ce7d68ca6e2dc39f2c5fb8dc802eda"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
+      "source_hash": "42a772ab1247a273c26f44a7d1137499bb5934dad6ec29301c75fe45f50a7a95",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 42a772ab1247a273c26f44a7d1137499bb5934dad6ec29301c75fe45f50a7a95",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
         "date": "2026-12-14",
@@ -158,16 +59,155 @@
       },
       "doc": {
         "id": "4120-202612071129",
-        "sha256": "a0a5cc1eecb680fe3c76713d90bd64c433f91e9a7571d0b8a18bd34b2ec1b7d9",
-        "file": "4120-202612071129.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Agenda/_12142026-4120"
+        "sha256": "a0a5cc1eecb680fe3c76713d90bd64c433f91e9a7571d0b8a18bd34b2ec1b7d9"
       }
     },
     {
-      "custom_id": "doc-9",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "d5cf712c7c126cd541fa91cda1624a37416c1281593ada90cb26f2c2d89b3356",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d5cf712c7c126cd541fa91cda1624a37416c1281593ada90cb26f2c2d89b3356",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Affordable Housing Trust Meeting",
+        "date": "2026-12-09",
+        "body": "Affordable Housing Trust"
+      },
+      "doc": {
+        "id": "4121-202612071620",
+        "sha256": "287701bf5994c667c52611dadc37fa92bbc8cbff21f53ea9ae143da9e55ea069"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "499e3489a17fe3828408eb20c655b49fd861357c10ff99dc11e19effee5cecbb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 499e3489a17fe3828408eb20c655b49fd861357c10ff99dc11e19effee5cecbb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "4117-202612021425",
+        "sha256": "e2c796e1cff93dd917850aaf0f1e4b95ca6e6eae33cfad06fc3f4eeace6179cc"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "aef2e33ba24e1ed2ae6aa04695560dc9488c763cbab2e2a05352e951892f45f9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c aef2e33ba24e1ed2ae6aa04695560dc9488c763cbab2e2a05352e951892f45f9",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Pollard Memorial Library Board of Trustees Meeting",
+        "date": "2026-12-09",
+        "body": "Pollard Memorial Library Board of Trustees"
+      },
+      "doc": {
+        "id": "4118-202612041037",
+        "sha256": "26d885fa58b2c3dd7749e665e6e533bceb136f6bf060082f470e5a86ab278a2d"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "31c489be8aee1034fe70d10f13f3156e1ddc6cf2a00f17215403624452d94d89",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 31c489be8aee1034fe70d10f13f3156e1ddc6cf2a00f17215403624452d94d89",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Veteran's Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Veteran's Commission"
+      },
+      "doc": {
+        "id": "4123-202612081003",
+        "sha256": "478b8cc4d638c267ff06ee609613f753f48d594e98651fb20a57df0e4fc99495"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e29846073951c5cdd6ae17dcdf3e12e90fd4d6cffd18055b1c458a3f15e9493d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e29846073951c5cdd6ae17dcdf3e12e90fd4d6cffd18055b1c458a3f15e9493d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Assessors Meeting",
+        "date": "2026-12-08",
+        "body": "Board of Assessors"
+      },
+      "doc": {
+        "id": "4129-202612081426",
+        "sha256": "91a48789f932294d8d5b8a675843aee0a4a8b68f7ae77c30ce9e153de12c426f"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "0e7f5c82211e64de2c6c7468994b290535fcc4de0f117b9435a932847b8ab2d4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0e7f5c82211e64de2c6c7468994b290535fcc4de0f117b9435a932847b8ab2d4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-12-08",
@@ -175,126 +215,207 @@
       },
       "doc": {
         "id": "agendacenter-4129",
-        "sha256": "7da58daf22ee6ecf3659be7cb6fb6faafe2b9b03a7aafdcfbeb8f318d94b4407",
-        "file": "agendacenter-4129.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_12082026-4129"
+        "sha256": "7da58daf22ee6ecf3659be7cb6fb6faafe2b9b03a7aafdcfbeb8f318d94b4407"
       }
     },
     {
-      "custom_id": "doc-10",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "76a9f3f21969aeb6a679a526bc3064da7078febeb2eb9759d4e1a002a18b4e4a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 76a9f3f21969aeb6a679a526bc3064da7078febeb2eb9759d4e1a002a18b4e4a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-08",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "4109-202612041143",
+        "sha256": "04ebfd153b01fbaa4ef1cc045fd1b891e7174b6adfe29a3e882ff8bb0a3a6e74"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "6a8bb2ef7fb53aa323363be5747e3840a41921d41869207c7e8edb2e7bfca55d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6a8bb2ef7fb53aa323363be5747e3840a41921d41869207c7e8edb2e7bfca55d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Public Safety Subcommittee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Public Safety Subcommittee"
+      },
+      "doc": {
+        "id": "4116-202612040959",
+        "sha256": "c98f4dd35e741153cf215e5eedb3cd341ec39b599ee6c02b26d72e937a4397e8"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "786faf256cd1f1a8862f89abd048ed9aa6502840f71ea969fd2d93eee3f57258",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 786faf256cd1f1a8862f89abd048ed9aa6502840f71ea969fd2d93eee3f57258",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-12-07",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "d8c71e252f491426ac5dabcc61ad7dfe42ec9abba5d1bb4309c171a19124502e"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-brw-bqovM50",
-        "sha256": "6ca80deaee4bb044e61a720fde836b0287366f38596c54542771eb385dd778ec",
-        "file": "youtube-brw-bqovM50.txt",
-        "source_url": "https://www.youtube.com/watch?v=brw-bqovM50"
+        "sha256": "6ca80deaee4bb044e61a720fde836b0287366f38596c54542771eb385dd778ec"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "900aefa3e12b79a0edf2d0c398279535c10e28c6b4c459263b2b3d08cf653739",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 900aefa3e12b79a0edf2d0c398279535c10e28c6b4c459263b2b3d08cf653739",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Community Preservation Committee Meeting",
         "date": "2026-12-03",
-        "body": "Community Preservation Committee",
-        "agendas": [
-          {
-            "sha256": "ebce067e754c6e2e95312bb0d23e4a2add2cb0f01d8ba981d68deb5f8a090a03"
-          }
-        ]
+        "body": "Community Preservation Committee"
       },
       "doc": {
         "id": "youtube-sHFM5nnWcA4",
-        "sha256": "600e2e6978b362bdd50d21c20538106b8b8cf48378603cc2da652d72eaf35605",
-        "file": "youtube-sHFM5nnWcA4.txt",
-        "source_url": "https://www.youtube.com/watch?v=sHFM5nnWcA4"
+        "sha256": "600e2e6978b362bdd50d21c20538106b8b8cf48378603cc2da652d72eaf35605"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "ec15bc682ccd1821283e10ca59f207e02be73e26bc21556d7b4c22ca8ccde836",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ec15bc682ccd1821283e10ca59f207e02be73e26bc21556d7b4c22ca8ccde836",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "License Commission Meeting",
         "date": "2026-12-03",
-        "body": "License Commission",
-        "agendas": [
-          {
-            "sha256": "43f752ac053354b9e6ae6aaab8a7295ae5619d41286cea14662271e8fa448d7a"
-          }
-        ]
+        "body": "License Commission"
       },
       "doc": {
         "id": "youtube-dLdoP50PvcE",
-        "sha256": "72fb0a5cd8bf1c132fedd21aee1e957cef9c55e677ea33399d4edf47316c33ca",
-        "file": "youtube-dLdoP50PvcE.txt",
-        "source_url": "https://www.youtube.com/watch?v=dLdoP50PvcE"
+        "sha256": "72fb0a5cd8bf1c132fedd21aee1e957cef9c55e677ea33399d4edf47316c33ca"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "d41bb6699d8cf3a64c14c82aaedcba933c633c102df12e03e5a73d987fca6674",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d41bb6699d8cf3a64c14c82aaedcba933c633c102df12e03e5a73d987fca6674",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Health Meeting",
         "date": "2026-12-02",
-        "body": "Board of Health",
-        "agendas": [
-          {
-            "sha256": "04234ebcd143c26bc493e65d6ea7f0d3dd9cb8698ae716347aa0e6934b19c705"
-          }
-        ]
+        "body": "Board of Health"
       },
       "doc": {
         "id": "youtube-mle1dWfWmbw",
-        "sha256": "ea5d09dc6ace7448c3ce1e742ec33b1869b5a03f1a8989d1835e9ff9a58dfdd6",
-        "file": "youtube-mle1dWfWmbw.txt",
-        "source_url": "https://www.youtube.com/watch?v=mle1dWfWmbw"
+        "sha256": "ea5d09dc6ace7448c3ce1e742ec33b1869b5a03f1a8989d1835e9ff9a58dfdd6"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "034ec32a99cd317f73e6e99ad060665e11221f50204c374ccdf4e5f903bc08e6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 034ec32a99cd317f73e6e99ad060665e11221f50204c374ccdf4e5f903bc08e6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-02",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "d07fca600b218a774bd8573fe7f446d5e5c64b1c034c56f92e4ca57f551b33d1"
-          }
-        ]
+        "body": "School Committee"
       },
       "doc": {
         "id": "youtube-7WcpxPBFZMY",
-        "sha256": "3514113fe89d7cbebb44e696373f6780a7381a90255841f9ccccdacddf89473c",
-        "file": "youtube-7WcpxPBFZMY.txt",
-        "source_url": "https://www.youtube.com/watch?v=7WcpxPBFZMY"
+        "sha256": "3514113fe89d7cbebb44e696373f6780a7381a90255841f9ccccdacddf89473c"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "f42cdfa954c7412c7676580dc0f738e23cc50b08515b54f47609b891956eb11a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f42cdfa954c7412c7676580dc0f738e23cc50b08515b54f47609b891956eb11a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-12-01",
@@ -302,38 +423,25 @@
       },
       "doc": {
         "id": "agendacenter-4128",
-        "sha256": "89e3ec5ee3869ba0337b24e7700a9d4b9c6c278b7201a5ae27ed8e8b118772a9",
-        "file": "agendacenter-4128.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_12012026-4128"
+        "sha256": "89e3ec5ee3869ba0337b24e7700a9d4b9c6c278b7201a5ae27ed8e8b118772a9"
       }
     },
     {
-      "custom_id": "doc-16",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "97541e7159713af89648cf8dbfb2ab9bcd79931db1aab78dfbaf326d77d8b779"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-HAN7dioY9O4",
-        "sha256": "1ca9c30d44f84969c974dba59f363bde3345a7767efb86be4f993e2f1128387d",
-        "file": "youtube-HAN7dioY9O4.txt",
-        "source_url": "https://www.youtube.com/watch?v=HAN7dioY9O4"
-      }
-    },
-    {
-      "custom_id": "doc-17",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "7fd241422a49952885fa498fb93a554c7d0ecf2ad14c27ff61284a364a72eee0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7fd241422a49952885fa498fb93a554c7d0ecf2ad14c27ff61284a364a72eee0",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-11-19",
@@ -341,16 +449,25 @@
       },
       "doc": {
         "id": "agendacenter-4127",
-        "sha256": "e12bbb2705e673331a7ae53120a367999c5b54121924849548bd37d4f11624e7",
-        "file": "agendacenter-4127.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11192026-4127"
+        "sha256": "e12bbb2705e673331a7ae53120a367999c5b54121924849548bd37d4f11624e7"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "70eb4a1e678b0af63dccf8678c327cc6c062c9cadec0360acaaf7181de444b4e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 70eb4a1e678b0af63dccf8678c327cc6c062c9cadec0360acaaf7181de444b4e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-11-10",
@@ -358,16 +475,25 @@
       },
       "doc": {
         "id": "agendacenter-4126",
-        "sha256": "05082f6decea6dc278f1f031a1fe031297de169b67c29cb56b16c4be6eec08b1",
-        "file": "agendacenter-4126.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11102026-4126"
+        "sha256": "05082f6decea6dc278f1f031a1fe031297de169b67c29cb56b16c4be6eec08b1"
       }
     },
     {
-      "custom_id": "doc-19",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "c9f5ee7d05e354e0ebd35fe6db88235059c87ae353bc699530ac94e862826be2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c9f5ee7d05e354e0ebd35fe6db88235059c87ae353bc699530ac94e862826be2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-11-03",
@@ -375,16 +501,25 @@
       },
       "doc": {
         "id": "agendacenter-4125",
-        "sha256": "d9b14c61ec1bf21f403de9e8dd6f0fe9e370f9490c1a5907b8daa830e5d1aca5",
-        "file": "agendacenter-4125.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11032026-4125"
+        "sha256": "d9b14c61ec1bf21f403de9e8dd6f0fe9e370f9490c1a5907b8daa830e5d1aca5"
       }
     },
     {
-      "custom_id": "doc-20",
+      "custom_id": "tr-19",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "f665811ddc9188351dc0cf8959101d189a14085387d26a3fd62393d3f0fcacf0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f665811ddc9188351dc0cf8959101d189a14085387d26a3fd62393d3f0fcacf0",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Assessors Meeting",
         "date": "2026-10-27",
@@ -392,31 +527,7 @@
       },
       "doc": {
         "id": "agendacenter-4124",
-        "sha256": "3f68f6270cb17e15ba4a845ff1943e9f55b07bdc12b50aeafb6200590e8bdb4a",
-        "file": "agendacenter-4124.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10272026-4124"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "591c25aa7abaecc3c7fec0430ae65001f4f6b128d62929428555661b1dacb27b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Veteran's Commission Meeting",
-        "date": "2026-11-18",
-        "body": "Veteran's Commission"
-      },
-      "doc": {
-        "id": "agendacenter-4096",
-        "sha256": "06cbdd3ffca4014481d4020d140bab87a8d5e744d24ad911af8238581095eb7e"
+        "sha256": "3f68f6270cb17e15ba4a845ff1943e9f55b07bdc12b50aeafb6200590e8bdb4a"
       }
     }
   ]
