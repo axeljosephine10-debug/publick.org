@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01F7c166Thr66i7vmADr91B3",
-  "sent_at": "2026-12-08T23:39:50+00:00",
+  "id": "msgbatch_01Fwo1QainPySRh9TWg4UTKt",
+  "sent_at": "2026-12-08T23:50:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,33 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Parks & Recreation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Parks & Recreation Commission"
-      },
-      "doc": {
-        "id": "filelist-12303",
-        "sha256": "ccc2e42bd99982f259c83b3394a5607f2d38d35790752aeeb9faf40b80817dbe",
-        "file": "filelist-12303.pdf",
-        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12303"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f53b00165aa0397f365838a165fcb229f15845bf4ff3ff456c292fec719cd608",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 f53b00165aa0397f365838a165fcb229f15845bf4ff3ff456c292fec719cd608",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Quinnipiac River Linear Trail Advisory Committee Meeting",
@@ -51,37 +38,45 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "9c50272c0d9e6682b1b1f3762cba99eb649356ea72b1a1286b85958ae4ff2964",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "f9b8bebba100b5bedfaaf9b3461d7442f1092b0a0b479825009737e295ac0836",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 f9b8bebba100b5bedfaaf9b3461d7442f1092b0a0b479825009737e295ac0836",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Town Council Meeting",
-        "date": "2026-12-08",
-        "body": "Town Council"
+        "title": "Parks & Recreation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Parks & Recreation Commission"
       },
       "doc": {
-        "id": "filelist-12289",
-        "sha256": "50765ebe59ad078bbe151a6ee80298ee0b3b1aa221e65a0b590f8f46e1a5f5eb"
+        "id": "filelist-12303",
+        "sha256": "ccc2e42bd99982f259c83b3394a5607f2d38d35790752aeeb9faf40b80817dbe"
       }
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "65bca2f5483c66c596955e9ac80f9196a48b0187fc198289f8496a7cfe3383c4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 65bca2f5483c66c596955e9ac80f9196a48b0187fc198289f8496a7cfe3383c4",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Economic Development Commission Meeting",
@@ -95,37 +90,19 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "5c04329df4c4dc99fdc07c8ce1d92e839f1e4078d1d6f134d07bee2aaa7ce70d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Economic Development Commission Meeting",
-        "date": "2026-12-07",
-        "body": "Economic Development Commission"
-      },
-      "doc": {
-        "id": "filelist-12302",
-        "sha256": "28127fa152121853616dd2659377e64f503ca3975e7b493e08f3916cb21afda2"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "878bb6c7330100dc055098155ecfad0eaa5a2cad0f31725a06f8a0e970150fae",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 878bb6c7330100dc055098155ecfad0eaa5a2cad0f31725a06f8a0e970150fae",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Inland Wetlands & Watercourses Commission Meeting",
@@ -138,16 +115,20 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "877f39040f758cefb3210949304c1a5effe58e62beee904f8f75c4f9cb705424",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 877f39040f758cefb3210949304c1a5effe58e62beee904f8f75c4f9cb705424",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Ordinance Committee Meeting",
@@ -160,16 +141,20 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "67c894085a7eb72e7ad75fd271606ba50547241ac0c7d582f769be878b85798b",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 67c894085a7eb72e7ad75fd271606ba50547241ac0c7d582f769be878b85798b",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Education Special Meeting",
@@ -182,16 +167,20 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ed2d228c8754e6dedca41e278fc99f6f112d64286e6b2d349250ed8f469c42b8",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 ed2d228c8754e6dedca41e278fc99f6f112d64286e6b2d349250ed8f469c42b8",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Town Council Meeting",
@@ -204,38 +193,20 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "1593315e92a66b872a0eccf8faa9771ffca1f3a544cd9731d559ab37d6493812",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Celebrations Committee Meeting",
-        "date": "2026-11-23",
-        "body": "Public Celebrations Committee"
-      },
-      "doc": {
-        "id": "filelist-12300",
-        "sha256": "a49ae64d9b72e09ebd973fc4b5ab2299b3a5e8ceaf771b8dcc822aa4916fe97c"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ca1687ea5b8b62c76437c9e9da3c5b9788319486fc843f7db4a92f117cc3f591",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 ca1687ea5b8b62c76437c9e9da3c5b9788319486fc843f7db4a92f117cc3f591",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Town Council Meeting",
@@ -248,38 +219,20 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "c5477059a30ebe40a4de81f12b5bbdd5a4a6f364b141dd11810f26ab490d0b97",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Veterans Memorial Committee Meeting",
-        "date": "2026-11-02",
-        "body": "Veterans Memorial Committee"
-      },
-      "doc": {
-        "id": "filelist-12242",
-        "sha256": "df32da4baf67ab65c53eebb5fac38e5d503135123543ce42d34dc1bafc87515a"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "356ec82d88af37d2e8d6823c124b5a67563eed91bd17e37920b52f93b11755db",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 356ec82d88af37d2e8d6823c124b5a67563eed91bd17e37920b52f93b11755db",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Town Council Meeting",
@@ -292,16 +245,20 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "review",
+      "custom_id": "tr-9",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9bc22c4c3c0af23bac12041e2773946fa0848018e7a2ec81a22c6d89a36e5afa",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 9bc22c4c3c0af23bac12041e2773946fa0848018e7a2ec81a22c6d89a36e5afa",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Town Council Meeting",
@@ -314,38 +271,20 @@
       }
     },
     {
-      "custom_id": "tr-13",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "21ffe950e185cb2983f32040f5972fc9524f429c7dc180d7c08b84368f012540",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Plan of Conservation & Development Implementation Committee Special Meeting",
-        "date": "2026-09-23",
-        "body": "Plan of Conservation & Development Implementation Committee"
-      },
-      "doc": {
-        "id": "filelist-12183",
-        "sha256": "ed887de3728fc66a6f2cb97ea2a68e38af34cd00c80236dfe0a986efaee4fdf5"
-      }
-    },
-    {
-      "custom_id": "tr-14",
-      "type": "review",
+      "custom_id": "tr-10",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "411016f814f8d046d1c7b41055981c1df7646ebdba64ca7d9028f8f7fb711680",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 411016f814f8d046d1c7b41055981c1df7646ebdba64ca7d9028f8f7fb711680",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Town Council Meeting",
@@ -358,60 +297,20 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bcac04e7a60de3084dc28f6948856c1fbe73f99b945919a8b8e02715577c0898",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Wallingford Celebrates America 250 Special Meeting",
-        "date": "2026-09-22",
-        "body": "Wallingford Celebrates America 250"
-      },
-      "doc": {
-        "id": "filelist-12155",
-        "sha256": "c3fc8d98e64b7af1d6ecfbb9fb96132a44778061a6d7f799cc244598c9b2a44f"
-      }
-    },
-    {
-      "custom_id": "tr-16",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f0f46c1d103fa490c5542c1911cdc6fe739917b5d43041ebf939f5008dcc3689",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-09-22",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "filelist-12179",
-        "sha256": "2d0c0b2370c5ae9970c38b94f49ed22a4f94a69338c956630d2ae320e5aa5a52"
-      }
-    },
-    {
-      "custom_id": "tr-17",
-      "type": "review",
+      "custom_id": "tr-11",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ee60c029a9db2457b5c07329bbce3b78e5fcdb6681b1fda0b0c0fe90a768ddf6",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 ee60c029a9db2457b5c07329bbce3b78e5fcdb6681b1fda0b0c0fe90a768ddf6",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Ethics Special Meeting",
@@ -424,16 +323,20 @@
       }
     },
     {
-      "custom_id": "tr-18",
-      "type": "review",
+      "custom_id": "tr-12",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "2c7a79fbfbb0d96b4fbe2761df4c14658cc6fbb477c1c530a4e117c84bf74541",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 2c7a79fbfbb0d96b4fbe2761df4c14658cc6fbb477c1c530a4e117c84bf74541",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Public Celebrations Committee Meeting",
@@ -446,16 +349,20 @@
       }
     },
     {
-      "custom_id": "tr-19",
-      "type": "review",
+      "custom_id": "tr-13",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d0d3edfa761fca5ea75fa20f44c031cdaa0d919801b9d64d3f57f61dbccc11e0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 d0d3edfa761fca5ea75fa20f44c031cdaa0d919801b9d64d3f57f61dbccc11e0",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Veterans Memorial Committee Meeting",
@@ -465,6 +372,138 @@
       "doc": {
         "id": "filelist-12180",
         "sha256": "278c47c8e96233a0357e1f516c974beeb9baf3fd67d38f1e6108aadc120c70d5"
+      }
+    },
+    {
+      "custom_id": "tr-14",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "7085822161a239a2deaef3c7219d773105268e0464f8b66c88615f47ddb1f90f",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Committee on Aging Meeting",
+        "date": "2026-09-18",
+        "body": "Committee on Aging"
+      },
+      "doc": {
+        "id": "filelist-12171",
+        "sha256": "2f0e2acd0a8176c033a6627c53a8462936eb597913144de0f948b9890d1f67d2"
+      }
+    },
+    {
+      "custom_id": "tr-15",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "15c04cfa7e84132cfc72b7ac54e091e5d34101e376dd2c9cfa398edde9bf7a7b",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Pension Commission Meeting",
+        "date": "2026-09-17",
+        "body": "Pension Commission"
+      },
+      "doc": {
+        "id": "filelist-12165",
+        "sha256": "dc20da781278c263c5deb37b1bcc771411e795996b9f1d8bc5cb54f142ece71f"
+      }
+    },
+    {
+      "custom_id": "tr-16",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "43d191c265f7f5430a07d773d36f4cad64d1c12d98faf524e097d63bdcf17c80",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Economic Development Commission Meeting",
+        "date": "2026-09-14",
+        "body": "Economic Development Commission"
+      },
+      "doc": {
+        "id": "filelist-12169",
+        "sha256": "795ebac64f15bbbdad696a3a7d5f848e1d1ab7ac58234d3544d48c367b951cd4"
+      }
+    },
+    {
+      "custom_id": "tr-17",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1c07a2e2d44fbce33f9ef6dd0067d8e8a2c67d533cb438734f1b29ab02af6b7f",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Planning & Zoning Commission Meeting",
+        "date": "2026-09-14",
+        "body": "Planning & Zoning Commission"
+      },
+      "doc": {
+        "id": "filelist-12173",
+        "sha256": "56739786e8ef6584d696f6f565542c27ed128978a0ae708ab5e9340f41710b97"
+      }
+    },
+    {
+      "custom_id": "tr-18",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f17114dbf45ab70799fa3ac39ee3f62676386c9b73518979645b3062c46f658e",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Board of Assessment Appeals Meeting",
+        "date": "2026-09-10",
+        "body": "Board of Assessment Appeals"
+      },
+      "doc": {
+        "id": "filelist-12152",
+        "sha256": "11d75973b3e2fc592fd949b6f8ba0d83437350c03cf2c67dee5f3baf6d4de05b"
+      }
+    },
+    {
+      "custom_id": "tr-19",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f070683a8ac85dc50d85b018ab1bb62b4f6c6b4cd3575dc42d5cc7bb770b1048",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-09-10",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "filelist-12160",
+        "sha256": "cfed1e8ee3871adffcd52c4bcb788da216f350b11cde07cdb65cdcc263b590be"
       }
     }
   ]
