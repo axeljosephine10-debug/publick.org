@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0172Ln51AWyUVbFt6Leu3yPC",
-  "sent_at": "2026-12-08T23:37:51+00:00",
+  "id": "msgbatch_016TMmJgBxB6kxLmtHCqwtjT",
+  "sent_at": "2026-12-08T23:43:24+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,95 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "City Council Ordinance and Intergovernmental Relations Committee Meeting",
-        "date": "2026-12-08",
-        "body": "City Council Ordinance and Intergovernmental Relations Committee"
+      "source_hash": "639b7225abe5d9101e2ef65780f2f81218169e309685019f4e711f7f1c56163e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "2034-202612081821",
-        "sha256": "0923ec8a1cafed10a320a4009a34e3e68a41fd31d940a83cef8469fcf18c4f32",
-        "file": "2034-202612081821.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12082026-2034"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Budget and Finance Committee Meeting",
-        "date": "2026-12-09",
-        "body": "City Council Budget and Finance Committee"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 639b7225abe5d9101e2ef65780f2f81218169e309685019f4e711f7f1c56163e",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "2031-202612040927",
-        "sha256": "cbe929cb278c97124108103698e7df8c9fc9ab166359850257db244eff89d300",
-        "file": "2031-202612040927.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2031"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Commission on Disability",
-        "date": "2026-12-09",
-        "body": "Commission on Disability"
-      },
-      "doc": {
-        "id": "2032-202612070901",
-        "sha256": "a790a2af88a6af07392b8d397e676598b4505716024003df7a5d1745dc04a58a",
-        "file": "2032-202612070901.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2032"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Licensing Board Meeting",
-        "date": "2026-12-09",
-        "body": "Licensing Board"
-      },
-      "doc": {
-        "id": "2033-202612071714",
-        "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070",
-        "file": "2033-202612071714.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12092026-2033"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council Personnel and Administration Committee Meeting",
-        "date": "2026-12-10",
-        "body": "City Council Personnel and Administration Committee"
-      },
-      "doc": {
-        "id": "2028-202612021241",
-        "sha256": "4aaf2de669c5d8acec9b0ad0fe579f780ae017e2d4fb4be36ea086d2f071dc60",
-        "file": "2028-202612021241.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12102026-2028"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Lawrence Housing Authority [LHA] - Public Hearing",
         "date": "2027-01-12",
@@ -107,34 +33,137 @@
       },
       "doc": {
         "id": "2017-202611181808",
-        "sha256": "072a04d22c04b57a3edc39369cad69f1765de643d6706e793f792730d64f95e6",
-        "file": "2017-202611181808.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_01122027-2017"
+        "sha256": "072a04d22c04b57a3edc39369cad69f1765de643d6706e793f792730d64f95e6"
       }
     },
     {
-      "custom_id": "doc-6",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "37bf75f25337af7debcba2dc815d9b6159e8ef240813c5b554b182bd548bee14",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 37bf75f25337af7debcba2dc815d9b6159e8ef240813c5b554b182bd548bee14",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Personnel and Administration Committee Meeting",
+        "date": "2026-12-10",
+        "body": "City Council Personnel and Administration Committee"
+      },
+      "doc": {
+        "id": "2028-202612021241",
+        "sha256": "4aaf2de669c5d8acec9b0ad0fe579f780ae017e2d4fb4be36ea086d2f071dc60"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "855408429816c8632527e4da3eb0d36f4dad563e34f74a7138dd674cf72fdb84",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 855408429816c8632527e4da3eb0d36f4dad563e34f74a7138dd674cf72fdb84",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Budget and Finance Committee Meeting",
+        "date": "2026-12-09",
+        "body": "City Council Budget and Finance Committee"
+      },
+      "doc": {
+        "id": "2031-202612040927",
+        "sha256": "cbe929cb278c97124108103698e7df8c9fc9ab166359850257db244eff89d300"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "42081214c2b6f61a7375c031fae79737d52b34569260f5364915e172c3e47c19",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 42081214c2b6f61a7375c031fae79737d52b34569260f5364915e172c3e47c19",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Commission on Disability",
+        "date": "2026-12-09",
+        "body": "Commission on Disability"
+      },
+      "doc": {
+        "id": "2032-202612070901",
+        "sha256": "a790a2af88a6af07392b8d397e676598b4505716024003df7a5d1745dc04a58a"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "f7e30283e1cb02b28ba95e38ab76813c1793efff9bf5c96f19f6ee49ec73d31c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f7e30283e1cb02b28ba95e38ab76813c1793efff9bf5c96f19f6ee49ec73d31c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Licensing Board Meeting",
+        "date": "2026-12-09",
+        "body": "Licensing Board"
+      },
+      "doc": {
+        "id": "2033-202612071714",
+        "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "412d88ee1e86b938529e9e6fd5ed77482d7cd57fffd146a4a687b08064e02cc6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 412d88ee1e86b938529e9e6fd5ed77482d7cd57fffd146a4a687b08064e02cc6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Regular Meeting",
         "date": "2026-12-01",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "4ce93337668799514d3a68b4e43bcc56a05520f07e1ce11ecc48b6ed539dd989"
-          },
-          {
-            "sha256": "95cd50a57155c6bc6eeb7e453d586f2db23f9ebfc0920cd8cec1439c434805bb"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "youtube-nygs2niuYlM",
-        "sha256": "8b049abd91e188f62bc6c2b9423d04a494636be26f63abbd63a61cdbb82242e1",
-        "file": "youtube-nygs2niuYlM.txt",
-        "source_url": "https://www.youtube.com/watch?v=nygs2niuYlM"
+        "sha256": "8b049abd91e188f62bc6c2b9423d04a494636be26f63abbd63a61cdbb82242e1"
       }
     }
   ]
