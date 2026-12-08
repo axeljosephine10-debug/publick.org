@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017hZWqbXSh4y2tpjLz2JyqB",
-  "sent_at": "2026-12-08T05:47:11+00:00",
+  "id": "msgbatch_01HDS8MZDQoeg4j1Wyqc6yFK",
+  "sent_at": "2026-12-08T13:37:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,113 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "recording",
+      "version": 6,
       "older": false,
-      "source_hash": "2f58d6819c6d1f230540d34ffae9498d77e74d7ebcc987789f49f976ac026a4a",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+      "meeting": {
+        "title": "Business & Economic Development Committee",
+        "date": "2026-12-07",
+        "body": "City Council Business and Economic Development Committee",
+        "agendas": [
+          {
+            "sha256": "fc711a1b0d223c6d4047584c43d0bf9e3fba7622df972a85eb510c22a160b1e7"
+          }
+        ]
       },
+      "doc": {
+        "id": "youtube-gQgC5KASlEY",
+        "sha256": "a141946f8fc0a9dc11cd915e6dfeed2f798238091840ecf58c0429470eec031a",
+        "file": "youtube-gQgC5KASlEY.txt",
+        "source_url": "https://www.youtube.com/watch?v=gQgC5KASlEY"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
       "meeting": {
         "title": "Finance Committee",
         "date": "2026-12-07",
-        "body": "City Council Finance Committee"
+        "body": "City Council Finance Committee",
+        "agendas": [
+          {
+            "sha256": "99a9c9e04e1af2af8852b315e68ec55af7dc533cef3c94ff3f0c6a5694659dbf"
+          }
+        ]
       },
       "doc": {
         "id": "youtube-d0_7KmLcmro",
-        "sha256": "bec632f0a93e81b1812540d463509e5dd34c2d12ea64debd3a80fd57c4608c20"
+        "sha256": "bec632f0a93e81b1812540d463509e5dd34c2d12ea64debd3a80fd57c4608c20",
+        "file": "youtube-d0_7KmLcmro.txt",
+        "source_url": "https://www.youtube.com/watch?v=d0_7KmLcmro"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Infrastructure Committee",
+        "date": "2026-12-07",
+        "body": "City Council Infrastructure Committee",
+        "agendas": [
+          {
+            "sha256": "b60e07dc573842444262defd69a088df0cc9c306c85d33a86272b754fc641bdb"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-E1k0adml0-0",
+        "sha256": "7c806d49e04ba9b0e62517f497c583f911544b155832f3cafbe8f529c0363fee",
+        "file": "youtube-E1k0adml0-0.txt",
+        "source_url": "https://www.youtube.com/watch?v=E1k0adml0-0"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board",
+        "date": "2026-12-01",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "82ee6374c67f7d778ffbfee75b1df7b7ad18720f8b8e6590c498b4e3be3033aa"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-vtKFh7R5Wvc",
+        "sha256": "35a500201cd7eb812afbc3d018c627129875d318e81595fc83ed62a2c79f5b6e",
+        "file": "youtube-vtKFh7R5Wvc.txt",
+        "source_url": "https://www.youtube.com/watch?v=vtKFh7R5Wvc"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Advisory Committee on Homelessness",
+        "date": "2026-11-24",
+        "body": "Advisory Committee on Homelessness",
+        "agendas": [
+          {
+            "sha256": "ea14d901433819c37d539fb3510a217644130c6e6845b271f17c7070b1bdacae"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-h1G7YdshHUQ",
+        "sha256": "04e3d8b4d32f905a2a8880549127f6d9dc37bff296d7d3adfa07eb4e80eedebe",
+        "file": "youtube-h1G7YdshHUQ.txt",
+        "source_url": "https://www.youtube.com/watch?v=h1G7YdshHUQ"
       }
     }
   ]
