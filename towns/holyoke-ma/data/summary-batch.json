@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MDiX2x2TqEwPg38weTdMYr",
-  "sent_at": "2026-12-08T02:36:50+00:00",
+  "id": "msgbatch_01ToGhd58hrhAaArZ28CEwz8",
+  "sent_at": "2026-12-08T05:43:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,50 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
       "older": false,
-      "source_hash": "770fd44a9dc3a09793cdacb67db6684be66095d46b20807035167296df83f125",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-10",
-        "body": "Conservation Commission"
+        "title": "Planning Board Meeting",
+        "date": "2026-12-01",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "c30f197a4e07c048613bfd8ebd101b3cf57befede17de796a8cfc712bfa66014"
+          }
+        ]
       },
       "doc": {
-        "id": "proudcity-46080-819a9e08",
-        "sha256": "819a9e081de81c7e7eaf3dc284653c7be8146c548c0f02a260c2c9bb41c6fd32"
+        "id": "youtube-NWR_H0152Us",
+        "sha256": "8e71e2dc0d3e39b517dc85f31aa02a7b155b327dc88047743a80ded43d4776bc",
+        "file": "youtube-NWR_H0152Us.txt",
+        "source_url": "https://www.youtube.com/watch?v=NWR_H0152Us"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "City Council Ordinance Committee Meeting",
+        "date": "2026-11-30",
+        "body": "City Council Ordinance Committee",
+        "agendas": [
+          {
+            "sha256": "2b504e1836ce524c5bc1fac3762163cc2d7bee10825166c26d1d70f03ad96b8d"
+          },
+          {
+            "sha256": "d60d30f914b42e813812334bedf21a18efacd7ca720f950db1d9f3c8c2ed50c3"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-n6DSVaV3oQ8",
+        "sha256": "38e7d303566b57f18e2fe365b634001051d25d969152fde6eaf787ab61ab3d3d",
+        "file": "youtube-n6DSVaV3oQ8.txt",
+        "source_url": "https://www.youtube.com/watch?v=n6DSVaV3oQ8"
       }
     }
   ]

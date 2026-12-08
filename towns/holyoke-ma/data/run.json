@@ -1,8 +1,8 @@
 {
   "town": "holyoke",
   "folder": "holyoke-ma",
-  "started_at": "2026-12-08T02:08:25+00:00",
-  "finished_at": "2026-12-08T02:10:24+00:00",
+  "started_at": "2026-12-08T05:43:45+00:00",
+  "finished_at": "2026-12-08T05:44:52+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 43.9
+      "seconds": 17.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 15.4
+      "seconds": 11.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 54.1
+      "seconds": 35.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.3
+      "seconds": 2.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "holyoke",
-    "sources": "all",
-    "started_at": "2026-12-08T02:08:25+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-08T05:43:45+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -127,7 +127,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.9,
+        "seconds": 2.7,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.3,
+        "seconds": 11.0,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -178,8 +178,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "yearly"
+        "seconds": 0,
+        "cadence": "yearly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -222,7 +223,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -230,7 +231,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -247,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -255,32 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 8.0,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 1.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       }
     ]
@@ -290,7 +266,7 @@
     {
       "label": "Meetings (city website)",
       "file": "meetings/proudcity_status.json",
-      "updated_at": "2026-12-07T21:08:26-05:00",
+      "updated_at": "2026-12-08T00:43:46-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -395,8 +371,8 @@
   "ok": true,
   "last_good_at": null,
   "full_fetch_at": "2026-12-08T02:10:24+00:00",
-  "data_bytes": 4656382,
-  "data_bytes_added": 980546,
+  "data_bytes": 4668535,
+  "data_bytes_added": 975029,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
@@ -411,8 +387,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 193,
-    "ok": 176,
+    "summaries": 195,
+    "ok": 178,
     "failed": 13,
     "weak": 4,
     "unchecked": 0,
@@ -422,18 +398,18 @@
     "vote_counts_left_out": 40
   },
   "recordings": {
-    "since": "2026-11-30",
-    "until": "2026-12-06",
+    "since": "2026-12-01",
+    "until": "2026-12-07",
     "held": 2,
     "next_day": 0,
     "steps": {
       "summarized": 1,
       "minutes": 0,
-      "transcribed": 0,
+      "transcribed": 1,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
@@ -441,7 +417,8 @@
       {
         "date": "2026-12-01",
         "board": "Planning Board",
-        "step": "not_found"
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
   },
@@ -497,8 +474,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-08",
-    "until": "2026-12-06",
+    "since": "2026-10-09",
+    "until": "2026-12-07",
     "held": 70,
     "with_agenda": 70,
     "share": 1.0,
@@ -512,10 +489,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T12:24:22-05:00",
+    "at": "2026-12-08T00:24:32-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-07T00:24:10-05:00"
+    "transcribed": 2,
+    "last_transcribed_at": "2026-12-08T00:24:32-05:00"
   },
   "officials": {
     "checked_at": "2026-12-02T04:11:55-05:00",
@@ -523,11 +500,11 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 20,
+    "agendas": 22,
     "given": 122,
     "taken_away": 32,
     "grouped": 3,
-    "counted": 19,
+    "counted": 20,
     "one_action": 0,
     "shown": {
       "vote": 54,
@@ -560,7 +537,5 @@
       }
     }
   },
-  "count_errors": null,
-  "published_at": "2026-12-08T02:38:06+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
