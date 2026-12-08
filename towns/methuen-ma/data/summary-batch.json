@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_016U3Muc5XPtVqwfn3i6eHKq",
-  "sent_at": "2026-12-08T02:14:30+00:00",
+  "id": "msgbatch_013DALTu3Re4gfntNsBMKw9w",
+  "sent_at": "2026-12-08T02:21:50+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "5d3a10f251cfb1cfee147a71033fe57a440e765297f9c465acedeadfb803a1a3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Community Development Board Meeting",
         "date": "2026-12-09",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "1197",
-        "sha256": "097b1b6b91dccb422600c6cd70fc2a0c55b3e794b0076a0b7ca13a37b5f4ab99",
-        "file": "1197.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12092026-1197"
+        "sha256": "097b1b6b91dccb422600c6cd70fc2a0c55b3e794b0076a0b7ca13a37b5f4ab99"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "e25c195079f14ae87a31cd843eed85e190a158af980bdc10d246d99703b9b8c1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Community Development Board Public Hearing",
         "date": "2026-12-09",
@@ -39,9 +51,7 @@
       },
       "doc": {
         "id": "1198",
-        "sha256": "187cffcf73ba0883b4c45b545466499c4251e02b68fa5a840199c787ee8d71a7",
-        "file": "1198.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Agenda/_12092026-1198"
+        "sha256": "187cffcf73ba0883b4c45b545466499c4251e02b68fa5a840199c787ee8d71a7"
       }
     }
   ]
