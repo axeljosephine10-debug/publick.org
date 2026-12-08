@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0113kYQHbHK1mVFD2TuvYc7G",
-  "sent_at": "2026-12-08T23:50:10+00:00",
+  "id": "msgbatch_01F1C3sPtDr2skdDLGBqUUrd",
+  "sent_at": "2026-12-08T23:53:37+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,19 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "eee55fb052fbb806bfa0dae154f9db2f4478f03c9c9dd6c3f673a5c30328cfed",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c eee55fb052fbb806bfa0dae154f9db2f4478f03c9c9dd6c3f673a5c30328cfed",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "City Council Caucus",
@@ -34,15 +38,19 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "26ab1637d160f4525c1d91ccacc1df232cd51aa24c789e4114879ce7ce5763bb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 26ab1637d160f4525c1d91ccacc1df232cd51aa24c789e4114879ce7ce5763bb",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Confirmation of Appointments and Personnel Matters Committee",
@@ -60,37 +68,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "aa7e6abb562901e97edd10b57ed54e8cd736f00f1e8b074f9146576ed268e8c6",
+      "source_hash": "e928ed110ea10ab826ce3f2df506a6360d8c09131570b063e8839f31c2f511bc",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee",
-        "date": "2026-12-08",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "legistar-4118-agenda-20261202121212",
-        "sha256": "c932d75fcfff43787df4d3c55a9ee5028cebcca63d6cb3d59a346248c025850e"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e928ed110ea10ab826ce3f2df506a6360d8c09131570b063e8839f31c2f511bc",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e928ed110ea10ab826ce3f2df506a6360d8c09131570b063e8839f31c2f511bc",
-        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -103,68 +85,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "c367a2d21a04d7c08c8465576ce3d0ad206720f953a62ce4ff351a3d6ab872fd",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c c367a2d21a04d7c08c8465576ce3d0ad206720f953a62ce4ff351a3d6ab872fd",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "City Council",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "legistar-4085-minutes-20261130165214",
-        "sha256": "71582a8593e24ff16d94c21d70036ec87c481e69e7c8fbe68e19c0efe44d3ea0"
-      }
-    },
-    {
-      "custom_id": "tr-5",
+      "custom_id": "tr-3",
       "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a8e47b8e66c7f54163eebb2be402161c30eedafe579b31b4cbcf6aefb866415d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-16",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "meetingdocs-202611131535-34932069",
-        "sha256": "3493206955f7e20fdc5355b706eac5aadc0c4a378eeb5d57d4d0ec2d6858954a"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "37ffd33607a063e1644d65c9a8d89d615c05e4cfba08d31bf09e3cda8bc1f801",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 37ffd33607a063e1644d65c9a8d89d615c05e4cfba08d31bf09e3cda8bc1f801",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -177,42 +107,20 @@
       }
     },
     {
-      "custom_id": "tr-7",
+      "custom_id": "tr-4",
       "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "26f3748f054d8fed87219f41d32033f7995e6c58f21ec83891e2d1b6c47cf968",
+      "source_hash": "0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 26f3748f054d8fed87219f41d32033f7995e6c58f21ec83891e2d1b6c47cf968",
+        "key": "7 7f8b3bb0bfba9e5c 0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
         "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-09-28",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "meetingdocs-202612031109-2f106bb8",
-        "sha256": "2f106bb8be74bc04aa8eb0c13764bc9f6068cb8ccfe4610360870bd64ddb164d"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "0ff569d70fd502b7fafcca58f74a4f53284c2c1ef8998c9eaf3aa1d4c61564f2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
