@@ -11,10 +11,16 @@
   "source_sha256": "865e28f7f9ea4df3f4f6be42cd15ca1da402177ea66400ec75caaef114ac2381",
   "source_hash": "00d8d45f66aea60152e0deba7be6337b36ac013907c10b819fc1753652ead32d",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: Se omite \"incremento\": \"exenciones de incremento de impuestos\" pasó a \"exención de impuestos\", lo que cambia el significado. Además, el original está en plural (exenciones).",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:44:24-05:00"
+  "generated_at": "2026-12-08T18:50:42-05:00",
+  "reviewed": [
+    "2eb8eeda6e5086fe",
+    "3a2d39d04a9be2fe",
+    "d79877d49d229580",
+    "d94a6b8788bbd986"
+  ]
 }
