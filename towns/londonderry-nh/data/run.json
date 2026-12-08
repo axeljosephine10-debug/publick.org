@@ -1,46 +1,46 @@
 {
   "town": "londonderry",
   "folder": "londonderry-nh",
-  "started_at": "2026-12-08T09:35:56+00:00",
-  "finished_at": "2026-12-08T09:37:44+00:00",
-  "engine": "v1.123.0",
+  "started_at": "2026-12-08T13:36:39+00:00",
+  "finished_at": "2026-12-08T13:38:52+00:00",
+  "engine": "v1.123.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 58.4
+      "seconds": 59.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 11.7
+      "seconds": 8.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 41.5
+      "seconds": 30.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.0
+      "seconds": 33.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "londonderry",
     "sources": "meetings",
-    "started_at": "2026-12-08T09:35:57+00:00",
+    "started_at": "2026-12-08T13:36:40+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 40.9,
+        "seconds": 40.8,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.5,
+        "seconds": 14.3,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.4,
         "cadence": "continuous"
       },
       {
@@ -224,7 +224,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -249,7 +249,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -257,17 +257,17 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       }
     ]
   },
-  "stale": false,
+  "stale": true,
   "sources": [
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-08T04:35:57-05:00",
+      "updated_at": "2026-12-08T08:36:40-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -347,9 +347,11 @@
       "file": "summaries",
       "updated_at": null,
       "max_days": 2,
-      "stale": false,
-      "waiting": [],
-      "waiting_count": 0
+      "stale": true,
+      "waiting": [
+        "recording for Planning Board, 2026-12-02"
+      ],
+      "waiting_count": 1
     }
   ],
   "failing": [],
@@ -358,8 +360,8 @@
   "ok": true,
   "last_good_at": "2026-12-08T12:29:33+00:00",
   "full_fetch_at": "2026-12-08T02:13:37+00:00",
-  "data_bytes": 1857683,
-  "data_bytes_added": 5396,
+  "data_bytes": 1862777,
+  "data_bytes_added": 2007,
   "activity": {
     "boards": 33,
     "meetings_by_date": {
@@ -374,37 +376,38 @@
     }
   },
   "fact_checks": {
-    "summaries": 102,
-    "ok": 87,
-    "failed": 12,
+    "summaries": 103,
+    "ok": 89,
+    "failed": 11,
     "weak": 3,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 12,
-    "entries_not_shown": 11,
+    "held_back": 11,
+    "entries_not_shown": 10,
     "vote_counts_left_out": 3
   },
   "recordings": {
     "since": "2026-12-01",
     "until": "2026-12-07",
     "held": 2,
-    "next_day": 0,
+    "next_day": 1,
     "steps": {
       "summarized": 1,
       "minutes": 0,
-      "transcribed": 0,
+      "transcribed": 1,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
     "misses": [
       {
-        "date": "2026-12-07",
-        "board": "Town Council",
-        "step": "not_found"
+        "date": "2026-12-02",
+        "board": "Planning Board",
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
   },
@@ -414,15 +417,15 @@
     "governing_body": "Town Council",
     "all": {
       "held": 24,
-      "found": 9
+      "found": 10
     },
     "governing": {
       "held": 4,
-      "found": 1
+      "found": 2
     },
     "main": {
       "held": 6,
-      "found": 3
+      "found": 4
     }
   },
   "documents": {
@@ -459,10 +462,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T04:27:40-05:00",
+    "at": "2026-12-08T08:25:29-05:00",
     "refused": 0,
     "transcribed": 1,
-    "last_transcribed_at": "2026-12-08T04:27:40-05:00"
+    "last_transcribed_at": "2026-12-08T08:25:29-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T21:12:40-05:00",
@@ -508,7 +511,7 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-08T12:29:33+00:00",
-  "published_engine": "v1.123.1"
+  "problems_since": {
+    "summaries|summaries_waiting": "2026-12-08T13:38:52+00:00"
+  }
 }
