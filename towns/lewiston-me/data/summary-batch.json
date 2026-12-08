@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011QJ7up656ibQoxoK3EeSZk",
-  "sent_at": "2026-12-08T02:10:26+00:00",
+  "id": "msgbatch_01EXC3SrWCGB8vephzy42389",
+  "sent_at": "2026-12-08T02:14:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "8ecc3424e08615e6740149b6f3636556e505f60afc5e148d8569e6b893dac0bd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee",
         "date": "2026-12-07",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "1i-VOCJiGIjdWselD1BwBHm0MZTZ8Xbf4",
-        "sha256": "56c1028e1bfa0d0142a863004beac9885964d4065d05ed74739c3bc32c4f37d7",
-        "file": "1i-VOCJiGIjdWselD1BwBHm0MZTZ8Xbf4.pdf",
-        "source_url": "https://drive.google.com/file/d/1i-VOCJiGIjdWselD1BwBHm0MZTZ8Xbf4/view"
+        "sha256": "56c1028e1bfa0d0142a863004beac9885964d4065d05ed74739c3bc32c4f37d7"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "0237eea1931533e8c701b022a83f8e15cd3e6dd867be7e09b9587d5f2c974948",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee",
         "date": "2026-11-16",
@@ -39,9 +51,7 @@
       },
       "doc": {
         "id": "1ohmhQ3q22fLeJbKA2NlBNnXm0KjW7iJO",
-        "sha256": "50b77944651521cc14dddf30031f0e39a5ad3bae20e3ff0cd1a9422c8931a40f",
-        "file": "1ohmhQ3q22fLeJbKA2NlBNnXm0KjW7iJO.pdf",
-        "source_url": "https://drive.google.com/file/d/1ohmhQ3q22fLeJbKA2NlBNnXm0KjW7iJO/view"
+        "sha256": "50b77944651521cc14dddf30031f0e39a5ad3bae20e3ff0cd1a9422c8931a40f"
       }
     }
   ]
