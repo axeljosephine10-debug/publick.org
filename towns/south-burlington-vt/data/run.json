@@ -1,8 +1,8 @@
 {
   "town": "south-burlington",
   "folder": "south-burlington-vt",
-  "started_at": "2026-12-07T09:07:20+00:00",
-  "finished_at": "2026-12-07T09:09:16+00:00",
+  "started_at": "2026-12-08T02:08:24+00:00",
+  "finished_at": "2026-12-08T02:10:14+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 69.8
+      "seconds": 68.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.8
+      "seconds": 8.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.3
+      "seconds": 29.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 2.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "south-burlington",
     "sources": "all",
-    "started_at": "2026-12-07T09:07:20+00:00",
+    "started_at": "2026-12-08T02:08:24+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 60.7,
+        "seconds": 55.8,
         "cadence": "continuous"
       },
       {
@@ -82,7 +82,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 1.0,
         "cadence": "continuous"
       },
       {
@@ -162,7 +162,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.0,
+        "seconds": 7.4,
         "cadence": "continuous"
       },
       {
@@ -170,7 +170,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -189,7 +189,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -214,16 +214,15 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -231,7 +230,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -248,7 +247,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -256,7 +255,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -293,14 +292,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:07:20-05:00",
+      "updated_at": "2026-12-07T21:08:25-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-07T04:08:21-05:00",
+      "updated_at": "2026-12-07T21:09:21-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -389,19 +388,19 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:31:47+00:00",
-  "full_fetch_at": "2026-12-07T09:09:16+00:00",
-  "data_bytes": 2139893,
-  "data_bytes_added": 13477,
+  "last_good_at": "2026-12-08T02:10:14+00:00",
+  "full_fetch_at": "2026-12-08T02:10:14+00:00",
+  "data_bytes": 2139934,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 25,
     "meetings_by_date": {
-      "2026-12-07": 1,
       "2026-12-08": 2,
       "2026-12-09": 2,
       "2026-12-14": 1,
       "2026-12-15": 2,
-      "2026-12-16": 4
+      "2026-12-16": 4,
+      "2026-12-21": 1
     }
   },
   "fact_checks": {
@@ -434,9 +433,9 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
-    "held": 68,
+    "since": "2026-09-09",
+    "until": "2026-12-07",
+    "held": 65,
     "boards": 22,
     "counts": {
       "no_documents": 1,
@@ -493,7 +492,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T02:26:26-05:00",
+    "at": "2026-12-07T12:38:27-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-03T12:30:35-05:00"
@@ -538,7 +537,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:31:47+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
