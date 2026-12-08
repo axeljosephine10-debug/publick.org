@@ -11,10 +11,15 @@
   "source_sha256": "b5b01aea7e1816ee1eeef07c73a55db881ebc663c60a714b2a89415d0dfe1e17",
   "source_hash": "9776fdfa8d446d192d1a1dabb79aae1cb70297211974aecb50d9567a8010e167",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"Housing Trust Fund\" se tradujo como \"Fondo de Vivienda\", lo que omite la palabra \"Trust\" (fondo fiduciario). Es el nombre de un fondo y se pierde parte del nombre.; short_headline: Se omitió \"para propietarios\" (homeowner), por lo que \"programas\" queda sin aclarar y cambia el significado. Además, \"Fondo de Vivienda\" omite \"Trust\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "f0d471d0fa31d5b9",
-  "generated_at": "2026-12-08T18:44:35-05:00"
+  "generated_at": "2026-12-08T18:52:04-05:00",
+  "reviewed": [
+    "401f205d69a808a3",
+    "6a4bfbfef564380c",
+    "fdf592ae122d21bb"
+  ]
 }
