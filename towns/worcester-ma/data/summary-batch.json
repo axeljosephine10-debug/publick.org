@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Gz43MrDWwTBNThFqiDzURB",
-  "sent_at": "2026-12-08T02:18:35+00:00",
+  "id": "msgbatch_019LNJf1r7mmfavZTuoeucUc",
+  "sent_at": "2026-12-08T02:28:12+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "37c4aca095f3f8aefd13b396230be7cffe3713db604767400ef1065f4f071c67",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Public Schools Standing Committee on Teaching, Learning and Student Success",
         "date": "2026-12-09",
@@ -22,9 +29,7 @@
       },
       "doc": {
         "id": "primegov-22888-20261207140503",
-        "sha256": "91738cdac3863cae8d8198fbf1ac9cf65bb6afc4e0f4f35d25c7f8caaddfb42f",
-        "file": "primegov-22888-20261207140503.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77848&compileOutputType=1"
+        "sha256": "91738cdac3863cae8d8198fbf1ac9cf65bb6afc4e0f4f35d25c7f8caaddfb42f"
       }
     }
   ]
