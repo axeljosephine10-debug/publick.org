@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01JpetjUQeS7LuxWextyHbQJ",
-  "sent_at": "2026-12-08T02:28:38+00:00",
+  "id": "msgbatch_01EbPZZuruBeTPMDxhxfjmUN",
+  "sent_at": "2026-12-08T02:38:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "132350540ccaf3bdb0c5bd6336a606d601f3f831145b2f93c9f7dd8f6cf901c3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Assessors Meeting 12-03-2026",
         "date": "2026-12-03",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "agendacenter-8545",
-        "sha256": "3f691eecf287f799dbeaa3956e772534fdda5368e109de379afc4a278ade0497",
-        "file": "agendacenter-8545.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_12032026-8545"
+        "sha256": "3f691eecf287f799dbeaa3956e772534fdda5368e109de379afc4a278ade0497"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "d2561ab9387b65329f7407eb13e479ef26512d4f07b8d8095b4fece6c42dd274",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Historical Commission meeting",
         "date": "2026-12-02",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "agendacenter-8530",
-        "sha256": "fb9411c71fca7f3e346bd7fd45a4103cc3f9869513eb617ecbe0fd378c94a63f",
-        "file": "agendacenter-8530.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_12022026-8530"
+        "sha256": "fb9411c71fca7f3e346bd7fd45a4103cc3f9869513eb617ecbe0fd378c94a63f"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "7e7442eff17c523b3b9160288ac55a9c8bf8f102d3e37db16968ea103229eb54",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Board of Health Meeting 11/10/2026",
         "date": "2026-11-10",
@@ -56,9 +73,7 @@
       },
       "doc": {
         "id": "agendacenter-8492",
-        "sha256": "392bc8b9319d880bddee61276c3ba9d389e3218797cb01131c9ef642020f7401",
-        "file": "agendacenter-8492.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11102026-8492"
+        "sha256": "392bc8b9319d880bddee61276c3ba9d389e3218797cb01131c9ef642020f7401"
       }
     }
   ]
