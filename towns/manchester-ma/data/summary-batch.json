@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_014v3xAmtNtytroaau8s5kf5",
-  "sent_at": "2026-12-08T17:48:09+00:00",
+  "id": "msgbatch_01JiJ8MWiu8Y19UbSSm6qPRz",
+  "sent_at": "2026-12-08T17:51:01+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "6cfd7697731e61d54fc0c03e5a013829f217870f8976b5537c4010db3fc91a4d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6cfd7697731e61d54fc0c03e5a013829f217870f8976b5537c4010db3fc91a4d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Affordable Housing Trust",
         "date": "2026-12-15",
@@ -22,16 +33,25 @@
       },
       "doc": {
         "id": "4814-202612081125",
-        "sha256": "9c7698cb2b5b3bd989329a4af96246e93cbbed822dcc6872306eb929a5e4f82d",
-        "file": "4814-202612081125.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12152026-4814"
+        "sha256": "9c7698cb2b5b3bd989329a4af96246e93cbbed822dcc6872306eb929a5e4f82d"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "fc97aa3522ad8ec86ec6c79ad95d1c66031860df64084eb75362458657f0a2fe",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c fc97aa3522ad8ec86ec6c79ad95d1c66031860df64084eb75362458657f0a2fe",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-12-15",
@@ -39,38 +59,51 @@
       },
       "doc": {
         "id": "4815-202612081150",
-        "sha256": "e25b91cd6630acf9d7c77218903ea2640a7e40825d7ff6c6947440886024024e",
-        "file": "4815-202612081150.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12152026-4815"
+        "sha256": "e25b91cd6630acf9d7c77218903ea2640a7e40825d7ff6c6947440886024024e"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "a6c29c52bfe8ab456a7ad19ca2d2f89f195c175d691aee2161f8dac6cb4b2288",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a6c29c52bfe8ab456a7ad19ca2d2f89f195c175d691aee2161f8dac6cb4b2288",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-12-07",
-        "body": "Select Board",
-        "agendas": [
-          {
-            "sha256": "62f3ca8c01c43c14864f5c8e0e2d4b7bac1d663cf563d3c4dd65a0a543552235"
-          }
-        ]
+        "body": "Select Board"
       },
       "doc": {
         "id": "youtube-bq5Tab7ME3U",
-        "sha256": "f24c16529b01547d6053f952710edf6198ed02229ff71dc1b04544810e933b4b",
-        "file": "youtube-bq5Tab7ME3U.txt",
-        "source_url": "https://www.youtube.com/watch?v=bq5Tab7ME3U"
+        "sha256": "f24c16529b01547d6053f952710edf6198ed02229ff71dc1b04544810e933b4b"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "3226971db1d8420424729243d26f7255d6d2301361e68538758d60dc1ca10b34",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 3226971db1d8420424729243d26f7255d6d2301361e68538758d60dc1ca10b34",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-11-23",
@@ -78,119 +111,7 @@
       },
       "doc": {
         "id": "agendacenter-4800",
-        "sha256": "c7115d95889dc103a90faf569011506dba9f4cf2c43e6bc28b44f077cc968902",
-        "file": "agendacenter-4800.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_11232026-4800"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "d075e04ba1da1e25e74b520f4cabf8deda98d4837f6182b4f0822fb616fadb70",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-01",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "youtube-O_mQvC3rifU",
-        "sha256": "c9c166046d51c3b979e5c6bc2c7dfe40142b43c91f0c32302f9b96069c3bf58a"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "5480b729b5febddc7f51a985e462fd209f771bf7cfa0b5de2ffec7cb2b8e3145",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-11-24",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "youtube-ZJeaqy7-9xs",
-        "sha256": "c9f3672426e673ecbd5e223b8471929b11a22b4aac3d53aa76c4618eb15f393c"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "527103d24186b49a92b37c4ec6878874a2228f60430829d159d9f938c0654085",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Town Meeting",
-        "date": "2026-11-16",
-        "body": "Town Meeting"
-      },
-      "doc": {
-        "id": "youtube--0rh0VR8pUE",
-        "sha256": "943815d98fa018ad42883fa1414bbfef026d4cd925b0b4b8d8b64762b01c321c"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "3dd1251abb1968b5e01f52cf18abb843d427d930c1e07a5d6c81e7bde2ad3c39",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee",
-        "date": "2026-11-12",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "youtube-Y-pFhWqnD2M",
-        "sha256": "c91eccf91acc984c8565be03c7b29e6d3e9b8c0cb7437603cce832359a30f734"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "2c1d7c1f4a8ff19d95c6461c5cee97889465ec70b81c5db6206eba3fd783554f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-11-09",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "youtube-32YTwoVohhI",
-        "sha256": "6ddc54b074912d8b2f0a3cb95aa8068c381546fa54fee5f95a7bb11c7dec3cc3"
+        "sha256": "c7115d95889dc103a90faf569011506dba9f4cf2c43e6bc28b44f077cc968902"
       }
     }
   ]
