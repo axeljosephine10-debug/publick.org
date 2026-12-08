@@ -25,12 +25,12 @@
    "generated_at": "2026-10-12T13:21:30-04:00"
   },
   "Chosen by the City Council from among its members. Chairs the City Council and the School Committee. The city's manager, appointed by the council, runs its departments.": {
-   "text": "Elegido por el Concejo Municipal entre sus propios miembros. Preside el Concejo Municipal y el Comité Escolar. El administrador de la ciudad, nombrado por el concejo, dirige sus departamentos.",
-   "check": "review: Gender added: \"Elegido\" is masculine, but the English gives no gender for the person chosen. It should be neutral, for example \"Elegido por el Concejo Municipal entre sus miembros\" rephrased as \"Se elige entre los miembros del Concejo Municipal\".",
-   "model": "claude-sonnet-5-5",
+   "text": "Elección hecha por el Concejo Municipal de entre sus integrantes. La alcaldía preside el Concejo Municipal y el Comité Escolar. El concejo nombra a la gerencia municipal, que dirige los departamentos de la ciudad.",
+   "check": "review: The English describes the person who is \"chosen by the City Council from among its members\" and \"chairs the City Council and the School Committee\". The Spanish says \"La alcaldía preside\", which adds the role of mayor. The English never says mayor and doesn't give a role title. It also uses the feminine \"la\" with the office. The source gives no title, so the added \"alcaldía\" is a mistranslation or addition of a role.",
+   "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 2,
-   "generated_at": "2026-10-12T13:23:27-04:00"
+   "attempts": 1,
+   "generated_at": "2026-12-08T12:47:24-05:00"
   },
   "City Council Auditor/Clerk Oversight and Personnel Subcommittee": {
    "text": "Subcomité del Concejo Municipal de Supervisión del Auditor/Secretario y del Personal",
@@ -417,6 +417,10 @@
   {
    "generated_at": "2026-11-10T08:44:03-05:00",
    "texts": 6
+  },
+  {
+   "generated_at": "2026-12-08T12:47:24-05:00",
+   "texts": 1
   }
  ]
 }
