@@ -22,10 +22,25 @@
   "source_sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070",
   "source_hash": "f7e30283e1cb02b28ba95e38ab76813c1793efff9bf5c96f19f6ee49ec73d31c",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 4: \"Common VIC License\" is left in English. A common victualler license is a restaurant/food service license, so it should be translated (e.g., licencia de establecimiento de comidas) rather than left as English words.; items 6: \"Zoning Board\" is translated as \"Junta de Zonificación\", but the glossary term is Junta de Apelaciones de Zonificación (ZBA). The ZBA is an appeals board, so the name is changed.; short_headline: \"Liquor license requests\" became \"Solicitudes de licor\", dropping the word \"licencia\", so it reads as requests for liquor rather than for licenses.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:46:51-05:00"
+  "generated_at": "2026-12-08T18:56:10-05:00",
+  "reviewed": [
+    "08e7f0f450947f85",
+    "24c3ff91f5e44d89",
+    "4bb5c100c82402cd",
+    "50f767b94cd0983b",
+    "51110d2c137af42a",
+    "5cf77d7bb7203d38",
+    "84f4672ee934ebd0",
+    "99e5582feed51aef",
+    "ab0ec96606782daa",
+    "cf16556cd05617f8",
+    "cf9eed337e407315",
+    "dc95ce3b651f15be",
+    "f362d2961ef9ab26"
+  ]
 }
