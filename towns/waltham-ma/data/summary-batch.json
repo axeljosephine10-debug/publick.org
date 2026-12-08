@@ -1,0 +1,48 @@
+{
+  "id": "msgbatch_01BNfjz9dd1JZJGcaaic19qk",
+  "sent_at": "2026-12-08T02:13:56+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Waltham Historical Commission Meeting",
+        "date": "2026-12-14",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "792",
+        "sha256": "6f709839e8f519df8e820f76ccb49013b40c19c4a04e8ed85c4e9619a9e6bfd7",
+        "file": "792.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12142026-792"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Board of Survey & Planning Meeting",
+        "date": "2026-11-04",
+        "body": "Board of Survey and Planning"
+      },
+      "doc": {
+        "id": "agendacenter-766",
+        "sha256": "5dab5ae7e45945bfca61f8042305c90be8b5ee0bbe7a249c8d827a1a04215dc0",
+        "file": "agendacenter-766.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Minutes/_11042026-766"
+      }
+    }
+  ]
+}
