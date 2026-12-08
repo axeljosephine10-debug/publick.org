@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01N9aYDYgimdtQUErMpxYjzW",
-  "sent_at": "2026-12-08T17:55:46+00:00",
+  "id": "msgbatch_017AzdQfh1z6R1gSt3MD5JHw",
+  "sent_at": "2026-12-08T17:58:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,81 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "9d695f543782724321c31ebfc509a90094d866d5e0077a406aa92eb89cd33456",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 9d695f543782724321c31ebfc509a90094d866d5e0077a406aa92eb89cd33456",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-07",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "d5dfb94d4c72b4a4699ca2882d2d81c9c68c8b21ae7d87c549935c7594eafb19"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "youtube-bJHxUNo5v6Q",
-        "sha256": "8bbcfcb896fa8d9d36074a0035bcb8fcb343c08606368044c42c48b0e97b109f",
-        "file": "youtube-bJHxUNo5v6Q.txt",
-        "source_url": "https://www.youtube.com/watch?v=bJHxUNo5v6Q"
+        "sha256": "8bbcfcb896fa8d9d36074a0035bcb8fcb343c08606368044c42c48b0e97b109f"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "7161ef7dec53ff6b4ee18bbcece1795c5b4dbb7d95862ded61a35483334f48c2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 7161ef7dec53ff6b4ee18bbcece1795c5b4dbb7d95862ded61a35483334f48c2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Board Meeting",
         "date": "2026-12-02",
-        "body": "School Board",
-        "agendas": [
-          {
-            "sha256": "0e51495ca69ea37eb5987972bd095a75deeb48b4dbe81c6c40cfd1d8335478b8"
-          }
-        ]
+        "body": "School Board"
       },
       "doc": {
         "id": "youtube-daVTD9ZUqrk",
-        "sha256": "284dea2ec7d94f89deac418c94c1e51eda5949057201d50a6f782bba53a9f837",
-        "file": "youtube-daVTD9ZUqrk.txt",
-        "source_url": "https://www.youtube.com/watch?v=daVTD9ZUqrk"
+        "sha256": "284dea2ec7d94f89deac418c94c1e51eda5949057201d50a6f782bba53a9f837"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "af78f653e81c9a8afbf81937179ad99cb1b21a717a1a86772c2c422a912cd9ea",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 af78f653e81c9a8afbf81937179ad99cb1b21a717a1a86772c2c422a912cd9ea",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Development Review Board Meeting",
         "date": "2026-12-01",
-        "body": "Development Review Board",
-        "agendas": [
-          {
-            "sha256": "9ba22b2d0ebf40b37e5367a2ee5fb94cb36103994ab8c396de7a403278789091"
-          }
-        ]
+        "body": "Development Review Board"
       },
       "doc": {
         "id": "youtube-4wABBAE84B8",
-        "sha256": "e4106334b6fb794ed417f493ad51c321d13e8c0696d4bc4bf81d415fdd220bdf",
-        "file": "youtube-4wABBAE84B8.txt",
-        "source_url": "https://www.youtube.com/watch?v=4wABBAE84B8"
+        "sha256": "e4106334b6fb794ed417f493ad51c321d13e8c0696d4bc4bf81d415fdd220bdf"
       }
     }
   ]
