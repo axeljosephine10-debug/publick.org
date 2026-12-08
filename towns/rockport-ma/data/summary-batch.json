@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HkVWT3XTH7oXp5K3mtpJzn",
-  "sent_at": "2026-12-08T23:47:21+00:00",
+  "id": "msgbatch_01Lq9dnGfKMYoJdPbQA5x8Ea",
+  "sent_at": "2026-12-08T23:52:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,19 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8a4e4674922026345492f03ac57b9cf4b8708b196ba904b6c90f424ca069657a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8a4e4674922026345492f03ac57b9cf4b8708b196ba904b6c90f424ca069657a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
@@ -34,37 +38,19 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "31b559e9b66760535b1392aa88fedb636d912ab4c598681b2d359aa7ed941e4b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Rockport Housing Authority Meeting",
-        "date": "2026-12-10",
-        "body": "Housing Authority"
-      },
-      "doc": {
-        "id": "laserfiche-374378-48596e47",
-        "sha256": "48596e47e498a733585db038e87b845adb268423db7931ea01433669458c9822"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b0cfcc0bab2dff7fbf1efb12aec767e7d9d2c770afc695abbaf08402266745dd",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b0cfcc0bab2dff7fbf1efb12aec767e7d9d2c770afc695abbaf08402266745dd",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "DPW Commissioners Meeting",
