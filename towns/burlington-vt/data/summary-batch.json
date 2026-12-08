@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017L83QqAx17S8BoViDGtu5m",
-  "sent_at": "2026-12-08T23:40:39+00:00",
+  "id": "msgbatch_0175tVCQMfQs56nB1PGjXce5",
+  "sent_at": "2026-12-08T23:48:32+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,163 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Design Advisory Board Meeting",
-        "date": "2026-12-08",
-        "body": "Design Advisory Board"
+      "source_hash": "7364f1137d21b0f8343781bd3781fccc5fda464de8ded0e95d3c2bf97432d43e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "civicclerk-21835",
-        "sha256": "6df8f23df4e2b5b5b482a0d874fae17ce55d3d148ab9713f63a182df242ac847",
-        "file": "civicclerk-21835.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21835,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Fire Commission",
-        "date": "2026-12-08",
-        "body": "Fire Commission"
+      "tries_as": {
+        "key": "7 2276695ce7030f16 7364f1137d21b0f8343781bd3781fccc5fda464de8ded0e95d3c2bf97432d43e",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "civicclerk-21891",
-        "sha256": "77256d8ded6e2b9ac8d7c010c3b9d7dbbd08b630c6162b0bbcfe48e454c274da",
-        "file": "civicclerk-21891.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21891,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Parks & Recreation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Parks Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21845",
-        "sha256": "914b2b153aa19940ab4df40dd2c032030dd1ad5e6c1fdb5ebf29298dabf11e19",
-        "file": "civicclerk-21845.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21845,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Regular Planning Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Planning Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21879",
-        "sha256": "3b19bee5a240e93fc821c40271266af2ac60d834985668157b3593bd931bd2d1",
-        "file": "civicclerk-21879.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21879,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "School Board Diversity, Equity and Inclusion Committee Meeting",
-        "date": "2026-12-08",
-        "body": "School Board Diversity, Equity and Inclusion Committee"
-      },
-      "doc": {
-        "id": "diligent-17743-3ddbfbe8",
-        "sha256": "3ddbfbe8983c14376f02c86d257b23ad94abe15ef27097b128a0a5ca659067f6",
-        "file": "diligent-17743-3ddbfbe8.pdf",
-        "source_url": "https://bsdvt.community.highbond.com/document/17743/?printPdf=true"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Burlington Electric Commission",
-        "date": "2026-12-09",
-        "body": "Burlington Electric Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21809",
-        "sha256": "651dee08f6767e23da6a53434e1bceb4430bdd9405024982e10a17f76af3011b",
-        "file": "civicclerk-21809.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21809,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "City Council - Tax Abatement Committee Meeting",
-        "date": "2026-12-10",
-        "body": "City Council Tax Abatement Committee"
-      },
-      "doc": {
-        "id": "civicclerk-21854",
-        "sha256": "3a78a0cf8001b9f1fe999141205db5fa015e7445a82dba781f32135c084f9657",
-        "file": "civicclerk-21854.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21854,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Advisory Committee on Accessibility Meeting",
-        "date": "2026-12-14",
-        "body": "Advisory Committee on Accessibility"
-      },
-      "doc": {
-        "id": "civicclerk-21872",
-        "sha256": "22b67b50c660afc7be3b7c6fb258ff6821e9d067dafd823c8086804a4a37bcd7",
-        "file": "civicclerk-21872.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21872,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Development Review Board Meeting",
-        "date": "2026-12-15",
-        "body": "Development Review Board"
-      },
-      "doc": {
-        "id": "civicclerk-21804",
-        "sha256": "10525be64c2b81af975c368904ccc3fe03d96d3d2a5da93d2da5f9e0f1f3671f",
-        "file": "civicclerk-21804.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21804,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Fletcher Free Library Commission",
         "date": "2026-12-16",
@@ -175,16 +33,25 @@
       },
       "doc": {
         "id": "civicclerk-21558",
-        "sha256": "b64da67791c2c44567bdeeaec9f321c64a524456cbe668f7eef1bf2f2662aed0",
-        "file": "civicclerk-21558.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21558,plainText=false)"
+        "sha256": "b64da67791c2c44567bdeeaec9f321c64a524456cbe668f7eef1bf2f2662aed0"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "4bdc0cc61a29af41aa61f01dafa611bc8129d0beb9e9381689e8cdd8d52643c7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 4bdc0cc61a29af41aa61f01dafa611bc8129d0beb9e9381689e8cdd8d52643c7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Fletcher Free Library Commission",
         "date": "2026-12-16",
@@ -192,66 +59,311 @@
       },
       "doc": {
         "id": "civicclerk-21746",
-        "sha256": "aca87011becb8a7ea7ab902e26e926a6aed341b2be62f68538e0acf73284f2a6",
-        "file": "civicclerk-21746.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21746,plainText=false)"
+        "sha256": "aca87011becb8a7ea7ab902e26e926a6aed341b2be62f68538e0acf73284f2a6"
       }
     },
     {
-      "custom_id": "doc-11",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "3366b4847a4a280ec886d63128851ef71bb9db000e8f9299dd3e7095eeb678d5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 3366b4847a4a280ec886d63128851ef71bb9db000e8f9299dd3e7095eeb678d5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Development Review Board Meeting",
+        "date": "2026-12-15",
+        "body": "Development Review Board"
+      },
+      "doc": {
+        "id": "civicclerk-21804",
+        "sha256": "10525be64c2b81af975c368904ccc3fe03d96d3d2a5da93d2da5f9e0f1f3671f"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "2119a7084febdff0d73579bdba41b77a37c3afba123678bc8e95a3802b621732",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 2119a7084febdff0d73579bdba41b77a37c3afba123678bc8e95a3802b621732",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Advisory Committee on Accessibility Meeting",
+        "date": "2026-12-14",
+        "body": "Advisory Committee on Accessibility"
+      },
+      "doc": {
+        "id": "civicclerk-21872",
+        "sha256": "22b67b50c660afc7be3b7c6fb258ff6821e9d067dafd823c8086804a4a37bcd7"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "bb6a63c57cf9c423a65e9c64e9f7a9ff50daeec146f7899d954ac15affb39e13",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 bb6a63c57cf9c423a65e9c64e9f7a9ff50daeec146f7899d954ac15affb39e13",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council - Tax Abatement Committee Meeting",
+        "date": "2026-12-10",
+        "body": "City Council Tax Abatement Committee"
+      },
+      "doc": {
+        "id": "civicclerk-21854",
+        "sha256": "3a78a0cf8001b9f1fe999141205db5fa015e7445a82dba781f32135c084f9657"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "35103f5c6fd698ee3d4fb34e05a5f050b4f72ffa062298bb548432d2197d102d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 35103f5c6fd698ee3d4fb34e05a5f050b4f72ffa062298bb548432d2197d102d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Burlington Electric Commission",
+        "date": "2026-12-09",
+        "body": "Burlington Electric Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21809",
+        "sha256": "651dee08f6767e23da6a53434e1bceb4430bdd9405024982e10a17f76af3011b"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0abee30a5665b665401ec106baf18be63ea14aab9256d74ec11707a35de0671e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 0abee30a5665b665401ec106baf18be63ea14aab9256d74ec11707a35de0671e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Design Advisory Board Meeting",
+        "date": "2026-12-08",
+        "body": "Design Advisory Board"
+      },
+      "doc": {
+        "id": "civicclerk-21835",
+        "sha256": "6df8f23df4e2b5b5b482a0d874fae17ce55d3d148ab9713f63a182df242ac847"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "604d5a697cbcbe9e891963032b1c7efdc46fdbad23418ccbcfd8cda1c7b448c9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 604d5a697cbcbe9e891963032b1c7efdc46fdbad23418ccbcfd8cda1c7b448c9",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Fire Commission",
+        "date": "2026-12-08",
+        "body": "Fire Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21891",
+        "sha256": "77256d8ded6e2b9ac8d7c010c3b9d7dbbd08b630c6162b0bbcfe48e454c274da"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "30b532a1dc3d7b18eb7be143c94f1bc9bd77da95fb3c13cdcec0f2003b6f773d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 30b532a1dc3d7b18eb7be143c94f1bc9bd77da95fb3c13cdcec0f2003b6f773d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Parks & Recreation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Parks Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21845",
+        "sha256": "914b2b153aa19940ab4df40dd2c032030dd1ad5e6c1fdb5ebf29298dabf11e19"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "746a992e504a27669815479a2c8390389aaffac3d749f4d85e00a12785949155",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 746a992e504a27669815479a2c8390389aaffac3d749f4d85e00a12785949155",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Regular Planning Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Planning Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21879",
+        "sha256": "3b19bee5a240e93fc821c40271266af2ac60d834985668157b3593bd931bd2d1"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "59da382d6ffbcd2b5f83d4a4189a6028b1970bc49a917bd6fa0130673028c719",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 59da382d6ffbcd2b5f83d4a4189a6028b1970bc49a917bd6fa0130673028c719",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Board Diversity, Equity and Inclusion Committee Meeting",
+        "date": "2026-12-08",
+        "body": "School Board Diversity, Equity and Inclusion Committee"
+      },
+      "doc": {
+        "id": "diligent-17743-3ddbfbe8",
+        "sha256": "3ddbfbe8983c14376f02c86d257b23ad94abe15ef27097b128a0a5ca659067f6"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "08013e2d57c70c5ec004e28ac438771104cae1dba84299b6fc78969924aaebb0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 08013e2d57c70c5ec004e28ac438771104cae1dba84299b6fc78969924aaebb0",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Finance Meeting",
         "date": "2026-12-07",
-        "body": "Board of Finance",
-        "agendas": [
-          {
-            "sha256": "54c86cfa4d8efe844dca7554d5206a202c06fc4d823965e3e80575f6ccec57a8"
-          }
-        ]
+        "body": "Board of Finance"
       },
       "doc": {
         "id": "youtube-a6Ems7j839k",
-        "sha256": "f48dcd95d11166a547cf43acc3055dedce2d03779cf01b7eba31f5ee677c6297",
-        "file": "youtube-a6Ems7j839k.txt",
-        "source_url": "https://www.youtube.com/watch?v=a6Ems7j839k"
+        "sha256": "f48dcd95d11166a547cf43acc3055dedce2d03779cf01b7eba31f5ee677c6297"
       }
     },
     {
-      "custom_id": "doc-12",
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "35876d2840eff8100529f597bf185b75a3696173f7d6984df1668ac5814cc466",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 35876d2840eff8100529f597bf185b75a3696173f7d6984df1668ac5814cc466",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-07",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "b05c21945f7e1103921e1852a19702d38bd88a325994afa8bfa868a18b7b06f7"
-          },
-          {
-            "sha256": "1b17558be332afc6bbaf174e6c7f228dfd6baaa5ff0adf6c7aae831b0ff2f0ab"
-          },
-          {
-            "sha256": "4f577080cdb0c7c877960a97473870f1b433a3dae599cd2a32830b6b5303d876"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "youtube-u4Jk27Htcx8",
-        "sha256": "15a9d6d578736c7f092da749ace3999fdd4451c0d5d61b96d0516f25de91256c",
-        "file": "youtube-u4Jk27Htcx8.txt",
-        "source_url": "https://www.youtube.com/watch?v=u4Jk27Htcx8"
+        "sha256": "15a9d6d578736c7f092da749ace3999fdd4451c0d5d61b96d0516f25de91256c"
       }
     },
     {
-      "custom_id": "doc-13",
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "1e0bb1a2a96334a4eefaf8053b5a78cbb0362dab47e377f97ef2a617516b02ba",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 1e0bb1a2a96334a4eefaf8053b5a78cbb0362dab47e377f97ef2a617516b02ba",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Charter Change Committee Meeting",
         "date": "2026-12-03",
@@ -259,16 +371,25 @@
       },
       "doc": {
         "id": "civicclerk-21889",
-        "sha256": "f5a34aabf8eb7d30b73f2a8ae9f4bc9325096bf2bf3d3e8eeda86f1e02227939",
-        "file": "civicclerk-21889.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21889,plainText=false)"
+        "sha256": "f5a34aabf8eb7d30b73f2a8ae9f4bc9325096bf2bf3d3e8eeda86f1e02227939"
       }
     },
     {
-      "custom_id": "doc-14",
+      "custom_id": "tr-14",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "4e1f74c2ca5914ddc2d2c39b61be082cde365bdcdb16fb975e153fa43d23822b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 4e1f74c2ca5914ddc2d2c39b61be082cde365bdcdb16fb975e153fa43d23822b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Airport Commission",
         "date": "2026-12-02",
@@ -276,16 +397,25 @@
       },
       "doc": {
         "id": "civicclerk-21869",
-        "sha256": "f90fcd059689992b4c04701e4449d432d46ef60c7c548f48c8ebe8b393f06bf8",
-        "file": "civicclerk-21869.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21869,plainText=false)"
+        "sha256": "f90fcd059689992b4c04701e4449d432d46ef60c7c548f48c8ebe8b393f06bf8"
       }
     },
     {
-      "custom_id": "doc-15",
+      "custom_id": "tr-15",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "e8fb36b9bdd1704295c16efe311ba1b1aea68aff586ea2f9811e1981fe4adbe8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 e8fb36b9bdd1704295c16efe311ba1b1aea68aff586ea2f9811e1981fe4adbe8",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board for Registration of Voters Meeting",
         "date": "2026-12-01",
@@ -293,16 +423,25 @@
       },
       "doc": {
         "id": "civicclerk-21830",
-        "sha256": "81398be29e52c4a59c8cd9956de4f9f9ab0f2f953d97d40387a1e557bf587043",
-        "file": "civicclerk-21830.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21830,plainText=false)"
+        "sha256": "81398be29e52c4a59c8cd9956de4f9f9ab0f2f953d97d40387a1e557bf587043"
       }
     },
     {
-      "custom_id": "doc-16",
+      "custom_id": "tr-16",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "ea392fea94ef32092d3e6298dad9b0c682886859830b5391a1affc3226be11eb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 ea392fea94ef32092d3e6298dad9b0c682886859830b5391a1affc3226be11eb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Development Review Board Meeting",
         "date": "2026-12-01",
@@ -310,16 +449,25 @@
       },
       "doc": {
         "id": "civicclerk-21826",
-        "sha256": "1899f9fe3690384000981b1bf7fedc2161343da5d2b8f07b484b5574f479121a",
-        "file": "civicclerk-21826.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21826,plainText=false)"
+        "sha256": "1899f9fe3690384000981b1bf7fedc2161343da5d2b8f07b484b5574f479121a"
       }
     },
     {
-      "custom_id": "doc-17",
+      "custom_id": "tr-17",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "889c56ba25f8caa11e72d0ad225490fbc3c793521dbb2138f917a45e58b60b29",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 889c56ba25f8caa11e72d0ad225490fbc3c793521dbb2138f917a45e58b60b29",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Board Meeting",
         "date": "2026-12-01",
@@ -327,16 +475,25 @@
       },
       "doc": {
         "id": "diligent-17750-9db725a3",
-        "sha256": "9db725a3836213f3c9b6b660838514c5a93bee4f421258b0b9b70f7671e20f6b",
-        "file": "diligent-17750-9db725a3.pdf",
-        "source_url": "https://bsdvt.community.highbond.com/document/17750"
+        "sha256": "9db725a3836213f3c9b6b660838514c5a93bee4f421258b0b9b70f7671e20f6b"
       }
     },
     {
-      "custom_id": "doc-18",
+      "custom_id": "tr-18",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "0d59a96a7949dd525f85b2ff2a6a598d03b5df8afe19952dd124382f3e97dd36",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 0d59a96a7949dd525f85b2ff2a6a598d03b5df8afe19952dd124382f3e97dd36",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Airport Commission",
         "date": "2026-11-04",
@@ -344,9 +501,7 @@
       },
       "doc": {
         "id": "civicclerk-21877",
-        "sha256": "142858ee4fedae12d41bd88273ae0e17c6c803c99a6cb5016a41e11abd4ac0b8",
-        "file": "civicclerk-21877.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21877,plainText=false)"
+        "sha256": "142858ee4fedae12d41bd88273ae0e17c6c803c99a6cb5016a41e11abd4ac0b8"
       }
     }
   ]
