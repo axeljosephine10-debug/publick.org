@@ -13,7 +13,8 @@
     "seconds": null,
     "source": 0,
     "meeting": "1747",
-    "matched_at": "2026-12-08T00:24:04-05:00"
+    "matched_at": "2026-12-08T00:24:04-05:00",
+    "not_ready_since": "2026-12-08T08:24:03-05:00"
   },
   "youtube-525bmvCGH-w": {
     "found_at": "2026-11-24T20:28:22-05:00",
@@ -50,11 +51,20 @@
     "url": "https://www.youtube.com/watch?v=E1k0adml0-0",
     "part": null,
     "video_id": "E1k0adml0-0",
-    "published": "2026-12-07T23:20:45Z",
-    "seconds": null,
+    "published": "2026-12-08T12:05:55Z",
+    "seconds": 2422,
     "source": 0,
     "meeting": "2940",
-    "matched_at": "2026-12-08T00:24:04-05:00"
+    "matched_at": "2026-12-08T00:24:04-05:00",
+    "transcript": {
+      "file": "youtube-E1k0adml0-0.txt",
+      "sha256": "7c806d49e04ba9b0e62517f497c583f911544b155832f3cafbe8f529c0363fee",
+      "bytes": 1273,
+      "words": 165,
+      "seconds": 2422,
+      "transcribed_at": "2026-12-08T08:24:03-05:00",
+      "model": "gemini-3.8-flash"
+    }
   },
   "youtube-Ql1Pj52xCJY": {
     "found_at": "2026-11-03T07:52:36-05:00",
@@ -291,11 +301,20 @@
     "url": "https://www.youtube.com/watch?v=gQgC5KASlEY",
     "part": null,
     "video_id": "gQgC5KASlEY",
-    "published": "2026-12-07T22:13:13Z",
-    "seconds": null,
+    "published": "2026-12-08T11:24:17Z",
+    "seconds": 4003,
     "source": 0,
     "meeting": "1643",
-    "matched_at": "2026-12-08T04:23:54-05:00"
+    "matched_at": "2026-12-08T04:23:54-05:00",
+    "transcript": {
+      "file": "youtube-gQgC5KASlEY.txt",
+      "sha256": "a141946f8fc0a9dc11cd915e6dfeed2f798238091840ecf58c0429470eec031a",
+      "bytes": 4310,
+      "words": 679,
+      "seconds": 4003,
+      "transcribed_at": "2026-12-08T08:24:03-05:00",
+      "model": "gemini-3.8-flash"
+    }
   },
   "youtube-h1G7YdshHUQ": {
     "found_at": "2026-11-24T20:28:22-05:00",
