@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QYwUTwxKLeKqra7q1JLPRe",
-  "sent_at": "2026-12-08T23:37:08+00:00",
+  "id": "msgbatch_01BxraLuMAS7ma7VPJQTTfDr",
+  "sent_at": "2026-12-08T23:41:52+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
+      "source_hash": "2e33622ecab7c637f811562ecccacdfc8c6dac3948fabb3f08d3d90de4ee3925",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 2e33622ecab7c637f811562ecccacdfc8c6dac3948fabb3f08d3d90de4ee3925",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-09",
@@ -22,16 +33,25 @@
       },
       "doc": {
         "id": "1cY1WvkKlgN_OhWiGTsuHsDZK8toANXNX-78d5ab70",
-        "sha256": "78d5ab70449f0717cae3b5e927b1542e03206ba7cca9362d47f5aebc7fe5b5fe",
-        "file": "1cY1WvkKlgN_OhWiGTsuHsDZK8toANXNX-78d5ab70.pdf",
-        "source_url": "https://drive.google.com/file/d/1cY1WvkKlgN_OhWiGTsuHsDZK8toANXNX/view?usp=drive_link"
+        "sha256": "78d5ab70449f0717cae3b5e927b1542e03206ba7cca9362d47f5aebc7fe5b5fe"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
+      "source_hash": "bec27e5ad2bf573d454d0f19dd1fa79b37e52b81d3753c8fae2c619665855107",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 bec27e5ad2bf573d454d0f19dd1fa79b37e52b81d3753c8fae2c619665855107",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Educational Programs Committee Meeting",
         "date": "2026-12-09",
@@ -39,9 +59,7 @@
       },
       "doc": {
         "id": "1zj1fMYwenKrLY3Ph_dAnZqkjKsIS2kbg-ab30f05c",
-        "sha256": "ab30f05c3a40087b63d3f774072d5ee6d4ee8e1d613f85a7ff855f517d2d2274",
-        "file": "1zj1fMYwenKrLY3Ph_dAnZqkjKsIS2kbg-ab30f05c.pdf",
-        "source_url": "https://drive.google.com/file/d/1zj1fMYwenKrLY3Ph_dAnZqkjKsIS2kbg/view?usp=drive_link"
+        "sha256": "ab30f05c3a40087b63d3f774072d5ee6d4ee8e1d613f85a7ff855f517d2d2274"
       }
     }
   ]
