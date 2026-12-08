@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MTSHSMENrxWpLP4baCwbaS",
-  "sent_at": "2026-12-08T02:35:50+00:00",
+  "id": "msgbatch_011HUNWJWZeNZmsXm6weJcjk",
+  "sent_at": "2026-12-08T05:44:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
       "older": false,
-      "source_hash": "ca6a0a896d505036636db112651bfc947940a00d91bd7c208274b300af7eed6f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Housing & Redevelopment Authority Meeting",
-        "date": "2026-11-02",
-        "body": "Housing & Redevelopment Authority"
+        "title": "Planning Board Meeting",
+        "date": "2026-12-02",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "feec08a69f57301468e70fa32e3055e6360fcc3cd9786e455e489381c12283a9"
+          }
+        ]
       },
       "doc": {
-        "id": "agendacenter-1328",
-        "sha256": "e01d2fdb56d6c83e011c98cecf5aca91b4a718319889fee90747780dabfc279a"
+        "id": "youtube-Ndg79snxNOA",
+        "sha256": "0c43ca9aeb4050052e493fbc705e99e3c451ad0a39a1b61182351cf8e4b3b5b9",
+        "file": "youtube-Ndg79snxNOA.txt",
+        "source_url": "https://www.youtube.com/watch?v=Ndg79snxNOA"
       }
     }
   ]
