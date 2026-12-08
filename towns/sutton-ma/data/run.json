@@ -1,8 +1,8 @@
 {
   "town": "sutton",
   "folder": "sutton-ma",
-  "started_at": "2026-12-07T09:10:41+00:00",
-  "finished_at": "2026-12-07T09:12:45+00:00",
+  "started_at": "2026-12-08T02:11:46+00:00",
+  "finished_at": "2026-12-08T02:13:37+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 76.1
+      "seconds": 75.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.0
+      "seconds": 6.2
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 22.7
+      "seconds": 25.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.4
+      "seconds": 2.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "sutton",
     "sources": "all",
-    "started_at": "2026-12-07T09:10:42+00:00",
+    "started_at": "2026-12-08T02:11:46+00:00",
     "ok": true,
     "steps": [
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.2,
+        "seconds": 6.3,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.2,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 23 days ago; checked every 30 days"
+        "skipped": "checked 24 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -208,7 +208,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 23 days ago; checked every 30 days"
+        "skipped": "checked 24 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -217,7 +217,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -294,7 +294,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:10:42-05:00",
+      "updated_at": "2026-12-07T21:11:46-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,14 +383,13 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:32:24+00:00",
-  "full_fetch_at": "2026-12-07T09:12:45+00:00",
-  "data_bytes": 892900,
-  "data_bytes_added": 9145,
+  "last_good_at": "2026-12-08T02:13:37+00:00",
+  "full_fetch_at": "2026-12-08T02:13:37+00:00",
+  "data_bytes": 895320,
+  "data_bytes_added": 2359,
   "activity": {
     "boards": 25,
     "meetings_by_date": {
-      "2026-12-07": 4,
       "2026-12-08": 3,
       "2026-12-10": 1,
       "2026-12-15": 2,
@@ -428,10 +427,10 @@
     "misses": []
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
-    "held": 61,
-    "boards": 21,
+    "since": "2026-09-09",
+    "until": "2026-12-07",
+    "held": 62,
+    "boards": 22,
     "counts": {
       "no_documents": 2,
       "no_minutes": 3,
@@ -441,7 +440,7 @@
     "no_documents": [
       {
         "board": "School Committee",
-        "meetings": 2
+        "meetings": 3
       },
       {
         "board": "School Committee Budget Subcommittee",
@@ -488,7 +487,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-07T02:24:09-05:00",
+    "at": "2026-12-07T12:24:17-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-04T08:24:08-05:00"
@@ -500,7 +499,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 93,
+      "listed": 94,
       "baseline": 0,
       "rows": []
     }
@@ -533,7 +532,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:32:24+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
