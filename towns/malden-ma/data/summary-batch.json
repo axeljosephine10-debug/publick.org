@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01XCKkeAGVSMCV4khC6Ftt2y",
-  "sent_at": "2026-12-08T17:46:27+00:00",
+  "id": "msgbatch_01CxoYHJ6WQBYHso9UKoPZ3U",
+  "sent_at": "2026-12-08T17:51:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,160 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-07",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "80debfa0dfd2f3677d7ff00e230c627487076dd13f5fe51cff1a117a2684b462"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-vomIhKZoiB8",
-        "sha256": "b189431d0648cff612d92795d4b8f1f54e0955581b047f39a2ddc73ac481e32e",
-        "file": "youtube-vomIhKZoiB8.txt",
-        "source_url": "https://www.youtube.com/watch?v=vomIhKZoiB8"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "recording",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "ecf93684cabb0f4c0319ccf0c8d31c3af34583e6376924fa2315e3379c5fdb01"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-GRz0vwPyzFo",
-        "sha256": "63cd533fdee71e077d0df78b7b09ba5a484f9ee566144c736a26f44fe28b8e9e",
-        "file": "youtube-GRz0vwPyzFo.txt",
-        "source_url": "https://www.youtube.com/watch?v=GRz0vwPyzFo"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-11-17",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "agendacenter-4525",
-        "sha256": "f0258ba08f7bca6dee066077ec12fcc8fa648f277ac892e99a658b0e2213b91a",
-        "file": "agendacenter-4525.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_11172026-4525"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "minutes",
-      "version": 6,
-      "older": true,
-      "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-08-25",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "agendacenter-4401",
-        "sha256": "f24fd2f83a2baa71d4bcb3a593d7d83b937f4b69d96da80175e20aafed4ccb6f",
-        "file": "agendacenter-4401.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_08252026-4401"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "eab698396517b6644f0fee80321a700b0c67d9b431b9240d4f77f91ae649ff14",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cemetery Trustees Meeting",
-        "date": "2026-12-16",
-        "body": "Cemetery Trustees"
-      },
-      "doc": {
-        "id": "4557-202612071104",
-        "sha256": "5eb3c1980a863927c89ee88a25cfdf4d9392d3f42ad077640f77990b4472e508"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "50c60ebd406be93352f80ff2f511ce7e89e86317ea873149caa1dd792838ba4d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Disability Commission Meeting",
-        "date": "2026-12-10",
-        "body": "Disability Commission"
-      },
-      "doc": {
-        "id": "4558-202612071449",
-        "sha256": "43a0ce9ea2b0d80f6c0c0ac340c3f1f274a7ac070e35fd6e6dc3ff072240917d"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7f9b8e721929cb53db60ef1ac32e02d4c86f37e140250c5c18673bde69a08993",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Parks and Recreation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Parks and Recreation Commission"
-      },
-      "doc": {
-        "id": "4559-202612071536",
-        "sha256": "03007c0a2bcbc1f8a9b404eba74f490d6f2a35e5f56aae834b3e9c8f40c1b199"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "db27a73fd90a8bc30b783418ad7fcf090208724c93f904fa356ca64cc816c5a0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c db27a73fd90a8bc30b783418ad7fcf090208724c93f904fa356ca64cc816c5a0",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Commission on Climate Action and Sustainability Meeting",
@@ -174,6 +34,110 @@
       "doc": {
         "id": "4556-202612070844",
         "sha256": "702150c39057c994c116b1d9875f70f34ca88363a960a0ce70be2bea33e9768a"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "9be216bc2e4f10af2a7bc6ab276a3a8b122d63881e5083df9eed69989d52ba49",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 9be216bc2e4f10af2a7bc6ab276a3a8b122d63881e5083df9eed69989d52ba49",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-07",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "youtube-vomIhKZoiB8",
+        "sha256": "b189431d0648cff612d92795d4b8f1f54e0955581b047f39a2ddc73ac481e32e"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "a7742e1407696599344d7a6a2d436a4c44df6c9258e4facfe33ec8ebae72f08d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a7742e1407696599344d7a6a2d436a4c44df6c9258e4facfe33ec8ebae72f08d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-11-24",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "youtube-GRz0vwPyzFo",
+        "sha256": "63cd533fdee71e077d0df78b7b09ba5a484f9ee566144c736a26f44fe28b8e9e"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "15bbbcef59db7d0b3424c0727966fbfc2a3a1d907bf4b809761de0558b3f335c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 15bbbcef59db7d0b3424c0727966fbfc2a3a1d907bf4b809761de0558b3f335c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-11-17",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "agendacenter-4525",
+        "sha256": "f0258ba08f7bca6dee066077ec12fcc8fa648f277ac892e99a658b0e2213b91a"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "f27c9ff6ff60fe11cbddc04118c9dabc85f5e3d9b11eefd6b8ba2e7b2548c12c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f27c9ff6ff60fe11cbddc04118c9dabc85f5e3d9b11eefd6b8ba2e7b2548c12c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-08-25",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "agendacenter-4401",
+        "sha256": "f24fd2f83a2baa71d4bcb3a593d7d83b937f4b69d96da80175e20aafed4ccb6f"
       }
     }
   ]

@@ -22,19 +22,19 @@
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 68.7
+      "seconds": 63.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.7
+      "seconds": 5.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.0
     }
   ],
   "update": {
@@ -550,5 +550,7 @@
   "problems_since": {
     "reader:schedule_meetings|browser_check": "2026-12-02T09:51:29+00:00",
     "corrections|correction": "2026-12-08T17:48:01+00:00"
-  }
+  },
+  "published_at": "2026-12-08T17:52:38+00:00",
+  "published_engine": "v1.123.1"
 }
