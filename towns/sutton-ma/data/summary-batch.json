@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01CjJsgQNREp8vR27ZwjssYG",
-  "sent_at": "2026-12-08T02:21:25+00:00",
+  "id": "msgbatch_0151e2TuCdyzt7G7a3EXzacN",
+  "sent_at": "2026-12-08T17:57:03+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,69 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 6,
       "older": false,
-      "source_hash": "e0c72747b32905c93e4fbaeed9acce1528aace8e5d59adef9ef3af5afbe7979b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Library Trustees",
-        "date": "2026-12-10",
-        "body": "Board of Library Trustees"
+        "title": "Planning Board",
+        "date": "2026-12-07",
+        "body": "Planning Board",
+        "agendas": [
+          {
+            "sha256": "dfae8d23cad4b2da2798ba413a35e5b9736281a31c80754680f46c658412eaff"
+          }
+        ]
       },
       "doc": {
-        "id": "508-202612071040",
-        "sha256": "7857629111e49f98f55869e09c6db43323176ae4f227b80ce4c35476d379dfee"
+        "id": "youtube-Gw-J2B4GL44",
+        "sha256": "f75ad35c576a4d00ecd6f6607b77b44e5052003cb5b60bbdeb4ed2a0f9814cb8",
+        "file": "youtube-Gw-J2B4GL44.txt",
+        "source_url": "https://www.youtube.com/watch?v=Gw-J2B4GL44"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-12-03",
+        "body": "Zoning Board of Appeals",
+        "agendas": [
+          {
+            "sha256": "97470ecf7492aec9c69d93f3d12c6241db5ff7dfec5fb5f077ee823ab39a218c"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-nlSsTo8N9wM",
+        "sha256": "250d168eb9ccb6322db7b7c1dd81f85a0a8356c2856e113ce2f39d557db9fb61",
+        "file": "youtube-nlSsTo8N9wM.txt",
+        "source_url": "https://www.youtube.com/watch?v=nlSsTo8N9wM"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Select Board",
+        "date": "2026-11-24",
+        "body": "Select Board",
+        "agendas": [
+          {
+            "sha256": "3b77c529edd1ea30e8b721131e80f6043cbd9ce6a93f90e568099f977c0dfe5e"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-c-_-ciyM51s",
+        "sha256": "2fb46dd035fd8774f37fbb03f6f004e1e483076a5934860a58185f4b2e6110dd",
+        "file": "youtube-c-_-ciyM51s.txt",
+        "source_url": "https://www.youtube.com/watch?v=c-_-ciyM51s"
       }
     }
   ]
