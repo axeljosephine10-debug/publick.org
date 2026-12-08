@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LeLZNXZwmx55KbDVjs9m8h",
-  "sent_at": "2026-12-08T02:18:04+00:00",
+  "id": "msgbatch_01C3MRkUmEHqJsKy8gfJtV8K",
+  "sent_at": "2026-12-08T02:33:18+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "d592ee5984818a378a37de9de403bc05675110bb9dd2b0632989f89edaa6e48a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Transportation Safety Committee",
         "date": "2026-12-09",
@@ -22,75 +29,7 @@
       },
       "doc": {
         "id": "15722",
-        "sha256": "c08bb006a1c19b93e2b3aaac8faa8c040ef20193d0048fb36bcc517bb04de2e4",
-        "file": "15722.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15722"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0454a51517fcc1446e8f02274bd05563046325c5c5f7a2a9b4dba4b78308b43c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Subcommittee to Study the Minuteman School",
-        "date": "2026-11-16",
-        "body": "Subcommittee to Study the Minuteman School"
-      },
-      "doc": {
-        "id": "15655",
-        "sha256": "3f3618d56642337ea22c766b98ff287be336b0497dd786ac9ab319c132e9bf18"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "3b3d993dae540a4a26c54cf7dc40371ffc47711d65ba4b78f213ac9480b6392f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board",
-        "date": "2026-08-15",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15708",
-        "sha256": "8d26a0e7da3df5e4fbb9a85d0bcfd9da914f76a10f84272ac8cd4367859172d4"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "cc332a1e1b3a4b5711e121dfe275eaa72e33ad3e721aab5f32cf22f836f18575",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board",
-        "date": "2026-08-04",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "15340",
-        "sha256": "884a47ad8432c73799e7ed0842cd699d8a7367c2c69e81c8824d8eea8b23b2a2"
+        "sha256": "c08bb006a1c19b93e2b3aaac8faa8c040ef20193d0048fb36bcc517bb04de2e4"
       }
     }
   ]
