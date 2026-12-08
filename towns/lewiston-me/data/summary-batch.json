@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QbgqSGSteZsqFerkxefeEo",
-  "sent_at": "2026-12-08T02:24:11+00:00",
+  "id": "msgbatch_01BSmNQDWP8xKQVzZYxg5LQu",
+  "sent_at": "2026-12-08T02:30:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8ecc3424e08615e6740149b6f3636556e505f60afc5e148d8569e6b893dac0bd",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "School Committee",
@@ -30,28 +30,6 @@
       "doc": {
         "id": "1i-VOCJiGIjdWselD1BwBHm0MZTZ8Xbf4",
         "sha256": "56c1028e1bfa0d0142a863004beac9885964d4065d05ed74739c3bc32c4f37d7"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "0237eea1931533e8c701b022a83f8e15cd3e6dd867be7e09b9587d5f2c974948",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee",
-        "date": "2026-11-16",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1ohmhQ3q22fLeJbKA2NlBNnXm0KjW7iJO",
-        "sha256": "50b77944651521cc14dddf30031f0e39a5ad3bae20e3ff0cd1a9422c8931a40f"
       }
     }
   ]
