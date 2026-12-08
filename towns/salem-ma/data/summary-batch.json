@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EbPZZuruBeTPMDxhxfjmUN",
-  "sent_at": "2026-12-08T02:38:39+00:00",
+  "id": "msgbatch_01N4P1ay8jTT43pDL6AHP8RP",
+  "sent_at": "2026-12-08T17:53:57+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,165 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Tree Commission Site Visit - December 11, 2026",
+        "date": "2026-12-11",
+        "body": "Tree Commission Site Visit"
+      },
+      "doc": {
+        "id": "8558-202612081141",
+        "sha256": "252cf5cb3d11dda8b6e3fdd9e637f86b841091e9c17574224eb2c59f6b914f1d",
+        "file": "8558-202612081141.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12112026-8558"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meetings",
+        "date": "2026-12-15",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "8559-202612081156",
+        "sha256": "90f18884274d8ec4f89014600993d454f2fbb6a92b2f5f1038f7d12ad90d222e",
+        "file": "8559-202612081156.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12152026-8559"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 9,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council City Seal Ad Hoc Committee",
+        "date": "2026-12-16",
+        "body": "Salem City Council City Seal Ad Hoc Committee"
+      },
+      "doc": {
+        "id": "8560-202612081244",
+        "sha256": "4891ccfc7c1f9ef765a0aaf969eb0bf464ed7513f0b9f4378b72be226f406e4e",
+        "file": "8560-202612081244.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12162026-8560"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Regular Meeting December 3, 2026",
+        "date": "2026-12-03",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "e6d995bd920dbeff837eabc2941e849799688a3515afd5dd6a91087a785cf57a"
+          },
+          {
+            "sha256": "8cfbf82c2062c292f98ccd793d704d7dbee71bee64cc752e387f348d33e005c1"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-zX87YNV3I20",
+        "sha256": "abee48b4b998909f97f18f25d5eb4ad88c62f91b7a67c631a717784ff093f7ef",
+        "file": "youtube-zX87YNV3I20.txt",
+        "source_url": "https://www.youtube.com/watch?v=zX87YNV3I20"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Planning Board Meeting, December 3, 2026",
+        "date": "2026-12-03",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "agendacenter-8534",
+        "sha256": "a7e13a7bf2d6654b89e27e2ecb046e9ed244b9226d3793e3ba171341fe5446a6",
+        "file": "agendacenter-8534.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_12032026-8534"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "recording",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs co-posted with the Committee of the Whole December 2, 2026",
+        "date": "2026-12-02",
+        "body": "City Council Committee on Ordinances, Licenses and Legal Affairs",
+        "agendas": [
+          {
+            "sha256": "d74beb7aeb2af23e569a158cfd577add57d0c8089cff1fe8a8df2ac56b11390d"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-f1o4FXiT_y8",
+        "sha256": "288337769ab9ef62f64a777dd1331dc0ff370ca99ceb276ec1647c7437df0916",
+        "file": "youtube-f1o4FXiT_y8.txt",
+        "source_url": "https://www.youtube.com/watch?v=f1o4FXiT_y8"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-11-18",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "agendacenter-8514",
+        "sha256": "cc1f51342e2720f6dd1c9894af15a6d6256ee3fe61ceb9f6c0e8d64dcd26857e",
+        "file": "agendacenter-8514.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11182026-8514"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 6,
+      "older": false,
+      "meeting": {
+        "title": "Salem School Committee - Regular Session",
+        "date": "2026-11-09",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "agendacenter-8497",
+        "sha256": "e3531c63afd9fd21007e787fccc38f1fa26a7ba4e2048824622da125b56a1053",
+        "file": "agendacenter-8497.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Minutes/_11092026-8497"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "132350540ccaf3bdb0c5bd6336a606d601f3f831145b2f93c9f7dd8f6cf901c3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting 12-03-2026",
@@ -44,6 +193,10 @@
         "input_price": 0.1,
         "output_price": 0.5
       },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d2561ab9387b65329f7407eb13e479ef26512d4f07b8d8095b4fece6c42dd274",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Historical Commission meeting",
         "date": "2026-12-02",
@@ -56,15 +209,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7e7442eff17c523b3b9160288ac55a9c8bf8f102d3e37db16968ea103229eb54",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting 11/10/2026",
