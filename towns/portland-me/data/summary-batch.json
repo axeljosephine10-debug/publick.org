@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01GxpF3jQvTU2kZBrqd6mHBU",
-  "sent_at": "2026-12-08T05:45:07+00:00",
+  "id": "msgbatch_01Tsja6HHbqQdAUgY3kNTy2t",
+  "sent_at": "2026-12-08T05:49:38+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,16 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 5,
-      "older": false,
-      "meeting": {
-        "title": "Inaugural City Council Meeting - December 7, 2026 at 6:00 PM",
-        "date": "2026-12-07",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "1a395e7694c8e5ef43e519a2075eccc1743c1e03695db098f2b17803d7ff7053"
-          }
-        ]
-      },
-      "doc": {
-        "id": "civicclerk-video-9826",
-        "sha256": "272c8e5fa397c440abf82a6ac104d87ee48f91d28a01c1a7c61c544853ab4f88",
-        "file": "civicclerk-video-9826.txt",
-        "source_url": "https://portlandme.portal.civicclerk.com/event/9826/media"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c55f76a33cea41316f694f07bedd61ee03608db2c0b0b27c19ba7dca853fc3ef",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
         "title": "Portland Fish Pier Authority Board - Portland Fish Exchange Subcommittee",
@@ -56,24 +34,24 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "0934374bcd68779b17a531fb07ac5d8cc4cd5c3ab1005798102d2fe44f39340c",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "df72a17b6073c5d5ecf0577677806323b081f911be294023d642c7300e1ffbc4",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
       },
       "meeting": {
-        "title": "City Council Meeting - December 7, 2026",
+        "title": "Inaugural City Council Meeting - December 7, 2026 at 6:00 PM",
         "date": "2026-12-07",
         "body": "City Council"
       },
       "doc": {
-        "id": "civicclerk-20751",
-        "sha256": "070a86774bf79d96d176de7c776330c7bfdb2612b443a631597bb751e2f11a77"
+        "id": "civicclerk-video-9826",
+        "sha256": "272c8e5fa397c440abf82a6ac104d87ee48f91d28a01c1a7c61c544853ab4f88"
       }
     }
   ]
