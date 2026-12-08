@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HQcjqy5wza79gHFDMXNVww",
-  "sent_at": "2026-12-08T02:16:28+00:00",
+  "id": "msgbatch_01Xe8jaSxvSYCp8Aso62Dbvn",
+  "sent_at": "2026-12-08T02:21:37+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0ace9c4427519652644e55e9e8d870af254f785f1760dbe32b85dcafc1b6e628",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -34,15 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d97565de3dd87631bc2e4c440c608a4710233df6cde3c044f9e13f2f5024a73c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Airport Commission",
@@ -56,15 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8b78459d3f5ace596d9992de72b1468f625c5b722349977a8a8ff3713bdaeae5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Transportation, Energy, and Utilities Committee",
