@@ -1,8 +1,8 @@
 {
   "town": "salem",
   "folder": "salem-ma",
-  "started_at": "2026-12-07T09:14:29+00:00",
-  "finished_at": "2026-12-07T09:18:06+00:00",
+  "started_at": "2026-12-08T02:27:04+00:00",
+  "finished_at": "2026-12-08T02:30:45+00:00",
   "engine": "v1.122.0",
   "fetched": true,
   "steps": [
@@ -10,37 +10,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 102.0
+      "seconds": 111.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 19.3
+      "seconds": 21.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 52.6
+      "seconds": 77.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.3
+      "seconds": 8.6
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 1.1
     }
   ],
   "update": {
     "town": "salem",
     "sources": "all",
-    "started_at": "2026-12-07T09:14:30+00:00",
+    "started_at": "2026-12-08T02:27:05+00:00",
     "ok": true,
     "steps": [
       {
@@ -48,7 +48,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 65.9,
+        "seconds": 66.4,
         "cadence": "continuous"
       },
       {
@@ -56,7 +56,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 11.3,
         "cadence": "continuous"
       },
       {
@@ -163,7 +163,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.5,
+        "seconds": 16.3,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -179,17 +179,17 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -216,7 +216,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -248,7 +248,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -256,7 +256,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -264,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.4,
+        "seconds": 9.9,
         "cadence": "continuous"
       },
       {
@@ -281,7 +281,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.9,
+        "seconds": 3.0,
         "cadence": "continuous"
       }
     ]
@@ -291,28 +291,28 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-07T04:14:30-05:00",
+      "updated_at": "2026-12-07T21:27:05-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-07T04:16:00-05:00",
+      "updated_at": "2026-12-07T21:28:43-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-07T04:16:09-05:00",
+      "updated_at": "2026-12-07T21:28:53-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-11-30T21:30:27-05:00",
+      "updated_at": "2026-12-07T21:28:41-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -394,20 +394,20 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "last_good_at": "2026-12-07T16:35:04+00:00",
-  "full_fetch_at": "2026-12-07T09:18:06+00:00",
-  "data_bytes": 14202851,
-  "data_bytes_added": 9209774,
+  "last_good_at": "2026-12-08T02:30:45+00:00",
+  "full_fetch_at": "2026-12-08T02:30:45+00:00",
+  "data_bytes": 14224299,
+  "data_bytes_added": 9213538,
   "activity": {
     "boards": 54,
     "meetings_by_date": {
-      "2026-12-07": 4,
       "2026-12-08": 5,
       "2026-12-09": 4,
       "2026-12-10": 1,
       "2026-12-15": 4,
       "2026-12-16": 4,
-      "2026-12-17": 1
+      "2026-12-17": 1,
+      "2026-12-21": 1
     }
   },
   "fact_checks": {
@@ -451,13 +451,13 @@
     ]
   },
   "documents": {
-    "since": "2026-09-08",
-    "until": "2026-12-06",
-    "held": 143,
+    "since": "2026-09-09",
+    "until": "2026-12-07",
+    "held": 142,
     "boards": 49,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 4,
+      "no_minutes": 3,
       "pairs": 0,
       "beside": 1
     },
@@ -469,14 +469,10 @@
       },
       {
         "board": "Beautification Committee",
-        "meetings": 3
-      },
-      {
-        "board": "Salem High School Building Committee",
         "meetings": 2
       },
       {
-        "board": "Salem Human Rights Coalition",
+        "board": "Salem High School Building Committee",
         "meetings": 2
       }
     ],
@@ -551,7 +547,5 @@
     },
     "baseline": null
   },
-  "count_errors": null,
-  "published_at": "2026-12-07T16:35:04+00:00",
-  "published_engine": "v1.122.0"
+  "count_errors": null
 }
