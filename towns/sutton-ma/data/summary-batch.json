@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0151e2TuCdyzt7G7a3EXzacN",
-  "sent_at": "2026-12-08T17:57:03+00:00",
+  "id": "msgbatch_01QqQciCGDK8GRqHh9NMSYXV",
+  "sent_at": "2026-12-08T17:59:16+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,81 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "c0f1f41c3e923771932aa1abaa9ee14664f48037087ad9b77594588cc04ff254",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c0f1f41c3e923771932aa1abaa9ee14664f48037087ad9b77594588cc04ff254",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board",
         "date": "2026-12-07",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "dfae8d23cad4b2da2798ba413a35e5b9736281a31c80754680f46c658412eaff"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-Gw-J2B4GL44",
-        "sha256": "f75ad35c576a4d00ecd6f6607b77b44e5052003cb5b60bbdeb4ed2a0f9814cb8",
-        "file": "youtube-Gw-J2B4GL44.txt",
-        "source_url": "https://www.youtube.com/watch?v=Gw-J2B4GL44"
+        "sha256": "f75ad35c576a4d00ecd6f6607b77b44e5052003cb5b60bbdeb4ed2a0f9814cb8"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "cc9efcb6a04b879f6fe71eb2eacf74f6ad06c31f513294229faeaaa1810bec1b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c cc9efcb6a04b879f6fe71eb2eacf74f6ad06c31f513294229faeaaa1810bec1b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-12-03",
-        "body": "Zoning Board of Appeals",
-        "agendas": [
-          {
-            "sha256": "97470ecf7492aec9c69d93f3d12c6241db5ff7dfec5fb5f077ee823ab39a218c"
-          }
-        ]
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "youtube-nlSsTo8N9wM",
-        "sha256": "250d168eb9ccb6322db7b7c1dd81f85a0a8356c2856e113ce2f39d557db9fb61",
-        "file": "youtube-nlSsTo8N9wM.txt",
-        "source_url": "https://www.youtube.com/watch?v=nlSsTo8N9wM"
+        "sha256": "250d168eb9ccb6322db7b7c1dd81f85a0a8356c2856e113ce2f39d557db9fb61"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "632ead1d01208acde9fddf152c638ff5f3d23ec1b561ae3e5e69c9327dd08e2e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 632ead1d01208acde9fddf152c638ff5f3d23ec1b561ae3e5e69c9327dd08e2e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Select Board",
         "date": "2026-11-24",
-        "body": "Select Board",
-        "agendas": [
-          {
-            "sha256": "3b77c529edd1ea30e8b721131e80f6043cbd9ce6a93f90e568099f977c0dfe5e"
-          }
-        ]
+        "body": "Select Board"
       },
       "doc": {
         "id": "youtube-c-_-ciyM51s",
-        "sha256": "2fb46dd035fd8774f37fbb03f6f004e1e483076a5934860a58185f4b2e6110dd",
-        "file": "youtube-c-_-ciyM51s.txt",
-        "source_url": "https://www.youtube.com/watch?v=c-_-ciyM51s"
+        "sha256": "2fb46dd035fd8774f37fbb03f6f004e1e483076a5934860a58185f4b2e6110dd"
       }
     }
   ]
