@@ -35,12 +35,12 @@
   "source_sha256": "04ebfd153b01fbaa4ef1cc045fd1b891e7174b6adfe29a3e882ff8bb0a3a6e74",
   "source_hash": "93d1ab4ce04519e1e71115dfce8982611675c57db593dc8797c9af2271f756a9",
   "check": "items 3: Memo not in the translation",
-  "review": "not reviewed: the check failed",
+  "review": "items 3: \"Auditor carryover vacation time\" is the vacation time carried over by the auditor (a person or office). The translation says \"de la auditoría\", which changes it to the audit function and does not say the time is carried over to the next year. It should be something like \"tiempo de vacaciones transferido de la persona a cargo de la auditoría\" (neutral wording, no gender).",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 7,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-07T04:14:03-05:00",
+  "generated_at": "2026-12-07T21:14:48-05:00",
   "reviewed": [
     "0f50ff91f601a027",
     "1253b137f584ee14",
@@ -63,10 +63,13 @@
     "7dccfa59c93780dc",
     "93070d03f4c099a3",
     "ae95cf8b55994ada",
+    "bfe4c6ec875e50bb",
     "c143d0991bebf017",
     "c4b7fa54a5ca30cd",
     "ca5377e4ad9a4f12",
+    "cc220ba11a7c6f9a",
     "e9eeeee0dbb87e7c",
     "ee4c2d4e4559690b"
-  ]
+  ],
+  "review_retries": 1
 }
