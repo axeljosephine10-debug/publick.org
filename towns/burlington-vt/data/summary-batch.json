@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PQmXH2kdv6PbcWFtZx7kKv",
-  "sent_at": "2026-12-08T02:24:07+00:00",
+  "id": "msgbatch_01PbAYZJHfwhufRGJX2RmCTo",
+  "sent_at": "2026-12-08T07:39:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,16 +11,44 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 5,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-07",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "b05c21945f7e1103921e1852a19702d38bd88a325994afa8bfa868a18b7b06f7"
+          },
+          {
+            "sha256": "1b17558be332afc6bbaf174e6c7f228dfd6baaa5ff0adf6c7aae831b0ff2f0ab"
+          },
+          {
+            "sha256": "4f577080cdb0c7c877960a97473870f1b433a3dae599cd2a32830b6b5303d876"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-u4Jk27Htcx8",
+        "sha256": "15a9d6d578736c7f092da749ace3999fdd4451c0d5d61b96d0516f25de91256c",
+        "file": "youtube-u4Jk27Htcx8.txt",
+        "source_url": "https://www.youtube.com/watch?v=u4Jk27Htcx8"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8b78459d3f5ace596d9992de72b1468f625c5b722349977a8a8ff3713bdaeae5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Transportation, Energy, and Utilities Committee",
