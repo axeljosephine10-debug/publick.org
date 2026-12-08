@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01C1S8sDLsj1VeDkhuRMSVNg",
-  "sent_at": "2026-12-08T19:57:32+00:00",
+  "id": "msgbatch_01QgmZ65oAWGjLKFiTEd6eX9",
+  "sent_at": "2026-12-08T20:02:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,27 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Board of Appeals Meeting",
-        "date": "2026-12-10",
-        "body": "Board of Appeals"
+      "source_hash": "d714f542d88f99a03caa44974d9c04c290f063d7209103e0607d3fc5ede9d4e2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "proudcity-51480-44fcb652",
-        "sha256": "44fcb6527505b822018ce5cb2cfd4d83c3c0fefcd20ecc1059484b3f2ccec50a",
-        "file": "proudcity-51480-44fcb652.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/12/stamped-boa-12_10_26-2d975414.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d714f542d88f99a03caa44974d9c04c290f063d7209103e0607d3fc5ede9d4e2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Tourism Advisory Committee Meeting",
         "date": "2026-12-15",
@@ -39,175 +33,189 @@
       },
       "doc": {
         "id": "proudcity-51485-4fa1d49f",
-        "sha256": "4fa1d49f00c84f4c32cd424ac036a039384a37ef7b1dee77b7cb10b3215e9f5b",
-        "file": "proudcity-51485-4fa1d49f.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/12/tourism-advisory-committee-meeting-notice-and-agenda-12.15.26-625fdcb4.pdf"
+        "sha256": "4fa1d49f00c84f4c32cd424ac036a039384a37ef7b1dee77b7cb10b3215e9f5b"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "recording",
-      "version": 6,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "d4eac7891c51a267c6612e6a1a33719fad0cc7173a60af5ed3d2cd59c1a4aa85",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d4eac7891c51a267c6612e6a1a33719fad0cc7173a60af5ed3d2cd59c1a4aa85",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Appeals Meeting",
+        "date": "2026-12-10",
+        "body": "Board of Appeals"
+      },
+      "doc": {
+        "id": "proudcity-51480-44fcb652",
+        "sha256": "44fcb6527505b822018ce5cb2cfd4d83c3c0fefcd20ecc1059484b3f2ccec50a"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "25e5a8ea362e2d2c9ecd9dc6289d06391ad53e8af231764ca2eb2bf3fdebf6d9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 25e5a8ea362e2d2c9ecd9dc6289d06391ad53e8af231764ca2eb2bf3fdebf6d9",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Development and Governmental Relations Committee Meeting",
         "date": "2026-12-03",
-        "body": "City Council Development and Governmental Relations Committee",
-        "agendas": [
-          {
-            "sha256": "1aa8ada1ad3281c449b1197c4e15eafef2d4cd36b05fd9da7c14245625910e4a"
-          }
-        ]
+        "body": "City Council Development and Governmental Relations Committee"
       },
       "doc": {
         "id": "youtube-P3uCLet7IYc",
-        "sha256": "d14ab016a9237a54382f1f1f51307e6d7372db02f3f29dc5da372c7d5358c1d9",
-        "file": "youtube-P3uCLet7IYc.txt",
-        "source_url": "https://www.youtube.com/watch?v=P3uCLet7IYc"
+        "sha256": "d14ab016a9237a54382f1f1f51307e6d7372db02f3f29dc5da372c7d5358c1d9"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "702e2cc1cbb70d3dba361e0dc9e12d56ff541028636e376dc348cdd98f245008",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 702e2cc1cbb70d3dba361e0dc9e12d56ff541028636e376dc348cdd98f245008",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Charter and Rules Committee Meeting",
         "date": "2026-12-02",
-        "body": "City Council Charter and Rules Committee",
-        "agendas": [
-          {
-            "sha256": "4a48a99602ace7940c21638d7b122703be84cf2c5c2b77dd0afc91eb0292dd1d"
-          }
-        ]
+        "body": "City Council Charter and Rules Committee"
       },
       "doc": {
         "id": "youtube-CdHvz9boZKk",
-        "sha256": "de90a4e927f66b53e05d78a5845a1d6f387d66dc413216fd037a1200f9d07840",
-        "file": "youtube-CdHvz9boZKk.txt",
-        "source_url": "https://www.youtube.com/watch?v=CdHvz9boZKk"
+        "sha256": "de90a4e927f66b53e05d78a5845a1d6f387d66dc413216fd037a1200f9d07840"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "d8e974fa20385d63d0ac078d69b1e0b28fea3e226442c4d81bc32164643848a9",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d8e974fa20385d63d0ac078d69b1e0b28fea3e226442c4d81bc32164643848a9",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-01",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "9af44d7a05622164e0dc58c736f625b80943ac1cdf155a7814095234813779fa"
-          },
-          {
-            "sha256": "99218cd9b311f1e39de06dff542c33aa4024c93b13827411a4a5ec19e7bc179e"
-          },
-          {
-            "sha256": "3c5a0a2461339eb99e59f503b43f5c79be66fd5ea01177edb852b8b6f6d15e38"
-          }
-        ]
+        "body": "City Council"
       },
       "doc": {
         "id": "youtube-7LaxxOrh5GA",
-        "sha256": "354804baac77bc7bcc7bd215f398f94c8dcefc3f504e8b20f56725f18b8dff56",
-        "file": "youtube-7LaxxOrh5GA.txt",
-        "source_url": "https://www.youtube.com/watch?v=7LaxxOrh5GA"
+        "sha256": "354804baac77bc7bcc7bd215f398f94c8dcefc3f504e8b20f56725f18b8dff56"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "52252433b663d43176c4ab3b3a4a8725367f0b5c39ceba92b914884171681168",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 52252433b663d43176c4ab3b3a4a8725367f0b5c39ceba92b914884171681168",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Planning Board Meeting",
         "date": "2026-12-01",
-        "body": "Planning Board",
-        "agendas": [
-          {
-            "sha256": "c30f197a4e07c048613bfd8ebd101b3cf57befede17de796a8cfc712bfa66014"
-          }
-        ]
+        "body": "Planning Board"
       },
       "doc": {
         "id": "youtube-NWR_H0152Us",
-        "sha256": "8e71e2dc0d3e39b517dc85f31aa02a7b155b327dc88047743a80ded43d4776bc",
-        "file": "youtube-NWR_H0152Us.txt",
-        "source_url": "https://www.youtube.com/watch?v=NWR_H0152Us"
+        "sha256": "8e71e2dc0d3e39b517dc85f31aa02a7b155b327dc88047743a80ded43d4776bc"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "cfe4a8cc03678dcae2a2a24f0e4c421545b8a9d89fe5016ea98ba6cafb61a3ee",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c cfe4a8cc03678dcae2a2a24f0e4c421545b8a9d89fe5016ea98ba6cafb61a3ee",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Ordinance Committee Meeting",
         "date": "2026-11-30",
-        "body": "City Council Ordinance Committee",
-        "agendas": [
-          {
-            "sha256": "2b504e1836ce524c5bc1fac3762163cc2d7bee10825166c26d1d70f03ad96b8d"
-          },
-          {
-            "sha256": "d60d30f914b42e813812334bedf21a18efacd7ca720f950db1d9f3c8c2ed50c3"
-          }
-        ]
+        "body": "City Council Ordinance Committee"
       },
       "doc": {
         "id": "youtube-n6DSVaV3oQ8",
-        "sha256": "38e7d303566b57f18e2fe365b634001051d25d969152fde6eaf787ab61ab3d3d",
-        "file": "youtube-n6DSVaV3oQ8.txt",
-        "source_url": "https://www.youtube.com/watch?v=n6DSVaV3oQ8"
+        "sha256": "38e7d303566b57f18e2fe365b634001051d25d969152fde6eaf787ab61ab3d3d"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 6,
       "older": false,
+      "source_hash": "d87afd1ddf82ccdbc2587f36322a5e59bc519e264db4627d7b6b9a9a039e1789",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d87afd1ddf82ccdbc2587f36322a5e59bc519e264db4627d7b6b9a9a039e1789",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
         "date": "2026-11-24",
-        "body": "City Council Finance Committee",
-        "agendas": [
-          {
-            "sha256": "edbf690025c5d8efc871d295e1629dcee6aa52a975094fb058aabde2d8071e3d"
-          },
-          {
-            "sha256": "46aba6509dc733a8348ff980ccb1d5e9e1fb90109cf0439e73ca59c084f93d18"
-          }
-        ]
+        "body": "City Council Finance Committee"
       },
       "doc": {
         "id": "youtube-pXaKrsUQp_M",
-        "sha256": "b0cda0169a372c3ed5ec64f33266886da8e8ec125b2b94252655d59a3f22dd40",
-        "file": "youtube-pXaKrsUQp_M.txt",
-        "source_url": "https://www.youtube.com/watch?v=pXaKrsUQp_M"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "recording",
-      "version": 6,
-      "older": true,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-17",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "6c53cbfba65bc17fdd5dd22f5eec172edf3ccdeb6faae1078ad544ba85f08794"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-5O4dQa5DcSQ",
-        "sha256": "7aff9ae1c43fc2aa1e8cc77bb575ce3b37d00bdbeac1ab02b9dce101de1b480e",
-        "file": "youtube-5O4dQa5DcSQ.txt",
-        "source_url": "https://www.youtube.com/watch?v=5O4dQa5DcSQ"
+        "sha256": "b0cda0169a372c3ed5ec64f33266886da8e8ec125b2b94252655d59a3f22dd40"
       }
     }
   ]
