@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013memHvTgCHq9QT4EhqADpJ",
-  "sent_at": "2026-12-08T02:11:57+00:00",
+  "id": "msgbatch_01HQcjqy5wza79gHFDMXNVww",
+  "sent_at": "2026-12-08T02:16:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,10 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "0ace9c4427519652644e55e9e8d870af254f785f1760dbe32b85dcafc1b6e628",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "City Council Meeting",
         "date": "2026-12-07",
@@ -22,16 +29,21 @@
       },
       "doc": {
         "id": "civicclerk-21870",
-        "sha256": "4f577080cdb0c7c877960a97473870f1b433a3dae599cd2a32830b6b5303d876",
-        "file": "civicclerk-21870.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21870,plainText=false)"
+        "sha256": "4f577080cdb0c7c877960a97473870f1b433a3dae599cd2a32830b6b5303d876"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "d97565de3dd87631bc2e4c440c608a4710233df6cde3c044f9e13f2f5024a73c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Airport Commission",
         "date": "2026-12-02",
@@ -39,16 +51,21 @@
       },
       "doc": {
         "id": "civicclerk-21869",
-        "sha256": "f90fcd059689992b4c04701e4449d432d46ef60c7c548f48c8ebe8b393f06bf8",
-        "file": "civicclerk-21869.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21869,plainText=false)"
+        "sha256": "f90fcd059689992b4c04701e4449d432d46ef60c7c548f48c8ebe8b393f06bf8"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 6,
       "older": false,
+      "source_hash": "8b78459d3f5ace596d9992de72b1468f625c5b722349977a8a8ff3713bdaeae5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Transportation, Energy, and Utilities Committee",
         "date": "2026-11-17",
@@ -56,9 +73,7 @@
       },
       "doc": {
         "id": "civicclerk-21868",
-        "sha256": "f832e0f490df3f848c6edab5d4684d0a15f1892dd7f54e722c9b9329038037d9",
-        "file": "civicclerk-21868.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21868,plainText=false)"
+        "sha256": "f832e0f490df3f848c6edab5d4684d0a15f1892dd7f54e722c9b9329038037d9"
       }
     }
   ]
