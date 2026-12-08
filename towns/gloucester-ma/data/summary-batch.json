@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01J2ZnMDYGNF2gABRYojW3fg",
-  "sent_at": "2026-12-08T02:23:13+00:00",
+  "id": "msgbatch_01TPmiE8b9pF3GPSn8tNvbBf",
+  "sent_at": "2026-12-08T02:34:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,44 +11,17 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
-      "meeting": {
-        "title": "Gloucester Cultural Council",
-        "date": "2026-12-09",
-        "body": "Gloucester Cultural Council"
+      "source_hash": "6c3e3a66852abf11352f8e2ab9aa6c8c7cfdea9846229311b9635710961f8886",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "20350",
-        "sha256": "ddda56df13f80e059d98523b9752cabb28502a5db8d8f4ce7cabf22ea4a148ac",
-        "file": "20350.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20350"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Building & Finance Subcommittee",
-        "date": "2026-12-09",
-        "body": "School Committee Building & Finance Subcommittee"
-      },
-      "doc": {
-        "id": "1hLI78ZZPhTNHW7BtSRZJfmNGpXFlbOwq",
-        "sha256": "4f48d59ff082a2182f12aa90ff25b45bad45a15b6054db7a05ab781b03e6ea39",
-        "file": "1hLI78ZZPhTNHW7BtSRZJfmNGpXFlbOwq.pdf",
-        "source_url": "https://drive.google.com/file/d/1hLI78ZZPhTNHW7BtSRZJfmNGpXFlbOwq/view"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 9,
-      "older": false,
       "meeting": {
         "title": "Archives Committee Meeting",
         "date": "2026-12-11",
@@ -56,16 +29,65 @@
       },
       "doc": {
         "id": "20349",
-        "sha256": "ec9af001fe03416d61e8518f001dc374f21d62ae5c81bd8129c9d6621b3d4f73",
-        "file": "20349.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20349"
+        "sha256": "ec9af001fe03416d61e8518f001dc374f21d62ae5c81bd8129c9d6621b3d4f73"
       }
     },
     {
-      "custom_id": "doc-3",
-      "kind": "minutes",
-      "version": 6,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "9b5975bdb59a07913350b562e275adcb24ab1e9090d6dde54a311c8c7fdb0422",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Gloucester Cultural Council",
+        "date": "2026-12-09",
+        "body": "Gloucester Cultural Council"
+      },
+      "doc": {
+        "id": "20350",
+        "sha256": "ddda56df13f80e059d98523b9752cabb28502a5db8d8f4ce7cabf22ea4a148ac"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "89971acb4f4ca084afd56e529906b6d2edd45121d1135c28efd1290279485c24",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Building & Finance Subcommittee",
+        "date": "2026-12-09",
+        "body": "School Committee Building & Finance Subcommittee"
+      },
+      "doc": {
+        "id": "1hLI78ZZPhTNHW7BtSRZJfmNGpXFlbOwq",
+        "sha256": "4f48d59ff082a2182f12aa90ff25b45bad45a15b6054db7a05ab781b03e6ea39"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "1e32f13c4385540c5d054ca0a956b4d2026a716d9b4fe798cb017036b767af08",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "Gloucester School Committee Meeting",
         "date": "2026-11-18",
@@ -73,67 +95,21 @@
       },
       "doc": {
         "id": "1lh9-WrWENJxLw9aydukbedoHJbwiL8WH",
-        "sha256": "55bc5443b6b57f194a3323b1e8b7391b8930793da15ee3230015548eddd7dc5d",
-        "file": "1lh9-WrWENJxLw9aydukbedoHJbwiL8WH.pdf",
-        "source_url": "https://drive.google.com/file/d/1lh9-WrWENJxLw9aydukbedoHJbwiL8WH/view"
+        "sha256": "55bc5443b6b57f194a3323b1e8b7391b8930793da15ee3230015548eddd7dc5d"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Building & Finance Subcommittee",
-        "date": "2026-11-09",
-        "body": "School Committee Building & Finance Subcommittee"
-      },
-      "doc": {
-        "id": "1sQTOFHOrpa7-5kAzgyPWSybrm8fS2XX6",
-        "sha256": "978164616ce5970d84fa4abf2a5aa331e9771ae00738e9c84ab18f45ab28501b",
-        "file": "1sQTOFHOrpa7-5kAzgyPWSybrm8fS2XX6.pdf",
-        "source_url": "https://drive.google.com/file/d/1sQTOFHOrpa7-5kAzgyPWSybrm8fS2XX6/view"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-11-04",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1V9p8VsxC1TFFtZUqUNtbSHqyPDOApULN",
-        "sha256": "166574f0f3f687923b2bc28d729433da69cd1dfbbaefef8727520fff1621ae30",
-        "file": "1V9p8VsxC1TFFtZUqUNtbSHqyPDOApULN.pdf",
-        "source_url": "https://drive.google.com/file/d/1V9p8VsxC1TFFtZUqUNtbSHqyPDOApULN/view"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 6,
-      "older": false,
-      "meeting": {
-        "title": "Gloucester School Committee Meeting",
-        "date": "2026-10-28",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1UacAc5Ph7hcvxt1PXa_oJQl2BkW8MUZu",
-        "sha256": "a216e9fadbf3f69fc4b6d59e7b97de088b387aa98cc0f765e17f23f2e623d3c5",
-        "file": "1UacAc5Ph7hcvxt1PXa_oJQl2BkW8MUZu.pdf",
-        "source_url": "https://drive.google.com/file/d/1UacAc5Ph7hcvxt1PXa_oJQl2BkW8MUZu/view"
-      }
-    },
-    {
-      "custom_id": "doc-7",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 9,
       "older": false,
+      "source_hash": "1280c929c2c54871a4fdd016c223f4c7d951614b0b052fecefa6c9467aae3094",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
       "meeting": {
         "title": "School Committee Building & Finance Subcommittee",
         "date": "2026-11-09",
@@ -141,9 +117,73 @@
       },
       "doc": {
         "id": "1A3c2aA5pfl098jtDRJvTkDzJ1Hl7VirF",
-        "sha256": "dff1e94b53e4f23c4b5b05134014b2799e9901c5ea76f9d0eaa1bde447baad1d",
-        "file": "1A3c2aA5pfl098jtDRJvTkDzJ1Hl7VirF.pdf",
-        "source_url": "https://drive.google.com/file/d/1A3c2aA5pfl098jtDRJvTkDzJ1Hl7VirF/view"
+        "sha256": "dff1e94b53e4f23c4b5b05134014b2799e9901c5ea76f9d0eaa1bde447baad1d"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "4f0775a521f62396c179899e1115bb9bbff943bfd7a06cbd116b885acd97649f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Building & Finance Subcommittee",
+        "date": "2026-11-09",
+        "body": "School Committee Building & Finance Subcommittee"
+      },
+      "doc": {
+        "id": "1sQTOFHOrpa7-5kAzgyPWSybrm8fS2XX6",
+        "sha256": "978164616ce5970d84fa4abf2a5aa331e9771ae00738e9c84ab18f45ab28501b"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "fc578265e7df2bf062b0b05f8f052abd639c51cb7e11ef89f48fa72aa5d7a166",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-11-04",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1V9p8VsxC1TFFtZUqUNtbSHqyPDOApULN",
+        "sha256": "166574f0f3f687923b2bc28d729433da69cd1dfbbaefef8727520fff1621ae30"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "6f264470631c27f9636ef178ec4336262eb425b61306b0de7afa5424fa4539d8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "meeting": {
+        "title": "Gloucester School Committee Meeting",
+        "date": "2026-10-28",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "1UacAc5Ph7hcvxt1PXa_oJQl2BkW8MUZu",
+        "sha256": "a216e9fadbf3f69fc4b6d59e7b97de088b387aa98cc0f765e17f23f2e623d3c5"
       }
     }
   ]
