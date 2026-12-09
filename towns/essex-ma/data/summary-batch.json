@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01RWpMkWJFKjavbv7Biy2fdh",
-  "sent_at": "2026-12-09T18:01:55+00:00",
+  "id": "msgbatch_01ANhY81tamdmuvxpn1aosQR",
+  "sent_at": "2026-12-09T18:04:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "5baeff04b2df65854617e2ad3fe327425eb08bf7a0b784843cbfae23949fa205",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5baeff04b2df65854617e2ad3fe327425eb08bf7a0b784843cbfae23949fa205",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Selectmen",
         "date": "2026-12-07",
-        "body": "Board of Selectmen",
-        "agendas": [
-          {
-            "sha256": "3636f1e1acd90975a4536ddb1502196f2a0e5a7b549b1373f0347acac6773343"
-          }
-        ]
+        "body": "Board of Selectmen"
       },
       "doc": {
         "id": "youtube-CnkISVxAW5k",
-        "sha256": "0bfc99b0e58279201de69e0554d1459b4c5694fec043922570f00eabbf8b72cf",
-        "file": "youtube-CnkISVxAW5k.txt",
-        "source_url": "https://www.youtube.com/watch?v=CnkISVxAW5k"
+        "sha256": "0bfc99b0e58279201de69e0554d1459b4c5694fec043922570f00eabbf8b72cf"
       }
     }
   ]
