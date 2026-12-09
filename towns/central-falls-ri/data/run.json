@@ -1,47 +1,47 @@
 {
   "town": "central-falls",
   "folder": "central-falls-ri",
-  "run": "20261208T233626.779925Z-8c9e3849",
-  "started_at": "2026-12-08T23:36:26+00:00",
-  "finished_at": "2026-12-08T23:38:59+00:00",
-  "engine": "v1.125.0",
+  "run": "20261209T120856.479142Z-932178c6",
+  "started_at": "2026-12-09T12:08:56+00:00",
+  "finished_at": "2026-12-09T12:11:45+00:00",
+  "engine": "v1.126.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 118.4
+      "seconds": 136.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 4.2
+      "seconds": 3.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 25.5
+      "seconds": 25.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.3
+      "seconds": 2.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.5
     }
   ],
   "update": {
     "town": "central-falls",
     "sources": "all",
-    "started_at": "2026-12-08T23:36:27+00:00",
+    "started_at": "2026-12-09T12:08:56+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.7,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -115,7 +115,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 98.7,
+        "seconds": 97.5,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 15.2,
+        "seconds": 12.4,
         "cadence": "continuous"
       },
       {
@@ -199,7 +199,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -208,7 +208,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -217,16 +217,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 22.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -307,7 +306,7 @@
     {
       "label": "Meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-08T18:36:28-05:00",
+      "updated_at": "2026-12-09T07:08:57-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -350,13 +349,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-12-02T04:14:01-05:00",
+      "updated_at": "2026-12-09T07:10:49-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates",
-      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
+      "latest": "2025 building permits; ACS 2024 5-year estimates",
+      "next": "2026 building permits usually by June 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
       "behind": null
     },
     {
@@ -384,11 +383,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 152.5,
-  "last_good_at": "2026-12-09T04:54:15+00:00",
-  "full_fetch_at": "2026-12-08T23:38:59+00:00",
-  "data_bytes": 961063,
-  "data_bytes_added": 1480,
+  "seconds": 168.8,
+  "last_good_at": "2026-12-09T12:11:45+00:00",
+  "full_fetch_at": "2026-12-09T12:11:45+00:00",
+  "data_bytes": 960345,
+  "data_bytes_added": -1042,
   "activity": {
     "boards": 8,
     "meetings_by_date": {}
@@ -402,11 +401,11 @@
     "not_yet": 0,
     "held_back": 2,
     "entries_not_shown": 3,
-    "vote_counts_left_out": 10
+    "vote_counts_left_out": 9
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
+    "since": "2026-12-02",
+    "until": "2026-12-08",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -423,33 +422,33 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "City Council",
     "all": {
-      "held": 5,
-      "found": 3
+      "held": 4,
+      "found": 2
     },
     "governing": {
       "held": 1,
       "found": 1
     },
     "main": {
-      "held": 3,
-      "found": 2
+      "held": 2,
+      "found": 1
     }
   },
   "governing_body": {
     "governing_body": "City Council",
     "configured": true,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 6,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
+    "since": "2026-09-10",
+    "until": "2026-12-08",
     "held": 24,
     "boards": 6,
     "counts": {
@@ -466,8 +465,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
+    "since": "2026-10-10",
+    "until": "2026-12-08",
     "held": 13,
     "with_agenda": 13,
     "share": 1.0,
@@ -481,7 +480,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T14:37:28-05:00",
+    "at": "2026-12-09T04:24:04-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T12:26:03-05:00"
@@ -534,8 +533,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T04:54:15+00:00",
-  "published_seconds": 32.6,
-  "published_engine": "v1.125.0"
+  "problems_since": {}
 }
