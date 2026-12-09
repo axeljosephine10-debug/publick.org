@@ -3,12 +3,12 @@
   "summary": "El compostaje de desechos de comida llega a votación sobre la revisión de nuevos desarrollos, incluido Agricycle y su vínculo financiero con el municipio. Una segunda resolución trata de la recolección y reutilización de textiles, con informes sobre los bancos de ropa locales y las donaciones.",
   "items": [
     "Resumen de la correspondencia, presentado tal como fue escrito",
-    "Informe de Joe DeRisi sobre Agricycle y el foro de SCRCOG sobre desechos de comida del 9 de diciembre de 2026",
+    "Informe de Joe DeRisi sobre Agricycle y el foro de SCRCOG sobre desechos de comida del 12 de septiembre de 2026",
     "Votación sobre si los líderes del municipio revisan los nuevos desarrollos de compostaje de desechos de comida",
     "Votación para asesorar al Equipo de Sostenibilidad del Concilio Legislativo sobre los desarrollos de desechos de comida y el cronograma del contrato con All American Waste",
     "Resolución sobre la recolección y reutilización de textiles, con informes sobre Loaves & Fishes, los bancos de ropa de Hamden y las donaciones"
   ],
-  "short_headline": "Resolución sobre compostaje de desechos en Hamden",
+  "short_headline": "Compostaje de desechos de comida en Hamden",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "d1cf9ae27016fdeada80a6fae6c6c2c0c4b7cb1dbae658dbf2ca7ed2da7bd078",
@@ -25,13 +25,13 @@
     ],
     "short_headline": "a1d8fe3af9c3ed93"
   },
-  "check": "ok",
-  "review": "short_headline: Se omitió \"de comida\": el inglés dice \"food waste\" (desechos de comida), pero la traducción dice solo \"desechos\", lo que cambia el significado.; items 2: La fecha \"12/9/2026\" es probablemente 9 de diciembre en formato estadounidense, pero se tradujo como \"9 de diciembre\"; en EE. UU. 12/9/2026 significa 12 de septiembre de 2026. Fecha cambiada.",
-  "attempts": 1,
+  "check": "items 2: 9 not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T07:19:46-05:00",
+  "generated_at": "2026-12-09T07:22:24-05:00",
   "reviewed": [
     "46d8a7a65695c936",
     "5047f1de1442f54a",
