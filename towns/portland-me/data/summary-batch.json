@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Y1zCVfJ9WAjzSwJDobG1PM",
-  "sent_at": "2026-12-09T23:48:53+00:00",
+  "id": "msgbatch_011G65PhCvf7wBnL3h4JHEuA",
+  "sent_at": "2026-12-09T23:51:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,80 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 796
+      "source_hash": "0af9339f366304e419673efb26b1b6e0f211ccc99b1300848998344c843fba3a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Board of Public Education Policy Committee Meeting",
-        "date": "2026-12-09",
-        "body": "Board of Public Education Policy Committee"
-      },
-      "doc": {
-        "id": "diligent-24606-dcb909ba",
-        "sha256": "dcb909bac0426c2ec8a7205a5125433bca378a1a96ad982317a88c4751403917",
-        "file": "diligent-24606-dcb909ba.pdf",
-        "source_url": "https://portlandschools.community.highbond.com/document/24606/?printPdf=true"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 723
-      },
-      "meeting": {
-        "title": "Board of Public Education Finance, Personnel and Operations Committee Meeting",
-        "date": "2026-12-14",
-        "body": "Board of Public Education Finance, Personnel and Operations Committee"
-      },
-      "doc": {
-        "id": "diligent-24691-f5728faa",
-        "sha256": "f5728faa5f42c036c23fbb24e46b8f52b3b9c8be734d195c8913a1131d84050a",
-        "file": "diligent-24691-f5728faa.pdf",
-        "source_url": "https://portlandschools.community.highbond.com/document/24691/?printPdf=true"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1098
-      },
-      "meeting": {
-        "title": "Ethics Commission",
-        "date": "2026-12-15",
-        "body": "Ethics Commission"
-      },
-      "doc": {
-        "id": "civicclerk-20758",
-        "sha256": "d606f6788d6b1b2ad1112e7a9e93257518308ad5b24aa045fac6d8ed18f42316",
-        "file": "civicclerk-20758.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20758,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 2486
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 0af9339f366304e419673efb26b1b6e0f211ccc99b1300848998344c843fba3a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Remote Rent Board Meeting ( from December 23, 2026)",
@@ -93,34 +33,111 @@
       },
       "doc": {
         "id": "civicclerk-20756",
-        "sha256": "5bd7a482667adbf50e0624125788c9c5c6611f4a3042eca3b9323bebd371796e",
-        "file": "civicclerk-20756.pdf",
-        "source_url": "https://portlandme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=20756,plainText=false)"
+        "sha256": "5bd7a482667adbf50e0624125788c9c5c6611f4a3042eca3b9323bebd371796e"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "4c4c37bab61c581cdd2a1ca9ab2359e57aa875f6543587a1a860e8d96839e14e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 4c4c37bab61c581cdd2a1ca9ab2359e57aa875f6543587a1a860e8d96839e14e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Ethics Commission",
+        "date": "2026-12-15",
+        "body": "Ethics Commission"
+      },
+      "doc": {
+        "id": "civicclerk-20758",
+        "sha256": "d606f6788d6b1b2ad1112e7a9e93257518308ad5b24aa045fac6d8ed18f42316"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "130d8874df41bf21335452f75d202c6fb56eed2cbefcfab74bf65c934dcaad3c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 130d8874df41bf21335452f75d202c6fb56eed2cbefcfab74bf65c934dcaad3c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Public Education Finance, Personnel and Operations Committee Meeting",
+        "date": "2026-12-14",
+        "body": "Board of Public Education Finance, Personnel and Operations Committee"
+      },
+      "doc": {
+        "id": "diligent-24691-f5728faa",
+        "sha256": "f5728faa5f42c036c23fbb24e46b8f52b3b9c8be734d195c8913a1131d84050a"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8ad8b5cb13b7f0c67d49572ea37db3a05b0fc04eb321df2767cb405760ba8a2d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 8ad8b5cb13b7f0c67d49572ea37db3a05b0fc04eb321df2767cb405760ba8a2d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Board of Public Education Policy Committee Meeting",
         "date": "2026-12-09",
-        "body": "Board of Public Education Policy Committee",
-        "agendas": [
-          {
-            "sha256": "c6f1af5c3716d336234ddbcfa5bc08ed11e9dfd27d5ef02aa33ef2919d8a2566"
-          },
-          {
-            "sha256": "dcb909bac0426c2ec8a7205a5125433bca378a1a96ad982317a88c4751403917"
-          }
-        ]
+        "body": "Board of Public Education Policy Committee"
+      },
+      "doc": {
+        "id": "diligent-24606-dcb909ba",
+        "sha256": "dcb909bac0426c2ec8a7205a5125433bca378a1a96ad982317a88c4751403917"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "e58d655a7544d5364460a6cde9cea84697d990e3c48d40b9e5fdaf0edfbe5224",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 e58d655a7544d5364460a6cde9cea84697d990e3c48d40b9e5fdaf0edfbe5224",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Public Education Policy Committee Meeting",
+        "date": "2026-12-09",
+        "body": "Board of Public Education Policy Committee"
       },
       "doc": {
         "id": "youtube-Vd7jWFiAjMI",
-        "sha256": "5cd89f3b426cf6ee9eda948c84b6801b0c2b97e9b430ae3c335ec450c1ecf112",
-        "file": "youtube-Vd7jWFiAjMI.txt",
-        "source_url": "https://www.youtube.com/watch?v=Vd7jWFiAjMI"
+        "sha256": "5cd89f3b426cf6ee9eda948c84b6801b0c2b97e9b430ae3c335ec450c1ecf112"
       }
     }
   ]
