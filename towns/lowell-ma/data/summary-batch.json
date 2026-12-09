@@ -1,0 +1,36 @@
+{
+  "id": "msgbatch_015LpXakEoacsrnG6q9v9UYM",
+  "sent_at": "2026-12-09T13:47:03+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "City Council Public Safety Subcommittee Meeting",
+        "date": "2026-12-08",
+        "body": "City Council Public Safety Subcommittee",
+        "agendas": [
+          {
+            "sha256": "c98f4dd35e741153cf215e5eedb3cd341ec39b599ee6c02b26d72e937a4397e8"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-shzMeDCFXmA",
+        "sha256": "821512a66ffe20a02eee70e75470bf390328bf529fdc3beddaac4bfc536087e4",
+        "file": "youtube-shzMeDCFXmA.txt",
+        "source_url": "https://www.youtube.com/watch?v=shzMeDCFXmA"
+      }
+    }
+  ]
+}
