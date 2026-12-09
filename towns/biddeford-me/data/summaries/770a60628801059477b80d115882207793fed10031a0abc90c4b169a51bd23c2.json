@@ -1,24 +1,25 @@
 {
-  "headline": "New institutional zone ordinance for UNE recommended to City Council for adoption",
-  "summary": "The new Article 16 is about 22 pages long and would replace the current institutional master plan rules in Section 11. Council will hold two readings, on December 15th and at the first meeting in January, and the ordinance takes effect 30 days later unless council votes to adopt it immediately. Buffer rules for college uses also move into the new article.",
+  "headline": "Institutional zone ordinance for UNE, with 3,000-foot notice rule, recommended to City Council on 3-1 vote.",
+  "short_headline": "UNE institutional zone ordinance recommended 3-1",
+  "summary": "The proposed Article 16 would set rules for institutional zones, including master plans and what a campus must submit. It would also delete the old master plan section and extend project notice from 250 feet to 3,000 feet. The changes go to the City Council on December 15 for two readings and take effect 30 days later unless the council votes to adopt them right away.",
   "decisions": [
-    "Recommended that City Council adopt the new institutional zone ordinance and related zoning changes, 3-1."
+    "Recommended to the City Council adopting the institutional zone ordinance and related changes, 3-1."
   ],
   "discussion": [
-    "Community outreach: Board members called the outreach section vague and hard to measure, and a committee was proposed to address it.",
-    "Notice distance: Members questioned the 3,000-foot notice radius, up from 250 feet, and suggested a tiered notice based on building size.",
-    "Other colleges: Members said the ordinance is so specific to UNE that it could discourage other colleges, and suggested a contract zone or a base template.",
-    "UNE's neighbor outreach: Public speakers said UNE had long kept neighbors informed and had proposed the 3,000-foot notice, and said the process worked."
+    "Notice distance: Concerns were raised that the 3,000-foot notice area reaches far beyond a campus and may not fit UNE's location. A tiered notice based on building size was suggested.",
+    "Community outreach language: Concerns were raised that the outreach section is vague and could cover activities outside a master plan. A public speaker said the section has gaps that a committee should address.",
+    "Other colleges: Concerns were raised that the ordinance may discourage other colleges from coming to Biddeford. Others suggested a basic zone for new colleges that could later become a contract zone.",
+    "UNE outreach record: A UNE representative said the university already shared master plans with neighbors and held open sessions. The representative said the rules are more restrictive than most city zones."
   ],
   "decision_evidence": [
     {
       "outcome": "recommended",
-      "quote": "I'll make a motion to recommend a positive motion to forward the following to the City Council. ... All those in favor? All those opposed? Okay we have Rob opposing but we have three in favor so it passes.",
-      "time": "0:53:28"
+      "quote": "I'll second that motion from Leah. Second. Second from Rock. All those in favor? All those opposed? Okay we have Rob opposing but we have three in favor so it passes.",
+      "time": "0:55:33"
     }
   ],
   "decision_titles": [
-    "New institutional zone ordinance for UNE and related zoning changes"
+    "Article 16 institutional zone ordinance and related changes"
   ],
   "decision_main": [
     true
@@ -30,19 +31,35 @@
   "source_url": "https://biddefordme.portal.civicclerk.com/event/4717/media",
   "source_sha256": "770a60628801059477b80d115882207793fed10031a0abc90c4b169a51bd23c2",
   "model": "claude-haiku-5-5",
-  "prompt_version": 6,
-  "generated_at": "2026-12-08T12:51:12-05:00",
+  "prompt_version": 7,
+  "generated_at": "2026-12-08T18:59:47-05:00",
   "transcript_source": "recording",
   "fact_check": {
     "version": 11,
     "source": "recording",
-    "result": "ok",
+    "result": "failed",
     "problems": [
+      {
+        "field": "headline",
+        "kind": "tally",
+        "what": "3-1"
+      },
       {
         "field": "decisions",
         "entry": 1,
         "kind": "tally",
         "what": "3-1"
+      },
+      {
+        "field": "short_headline",
+        "kind": "tally",
+        "what": "3-1"
+      },
+      {
+        "field": "decisions",
+        "entry": 1,
+        "kind": "outcome",
+        "what": "recommended, but the decision or the minutes don't say so"
       }
     ],
     "pages": [
@@ -54,7 +71,7 @@
     ],
     "times": [
       [
-        3208,
+        3333,
         1
       ]
     ]
