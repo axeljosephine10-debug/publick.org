@@ -1,30 +1,39 @@
 {
-  "headline": "Informe de la secretaría y financiero, revisión del estado de las quejas y posible sesión ejecutiva.",
-  "summary": "Los asuntos pendientes y los asuntos nuevos también aparecen en la lista, sin detalles. Una sesión ejecutiva solo se realizaría si la asesoría jurídica municipal la recomienda.",
+  "headline": "Informes del Secretario y financieros, revisión de quejas, una posible sesión ejecutiva y asuntos antiguos y nuevos.",
+  "summary": "Los asuntos antiguos y los asuntos nuevos aparecen en la lista sin temas específicos. Podría haber una sesión ejecutiva si el abogado de la ciudad lo recomienda.",
   "items": [
-    "Informe de la secretaría y financiero",
+    "Informe del Secretario y financiero",
     "Revisión de quejas y estado de las quejas",
-    "Sesión ejecutiva, si la recomienda la asesoría jurídica municipal",
-    "Asuntos pendientes",
+    "Sesión ejecutiva, si lo recomienda el abogado de la ciudad",
+    "Asuntos antiguos",
     "Asuntos nuevos"
   ],
+  "short_headline": "Informe financiero y revisión de quejas",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "130e608bde3e04af43bb6ae2806860674c86c7acce5ac5330af5e139f6daa90f",
-  "source_hash": "48b1b99cbc39ad4703284fb5a955a454d42b62965846c0fdbf38cfafe2738030",
+  "source_hash": "99adf4e7a3781933a1712838d3032154b7dbe9aa6f42112ad7a5fbe31a88266d",
+  "source_entries": {
+    "headline": "c1ec2fa3711f357b",
+    "summary": "3f395997de0f2a6b",
+    "items": [
+      "c6e3a5f5a6d19a25",
+      "a208d33eb76972cc",
+      "c14ea9fad87aa886",
+      "2ec92879278589c1",
+      "d97f263fce95d037"
+    ],
+    "short_headline": "61384edf4569f35d"
+  },
   "check": "ok",
-  "review": "headline: The English says \"review of complaint status\" (singular). The Spanish says \"las quejas\" (plural), which changes the number.",
-  "attempts": 2,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 1,
   "model": "claude-haiku-5-5",
-  "prompt_version": 7,
+  "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-03T04:17:00-05:00",
+  "generated_at": "2026-12-09T07:13:08-05:00",
   "reviewed": [
-    "01ee8bd1abb7f256",
     "0e031a0445115af9",
-    "28d4967d97a5339a",
-    "45acf9e8366a8fcd",
-    "46df167fd4e95cf3",
-    "9b158028010070b1"
+    "46df167fd4e95cf3"
   ]
 }
