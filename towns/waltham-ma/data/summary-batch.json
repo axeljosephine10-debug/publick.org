@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011YuD3at3T6qXQpFVqMMc5h",
-  "sent_at": "2026-12-09T00:04:17+00:00",
+  "id": "msgbatch_01P6ECrguvY7VaXh1SDjS3xM",
+  "sent_at": "2026-12-09T12:10:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,19 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e68ae4cb209afdfa0fb5d95119ee3811895cd1c4628a2aca92e39732ff19f841",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Waltham Historical Commission Meeting",
-        "date": "2026-12-14",
-        "body": "Historical Commission"
-      },
-      "doc": {
-        "id": "792",
-        "sha256": "6f709839e8f519df8e820f76ccb49013b40c19c4a04e8ed85c4e9619a9e6bfd7"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bcc735ae1518edfe3fd1cb16f72e1baab725c3e13a3fca8a454046a9eac6a777",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 bcc735ae1518edfe3fd1cb16f72e1baab725c3e13a3fca8a454046a9eac6a777",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Recreation Board Meeting",
@@ -55,38 +37,20 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e8438acd7b24f102367a2bbbe723e8bab4b3eb5f772e6aaf02c1845c5a4005f4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-09",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1JXx250BmKprt0ZX5QHg6JI8p89gPwm1Q-a22b1129",
-        "sha256": "a22b11295a8f8e97111626eb9014ca40050c6aaeb23186669397c1a27bf07a78"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8707dd81bc3434a5337051eadd554674e06b4b5ea8b5a2c7799ccab31e75a404",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 8707dd81bc3434a5337051eadd554674e06b4b5ea8b5a2c7799ccab31e75a404",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Disability Services Commission Meeting",
@@ -99,64 +63,20 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "75fb0fbe6a6d2978b3fd36d700016cf2ab02911610728a58c176047b419ee645",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Survey & Planning Meeting",
-        "date": "2026-12-02",
-        "body": "Board of Survey and Planning"
-      },
-      "doc": {
-        "id": "telvue-1071545",
-        "sha256": "d7ffdd2e27650acc98f8637599dc2273851191ad1ff6c6ca08e6c013b778dc50"
-      }
-    },
-    {
-      "custom_id": "tr-5",
+      "custom_id": "tr-2",
       "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
-      "source_hash": "730993981dfaa0948449480854ec63056b5085760347c7d55714bd8ba53d24a7",
+      "source_hash": "3707f126c1ad2eb4ff2dc2240d15a3fb8497beaeb248336416452f71c8d368c3",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7361bcc9fbb3f3a4 730993981dfaa0948449480854ec63056b5085760347c7d55714bd8ba53d24a7",
+        "key": "7 7361bcc9fbb3f3a4 3707f126c1ad2eb4ff2dc2240d15a3fb8497beaeb248336416452f71c8d368c3",
         "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Waltham School Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "telvue-1071547",
-        "sha256": "fe2c61619231690ac437e580061bcfe75efcc6bdbf8d838af047ec8d2468eec6"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "3707f126c1ad2eb4ff2dc2240d15a3fb8497beaeb248336416452f71c8d368c3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals Public Meeting",
@@ -169,16 +89,20 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "df856ef9c33bd7b5b267a37fed342a6d279e16f6cbffa6071faf0d644a25eac2",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 df856ef9c33bd7b5b267a37fed342a6d279e16f6cbffa6071faf0d644a25eac2",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
@@ -191,16 +115,20 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d14c0a6c78dea6392f1f7f95af0d96712f8deb9a3fc13453cf70dc2d148bfa86",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 d14c0a6c78dea6392f1f7f95af0d96712f8deb9a3fc13453cf70dc2d148bfa86",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Traffic Commission Meeting",
