@@ -17,13 +17,13 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.4
+      "seconds": 8.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 30.3
+      "seconds": 29.8
     },
     {
       "name": "Publish site",
@@ -35,7 +35,7 @@
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.5
     }
   ],
   "update": {
@@ -625,5 +625,8 @@
   },
   "problems_since": {
     "platform:finalsite|browser_check": "2026-12-02T09:40:53+00:00"
-  }
+  },
+  "published_at": "2026-12-09T12:13:02+00:00",
+  "published_seconds": 49.7,
+  "published_engine": "v1.126.0"
 }
