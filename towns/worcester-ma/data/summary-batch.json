@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LPDki7Gci1kSSPxuqKXfwy",
-  "sent_at": "2026-12-09T00:02:39+00:00",
+  "id": "msgbatch_01PtZJaQ8LdqBBJz51ySKRNw",
+  "sent_at": "2026-12-09T12:16:18+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "77143e3def242c561fd18eb0a1807d3c9df8d033bb3dfe1afebb2ba383690fb3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 77143e3def242c561fd18eb0a1807d3c9df8d033bb3dfe1afebb2ba383690fb3",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Standing Committee on Urban Technologies, Innovation and Environment Committee",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "779f22c8a797e148c2d1f4b7517599c6a401e39a3aacac651a60e156b72e143a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 779f22c8a797e148c2d1f4b7517599c6a401e39a3aacac651a60e156b72e143a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Standing Committee on Public Works",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "658d7a8d836244245fd68313b29d88b2142977577af08f81a1eb8f2102470df5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 658d7a8d836244245fd68313b29d88b2142977577af08f81a1eb8f2102470df5",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Public Schools Standing Committee on Teaching, Learning and Student Success",
@@ -90,19 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "319dbfc9adfe4cf7ba6861a68ddf17ad91ef93f294749bc50a1b2e607e81f746",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 319dbfc9adfe4cf7ba6861a68ddf17ad91ef93f294749bc50a1b2e607e81f746",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "License Commission",
@@ -116,19 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "59386f87c643648801714b4ac0b827c87646a5b9688a4dad11b0efc7a925d2a2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 59386f87c643648801714b4ac0b827c87646a5b9688a4dad11b0efc7a925d2a2",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Standing Committee on Public Health and Human Services",
@@ -142,19 +122,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "b3ac54fa600eaeb3643e80ff051e985d120688b49acde959017c5e9bfda88078",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c b3ac54fa600eaeb3643e80ff051e985d120688b49acde959017c5e9bfda88078",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
@@ -168,19 +144,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "a2354dc8165560334430cefae408f1d3dc8c97f4dddc51344a9aefb06672695e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c a2354dc8165560334430cefae408f1d3dc8c97f4dddc51344a9aefb06672695e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "License Commission",
@@ -208,6 +180,39 @@
         "key": "7 7f8b3bb0bfba9e5c c28847a3d29c277c9ff6f92edc7f278ad32cd84d3f381a6fb00f754642cd9bbc",
         "how": "claude-haiku-5-5 high 32000"
       },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "decisions": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "discussion": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Reservoir Point en 195 Mill Street",
+          null,
+          null,
+          null
+        ]
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-11-30",
@@ -220,19 +225,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council",
@@ -246,19 +247,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7e37555dc77da73f2d7054213d59bd4404e939c7c4727dcbfef69c0f3faae5cb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 7e37555dc77da73f2d7054213d59bd4404e939c7c4727dcbfef69c0f3faae5cb",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council",
