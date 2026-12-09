@@ -1,47 +1,47 @@
 {
   "town": "lewiston",
   "folder": "lewiston-me",
-  "run": "20261208T233625.144395Z-a29db0ba",
-  "started_at": "2026-12-08T23:36:25+00:00",
-  "finished_at": "2026-12-08T23:39:14+00:00",
-  "engine": "v1.125.0",
+  "run": "20261209T121141.095330Z-85f40892",
+  "started_at": "2026-12-09T12:11:41+00:00",
+  "finished_at": "2026-12-09T12:14:25+00:00",
+  "engine": "v1.126.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 123.9
+      "seconds": 117.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 7.6
+      "seconds": 6.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 35.9
+      "seconds": 36.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.8
+      "seconds": 2.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "lewiston",
     "sources": "all",
-    "started_at": "2026-12-08T23:36:25+00:00",
+    "started_at": "2026-12-09T12:11:41+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.3,
+        "seconds": 60.7,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.8,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -65,7 +65,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 35.9,
+        "seconds": 36.0,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 12.7,
+        "seconds": 14.5,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -189,18 +189,16 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 1.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.5,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -209,16 +207,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.3,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch housing figures",
@@ -227,7 +224,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -308,14 +305,14 @@
     {
       "label": "Meetings (city calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-08T18:36:25-05:00",
+      "updated_at": "2026-12-09T07:11:41-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Tax bill (calculated)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-12-02T01:05:48-05:00",
+      "updated_at": "2026-12-09T07:13:35-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -327,7 +324,7 @@
     {
       "label": "Tax rate and property tax",
       "file": "finance/budget.json",
-      "updated_at": "2026-12-02T01:05:50-05:00",
+      "updated_at": "2026-12-09T07:13:37-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -351,13 +348,13 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-12-02T01:05:50-05:00",
+      "updated_at": "2026-12-09T07:13:36-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
@@ -397,11 +394,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 169.8,
-  "last_good_at": "2026-12-09T04:56:28+00:00",
-  "full_fetch_at": "2026-12-08T23:39:14+00:00",
-  "data_bytes": 1773498,
-  "data_bytes_added": 3917,
+  "seconds": 164.2,
+  "last_good_at": "2026-12-09T12:14:25+00:00",
+  "full_fetch_at": "2026-12-09T12:14:25+00:00",
+  "data_bytes": 1793410,
+  "data_bytes_added": -1565,
   "activity": {
     "boards": 10,
     "meetings_by_date": {
@@ -410,23 +407,23 @@
     }
   },
   "fact_checks": {
-    "summaries": 67,
-    "ok": 62,
+    "summaries": 69,
+    "ok": 64,
     "failed": 4,
     "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
     "held_back": 4,
     "entries_not_shown": 5,
-    "vote_counts_left_out": 1
+    "vote_counts_left_out": 5
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
-    "held": 2,
-    "next_day": 1,
+    "since": "2026-12-02",
+    "until": "2026-12-08",
+    "held": 1,
+    "next_day": 0,
     "steps": {
-      "summarized": 1,
+      "summarized": 0,
       "minutes": 0,
       "transcribed": 0,
       "waiting": 0,
@@ -445,11 +442,11 @@
     ]
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "City Council",
     "all": {
-      "held": 8,
+      "held": 7,
       "found": 3
     },
     "governing": {
@@ -464,14 +461,14 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 9,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
+    "since": "2026-09-10",
+    "until": "2026-12-08",
     "held": 29,
     "boards": 8,
     "counts": {
@@ -493,8 +490,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
+    "since": "2026-10-10",
+    "until": "2026-12-08",
     "held": 16,
     "with_agenda": 12,
     "share": 0.75,
@@ -517,7 +514,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T14:47:30-05:00",
+    "at": "2026-12-09T04:24:41-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T00:24:10-05:00"
@@ -563,8 +560,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T04:56:28+00:00",
-  "published_seconds": 45.9,
-  "published_engine": "v1.125.0"
+  "problems_since": {}
 }
