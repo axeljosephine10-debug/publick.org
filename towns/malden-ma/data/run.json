@@ -1,9 +1,9 @@
 {
   "town": "malden",
   "folder": "malden-ma",
-  "run": "20261209T121058.521009Z-e881f118",
-  "started_at": "2026-12-09T12:10:58+00:00",
-  "finished_at": "2026-12-09T12:14:27+00:00",
+  "run": "20261209T180111.292975Z-5c64c663",
+  "started_at": "2026-12-09T18:01:11+00:00",
+  "finished_at": "2026-12-09T18:04:11+00:00",
   "engine": "v1.126.0",
   "fetched": true,
   "steps": [
@@ -11,37 +11,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 71.2
+      "seconds": 51.3
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 20.0
+      "seconds": 19.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 102.5
+      "seconds": 102.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.9
+      "seconds": 4.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.2
     }
   ],
   "update": {
     "town": "malden",
-    "sources": "all",
-    "started_at": "2026-12-09T12:10:58+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-09T18:01:11+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,19 +49,22 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.maldenps.org/district-information/school-committee/school-committee-meetings; exited with status 1",
-        "seconds": 16.0,
+        "seconds": 25.1,
         "browser_check": [
+          "https://www.maldenps.org/district-information/school-committee/school-committee-meetings"
+        ],
+        "browser_check_held": [
           "https://www.maldenps.org/district-information/school-committee/school-committee-meetings"
         ],
         "answered": [
           "www.cityofmalden.org"
         ],
         "error_kind": "browser_check",
-        "error_status": 403,
+        "error_status": null,
         "fetch_errors": [
           {
             "kind": "browser_check",
-            "status": 403,
+            "status": null,
             "url": "https://www.maldenps.org/district-information/school-committee/school-committee-meetings"
           }
         ],
@@ -70,7 +73,7 @@
             "table": "schedule_meetings",
             "name": "Malden Public Schools schedule",
             "kind": "browser_check",
-            "status": 403
+            "status": null
           }
         ],
         "cadence": "continuous"
@@ -80,7 +83,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -198,7 +201,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 33.8,
+        "seconds": 20.9,
         "cadence": "continuous"
       },
       {
@@ -206,7 +209,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -223,8 +226,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -292,33 +296,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 10.2,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 6.3,
+        "seconds": 0.3,
         "cadence": "continuous"
       }
     ]
@@ -453,17 +431,18 @@
     "Correction for City Council 2026-10-27: its minutes summary was made again after the correction was checked on 2026-11-09, so it isn't shown. Check it again."
   ],
   "ok": true,
-  "seconds": 208.6,
+  "seconds": 180.0,
   "last_good_at": "2026-12-02T09:51:29+00:00",
   "full_fetch_at": "2026-12-09T12:14:27+00:00",
-  "data_bytes": 20870834,
-  "data_bytes_added": 16289676,
+  "data_bytes": 20877533,
+  "data_bytes_added": 16299648,
   "activity": {
-    "boards": 60,
+    "boards": 61,
     "meetings_by_date": {
       "2026-12-09": 4,
       "2026-12-10": 4,
-      "2026-12-15": 1,
+      "2026-12-14": 1,
+      "2026-12-15": 2,
       "2026-12-16": 3
     }
   },
@@ -486,8 +465,8 @@
     "steps": {
       "summarized": 1,
       "minutes": 0,
-      "transcribed": 0,
-      "waiting": 1,
+      "transcribed": 1,
+      "waiting": 0,
       "failed": 0,
       "unmatched": 0,
       "not_found": 0,
@@ -498,8 +477,8 @@
       {
         "date": "2026-12-08",
         "board": "City Council",
-        "step": "waiting",
-        "detail": "1 recording(s) found"
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
   },
@@ -524,7 +503,7 @@
     "governing_body": "City Council",
     "configured": false,
     "since": "2026-09-10",
-    "boards": 51,
+    "boards": 52,
     "matched": true,
     "closest": []
   },
@@ -579,10 +558,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:24:46-05:00",
+    "at": "2026-12-09T12:33:26-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-08T12:26:36-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-09T12:33:26-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T04:16:02-05:00",
@@ -591,7 +570,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 1,
-      "listed": 436,
+      "listed": 404,
       "baseline": 1,
       "rows": [
         "agendacenter-4534 (2026-11-17): Public Works Commission -> Public Works Commission Hearing for Curb Cuts and Scheduled Water Abatements"
@@ -631,8 +610,5 @@
   "problems_since": {
     "reader:schedule_meetings|browser_check": "2026-12-02T09:51:29+00:00",
     "corrections|correction": "2026-12-08T17:48:01+00:00"
-  },
-  "published_at": "2026-12-09T12:32:52+00:00",
-  "published_seconds": 151.1,
-  "published_engine": "v1.126.0"
+  }
 }
