@@ -6,7 +6,7 @@
     "Discusión pública: los miembros del público pueden compartir comentarios o inquietudes",
     "Planificación de cómo se llevarán a cabo las elecciones de funcionarios de enero"
   ],
-  "short_headline": "Estacionamiento ADA: discusión con George Solari",
+  "short_headline": "Cumplimiento de estacionamiento: George Solari",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4",
@@ -21,13 +21,13 @@
     ],
     "short_headline": "9b6216dd2bf088ce"
   },
-  "check": "ok",
-  "review": "short_headline: The first use of ADA in this text must be written as 'Ley de Estadounidenses con Discapacidades (ADA)'. Here 'ADA' stands alone with no Spanish term. The English also says 'enforcement', which was left out ('cumplimiento').",
-  "attempts": 1,
+  "check": "short_headline: \"ADA\" isn't written \"Ley de Estadounidenses con Discapacidades (ADA)\"",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:21:09-05:00",
+  "generated_at": "2026-12-09T07:23:11-05:00",
   "reviewed": [
     "2fbfa60dbfc73027",
     "4326411ea2170803",

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019S2BW9XGH3u6xQFh7Ust9n",
-  "sent_at": "2026-12-09T12:21:25+00:00",
+  "id": "msgbatch_017mZ5uPctxPtdP8stjJdDzn",
+  "sent_at": "2026-12-09T12:26:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,31 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8dd6650a64e74702a6593c4752c239652de1065e921c69dc525b47b3a65942a4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8dd6650a64e74702a6593c4752c239652de1065e921c69dc525b47b3a65942a4",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Nuevas reglas para quienes hablan en p\u00fablico, solicitud de Central Cemetery Tomb House y taller de la Ronda de Financiamiento 14.",
-        "summary": "Se adoptar\u00e1n reglas para quienes hablan en p\u00fablico. Tambi\u00e9n aparecen en la lista actualizaciones de proyectos y un taller para solicitantes de la Ronda de Financiamiento 14.",
-        "items": [
-          "Sesi\u00f3n de 15 minutos para preguntas y comentarios del p\u00fablico",
-          "Taller de la Ronda de Financiamiento 14 para solicitantes invitados a presentar solicitudes completas",
-          "Actualizaci\u00f3n de la solicitud de Central Cemetery Tomb House (OOC_2026)",
-          "Informes de avance al 50% para proyectos financiados por la Ley de Preservaci\u00f3n Comunitaria (CPA)",
-          "Adopci\u00f3n de reglas para quienes hablan en p\u00fablico, seg\u00fan un correo electr\u00f3nico reciente de Darlene Wynne"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Community Preservation Committee Meeting",
@@ -50,65 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "56306715db4f23f686ad5ea992c5d84bfe90ff175af0b369fa9409570801de04",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 56306715db4f23f686ad5ea992c5d84bfe90ff175af0b369fa9409570801de04",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Discusi\u00f3n con George Solari sobre el cumplimiento del estacionamiento seg\u00fan la Ley de Estadounidenses con Discapacidades (ADA) en la ciudad, y planificaci\u00f3n de las elecciones de funcionarios en enero.",
-        "summary": "George Solari dirigir\u00e1 una discusi\u00f3n sobre el estacionamiento seg\u00fan la ADA en la ciudad. La planificaci\u00f3n de las elecciones de funcionarios de enero tambi\u00e9n est\u00e1 en la agenda, junto con un per\u00edodo de comentarios del p\u00fablico.",
-        "items": [
-          "Discusi\u00f3n con George Solari sobre el estacionamiento seg\u00fan la ADA en la ciudad",
-          "Discusi\u00f3n p\u00fablica: los miembros del p\u00fablico pueden compartir comentarios o inquietudes",
-          "Planificaci\u00f3n de c\u00f3mo se llevar\u00e1n a cabo las elecciones de funcionarios de enero"
-        ],
-        "short_headline": null
-      },
-      "meeting": {
-        "title": "Commission on Disabilities Meeting",
-        "date": "2026-12-10",
-        "body": "Commission on Disabilities"
-      },
-      "doc": {
-        "id": "3030-202612031318",
-        "sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fdc3178577bc127bf297972eef6cd4f574bbdc74fca13b24e875ce28494a2a24",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c fdc3178577bc127bf297972eef6cd4f574bbdc74fca13b24e875ce28494a2a24",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Aprobaci\u00f3n del borrador final del informe de pron\u00f3stico financiero, adem\u00e1s de comentarios de apertura y cierre.",
-        "summary": "Primero vienen las observaciones de apertura y la discusi\u00f3n general. Luego se aprueba el borrador final del informe, seguido de los comentarios de cierre.",
-        "items": [
-          null,
-          "Aprobaci\u00f3n del borrador final del informe",
-          "Comentarios de cierre"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Financial Forecast Committee Meeting",
@@ -121,32 +55,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b4719dfe5bae4a7ad309dbddb0fc8185a88c0adfb416029578adaf2c761c0770",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c b4719dfe5bae4a7ad309dbddb0fc8185a88c0adfb416029578adaf2c761c0770",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Actualizaci\u00f3n sobre la Orden 213 para asignar fondos, adem\u00e1s de un video del D\u00eda de los Derechos Humanos e ideas para ampliar el alcance y la visibilidad en la comunidad.",
-        "summary": "Est\u00e1 en la agenda una actualizaci\u00f3n sobre la Orden 213, que asignar\u00eda fondos. Tambi\u00e9n aparecen un video del D\u00eda de los Derechos Humanos e ideas para ampliar el alcance en la comunidad.",
-        "items": [
-          null,
-          "Actualizaci\u00f3n sobre el estado de la Orden 213 para asignar fondos",
-          "Presentaci\u00f3n del video del D\u00eda de los Derechos Humanos",
-          "Actualizaciones de integrantes del subcomit\u00e9",
-          "Lluvia de ideas y documentaci\u00f3n de recomendaciones para ampliar el alcance y la visibilidad en la comunidad, continuaci\u00f3n de la \u00faltima reuni\u00f3n"
-        ],
-        "short_headline": "Actualizaci\u00f3n de la Orden 213 para asignar fondos"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Human Rights Committee Meeting Agenda",
@@ -159,30 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1e05f8f82771b3f9bac70c044786ccd90711835fe0850d3203bad162490715b6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 1e05f8f82771b3f9bac70c044786ccd90711835fe0850d3203bad162490715b6",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Votaci\u00f3n sobre una extensi\u00f3n de contrato de dos meses para J. Moak.",
-        "summary": "Las actas de la reuni\u00f3n del 22 de octubre de 2026 se presentan para su aprobaci\u00f3n. Tambi\u00e9n est\u00e1n en la agenda las novedades del distrito y los comentarios del p\u00fablico.",
-        "items": [
-          "Extensi\u00f3n de contrato de dos meses para J. Moak",
-          "Novedades del distrito",
-          "Comentarios o aportes del p\u00fablico"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Northeast Massachusetts Mosquito Control Meeting",
@@ -195,32 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "dae39182e51b1cca581d8ae524a4e80f2efff04b3d9a49e1096736039a45650d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c dae39182e51b1cca581d8ae524a4e80f2efff04b3d9a49e1096736039a45650d",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Posibles votaciones sobre recomendaciones a la Comisi\u00f3n del Aeropuerto sobre una hoja de seguimiento de decisiones y sobre procedimientos parlamentarios y de reuniones, adem\u00e1s del plan de trabajo de gobernanza para 2027.",
-        "summary": "Tambi\u00e9n est\u00e1 en la agenda un breve repaso de la Ley de Reuniones Abiertas (Open Meeting Law). La discusi\u00f3n del plan de trabajo de gobernanza para 2027 abarca prioridades, entregables previstos e intervalos de reuniones futuras, y una hoja de seguimiento para el trabajo de gobernanza puede surgir si hay tiempo.",
-        "items": [
-          "Breve repaso de la Ley de Reuniones Abiertas",
-          "Revisi\u00f3n y discusi\u00f3n de la hoja de seguimiento de decisiones y acciones, con una posible votaci\u00f3n sobre una recomendaci\u00f3n a la Comisi\u00f3n del Aeropuerto",
-          "Revisi\u00f3n y discusi\u00f3n de procedimientos parlamentarios y de reuniones, con una posible votaci\u00f3n sobre una recomendaci\u00f3n a la Comisi\u00f3n del Aeropuerto",
-          "Discusi\u00f3n del plan de trabajo de gobernanza para 2027: prioridades, entregables previstos e intervalos de reuniones futuras",
-          "Discusi\u00f3n de una hoja de seguimiento para el trabajo de gobernanza, si hay tiempo"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Beverly Airport Subcommission on Governance and Internal Policy Meeting",
@@ -233,32 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-5",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bc27d849c32b24d9a90526a03e9900983a70e24884a698946131953e0f13fb93",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c bc27d849c32b24d9a90526a03e9900983a70e24884a698946131953e0f13fb93",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": "Se discutir\u00e1n cambios a los estatutos y luego se votar\u00e1n. Tambi\u00e9n figuran en la agenda los informes de la direcci\u00f3n y de los comit\u00e9s de subvenciones y de premios.",
-        "items": [
-          "Informe de la direcci\u00f3n, a cargo de Chris Gomez",
-          "Informe del Comit\u00e9 de Subvenciones",
-          "Informe del Comit\u00e9 de Premios",
-          "Discusi\u00f3n de enmiendas a los estatutos y votaci\u00f3n sobre ellas",
-          "Sandy Mahoney hablar\u00e1 sobre la pr\u00f3xima Senior Soiree"
-        ],
-        "short_headline": "Votaci\u00f3n sobre enmiendas a los estatutos"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Beverly Golf and Tennis Commission Meeting",
@@ -271,50 +143,84 @@
       }
     },
     {
-      "custom_id": "tr-7",
+      "custom_id": "tr-6",
       "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "a3024e47c1b4d8d3a7d45a21d8a53726c0625bc309586ad66f64cbc1adc73e5b",
+      "source_hash": "e04dc36b1a9a05bdfa162954809842afab1c26b9f275ff70d118c2879736eb34",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c a3024e47c1b4d8d3a7d45a21d8a53726c0625bc309586ad66f64cbc1adc73e5b",
+        "key": "7 7f8b3bb0bfba9e5c e04dc36b1a9a05bdfa162954809842afab1c26b9f275ff70d118c2879736eb34",
         "how": "claude-haiku-5-5 high 32000"
       },
       "keep": {
-        "headline": "Solicitud para una reuni\u00f3n p\u00fablica sobre el uso y el plan de la Ciudad para Camp Paradise en 44 Cole Street.",
-        "summary": "La solicitud pide que la Ciudad haga una reuni\u00f3n p\u00fablica sobre c\u00f3mo usa Camp Paradise y qu\u00e9 planea para el terreno.",
-        "items": [
-          "Solicitud para hacer una reuni\u00f3n p\u00fablica sobre el uso y el plan de la Ciudad para Camp Paradise, 44 Cole Street"
+        "headline": "Se neg\u00f3 la solicitud de $20,000 para trabajos de DEIB por 6-2, y se aprob\u00f3 un factor de cambio de impuestos residenciales de 90.2829.",
+        "summary": null,
+        "decisions": [
+          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 92 Boyles Ave hasta el 4 de enero a las 7:30 p. m., 8-0.",
+          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 76 Colon Street hasta el 4 de enero a las 7:45 p. m., 8-0.",
+          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 2 Balch Street hasta el 4 de enero a las 8:00 p. m., 8-0.",
+          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 9 Virginia Ave hasta el 4 de enero a las 8:15 p. m., 8-0.",
+          "Se aprob\u00f3 una orden de donaciones del Consejo de Personas Mayores, 8-0.",
+          "Se neg\u00f3 la solicitud de reunir y asignar $20,000 para DEIB y otras iniciativas, 6-2.",
+          "Se aprob\u00f3 el factor de cambio residencial de 90.2829 para el a\u00f1o fiscal 2027, 8-0.",
+          "Una moci\u00f3n para reconsiderar la votaci\u00f3n sobre el factor de cambio residencial no prosper\u00f3, 0-8.",
+          "Se vot\u00f3 no adoptar una exenci\u00f3n de espacio abierto para el a\u00f1o fiscal 2027, 8-0.",
+          "Una moci\u00f3n para reconsiderar la votaci\u00f3n sobre la exenci\u00f3n de espacio abierto no prosper\u00f3, 0-8.",
+          "Se aprob\u00f3 el nombramiento de Wayne Miller al Comit\u00e9 Asesor de Energ\u00eda Limpia, 8-0.",
+          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 7:30 p. m. sobre la petici\u00f3n de Rantoul Street, 8-0.",
+          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 7:40 p. m. sobre la petici\u00f3n de Elliott Street, 8-0.",
+          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 7:50 p. m. sobre cables subterr\u00e1neos en Elliott Street, 8-0.",
+          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 8:00 p. m. sobre la petici\u00f3n de Lothrop Street, 8-0.",
+          "Una moci\u00f3n para aprobar la licencia de comerciante de art\u00edculos usados de ecoATM en 71 Dodge Street no prosper\u00f3, 0-8.",
+          "Una moci\u00f3n para aprobar la licencia de vendedor ambulante de Alex Miloks en 59 South Street no prosper\u00f3, 0-8.",
+          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de servicio de taxi de 2027 para Megableu Group LLC, 8-0.",
+          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para Beverly Auto Center, 8-0.",
+          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para D-Brothers Auto Services, Inc., 8-0.",
+          "Se aprob\u00f3 la licencia de veh\u00edculos de motor clase 2 de 2027 para J & P Used Auto, 8-0.",
+          "Se aprob\u00f3 la licencia de clase 3 de 2027 para J & P Used Auto, 8-0.",
+          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para BM Best Auto Sales, 8-0.",
+          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para Elite Collision Center, 8-0.",
+          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 3 de 2027 para Elite Collision Center, 8-0."
         ],
-        "short_headline": null
-      },
-      "meeting": {
-        "title": "Public Srvices/Committee of the Whole Meeting Agenda",
-        "date": "2026-12-08",
-        "body": "City Council Public Services Committee"
-      },
-      "doc": {
-        "id": "3032-202612031755",
-        "sha256": "77cc22b1ff8a3596501568f4dc1cd9b16653dcd1f50e548109959b79b27d8f3d"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "e04dc36b1a9a05bdfa162954809842afab1c26b9f275ff70d118c2879736eb34",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "discussion": [
+          null,
+          "Recaudaci\u00f3n de impuestos del a\u00f1o fiscal 2027: El evaluador jefe dijo que la parte comercial de la recaudaci\u00f3n subir\u00eda de 11.47% a 20.07% con el cambio. Tambi\u00e9n dijo que el nuevo crecimiento de la propiedad personal probablemente bajar\u00eda de $1 mill\u00f3n en a\u00f1os futuros.",
+          "Audiencias sobre la fibra de GoNetspeed: GoNetspeed no asisti\u00f3 a la reuni\u00f3n, y se program\u00f3 una visita al lugar con el personal de la ciudad para ma\u00f1ana. El concejo pospuso las cuatro audiencias hasta el 4 de enero."
+        ],
+        "short_headline": "Se neg\u00f3 solicitud de $20,000 para DEIB por 6-2",
+        "decision_titles": [
+          "Petici\u00f3n de fibra de GoNetspeed en 92 Boyles Ave",
+          "Petici\u00f3n de fibra de GoNetspeed en 76 Colon Street",
+          "Petici\u00f3n de fibra de GoNetspeed en 2 Balch Street",
+          "Petici\u00f3n de fibra de GoNetspeed en 9 Virginia Ave",
+          "Donaciones del Consejo de Personas Mayores",
+          "$20,000 para DEIB y otras iniciativas, oficina ejecutiva",
+          "Factor de cambio residencial de 90.2829 para el a\u00f1o fiscal 2027",
+          "Reconsiderar la votaci\u00f3n sobre el factor de cambio residencial",
+          "No adoptar una exenci\u00f3n de espacio abierto para el a\u00f1o fiscal 2027",
+          "Reconsiderar la votaci\u00f3n sobre la exenci\u00f3n de espacio abierto",
+          "Nombramiento de Wayne Miller al Comit\u00e9 Asesor de Energ\u00eda Limpia",
+          "Audiencia p\u00fablica sobre instalaciones subterr\u00e1neas, Rantoul Street",
+          "Audiencia p\u00fablica sobre instalaciones subterr\u00e1neas, Elliott Street",
+          "Audiencia p\u00fablica sobre cables subterr\u00e1neos, Elliott Street",
+          "Audiencia p\u00fablica sobre postes e instalaciones subterr\u00e1neas, Lothrop Street",
+          "Licencia de comerciante de art\u00edculos usados de ecoATM, 71 Dodge Street",
+          "Licencia de vendedor ambulante de Alex Miloks, 59 South Street",
+          "Renovaci\u00f3n de licencia de servicio de taxi de Megableu Group LLC, 7 Monroe Street",
+          "Renovaci\u00f3n de licencia de Beverly Auto Center, 129 Brimbal Ave",
+          "Renovaci\u00f3n de licencia de D-Brothers Auto Services, 83 Bridge Street",
+          "Licencia clase 2 de J & P, 25 Creek Street",
+          "Licencia clase 3 de J & P, 25 Creek Street",
+          "Renovaci\u00f3n de licencia de BM Best Auto Sales, 42 Park Street",
+          "Renovaci\u00f3n de licencia de Elite Collision Center, 97 Park Street",
+          "Licencia clase 3 de Elite Collision Center, 97 Park Street"
+        ]
       },
       "meeting": {
         "title": "Regular City Council Meeting",

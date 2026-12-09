@@ -4,7 +4,7 @@
   "items": [
     "Solicitud para hacer una reunión pública sobre el uso y el plan de la Ciudad para Camp Paradise, 44 Cole Street"
   ],
-  "short_headline": "Reunión pública sobre Camp Paradise, 44 Cole Street",
+  "short_headline": "Solicitud de reunión pública: Camp Paradise",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "77cc22b1ff8a3596501568f4dc1cd9b16653dcd1f50e548109959b79b27d8f3d",
@@ -17,13 +17,13 @@
     ],
     "short_headline": "a463f38dd02c6671"
   },
-  "check": "ok",
-  "review": "short_headline: Se omitió \"Solicitud de\": el inglés dice que es una solicitud de reunión pública, pero la traducción dice solo \"Reunión pública\", como si la reunión ya estuviera convocada.",
-  "attempts": 1,
+  "check": "short_headline: 44 not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:21:09-05:00",
+  "generated_at": "2026-12-09T07:23:11-05:00",
   "reviewed": [
     "4a88461e2e11c3f1",
     "6dfe80b3ba202cf1",
