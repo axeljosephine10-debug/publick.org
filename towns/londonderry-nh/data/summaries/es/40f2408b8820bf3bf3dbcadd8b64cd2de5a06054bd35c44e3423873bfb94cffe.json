@@ -14,10 +14,17 @@
   "source_sha256": "40f2408b8820bf3bf3dbcadd8b64cd2de5a06054bd35c44e3423873bfb94cffe",
   "source_hash": "099443bb712d45de938ebd19cf38abd3775f7eccfcb9c301264c41ca6ded9e4c",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Level 2\" is left in English inside a Spanish sentence (\"cargador Level 2\"). It should be translated, for example \"cargador de nivel 2\".; short_headline: \"cuestionan\" (question/challenge) changes the meaning of \"raised\". Residents brought up the letters, which is not the same as challenging them. Also \"POET water letters\" became \"cartas POET\" and drops \"water\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-08T18:58:23-05:00"
+  "generated_at": "2026-12-09T07:12:15-05:00",
+  "reviewed": [
+    "2c06d3a98b4e9569",
+    "34da46877cc4ccec",
+    "621b325decadaeeb",
+    "b559edd4768f9e5c",
+    "d657f54140538d3c"
+  ]
 }

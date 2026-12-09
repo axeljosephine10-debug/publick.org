@@ -1,47 +1,47 @@
 {
   "town": "londonderry",
   "folder": "londonderry-nh",
-  "run": "20261208T234218.349846Z-2cd429da",
-  "started_at": "2026-12-08T23:42:18+00:00",
-  "finished_at": "2026-12-08T23:44:28+00:00",
-  "engine": "v1.125.0",
+  "run": "20261209T121133.468894Z-52d3b4e9",
+  "started_at": "2026-12-09T12:11:33+00:00",
+  "finished_at": "2026-12-09T12:13:12+00:00",
+  "engine": "v1.126.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 79.2
+      "seconds": 65.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.3
+      "seconds": 5.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 28.7
+      "seconds": 24.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.1
+      "seconds": 2.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "londonderry",
     "sources": "all",
-    "started_at": "2026-12-08T23:42:18+00:00",
+    "started_at": "2026-12-09T12:11:33+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 46.5,
+        "seconds": 40.7,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 28.5,
+        "seconds": 22.3,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.1,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch budget figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -229,14 +229,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -244,7 +244,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -262,7 +262,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -270,7 +270,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.2,
         "cadence": "continuous"
       },
       {
@@ -310,7 +310,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-08T18:42:19-05:00",
+      "updated_at": "2026-12-09T07:11:33-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -399,38 +399,38 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 130.3,
-  "last_good_at": "2026-12-09T04:56:33+00:00",
-  "full_fetch_at": "2026-12-08T23:44:28+00:00",
-  "data_bytes": 1893725,
-  "data_bytes_added": 15191,
+  "seconds": 99.4,
+  "last_good_at": "2026-12-09T12:13:12+00:00",
+  "full_fetch_at": "2026-12-09T12:13:12+00:00",
+  "data_bytes": 1905818,
+  "data_bytes_added": 662,
   "activity": {
     "boards": 33,
     "meetings_by_date": {
-      "2026-12-08": 1,
       "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-11": 1,
       "2026-12-14": 1,
       "2026-12-16": 1,
       "2026-12-19": 1,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2026-12-22": 1
     }
   },
   "fact_checks": {
-    "summaries": 105,
-    "ok": 90,
-    "failed": 12,
+    "summaries": 106,
+    "ok": 92,
+    "failed": 11,
     "weak": 3,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 12,
+    "held_back": 11,
     "entries_not_shown": 11,
-    "vote_counts_left_out": 3
+    "vote_counts_left_out": 9
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
+    "since": "2026-12-02",
+    "until": "2026-12-08",
     "held": 2,
     "next_day": 1,
     "steps": {
@@ -447,33 +447,33 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "Town Council",
     "all": {
-      "held": 24,
-      "found": 10
+      "held": 23,
+      "found": 11
     },
     "governing": {
       "held": 4,
-      "found": 2
+      "found": 3
     },
     "main": {
       "held": 6,
-      "found": 4
+      "found": 5
     }
   },
   "governing_body": {
     "governing_body": "Town Council",
     "configured": true,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 27,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
+    "since": "2026-09-10",
+    "until": "2026-12-08",
     "held": 61,
     "boards": 24,
     "counts": {
@@ -490,10 +490,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
-    "held": 39,
-    "with_agenda": 39,
+    "since": "2026-10-10",
+    "until": "2026-12-08",
+    "held": 40,
+    "with_agenda": 40,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -505,7 +505,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T14:47:31-05:00",
+    "at": "2026-12-09T04:24:44-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T08:25:29-05:00"
@@ -525,12 +525,12 @@
     }
   },
   "agenda_actions": {
-    "agendas": 12,
-    "given": 30,
+    "agendas": 13,
+    "given": 35,
     "taken_away": 4,
     "grouped": 3,
-    "counted": 6,
-    "one_action": 0,
+    "counted": 7,
+    "one_action": 1,
     "shown": {
       "vote": 14,
       "hearing": 0,
@@ -540,22 +540,19 @@
       "unstated": 2
     },
     "mix": {
-      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 14,
+        "vote": 0,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 10,
-        "unstated": 2
+        "information": 0,
+        "unstated": 0
       }
     },
     "baseline": null
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T04:56:33+00:00",
-  "published_seconds": 39.9,
-  "published_engine": "v1.125.0"
+  "problems_since": {}
 }
