@@ -15,10 +15,19 @@
   "source_sha256": "7a39ec40c6bc6169640130011d40bf4e8650542c4d3d68a0ad79fb6e5d21a35c",
   "source_hash": "fcdd2eaefd5c7117b8bf3c3726c42c7d022694dbc1c3f9cc1d45eaed4889267a",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The translation drops \"de entrada\" and the word \"órdenes\". \"Prohibiciones\" alone is vague and loses the meaning of trespass orders (órdenes de prohibición de entrada).; items 4: The rule says to write the English in parentheses the first time the term comes up in a text. Here \"RSA\" is given without the parenthetical \"(RSA)\", so the required form is missing.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "6b5af23a628fa469",
-  "generated_at": "2026-12-08T19:02:55-05:00"
+  "generated_at": "2026-12-09T07:17:50-05:00",
+  "reviewed": [
+    "00b07f14366c71b7",
+    "39cc767bae74451b",
+    "4c43b622db8889b3",
+    "593502c14679cb54",
+    "5a453137eee8deca",
+    "9efdb757959ffd03",
+    "a37967eae81e5fb1"
+  ]
 }

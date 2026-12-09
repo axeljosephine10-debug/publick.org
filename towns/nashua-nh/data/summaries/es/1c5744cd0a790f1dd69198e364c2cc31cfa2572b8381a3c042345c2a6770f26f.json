@@ -15,10 +15,19 @@
   "source_sha256": "1c5744cd0a790f1dd69198e364c2cc31cfa2572b8381a3c042345c2a6770f26f",
   "source_hash": "1d6256cdab8e0f8c4a9d2dc8b0a8ba95d113f476f4fc3ac9e21630c22fb03df2",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 3: \"gerente\" is gender-neutral in Spanish, so \"del gerente\" uses a masculine article and implies the manager is a man, which the English does not say. The rules say to write the office instead: \"Informe de la gerencia de PEG\".; summary: \"del gerente de PEG\" gives the manager a gender through the masculine article and noun, which the English does not state. Use \"de la gerencia de PEG\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "6b5af23a628fa469",
-  "generated_at": "2026-12-08T19:02:55-05:00"
+  "generated_at": "2026-12-09T07:17:50-05:00",
+  "reviewed": [
+    "3fa677370f958ddc",
+    "50cad9d2a4c64417",
+    "76f119586857e05a",
+    "950b0a770249595f",
+    "96d46ef84aab2630",
+    "bcc18dfa66258534",
+    "f935380fb10cdafc"
+  ]
 }

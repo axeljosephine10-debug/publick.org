@@ -15,10 +15,17 @@
   "source_sha256": "4fd9c4fd152269c4359eec8ab1834c6d18771f9818b8ecb9dca66717a20e38d0",
   "source_hash": "41a73a362765720b08b3364967b7a6fbb333147cffb779398ccf331998338dee",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"con perjuicio\" is a literal rendering of \"with prejudice\" and is not natural Spanish. It could mislead a reader, since it means the claims cannot be refiled. It should say something like \"de forma definitiva, sin posibilidad de volver a presentarlos\".; short_headline: \"Informe 2025\" drops \"financial\" from \"financial report\", and \"pérdida\" drops \"net\". Both are small omissions of detail from the English.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "6b5af23a628fa469",
-  "generated_at": "2026-12-08T19:02:55-05:00"
+  "generated_at": "2026-12-09T07:17:50-05:00",
+  "reviewed": [
+    "6df81b8412885d3b",
+    "8a928b8751be0a0e",
+    "9588939d348bbf3d",
+    "b4f3ed33f11fcf2c",
+    "e4b35876bc9f621f"
+  ]
 }
