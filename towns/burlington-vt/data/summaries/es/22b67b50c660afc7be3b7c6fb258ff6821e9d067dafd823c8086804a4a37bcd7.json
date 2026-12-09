@@ -11,10 +11,14 @@
   "source_sha256": "22b67b50c660afc7be3b7c6fb258ff6821e9d067dafd823c8086804a4a37bcd7",
   "source_hash": "2119a7084febdff0d73579bdba41b77a37c3afba123678bc8e95a3802b621732",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: 'Abogado de la Ciudad' gives a gender (male) for the City Attorney's Office, which the English doesn't state; 'Oficina del Abogado' implies a male attorney. Better: 'Oficina de la Asesoría Jurídica de la Ciudad' or 'Oficina del Abogado Municipal' still gendered, so use the office/neutral wording.; summary: 'Abogado de la Ciudad' gives a gender (male) not in the English. Also, the ADA term appears for the first time in the summary without the required '(ADA)' in parentheses, though this is minor.; items 2: 'Abogado de la Ciudad' gives a gender (male) not in the English.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-08T18:57:15-05:00"
+  "generated_at": "2026-12-08T19:01:24-05:00",
+  "reviewed": [
+    "3528fa2de13aebe8",
+    "4641614e0e72d53d"
+  ]
 }
