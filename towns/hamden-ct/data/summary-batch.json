@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Bx8Zkh4TKabRt7isnVujja",
-  "sent_at": "2026-12-09T23:49:02+00:00",
+  "id": "msgbatch_017PbhGpzd622iaRvKK5fJ3D",
+  "sent_at": "2026-12-09T23:54:24+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,36 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 1421
+      "source_hash": "60f0cb58c50f73d2487044121f442981e88d6149569e9e74c58d0f162ac15b2a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Human Rights & Relations Commission Regular Meeting",
-        "date": "2026-12-10",
-        "body": "Human Rights & Relations Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14483",
-        "sha256": "4b67951c53baf2fab3835ff71d8b0fc6e4e8fa663c74a85417273da753be540f",
-        "file": "civicclerk-14483.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14483,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1875
+      "tries_as": {
+        "key": "7 15e785ad511105f0 60f0cb58c50f73d2487044121f442981e88d6149569e9e74c58d0f162ac15b2a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Education Curriculum Committee Meeting",
@@ -49,242 +33,36 @@
       },
       "doc": {
         "id": "e0d46df8ba1d8629-daf4b13b",
-        "sha256": "daf4b13bf2b5761638e98b5b2422b489dccb74d756823b0ee5ce2d251baf6883",
-        "file": "e0d46df8ba1d8629-daf4b13b.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/curriculum_agenda-dec16_2026.pdf"
+        "sha256": "daf4b13bf2b5761638e98b5b2422b489dccb74d756823b0ee5ce2d251baf6883"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "Board of Education",
-        "date": "2026-12-08",
-        "body": "Board of Education",
-        "agendas": [
-          {
-            "sha256": "aa7d520c62df598be078690fbff47c0e4df80874a1805b0ab94c3ddcb8ec70e6"
-          }
-        ]
-      },
-      "doc": {
-        "id": "zoom-74e3204c7ecf8d30",
-        "sha256": "33f9b79c1541c99e1c767f01aebfbbf84f8f9f65b7fc6f769d3cf522480d4449",
-        "file": "zoom-74e3204c7ecf8d30.txt",
-        "source_url": "https://hamden.zoom.us/rec/share/ZvKZyRJuMkUfqfoc6rXJZgV9Pm722SyT-VBMQZGfcMBVGsaDKQ-votfEYQLw-q5p.6R5euRaaXNraGGAO"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 1393
-      },
-      "meeting": {
-        "title": "Board of Education Finance Committee Meeting",
-        "date": "2026-12-08",
-        "body": "Board of Education Finance Committee"
-      },
-      "doc": {
-        "id": "31e46140d875a187-b25fd8c2",
-        "sha256": "b25fd8c2a97a6d6a60db861bfcad4584b104f8b11b39f3cdcf36194641032aa4",
-        "file": "31e46140d875a187-b25fd8c2.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_minutes_128.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 1589
-      },
-      "meeting": {
-        "title": "Hamden Plains Cemetery Committee Regular Meeting",
-        "date": "2026-12-08",
-        "body": "Hamden Plains Cemetery Committee"
-      },
-      "doc": {
-        "id": "civicclerk-14479",
-        "sha256": "e9352dff359fc734834c1d241ea1ebdb9e15c2c8f730d9530503afb17e16452f",
-        "file": "civicclerk-14479.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14479,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 2,
-        "text_chars": 2262
-      },
-      "meeting": {
-        "title": "Arts Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Arts Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14488",
-        "sha256": "ed95d97adf10d748241587714ed1b39ba350cc9013061665423d09ecd1a08f98",
-        "file": "civicclerk-14488.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14488,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 7025
-      },
-      "meeting": {
-        "title": "Inland Wetlands Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Inland Wetlands Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14490",
-        "sha256": "b838a0f8b6ea071814889b1458102b39c0c88c35a430d9d59885de938ada3656",
-        "file": "civicclerk-14490.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14490,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3367
-      },
-      "meeting": {
-        "title": "Audit Committee - December 2, 2026",
-        "date": "2026-12-02",
-        "body": "Legislative Council Audit Committee"
-      },
-      "doc": {
-        "id": "civicclerk-14491",
-        "sha256": "c9801de422ccc840635f28a7b45a1923a04d643aa0023296e95296e9c408c5ae",
-        "file": "civicclerk-14491.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14491,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 1,
-        "text_chars": 807
-      },
-      "meeting": {
-        "title": "Veterans Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Veterans Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14486",
-        "sha256": "c836f8b727b42fbed5b4c0e4d1a67fe1be910be1979bf8b31d27e4db06e35220",
-        "file": "civicclerk-14486.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14486,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 3412
-      },
-      "meeting": {
-        "title": "Board of Education",
-        "date": "2026-11-10",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "02c094cfd10ad37c-f2ce70d2",
-        "sha256": "f2ce70d20a6c6e4a39b2dcef7c8f1819b3b25a4351d19de3a0d7878219ed2281",
-        "file": "02c094cfd10ad37c-f2ce70d2.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/hamden_board_of_education_minutes_111026.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-10",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 1,
-        "text_chars": 1287
-      },
-      "meeting": {
-        "title": "Board of Education Finance Committee Meeting",
-        "date": "2026-11-10",
-        "body": "Board of Education Finance Committee"
-      },
-      "doc": {
-        "id": "aa90310573e62045-376df598",
-        "sha256": "376df598b4bb17d442a6a176ed1a8eb23850d380516c062ef7f8dc2d2d1992b9",
-        "file": "aa90310573e62045-376df598.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_minutes_1110_1.pdf"
-      }
-    },
-    {
-      "custom_id": "doc-11",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3031
-      },
-      "meeting": {
-        "title": "Board of Education",
-        "date": "2026-10-13",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "e4c73f65f313b682-ad6cb347",
-        "sha256": "ad6cb347a7d53ee2531bf51cce6c77538df299466329a1d56470d400b5e623b5",
-        "file": "e4c73f65f313b682-ad6cb347.pdf",
-        "source_url": "https://files.smartsites.parentsquare.com/13638/boe_minutes_10132026.pdf"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b65287b7633ed7179d8c3fb7748722669c3607b872b791890280df0a7e1b24ff",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 b65287b7633ed7179d8c3fb7748722669c3607b872b791890280df0a7e1b24ff",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "La Trees for Communities Grant, el inventario de \u00e1rboles y el logo, lema y mercadotecnia est\u00e1n en la agenda.",
+        "summary": null,
+        "items": [
+          null,
+          "Reuni\u00f3n por Zoom de la Secretar\u00eda Municipal con las presidencias de las comisiones",
+          "Trees for Communities Grant",
+          "Inventario de \u00e1rboles",
+          "Logo, lema y mercadotecnia"
+        ],
+        "short_headline": "Trees for Communities Grant y inventario de \u00e1rboles"
       },
       "meeting": {
         "title": "Tree Commission Regular Meeting - December 15, 2026",
@@ -297,16 +75,124 @@
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "98c3a1c9aa26781a08408cc4c6daba815c52be4cd97eec1db70b8d2a48b3ac2c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 98c3a1c9aa26781a08408cc4c6daba815c52be4cd97eec1db70b8d2a48b3ac2c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Human Rights & Relations Commission Regular Meeting",
+        "date": "2026-12-10",
+        "body": "Human Rights & Relations Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14483",
+        "sha256": "4b67951c53baf2fab3835ff71d8b0fc6e4e8fa663c74a85417273da753be540f"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "c65b1dea59ecf14135490d1c7ee3546e9e84e50be62a2f189bb2acc22ec0fb75",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 c65b1dea59ecf14135490d1c7ee3546e9e84e50be62a2f189bb2acc22ec0fb75",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-12-08",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "zoom-74e3204c7ecf8d30",
+        "sha256": "33f9b79c1541c99e1c767f01aebfbbf84f8f9f65b7fc6f769d3cf522480d4449"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "6e8ffed3c655f91f07e6921ebf2538839c94b9b1ecdef467c1e1d46c4b268928",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 6e8ffed3c655f91f07e6921ebf2538839c94b9b1ecdef467c1e1d46c4b268928",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Education Finance Committee Meeting",
+        "date": "2026-12-08",
+        "body": "Board of Education Finance Committee"
+      },
+      "doc": {
+        "id": "31e46140d875a187-b25fd8c2",
+        "sha256": "b25fd8c2a97a6d6a60db861bfcad4584b104f8b11b39f3cdcf36194641032aa4"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "970a2dc73755b441b88e5cc4896fcdd6a8e2b7e6c4d48f104ab13ff26e96c069",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 970a2dc73755b441b88e5cc4896fcdd6a8e2b7e6c4d48f104ab13ff26e96c069",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Piloto de Quinnipiac dar\u00eda revisiones de ciberseguridad gratis a seis negocios de Hamden",
+        "summary": "Los estudiantes trabajar\u00edan en un proyecto de consultor\u00eda para los negocios bajo la supervisi\u00f3n del profesor Fred Scholl, empezando en enero con resultados para mayo. La universidad podr\u00eda extender el modelo a un conjunto m\u00e1s amplio de servicios si el piloto tiene \u00e9xito. La comisi\u00f3n tambi\u00e9n cambi\u00f3 el plazo para comentarios p\u00fablicos por escrito a las 3 p. m. del d\u00eda de la agenda. Se aprobaron cuatro cartas de agradecimiento.",
+        "decisions": [
+          "Aprob\u00f3 cambiar el plazo para comentarios p\u00fablicos por escrito a las 3 p. m. del d\u00eda de la agenda.",
+          "Aprob\u00f3 una carta de agradecimiento a Fontana, a cargo de la direcci\u00f3n, por su colaboraci\u00f3n este a\u00f1o.",
+          "Aprob\u00f3 una carta de agradecimiento a la Universidad Quinnipiac por su colaboraci\u00f3n este a\u00f1o.",
+          "Aprob\u00f3 una carta de agradecimiento a UNH por su invitaci\u00f3n a su Solutions Lab.",
+          "Aprob\u00f3 una carta de agradecimiento a la Comisi\u00f3n de Finanzas por trabajar con otras comisiones."
+        ],
+        "discussion": [
+          "Plazo para comentarios por escrito: Una persona del p\u00fablico pidi\u00f3 extender el plazo para aportes por escrito, ya que las agendas solo se pueden publicar un d\u00eda antes de la reuni\u00f3n. Los integrantes dijeron que el l\u00edmite debe darle al personal tiempo suficiente para investigar y responder.",
+          "Quinnipiac Solutions Lab: Los integrantes describieron un piloto en el que estudiantes dar\u00edan recomendaciones de ciberseguridad a seis negocios de Hamden durante un periodo acad\u00e9mico, empezando en enero. Los integrantes dijeron que un programa similar de UNH estar\u00eda a cargo del profesorado y requerir\u00eda algo de financiamiento de las organizaciones participantes.",
+          "Revisi\u00f3n del informe anual: Los integrantes sugirieron una reuni\u00f3n especial en enero o febrero, despu\u00e9s de cerrar los datos de diciembre, con aviso p\u00fablico y oportunidad de comentar. Hablaron de motores econ\u00f3micos como la inteligencia artificial, la computaci\u00f3n cu\u00e1ntica, la biotecnolog\u00eda y la manufactura inteligente.",
+          "Plan Maestro del Centro del Pueblo: Los integrantes dijeron que el plan todav\u00eda no muestra una propuesta grande de vivienda ni transformadora, y plantearon reparaciones de la fuente y del campanario. La direcci\u00f3n de Desarrollo Econ\u00f3mico dijo que se esperaba el informe el pr\u00f3ximo mes.",
+          "Proyecto de Old Coach Highway: La direcci\u00f3n dijo que el desarrollador debe presentar m\u00e1s documentos antes de una audiencia, incluido un dictamen de minimis que confirme que el proyecto no afectar\u00e1 los humedales. Se esperaba una audiencia de la Junta de Planificaci\u00f3n y Zonificaci\u00f3n en enero."
+        ],
+        "short_headline": "Quinnipiac: revisiones gratis para seis negocios",
+        "decision_titles": [
+          "Cambio del plazo para comentarios p\u00fablicos por escrito",
+          "Carta de agradecimiento a Fontana, a cargo de la direcci\u00f3n",
+          "Carta de agradecimiento a la Universidad Quinnipiac",
+          "Carta de agradecimiento a UNH",
+          null
+        ]
       },
       "meeting": {
         "title": "Economic Development Commission Regular Meeting",
@@ -316,6 +202,214 @@
       "doc": {
         "id": "zoom-8f5681949108a058",
         "sha256": "47301a5a8c986ba6b4cac21ebac9e1e41c9d35d3e0ca1a7311836a25681afbc0"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "05d6b222a691f86f6f6c7ed412a10002e56250365d430650c82c8a6d90cf8ed7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 05d6b222a691f86f6f6c7ed412a10002e56250365d430650c82c8a6d90cf8ed7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Hamden Plains Cemetery Committee Regular Meeting",
+        "date": "2026-12-08",
+        "body": "Hamden Plains Cemetery Committee"
+      },
+      "doc": {
+        "id": "civicclerk-14479",
+        "sha256": "e9352dff359fc734834c1d241ea1ebdb9e15c2c8f730d9530503afb17e16452f"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "b031900df2ea77faf06f8fe506faef039c5c47c413f9c60fa02299848e6b0540",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 b031900df2ea77faf06f8fe506faef039c5c47c413f9c60fa02299848e6b0540",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Arts Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Arts Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14488",
+        "sha256": "ed95d97adf10d748241587714ed1b39ba350cc9013061665423d09ecd1a08f98"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "13fafb61c04f78d43e0bb39480f7b43e7571b000736193714f32027f0facd198",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 13fafb61c04f78d43e0bb39480f7b43e7571b000736193714f32027f0facd198",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Inland Wetlands Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14490",
+        "sha256": "b838a0f8b6ea071814889b1458102b39c0c88c35a430d9d59885de938ada3656"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "f33264104c3c2876b0d22b838e8a0474e33527c46d63a883a3a23b2c0d91a2ab",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 f33264104c3c2876b0d22b838e8a0474e33527c46d63a883a3a23b2c0d91a2ab",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Audit Committee - December 2, 2026",
+        "date": "2026-12-02",
+        "body": "Legislative Council Audit Committee"
+      },
+      "doc": {
+        "id": "civicclerk-14491",
+        "sha256": "c9801de422ccc840635f28a7b45a1923a04d643aa0023296e95296e9c408c5ae"
+      }
+    },
+    {
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "c17be4bdf89aed0b1ee5b6f49cc3cffa3bfbb16a0b1f9004397b4c6d249fed43",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 c17be4bdf89aed0b1ee5b6f49cc3cffa3bfbb16a0b1f9004397b4c6d249fed43",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Veterans Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Veterans Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14486",
+        "sha256": "c836f8b727b42fbed5b4c0e4d1a67fe1be910be1979bf8b31d27e4db06e35220"
+      }
+    },
+    {
+      "custom_id": "tr-11",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "2ea834f95a61ab773d350d4ba19d7cc0728db789da39fedab36fc1928207c172",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 2ea834f95a61ab773d350d4ba19d7cc0728db789da39fedab36fc1928207c172",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-11-10",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "02c094cfd10ad37c-f2ce70d2",
+        "sha256": "f2ce70d20a6c6e4a39b2dcef7c8f1819b3b25a4351d19de3a0d7878219ed2281"
+      }
+    },
+    {
+      "custom_id": "tr-12",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "0724065b3f29f5c65c941657b4276c9b8fcc02f8188337b49056fea64de6db43",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 0724065b3f29f5c65c941657b4276c9b8fcc02f8188337b49056fea64de6db43",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Education Finance Committee Meeting",
+        "date": "2026-11-10",
+        "body": "Board of Education Finance Committee"
+      },
+      "doc": {
+        "id": "aa90310573e62045-376df598",
+        "sha256": "376df598b4bb17d442a6a176ed1a8eb23850d380516c062ef7f8dc2d2d1992b9"
+      }
+    },
+    {
+      "custom_id": "tr-13",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "77199da197a0241f3b89b8cfd05a3884e9168ab9dacca47ff55bcf3726e1da21",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 77199da197a0241f3b89b8cfd05a3884e9168ab9dacca47ff55bcf3726e1da21",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-10-13",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "e4c73f65f313b682-ad6cb347",
+        "sha256": "ad6cb347a7d53ee2531bf51cce6c77538df299466329a1d56470d400b5e623b5"
       }
     }
   ]

@@ -54,10 +54,29 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decision_titles 5: 'Rabbi' was left in English in a Spanish sentence. It is a title, not a name, and should be 'rabino', although that would give a gender. It needs a neutral form such as 'Skolnick, líder religioso'/'Skolnick, de la comunidad religiosa', or at least not left as English.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T18:48:49-05:00"
+  "generated_at": "2026-12-09T18:50:18-05:00",
+  "reviewed": [
+    "0aa9a434dbd67293",
+    "14627fb8caae26af",
+    "23015868ebcf9e8b",
+    "25ae572d7b66e1dd",
+    "2b8bf8bb743a5011",
+    "2e7f01f335f6076d",
+    "3023005e6341c333",
+    "43103f095ce0a3bf",
+    "5ceaf4f41d6d90e7",
+    "66732df8d9b39a1a",
+    "709ac47b1bb44b1c",
+    "83190dbcd4f4d6e0",
+    "9979c42759927284",
+    "a02533ab3d004d6f",
+    "a7aee1670810d886",
+    "d43facdc8e767bfa",
+    "fb26d8be3dba0518"
+  ]
 }
