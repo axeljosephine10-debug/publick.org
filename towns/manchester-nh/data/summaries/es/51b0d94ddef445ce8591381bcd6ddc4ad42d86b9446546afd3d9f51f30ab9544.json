@@ -60,10 +60,29 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The Spanish adds \"Comité de Mejoras Comunitarias\", but the English only says \"the committee\" and never names it. The translation also writes \"la junta completa\" for \"the full Board\". It should use the term for Select Board or leave the name out.; decisions 2: \"Seabrook training fees\" is left in English inside the Spanish sentence. It is not a name, so it should be translated, for example \"cuotas de capacitación de Seabrook\".; decision_titles 2: \"Seabrook training fees\" is left in English inside the Spanish text. It should be translated, for example \"cuotas de capacitación de Seabrook\".; decision_titles 4: The project title \"Leveraging SLM AI to Enhance NIBRS Data\" is left entirely in English instead of being translated. It is not a proper name.; short_headline: The Spanish has \"$111,000 SNHU Arena\" with no \"para\" and shifts to the verb \"Aprobó\" with no subject. It loses the \"for\" meaning of the English.; decision_titles 6: \"ARPA Community Health Workers\" is left in English inside the Spanish text. It should be translated, for example \"trabajadores de salud comunitaria de ARPA\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "dfe3e38189624f78",
-  "generated_at": "2026-12-09T07:15:59-05:00"
+  "generated_at": "2026-12-09T07:22:46-05:00",
+  "reviewed": [
+    "0bb19ce9d74188f9",
+    "18133e591622b7a0",
+    "1cd23a0415bd2064",
+    "275eea4107f26ee7",
+    "417bfd701f0209f0",
+    "438dceb0ecd466cb",
+    "4f95f7386f91ffcc",
+    "6005f9bf18af559d",
+    "8d53e8c26ef3d919",
+    "8e65d37ed421a9f7",
+    "933a1c6dc0fd089a",
+    "b5f2ba96d71790b6",
+    "bb12538900f2fa4c",
+    "db6c3eb2110ff493",
+    "e0a5256d26a44340",
+    "ebbd6117cc7e2f60",
+    "fc7fafa1516f7bf7"
+  ]
 }
