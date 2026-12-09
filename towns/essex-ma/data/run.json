@@ -1,9 +1,9 @@
 {
   "town": "essex",
   "folder": "essex-ma",
-  "run": "20261208T233904.609759Z-2ddae188",
-  "started_at": "2026-12-08T23:39:04+00:00",
-  "finished_at": "2026-12-08T23:41:23+00:00",
+  "run": "20261209T060731.751259Z-f8eb7ac5",
+  "started_at": "2026-12-09T06:07:31+00:00",
+  "finished_at": "2026-12-09T06:09:32+00:00",
   "engine": "v1.125.0",
   "fetched": true,
   "steps": [
@@ -11,37 +11,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 94.2
+      "seconds": 79.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 6.7
+      "seconds": 9.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 25.8
+      "seconds": 25.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.6
+      "seconds": 4.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "essex",
-    "sources": "all",
-    "started_at": "2026-12-08T23:39:04+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-09T06:07:32+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.0,
+        "seconds": 56.1,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -191,7 +191,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.1,
+        "seconds": 17.1,
         "cadence": "continuous"
       },
       {
@@ -199,7 +199,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -227,7 +227,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 9 days ago; checked every 30 days"
+        "skipped": "checked 10 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -236,7 +236,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 9 days ago; checked every 30 days"
+        "skipped": "checked 10 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -275,25 +275,10 @@
       },
       {
         "name": "Check officials",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "answered with a browser check: https://www.mersd.org/school-committee/member-directory",
-        "seconds": 2.3,
-        "browser_check": [
-          "https://www.mersd.org/school-committee/member-directory"
-        ],
-        "answered": [
-          "www.essexma.org"
-        ],
-        "error_kind": "browser_check",
-        "error_status": 403,
-        "fetch_errors": [
-          {
-            "kind": "browser_check",
-            "status": 403,
-            "url": "https://www.mersd.org/school-committee/member-directory"
-          }
-        ],
+        "error": null,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -303,36 +288,6 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [seeclickfix] in the config"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -341,7 +296,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-08T18:39:05-05:00",
+      "updated_at": "2026-12-09T01:07:32-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -350,7 +305,25 @@
       "file": "meetings/page_status.json",
       "updated_at": "2026-11-30T21:41:45-05:00",
       "max_days": 2,
-      "stale": true
+      "stale": true,
+      "behind": "the school district's website (www.mersd.org) has not let automated readers in since December 8, 2026, so new school board documents aren't shown here",
+      "browser_check": {
+        "checked": {
+          "www.mersd.org": "2026-12-09T06:07:32+00:00"
+        },
+        "checked_at": "2026-12-09T06:07:32+00:00",
+        "hosts": [
+          "www.mersd.org"
+        ],
+        "runs": {
+          "www.mersd.org": 2
+        },
+        "since": "2026-12-08T23:39:04+00:00",
+        "urls": [
+          "https://www.mersd.org/school-committee/meeting-agendas",
+          "https://www.mersd.org/school-committee/meeting-minutes"
+        ]
+      }
     },
     {
       "label": "Average tax bill (Mass. DLS)",
@@ -437,15 +410,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 139.2,
+  "seconds": 121.1,
   "last_good_at": "2026-12-02T09:40:53+00:00",
   "full_fetch_at": "2026-12-08T23:41:23+00:00",
-  "data_bytes": 1591903,
-  "data_bytes_added": 11048,
+  "data_bytes": 1605203,
+  "data_bytes_added": -2330,
   "activity": {
     "boards": 28,
     "meetings_by_date": {
-      "2026-12-08": 4,
       "2026-12-09": 4,
       "2026-12-10": 2,
       "2026-12-11": 1,
@@ -457,8 +429,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 68,
-    "ok": 63,
+    "summaries": 69,
+    "ok": 64,
     "failed": 4,
     "weak": 1,
     "unchecked": 0,
@@ -468,12 +440,12 @@
     "vote_counts_left_out": 4
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
-    "held": 3,
+    "since": "2026-12-02",
+    "until": "2026-12-08",
+    "held": 2,
     "next_day": 0,
     "steps": {
-      "summarized": 1,
+      "summarized": 0,
       "minutes": 0,
       "transcribed": 0,
       "waiting": 0,
@@ -497,34 +469,34 @@
     ]
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "Board of Selectmen",
     "all": {
-      "held": 35,
-      "found": 2
+      "held": 34,
+      "found": 3
     },
     "governing": {
-      "held": 4,
+      "held": 3,
       "found": 0
     },
     "main": {
-      "held": 8,
+      "held": 7,
       "found": 2
     }
   },
   "governing_body": {
     "governing_body": "Board of Selectmen",
     "configured": true,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 25,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
-    "held": 98,
+    "since": "2026-09-10",
+    "until": "2026-12-08",
+    "held": 100,
     "boards": 25,
     "counts": {
       "no_documents": 0,
@@ -553,11 +525,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
-    "held": 65,
-    "with_agenda": 59,
-    "share": 0.908,
+    "since": "2026-10-10",
+    "until": "2026-12-08",
+    "held": 69,
+    "with_agenda": 62,
+    "share": 0.899,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -568,10 +540,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T14:37:31-05:00",
+    "at": "2026-12-09T00:24:45-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-04T00:24:09-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-09T00:24:45-05:00"
   },
   "officials": {
     "checked_at": "2026-12-08T18:40:36-05:00",
@@ -586,29 +558,29 @@
     }
   },
   "agenda_actions": {
-    "agendas": 25,
-    "given": 62,
+    "agendas": 26,
+    "given": 66,
     "taken_away": 29,
     "grouped": 2,
-    "counted": 13,
-    "one_action": 0,
+    "counted": 14,
+    "one_action": 1,
     "shown": {
       "vote": 12,
       "hearing": 1,
       "continued": 0,
       "referred": 0,
-      "information": 10,
-      "unstated": 3
+      "information": 9,
+      "unstated": 4
     },
     "mix": {
-      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 12,
-        "hearing": 1,
+        "vote": 4,
+        "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 10,
-        "unstated": 3
+        "information": 0,
+        "unstated": 1
       }
     },
     "baseline": null
@@ -619,8 +591,5 @@
   },
   "problems_since": {
     "platform:finalsite|browser_check": "2026-12-02T09:40:53+00:00"
-  },
-  "published_at": "2026-12-09T04:54:14+00:00",
-  "published_seconds": 35.8,
-  "published_engine": "v1.125.0"
+  }
 }
