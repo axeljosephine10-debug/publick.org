@@ -4,7 +4,7 @@
   "decisions": [
     "Se aprobaron las actas de la reunión del 19 de septiembre."
   ],
-  "short_headline": "Costo sube a $41 millones; recaudan $20.1 millones",
+  "short_headline": "Proyecto sube a $41M; $20.1M recaudados hasta ahora",
   "decision_titles": [
     "Actas de la reunión del 19 de septiembre"
   ],
@@ -12,13 +12,24 @@
   "kind": "minutes",
   "source_sha256": "aca87011becb8a7ea7ab902e26e926a6aed341b2be62f68538e0acf73284f2a6",
   "source_hash": "4bdc0cc61a29af41aa61f01dafa611bc8129d0beb9e9381689e8cdd8d52643c7",
+  "source_entries": {
+    "headline": "2e750cf5de7b850b",
+    "summary": "98671adcb805715c",
+    "decisions": [
+      "ecaf897f72c2f928"
+    ],
+    "short_headline": "79142079321ca434",
+    "decision_titles": [
+      "2585bbdf4100aeb1"
+    ]
+  },
   "check": "ok",
-  "review": "short_headline: Se omitió \"del proyecto\" (el costo de qué) y \"hasta ahora\" (so far). La frase \"recaudan $20.1 millones\" no indica que es lo recaudado hasta el momento, y no queda claro de qué sube el costo.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-08T19:01:24-05:00",
+  "generated_at": "2026-12-09T07:14:38-05:00",
   "reviewed": [
     "52ffe27f1caa4505",
     "a81e57b682fe0c60",

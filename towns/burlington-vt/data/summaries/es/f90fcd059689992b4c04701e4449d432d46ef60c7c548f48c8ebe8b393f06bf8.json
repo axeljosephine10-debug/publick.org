@@ -5,7 +5,7 @@
     "Se aprobaron las actas de la reunión del 4 de noviembre de 2026, 4-0.",
     "Se aprobó una subvención del Estado de Vermont (DEC) para una barredora totalmente eléctrica y un acuerdo firmado con Monroe Truck Equipment, Inc., 4-0."
   ],
-  "short_headline": "Subvención y acuerdo con Monroe Truck Equipment",
+  "short_headline": "Se aprobó acuerdo con Monroe Truck Equipment",
   "decision_titles": [
     "Actas de la reunión del 4 de noviembre de 2026",
     "Subvención para una barredora totalmente eléctrica y acuerdo con Monroe Truck Equipment"
@@ -14,13 +14,26 @@
   "kind": "minutes",
   "source_sha256": "f90fcd059689992b4c04701e4449d432d46ef60c7c548f48c8ebe8b393f06bf8",
   "source_hash": "4e1f74c2ca5914ddc2d2c39b61be082cde365bdcdb16fb975e153fa43d23822b",
+  "source_entries": {
+    "headline": "1a90189c03854931",
+    "summary": "d04ce4a3891e39ed",
+    "decisions": [
+      "8a535c8d80cae789",
+      "fb1bb95ac443214a"
+    ],
+    "short_headline": "31c7ac4a0e0e3b30",
+    "decision_titles": [
+      "061028b93c22fa1a",
+      "36d9cf6b78b460c8"
+    ]
+  },
   "check": "ok",
-  "review": "short_headline: Se omite que la subvención estatal y el acuerdo fueron aprobados ('Approved'). El texto en español solo nombra la subvención y el acuerdo, así que no dice qué se decidió.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-08T19:01:24-05:00",
+  "generated_at": "2026-12-09T07:14:38-05:00",
   "reviewed": [
     "38067e07ab7acde2",
     "5ca710e298282ceb",

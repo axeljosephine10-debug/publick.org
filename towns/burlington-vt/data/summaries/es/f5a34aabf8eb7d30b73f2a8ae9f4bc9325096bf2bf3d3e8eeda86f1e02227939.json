@@ -5,7 +5,7 @@
     "Se envió al Concejo Municipal la resolución enmendada sobre el cambio a la carta orgánica para préstamos anuales. Aprobado por unanimidad.",
     "Se envió al Concejo Municipal la resolución sobre el préstamo para aguas pluviales (2026.11.23) con recomendación de aprobación. Aprobado por unanimidad."
   ],
-  "short_headline": "Se envió al concejo el cambio de préstamos anuales",
+  "short_headline": "Cambio a la carta orgánica sobre préstamos anuales",
   "decision_titles": [
     "Resolución sobre el cambio a la carta orgánica para préstamos anuales",
     "Resolución sobre el préstamo para aguas pluviales, 2026.11.23"
@@ -14,13 +14,26 @@
   "kind": "minutes",
   "source_sha256": "f5a34aabf8eb7d30b73f2a8ae9f4bc9325096bf2bf3d3e8eeda86f1e02227939",
   "source_hash": "1e0bb1a2a96334a4eefaf8053b5a78cbb0362dab47e377f97ef2a617516b02ba",
+  "source_entries": {
+    "headline": "0ed4306a159a6f59",
+    "summary": "3be88c2e92c04cc0",
+    "decisions": [
+      "e149c2359e156ebf",
+      "b1fde966a1a97ed6"
+    ],
+    "short_headline": "5eb233919bd3d67d",
+    "decision_titles": [
+      "21a0708bde051faa",
+      "36041bd0eb0aa7ae"
+    ]
+  },
   "check": "ok",
-  "review": "short_headline: Se omite 'carta orgánica' (charter): 'el cambio de préstamos anuales' no dice que es un cambio a la carta orgánica, y cambia el sentido.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-08T19:01:24-05:00",
+  "generated_at": "2026-12-09T07:14:38-05:00",
   "reviewed": [
     "389acf559c9d6702",
     "831c046f74a3e4cc",
