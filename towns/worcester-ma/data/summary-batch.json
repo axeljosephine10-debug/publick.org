@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Ur7GSAdrtAciyXyVcvQVgu",
-  "sent_at": "2026-12-08T23:48:17+00:00",
+  "id": "msgbatch_01LPDki7Gci1kSSPxuqKXfwy",
+  "sent_at": "2026-12-09T00:02:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,78 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "City Council",
-        "date": "2026-12-08",
-        "body": "City Council"
+      "source_hash": "77143e3def242c561fd18eb0a1807d3c9df8d033bb3dfe1afebb2ba383690fb3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "primegov-22883-20261204204342",
-        "sha256": "a150017205e24199e9783a83f38d04e2bd97e925ee9f88de309f981bd37e8b3d",
-        "file": "primegov-22883-20261204204342.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77825&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "License Commission",
-        "date": "2026-12-08",
-        "body": "License Commission"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 77143e3def242c561fd18eb0a1807d3c9df8d033bb3dfe1afebb2ba383690fb3",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "primegov-22865-20261203183316",
-        "sha256": "12bb4fc4034af9e2aa405405f20c27334d5c259d8e41f5df2bcd2d42524eff5d",
-        "file": "primegov-22865-20261203183316.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77763&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Public Schools Standing Committee on Teaching, Learning and Student Success",
-        "date": "2026-12-09",
-        "body": "School Committee Standing Committee on Teaching, Learning and Student Success"
-      },
-      "doc": {
-        "id": "primegov-22888-20261207140503",
-        "sha256": "91738cdac3863cae8d8198fbf1ac9cf65bb6afc4e0f4f35d25c7f8caaddfb42f",
-        "file": "primegov-22888-20261207140503.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77848&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Standing Committee on Public Works",
-        "date": "2026-12-15",
-        "body": "Standing Committee on Public Works"
-      },
-      "doc": {
-        "id": "primegov-22829-20261124202719",
-        "sha256": "82ce6e7ff748a9270c2e2b229ab0413442f19b75d3c88f364491eb24100f11e9",
-        "file": "primegov-22829-20261124202719.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77612&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Standing Committee on Urban Technologies, Innovation and Environment Committee",
         "date": "2026-12-21",
@@ -90,104 +33,207 @@
       },
       "doc": {
         "id": "primegov-22879-20261204185144",
-        "sha256": "21a36d4fb1153e907c895703faf9f1160e0fa3804667b9f5bc82e69813d429df",
-        "file": "primegov-22879-20261204185144.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77777&compileOutputType=1"
+        "sha256": "21a36d4fb1153e907c895703faf9f1160e0fa3804667b9f5bc82e69813d429df"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "779f22c8a797e148c2d1f4b7517599c6a401e39a3aacac651a60e156b72e143a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 779f22c8a797e148c2d1f4b7517599c6a401e39a3aacac651a60e156b72e143a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Standing Committee on Public Works",
+        "date": "2026-12-15",
+        "body": "Standing Committee on Public Works"
+      },
+      "doc": {
+        "id": "primegov-22829-20261124202719",
+        "sha256": "82ce6e7ff748a9270c2e2b229ab0413442f19b75d3c88f364491eb24100f11e9"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "658d7a8d836244245fd68313b29d88b2142977577af08f81a1eb8f2102470df5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 658d7a8d836244245fd68313b29d88b2142977577af08f81a1eb8f2102470df5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Public Schools Standing Committee on Teaching, Learning and Student Success",
+        "date": "2026-12-09",
+        "body": "School Committee Standing Committee on Teaching, Learning and Student Success"
+      },
+      "doc": {
+        "id": "primegov-22888-20261207140503",
+        "sha256": "91738cdac3863cae8d8198fbf1ac9cf65bb6afc4e0f4f35d25c7f8caaddfb42f"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "319dbfc9adfe4cf7ba6861a68ddf17ad91ef93f294749bc50a1b2e607e81f746",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 319dbfc9adfe4cf7ba6861a68ddf17ad91ef93f294749bc50a1b2e607e81f746",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "License Commission",
+        "date": "2026-12-08",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "primegov-22865-20261203183316",
+        "sha256": "12bb4fc4034af9e2aa405405f20c27334d5c259d8e41f5df2bcd2d42524eff5d"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "59386f87c643648801714b4ac0b827c87646a5b9688a4dad11b0efc7a925d2a2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 59386f87c643648801714b4ac0b827c87646a5b9688a4dad11b0efc7a925d2a2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Standing Committee on Public Health and Human Services",
         "date": "2026-12-07",
-        "body": "Standing Committee on Public Health and Human Services",
-        "agendas": [
-          {
-            "sha256": "df3f34e4fbc0ff8d4856ed38a6a514974e7de31c74d3292bfd8a8c05dbb5be2a"
-          }
-        ]
+        "body": "Standing Committee on Public Health and Human Services"
       },
       "doc": {
         "id": "youtube-oensipVzoNw",
-        "sha256": "a85f3007147480f8264c34040284652d3ce518b114ae0f0a2149b0c4ccf29f01",
-        "file": "youtube-oensipVzoNw.txt",
-        "source_url": "https://www.youtube.com/watch?v=oensipVzoNw"
+        "sha256": "a85f3007147480f8264c34040284652d3ce518b114ae0f0a2149b0c4ccf29f01"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "b3ac54fa600eaeb3643e80ff051e985d120688b49acde959017c5e9bfda88078",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b3ac54fa600eaeb3643e80ff051e985d120688b49acde959017c5e9bfda88078",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-12-07",
-        "body": "Zoning Board of Appeals",
-        "agendas": [
-          {
-            "sha256": "a1af6fdf4a411facf1cf490360ed610421d018bef6631b67fd473028f5c1e3bb"
-          }
-        ]
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "youtube-L56jJTO0M9k",
-        "sha256": "4b2ad8b6d87e6eb08ff5c8ca5b0d1f09619bc45e7306cad7fc9eff88f79e946e",
-        "file": "youtube-L56jJTO0M9k.txt",
-        "source_url": "https://www.youtube.com/watch?v=L56jJTO0M9k"
+        "sha256": "4b2ad8b6d87e6eb08ff5c8ca5b0d1f09619bc45e7306cad7fc9eff88f79e946e"
       }
     },
     {
-      "custom_id": "doc-7",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "a2354dc8165560334430cefae408f1d3dc8c97f4dddc51344a9aefb06672695e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a2354dc8165560334430cefae408f1d3dc8c97f4dddc51344a9aefb06672695e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "License Commission",
         "date": "2026-12-03",
-        "body": "License Commission",
-        "agendas": [
-          {
-            "sha256": "53f757d6d7568ec0a09ba16d4f96ddee3ca4b63fa7f503d430f0a2c889864523"
-          }
-        ]
+        "body": "License Commission"
       },
       "doc": {
         "id": "youtube-hgUb_hlwkAo",
-        "sha256": "c9f30e73fa3dd1b73d51d744611b110564b4d280be60a06ac31bb5db3a1c94f1",
-        "file": "youtube-hgUb_hlwkAo.txt",
-        "source_url": "https://www.youtube.com/watch?v=hgUb_hlwkAo"
+        "sha256": "c9f30e73fa3dd1b73d51d744611b110564b4d280be60a06ac31bb5db3a1c94f1"
       }
     },
     {
-      "custom_id": "doc-8",
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "c28847a3d29c277c9ff6f92edc7f278ad32cd84d3f381a6fb00f754642cd9bbc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c28847a3d29c277c9ff6f92edc7f278ad32cd84d3f381a6fb00f754642cd9bbc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals",
         "date": "2026-11-30",
-        "body": "Zoning Board of Appeals",
-        "agendas": [
-          {
-            "sha256": "337c936c8bc3ab361d1f10cb5f7fbaaaf7edb72440deff89a7975a66b57e932d"
-          }
-        ]
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "youtube-KkryaXp_Dm4",
-        "sha256": "bc4e77a17e756e53ca7c5d2555fac786a453d4d38cf10d923c2c226830a7cff8",
-        "file": "youtube-KkryaXp_Dm4.txt",
-        "source_url": "https://www.youtube.com/watch?v=KkryaXp_Dm4"
+        "sha256": "bc4e77a17e756e53ca7c5d2555fac786a453d4d38cf10d923c2c226830a7cff8"
       }
     },
     {
-      "custom_id": "doc-9",
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
+      "source_hash": "37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council",
         "date": "2026-11-24",
@@ -195,16 +241,25 @@
       },
       "doc": {
         "id": "primegov-22868-20261203202432",
-        "sha256": "0c6ec1b4b5f9c2b8bb5289d4cf7b8fa993a1b442cfd2c0447a3df617ce3c219b",
-        "file": "primegov-22868-20261203202432.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77563&compileOutputType=1"
+        "sha256": "0c6ec1b4b5f9c2b8bb5289d4cf7b8fa993a1b442cfd2c0447a3df617ce3c219b"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
-      "older": true,
+      "older": false,
+      "source_hash": "7e37555dc77da73f2d7054213d59bd4404e939c7c4727dcbfef69c0f3faae5cb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7e37555dc77da73f2d7054213d59bd4404e939c7c4727dcbfef69c0f3faae5cb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council",
         "date": "2026-11-17",
@@ -212,26 +267,7 @@
       },
       "doc": {
         "id": "primegov-22804-20261120204921",
-        "sha256": "41975085f2c07a4635eed20fee0bb5927507eace6aceb509630647a8e8b796d3",
-        "file": "primegov-22804-20261120204921.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77429&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-11",
-      "kind": "minutes",
-      "version": 7,
-      "older": true,
-      "meeting": {
-        "title": "Standing Committee on Traffic and Parking",
-        "date": "2026-10-28",
-        "body": "Standing Committee on Traffic and Parking"
-      },
-      "doc": {
-        "id": "primegov-22709-20261105182438",
-        "sha256": "c477b4ad622bc89d8e3f9f62dcf542f89c6d219ff4cc850ee9dc84263faf85a1",
-        "file": "primegov-22709-20261105182438.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=76746&compileOutputType=1"
+        "sha256": "41975085f2c07a4635eed20fee0bb5927507eace6aceb509630647a8e8b796d3"
       }
     }
   ]
