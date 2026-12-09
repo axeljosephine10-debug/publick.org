@@ -17,12 +17,12 @@
    "generated_at": "2026-12-07T21:22:56-05:00"
   },
   "BOH Eastern Waste Service Subcommittee": {
-   "text": "Subcomité de la BOH sobre Eastern Waste Service",
-   "check": "review: The abbreviation BOH (Board of Health) is left untranslated in the Spanish. A reader won't know it means Junta de Salud (Board of Health), so the name of the board is lost. It should be written out, for example 'Subcomité de la Junta de Salud sobre Eastern Waste Service'.",
+   "text": "BOH: Subcomité de Servicio de Basura Eastern",
+   "check": "review: \"BOH\" is left untranslated and the name is changed. The English is \"BOH Eastern Waste Service Subcommittee\", where BOH is Board of Health (Junta de Salud) and \"Eastern Waste Service\" is a service name. The translation drops \"Waste\" as a name part and turns it into \"Servicio de Basura Eastern\", which is a mix of translated and English words. It also leaves the abbreviation BOH unexplained for Spanish readers. It should read something like \"Subcomité de la Junta de Salud sobre el servicio de Eastern Waste\".",
    "model": "claude-haiku-5-5",
    "prompt_version": 2,
-   "attempts": 1,
-   "generated_at": "2026-12-08T18:53:55-05:00"
+   "attempts": 2,
+   "generated_at": "2026-12-08T19:05:12-05:00"
   },
   "Cape Ann Public Health Alliance PHE Advisory Board": {
    "text": "Junta Asesora de Cape Ann Public Health Alliance PHE",
@@ -316,6 +316,10 @@
   },
   {
    "generated_at": "2026-12-08T18:53:55-05:00",
+   "texts": 1
+  },
+  {
+   "generated_at": "2026-12-08T19:05:12-05:00",
    "texts": 1
   }
  ]
