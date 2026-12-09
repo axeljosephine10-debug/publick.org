@@ -17,25 +17,25 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.8
+      "seconds": 11.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 32.7
+      "seconds": 32.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.9
+      "seconds": 2.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.5
     }
   ],
   "update": {
@@ -587,5 +587,8 @@
   },
   "problems_since": {
     "figure:finance/budget.json|figure_due": "2026-12-01T17:22:04+00:00"
-  }
+  },
+  "published_at": "2026-12-09T12:20:58+00:00",
+  "published_seconds": 72.8,
+  "published_engine": "v1.126.0"
 }

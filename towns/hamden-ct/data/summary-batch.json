@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01CxV6iNgQ4JYMe1qaig4AEn",
-  "sent_at": "2026-12-09T12:13:29+00:00",
+  "id": "msgbatch_01WbdWUcqvNGTS84Ht9bKbdt",
+  "sent_at": "2026-12-09T12:20:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,27 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9d6c16e458bebf24f9144fe668b7f78e57b45b12f2579faa5210386c9af18613",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 9d6c16e458bebf24f9144fe668b7f78e57b45b12f2579faa5210386c9af18613",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Apelaci\u00f3n de citaci\u00f3n de Mackenzie Pierce, boleto A16428, infracci\u00f3n N-11.",
+        "summary": "El \u00fanico caso en la agenda es una apelaci\u00f3n de citaci\u00f3n. Los miembros del p\u00fablico pueden asistir en persona o unirse en l\u00ednea o por tel\u00e9fono.",
+        "items": [
+          "Apelaci\u00f3n de citaci\u00f3n de Mackenzie Pierce, boleto A16428, infracci\u00f3n N-11"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Citation Appeal Hearing - December 15, 2026",
@@ -34,37 +46,32 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "cd1e3f856a90e9fce179c2052df93c9738571a852e6413bda7e3e9734b3c8d77",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Community Development Advisory Commission Regular Meeting",
-        "date": "2026-12-09",
-        "body": "Community Development Advisory Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14465",
-        "sha256": "bf64c003ee8ea22de885fa185b2a091b79abefd86352d5e73f2dec071363461a"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "79418d0dcfa7ee8efbd7a0135ceff9c0e1c85fc7df403dd19dd51798e7886b2b",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 79418d0dcfa7ee8efbd7a0135ceff9c0e1c85fc7df403dd19dd51798e7886b2b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Aprobaci\u00f3n del calendario de reuniones de 2027, m\u00e1s informes de estad\u00edsticas de delitos y paradas de tr\u00e1nsito de la polic\u00eda y una actualizaci\u00f3n de casos abiertos.",
+        "summary": null,
+        "items": [
+          "Resumen de correspondencia enviada desde la \u00faltima actualizaci\u00f3n",
+          null,
+          "Informe de estad\u00edsticas de delitos y paradas de tr\u00e1nsito de la polic\u00eda de noviembre de 2026",
+          "Informe de estad\u00edsticas de delitos y paradas de tr\u00e1nsito de la polic\u00eda de octubre de 2026",
+          "Aprobaci\u00f3n del calendario de reuniones de la Comisi\u00f3n de Polic\u00eda de 2027",
+          null
+        ],
+        "short_headline": "Aprobaci\u00f3n del calendario de reuniones de 2027"
       },
       "meeting": {
         "title": "Police Commission Regular Meeting",
@@ -77,20 +84,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ea34c5d2fcaf03e1ef59a4ee3343922b10579e3663eb38b93a801f806a049005",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 ea34c5d2fcaf03e1ef59a4ee3343922b10579e3663eb38b93a801f806a049005",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Retirement Board Regular Meeting",
@@ -103,16 +106,32 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "96a284286bc7c2bb77a94e7912e0555ff4bf99b429361e7923ad9d593b78eb87",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 96a284286bc7c2bb77a94e7912e0555ff4bf99b429361e7923ad9d593b78eb87",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Resoluci\u00f3n sobre el compostaje de desechos de comida en Hamden y sobre la recolecci\u00f3n y reutilizaci\u00f3n de textiles en Hamden.",
+        "summary": "El compostaje de desechos de comida llega a votaci\u00f3n sobre la revisi\u00f3n de nuevos desarrollos, incluido Agricycle y su v\u00ednculo financiero con el municipio. Una segunda resoluci\u00f3n trata de la recolecci\u00f3n y reutilizaci\u00f3n de textiles, con informes sobre los bancos de ropa locales y las donaciones.",
+        "items": [
+          "Resumen de la correspondencia, presentado tal como fue escrito",
+          null,
+          "Votaci\u00f3n sobre si los l\u00edderes del municipio revisan los nuevos desarrollos de compostaje de desechos de comida",
+          "Votaci\u00f3n para asesorar al Equipo de Sostenibilidad del Concilio Legislativo sobre los desarrollos de desechos de comida y el cronograma del contrato con All American Waste",
+          "Resoluci\u00f3n sobre la recolecci\u00f3n y reutilizaci\u00f3n de textiles, con informes sobre Loaves & Fishes, los bancos de ropa de Hamden y las donaciones"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Solid Waste & Recycling Commission Regular Meeting",
@@ -125,42 +144,31 @@
       }
     },
     {
-      "custom_id": "tr-5",
+      "custom_id": "tr-4",
       "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "3e1f15cd19f6cc75a6e454501c157cd82cc0df842f01f92f9bd19d680d04a812",
+      "source_hash": "030f7f7994d9ec3543a5d80b87034c77550ff0ffd97cda79f07bb62832dd20b1",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 15e785ad511105f0 3e1f15cd19f6cc75a6e454501c157cd82cc0df842f01f92f9bd19d680d04a812",
+        "key": "7 15e785ad511105f0 030f7f7994d9ec3543a5d80b87034c77550ff0ffd97cda79f07bb62832dd20b1",
         "how": "claude-haiku-5-5 high 32000"
       },
-      "meeting": {
-        "title": "Board of Education",
-        "date": "2026-12-08",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "fef93e023df0706c-aa7d520c",
-        "sha256": "aa7d520c62df598be078690fbff47c0e4df80874a1805b0ab94c3ddcb8ec70e6"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "030f7f7994d9ec3543a5d80b87034c77550ff0ffd97cda79f07bb62832dd20b1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "keep": {
+        "headline": "Aprobaci\u00f3n de transferencias presupuestarias, adem\u00e1s de actualizaciones sobre el presupuesto 2026-2027, aumentos de costos de educaci\u00f3n especial y auditor\u00edas.",
+        "summary": "Las transferencias presupuestarias son el \u00fanico punto sobre el que se pide al comit\u00e9 votar. Lo dem\u00e1s son actualizaciones, y el comentario p\u00fablico se recibe al inicio de la reuni\u00f3n.",
+        "items": [
+          "Revisi\u00f3n y actualizaci\u00f3n del presupuesto 2026-2027",
+          "Actualizaci\u00f3n sobre aumentos de costos de educaci\u00f3n especial",
+          "Actualizaci\u00f3n sobre auditor\u00edas",
+          "Aprobaci\u00f3n de transferencias presupuestarias"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Board of Education Finance Committee Meeting",
@@ -173,38 +181,37 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ba8462ee0fcb6344b81780444b0565cba82a3215b83a60859db429518f86ffae",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Ethics Regular Meeting",
-        "date": "2026-12-08",
-        "body": "Board of Ethics"
-      },
-      "doc": {
-        "id": "civicclerk-14455",
-        "sha256": "59dca4b8beedfc6955998ff12a66d5bdcc47b26bb0a4d9eb317433298b4e55d9"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c69e7160b4a52bc959d60776ccc51c8691c69020e79dc13520f701719b1cf0eb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 c69e7160b4a52bc959d60776ccc51c8691c69020e79dc13520f701719b1cf0eb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Propuesta de cambio en el plazo para presentar correspondencia por escrito, adem\u00e1s del informe anual y la actualizaci\u00f3n de la comunidad empresarial.",
+        "summary": null,
+        "items": [
+          "Comentarios del p\u00fablico",
+          "Resumen de la correspondencia desde la \u00faltima actualizaci\u00f3n",
+          "Sesi\u00f3n ejecutiva, si la asesor\u00eda legal de la ciudad lo recomienda",
+          "Actualizaci\u00f3n sobre la comunidad empresarial",
+          null,
+          "Informe anual",
+          "Propuesta de cambio en el plazo para presentar correspondencia por escrito",
+          "Informe de la direcci\u00f3n",
+          "Asuntos pendientes",
+          "Asuntos nuevos"
+        ],
+        "short_headline": "Cambio propuesto en plazo de correspondencia escrita"
       },
       "meeting": {
         "title": "Economic Development Commission Regular Meeting",
@@ -217,16 +224,32 @@
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "99adf4e7a3781933a1712838d3032154b7dbe9aa6f42112ad7a5fbe31a88266d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 99adf4e7a3781933a1712838d3032154b7dbe9aa6f42112ad7a5fbe31a88266d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "items": [
+          null,
+          "Revisi\u00f3n de quejas y estado de las quejas",
+          null,
+          "Asuntos antiguos",
+          "Asuntos nuevos"
+        ],
+        "short_headline": "Informe financiero y revisi\u00f3n de quejas"
       },
       "meeting": {
         "title": "Hamden Plains Cemetery Committee Regular Meeting",
@@ -239,38 +262,29 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a4d0106f1216166032cfb52afd9717c07fbe70ae4e85561171b3c575ccdda527",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Parks & Recreation Commission Regular Meeting",
-        "date": "2026-12-08",
-        "body": "Parks & Recreation Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14443",
-        "sha256": "f30f850865c2bb259df82315555f573c4a8bce6305066b02e11b5f65b6728682"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f1312414b62cad17a9f0fa12e02209b6deb9f1c6eebe79467362b3b5557bb125",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 f1312414b62cad17a9f0fa12e02209b6deb9f1c6eebe79467362b3b5557bb125",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Revisiones de restricciones ambientales de uso de suelo en Rochford Field, 533 Newhall Street, y Peter Villano Park, 260 Mill Rock Road.",
+        "summary": null,
+        "items": [
+          "Revisi\u00f3n de restricci\u00f3n ambiental de uso de suelo en 533 Newhall Street, Estatutos Generales de Connecticut (C.G.S.) \u00a78-24, revisi\u00f3n #26-454",
+          "Revisi\u00f3n de restricci\u00f3n ambiental de uso de suelo en 260 Mill Rock Road, Estatutos Generales de Connecticut \u00a78-24, revisi\u00f3n #26-455"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Planning & Zoning Commission Regular Meeting",
@@ -283,38 +297,37 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "ad1e6f1b61a2bb63134b41e06c082285bdcc94ff70bd8aae27d22b22c46c445a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Fair Rent Commission Regular Meeting",
-        "date": "2026-12-03",
-        "body": "Fair Rent Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14458",
-        "sha256": "8ca859f3f596928de3615c6919d028896bcc10414f5c1033cc0015355a3a796a"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "review",
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "9b02c139f1d51a7ebb452cdd87cd7a907c5883dc94231406675ec5cef842a597",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 9b02c139f1d51a7ebb452cdd87cd7a907c5883dc94231406675ec5cef842a597",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se habl\u00f3 de la auditor\u00eda atrasada del a\u00f1o fiscal 2023 y de una posible supervisi\u00f3n estatal; se aprobaron las actas de noviembre.",
+        "summary": "Myron Hull, a cargo de forma interina de la direcci\u00f3n de Finanzas, dio una actualizaci\u00f3n sobre la transici\u00f3n del Departamento de Finanzas y la auditor\u00eda atrasada del a\u00f1o fiscal 2023. Tambi\u00e9n se habl\u00f3 de una posible supervisi\u00f3n estatal por la Junta de Revisi\u00f3n de Responsabilidad Municipal (MARB) y de una asignaci\u00f3n propuesta de ayuda estatal de $10 millones. Se aprobaron las actas de la reuni\u00f3n anterior y se fij\u00f3 el 7 de enero de 2027 como la pr\u00f3xima reuni\u00f3n.",
+        "decisions": [
+          "Se aprobaron las actas de la reuni\u00f3n del 12 de noviembre de 2026: 4 a favor, 0 en contra, 1 abstenci\u00f3n.",
+          "No se aprob\u00f3 ninguna moci\u00f3n ni recomendaci\u00f3n formal sobre una posible auditor\u00eda forense de las finanzas del municipio.",
+          "No se tom\u00f3 ninguna medida formal sobre el vencimiento del mandato de un integrante y volver a nombrar a esa persona.",
+          "Se fij\u00f3 el jueves 7 de enero de 2027 como la pr\u00f3xima reuni\u00f3n ordinaria; el calendario de reuniones de 2027 sigue en revisi\u00f3n."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Actas de la reuni\u00f3n del 12 de noviembre de 2026",
+          "Recomendar una auditor\u00eda forense de las finanzas del municipio",
+          "Vencimiento del mandato de un integrante y volver a nombrar a esa persona",
+          "Pr\u00f3xima reuni\u00f3n ordinaria: 7 de enero de 2027"
+        ]
       },
       "meeting": {
         "title": "Finance Commission Regular Meeting",
@@ -327,16 +340,37 @@
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "review",
+      "custom_id": "tr-9",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "b029c37ee059357bae4396191fc7aa7e2af2dded1ac7dad705570ab9f64b628d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 b029c37ee059357bae4396191fc7aa7e2af2dded1ac7dad705570ab9f64b628d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "El plan del municipio de Hampton para demoler edificios escolares vac\u00edos en 560 New Hall Street fue pospuesto (tabled) hasta una visita al sitio.",
+        "summary": "Se derribar\u00edan el gimnasio y los salones de clases, y se restaurar\u00eda la capa de suelo sobre el terreno. Se retirar\u00edan el asbesto y otros materiales peligrosos antes de la demolici\u00f3n. El trabajo en los medallones de humedales con una organizaci\u00f3n de conservaci\u00f3n de terrenos se reanudar\u00e1 en la primavera. Los integrantes pidieron una copia de la restricci\u00f3n de uso del terreno antes de la visita al sitio.",
+        "decisions": [
+          "Se pospuso la solicitud 26-1277 para la demolici\u00f3n en 560 New Hall Street hasta despu\u00e9s de la visita al sitio."
+        ],
+        "discussion": [
+          null,
+          null,
+          "Humedales y escorrent\u00eda: Los integrantes de la comisi\u00f3n preguntaron c\u00f3mo la lluvia podr\u00eda arrastrar residuos del equipo hacia los humedales. El solicitante dijo que el material retirado se guardar\u00e1 en contenedores sellados con protecci\u00f3n contra el clima, y que se planean cercas de contenci\u00f3n de sedimentos y pacas de heno.",
+          null
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Solicitud 26-1277 para la demolici\u00f3n en 560 New Hall Street"
+        ]
       },
       "meeting": {
         "title": "Inland Wetlands Commission Regular Meeting",
@@ -349,16 +383,37 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "review",
+      "custom_id": "tr-10",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "5629aebd4f5db9ef7b4de15d260c6e40d36b45edab4b3d1eef0196c70b89bee0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 5629aebd4f5db9ef7b4de15d260c6e40d36b45edab4b3d1eef0196c70b89bee0",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Acord\u00f3 redactar una solicitud de propuestas para servicios de apoyo para la reubicaci\u00f3n, reunirse cada mes y fijar la pr\u00f3xima reuni\u00f3n para el 6 de enero.",
+        "summary": "Hazen, a cargo de la direcci\u00f3n, inform\u00f3 que se completaron 145 visitas al lugar y 47 propietarios firmaron acuerdos de alcance de trabajo. Los anuncios de licitaci\u00f3n para las primeras 18 viviendas se publicar\u00edan al d\u00eda siguiente, con un plazo de 45 d\u00edas para presentar ofertas que termina el 19 de enero. Los integrantes tambi\u00e9n acordaron programar reuniones de reubicaci\u00f3n con residentes a finales de enero o a principios de febrero.",
+        "decisions": [
+          "Decidi\u00f3 redactar una solicitud de propuestas para servicios de apoyo para residentes que tal vez necesiten una reubicaci\u00f3n temporal, con aportes de los residentes.",
+          "Acord\u00f3 seguir con el marco establecido para la funci\u00f3n de asesor\u00eda del comit\u00e9, los procedimientos de reuni\u00f3n y la estructura de membres\u00eda.",
+          "Acord\u00f3 celebrar reuniones mensuales, posiblemente alternando entre sesiones de d\u00eda y de noche.",
+          "Decidi\u00f3 programar la pr\u00f3xima reuni\u00f3n para el 6 de enero a las 4:00 p. m. e incluir en futuras reuniones breves informes sobre el avance de las demoliciones."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Solicitud de propuestas para apoyo de reubicaci\u00f3n temporal",
+          "Marco de asesor\u00eda del comit\u00e9",
+          "Reuniones mensuales del comit\u00e9",
+          "Pr\u00f3xima reuni\u00f3n el 6 de enero a las 4:00 p. m."
+        ]
       },
       "meeting": {
         "title": "Newhall Foundations Repair Project Committee Special Meeting",
@@ -371,16 +426,20 @@
       }
     },
     {
-      "custom_id": "tr-16",
-      "type": "review",
+      "custom_id": "tr-11",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "1fc2fcdf2eab499ca4bb27a984cdda906d44784e17cddffed58d1aa5f28d436c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 1fc2fcdf2eab499ca4bb27a984cdda906d44784e17cddffed58d1aa5f28d436c",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Farmington Canal Commission Regular Meeting",
@@ -390,105 +449,6 @@
       "doc": {
         "id": "civicclerk-14447",
         "sha256": "b91b08bfd127236bb64db92544cbc9c0db3d3a738ffe819f81d9124c7dfe7921"
-      }
-    },
-    {
-      "custom_id": "tr-17",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "4e0b5e479c730cc4bf3a856d67949c5e36a2ca61eca9bab6031d2cbe007f8599",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Personnel Committee Meeting",
-        "date": "2026-11-30",
-        "body": "Board of Education Personnel Committee"
-      },
-      "doc": {
-        "id": "238afd7775e4fb7d-aaf959ad",
-        "sha256": "aaf959ad6491e685a163b3a1c37af51caa69bff1474df53ae1799b4e1b94b977"
-      }
-    },
-    {
-      "custom_id": "tr-18",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "01b64ccba184d0caa4d01ac02efcf6d5c29b0bf93a00bc2a2de0568029399091",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 01b64ccba184d0caa4d01ac02efcf6d5c29b0bf93a00bc2a2de0568029399091",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": null,
-        "decisions": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Acuerdo de servidumbre en 3360 Whitney Avenue",
-          "Acuerdo de servidumbre en 3360 Whitney Avenue",
-          null
-        ]
-      },
-      "meeting": {
-        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
-        "date": "2026-11-30",
-        "body": "Legislative Council"
-      },
-      "doc": {
-        "id": "civicclerk-14434",
-        "sha256": "217a8c1ff36e8f09fbbe53ba821cb1598c6a7392c28e2a37a95373c9aaf1cba8"
-      }
-    },
-    {
-      "custom_id": "tr-19",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "e13313a45d912725f57a6ad2cce84bfa5a6b6dc9536ce72d13071fec491437be",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning & Zoning Commission Regular Meeting",
-        "date": "2026-11-24",
-        "body": "Planning & Zoning Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14424",
-        "sha256": "07579ad7e043cbe3b29a3593d64a8fea86da3465eaff70b91550d71eab6d6246"
       }
     }
   ]
