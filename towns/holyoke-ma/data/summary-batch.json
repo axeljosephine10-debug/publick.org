@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0141ZEppbTArGh14qeWag3S7",
-  "sent_at": "2026-12-09T06:07:08+00:00",
+  "id": "msgbatch_016FEL447GURrcrwPvLxWjfo",
+  "sent_at": "2026-12-09T06:10:30+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,42 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "975d76c8d9d1d8e5df966ffa93040ddb01f9cf7b2d826d84da2ecf2252a3e28e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 975d76c8d9d1d8e5df966ffa93040ddb01f9cf7b2d826d84da2ecf2252a3e28e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Ordinance Committee Meeting",
         "date": "2026-12-07",
-        "body": "City Council Ordinance Committee",
-        "agendas": [
-          {
-            "sha256": "c88add4e903dceda3d4d6dee0884eecbfe5d17d6a6f4dcaaf1d61af6b2923fa3"
-          }
-        ]
+        "body": "City Council Ordinance Committee"
       },
       "doc": {
         "id": "youtube-zO3HMgq1UA8",
-        "sha256": "0f7e66ad0c02b2fc31b2414d690e68dce92f8b4d9a6c28715dd1baafe5146cff",
-        "file": "youtube-zO3HMgq1UA8.txt",
-        "source_url": "https://www.youtube.com/watch?v=zO3HMgq1UA8"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "minutes",
-      "version": 7,
-      "older": true,
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-09-02",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "proudcity-49958-1b645752",
-        "sha256": "1b645752e68b214a77d8714c073ca74b638b97903b131ab8e3cc59e2f9e1e66f",
-        "file": "proudcity-49958-1b645752.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/04/item-3-september-2-2026-city-council-meeting-minutes-356bc315.pdf"
+        "sha256": "0f7e66ad0c02b2fc31b2414d690e68dce92f8b4d9a6c28715dd1baafe5146cff"
       }
     }
   ]
