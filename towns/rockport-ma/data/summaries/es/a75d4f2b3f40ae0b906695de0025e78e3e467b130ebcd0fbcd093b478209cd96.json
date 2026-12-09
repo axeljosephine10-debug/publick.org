@@ -38,10 +38,21 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The English says '$100,000 tree plan' (a tree plan), but the Spanish says 'plan de $100,000' and drops the word 'árboles', so it no longer says what the plan is for.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:08:33-05:00"
+  "generated_at": "2026-12-09T07:11:47-05:00",
+  "reviewed": [
+    "014c694886eb9093",
+    "017ca58191f79b54",
+    "1ee3d92c98396a6f",
+    "4b0f21e7b71d3da4",
+    "cc6bb7d1c1ef1a14",
+    "dc6fa12cbe947fe7",
+    "e0fd27ea84cdbce0",
+    "eaad4c238c8b894c",
+    "fafcad01c8279384"
+  ]
 }
