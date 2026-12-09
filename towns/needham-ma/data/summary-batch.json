@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0169hNotiD8it8cJ3a4KN4WY",
-  "sent_at": "2026-12-09T12:27:04+00:00",
+  "id": "msgbatch_01FYw7pP9C22jZe6rbUeEiFg",
+  "sent_at": "2026-12-09T18:04:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,86 +11,129 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "efbcee9d067345bd645e204cdbca19262d2fff128911e8a2bc2836461fc4fd39",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c efbcee9d067345bd645e204cdbca19262d2fff128911e8a2bc2836461fc4fd39",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Solicitud preliminar del presupuesto operativo escolar para el a\u00f1o fiscal 2028, presentada por la superintendencia, para revisi\u00f3n.",
-        "summary": "El \u00fanico punto de la agenda es una revisi\u00f3n del presupuesto escolar preliminar del a\u00f1o fiscal 2028. Este es un taller sobre el presupuesto.",
-        "items": [
-          "Revisi\u00f3n de la solicitud preliminar del presupuesto operativo escolar del a\u00f1o fiscal 2028 presentada por la superintendencia"
-        ],
-        "short_headline": null
-      },
       "meeting": {
-        "title": "School Committee and Finance Committee FY28 Budget Workshop",
-        "date": "2026-12-16",
-        "body": "School Committee and Finance Committee FY28 Budget Workshop"
+        "title": "Select Board - Regular Meeting (hybrid)",
+        "date": "2026-12-08",
+        "body": "Select Board",
+        "agendas": [
+          {
+            "sha256": "91dc48cdd026688c6d0a998228bbe696c6df3442b057d7d7d24af14a9c243f17"
+          },
+          {
+            "sha256": "f76807e02270eebba697acb7278dae109cad19f149e8ce42a7fb98a184f15ec8"
+          }
+        ]
       },
       "doc": {
-        "id": "page-27871-9053e07e",
-        "sha256": "9053e07ee898d1aa0881ab0d580d5b5e854d8247707ea3ca1a4e7a22e0b7e43a"
+        "id": "telvue-1072519",
+        "sha256": "0420de80c76c0029d39e2f6746bef975d6e5cdd039194ec1c667ee2b8e1fb3ea",
+        "file": "telvue-1072519.txt",
+        "source_url": "https://videoplayer.telvue.com/player/O7e6JrKKSJ3H_TX3VgEvpbSSL7Dbnrk2/media/1072519"
       }
     },
     {
-      "custom_id": "tr-1",
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 8,
+        "text_pages": 8,
+        "text_chars": 19199
+      },
+      "meeting": {
+        "title": "Needham School Committee Hybrid Meeting",
+        "date": "2026-11-17",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202612091543-b5b69a0a",
+        "sha256": "b5b69a0ae2be3b7067dbc9a518ebab631daa5da5d1db771c93888dd74e4a8940",
+        "file": "sharpschool-202612091543-b5b69a0a.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=0DhhBU7C"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1281
+      },
+      "meeting": {
+        "title": "SELECT BOARD AGENDA - Special Meeting",
+        "date": "2026-11-14",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15752",
+        "sha256": "7c446b0c10e93685547768b6db547c4f1b289f980eea6753b50c74ac6a247687",
+        "file": "15752.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15752"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 8,
+        "text_pages": 8,
+        "text_chars": 17101
+      },
+      "meeting": {
+        "title": "School Committee - Hybrid",
+        "date": "2026-11-10",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "sharpschool-202612091541-22bea871",
+        "sha256": "22bea871185c861f9cefc41c763d7274a445126f92e7267d4b1290e113f94d27",
+        "file": "sharpschool-202612091541-22bea871.pdf",
+        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=zjhhBVDC"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1906
+      },
+      "meeting": {
+        "title": "Select Board",
+        "date": "2026-10-19",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15751",
+        "sha256": "7e0054ddefe5af24e6e09bf1d8b8d3758cb52379dd910e5bf3c871732c565f30",
+        "file": "15751.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15751"
+      }
+    },
+    {
+      "custom_id": "tr-0",
       "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "a05fd739ac60504320e8d285f63edf435a462a4fa434b56acb5c381bc6e59227",
+      "source_hash": "37998cab956ac543d38bbd91bf2a6a7e6c1891f064aef30fa2e86021cc5a5349",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Town-Financed Community Housing Oversight Committee",
-        "date": "2026-12-14",
-        "body": "Town-Financed Community Housing Oversight Committee"
-      },
-      "doc": {
-        "id": "page-27881-3e1d4383",
-        "sha256": "3e1d4383a14b038a3321c1be2773c0c4545e12f737c5a0d765a7d42a242e21f6"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "37998cab956ac543d38bbd91bf2a6a7e6c1891f064aef30fa2e86021cc5a5349",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 37998cab956ac543d38bbd91bf2a6a7e6c1891f064aef30fa2e86021cc5a5349",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Plan de presupuesto operativo del Municipio de Needham y de las Escuelas P\u00fablicas de Needham, y seguimiento del Comit\u00e9 de Construcci\u00f3n de la Escuela Pollard.",
-        "summary": "Hay en la agenda un plan de presupuesto operativo para el Municipio de Needham y las Escuelas P\u00fablicas de Needham. La reuni\u00f3n tambi\u00e9n incluye un seguimiento del Comit\u00e9 de Construcci\u00f3n de la Escuela Pollard y una actualizaci\u00f3n sobre las pol\u00edticas y procedimientos de tecnolog\u00eda de la informaci\u00f3n.",
-        "items": [
-          "Plan de presupuesto operativo del Municipio de Needham y de las Escuelas P\u00fablicas de Needham",
-          "Seguimiento del Comit\u00e9 de Construcci\u00f3n de la Escuela Pollard",
-          "Actualizaci\u00f3n sobre la revisi\u00f3n de pol\u00edticas y procedimientos de tecnolog\u00eda de la informaci\u00f3n"
-        ],
-        "short_headline": null
       },
       "meeting": {
         "title": "Technology Advisory Board Posting and Agenda - Hybrid",
@@ -103,33 +146,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5d70e1e9d85b063d911ed4ef0c4da1e92b38a9f1631ae3c6d58760757446600a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 5d70e1e9d85b063d911ed4ef0c4da1e92b38a9f1631ae3c6d58760757446600a",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencias presupuestarias para la Comisi\u00f3n Hist\u00f3rica y el Consejo para las Artes y la Cultura, adem\u00e1s de debates sobre el presupuesto de capital y la pol\u00edtica de deuda.",
-        "summary": "Los residentes pueden pedir hablar ante el comit\u00e9 al inicio. M\u00e1s adelante hay debates sobre el presupuesto de capital y la pol\u00edtica de deuda, adem\u00e1s de novedades del comit\u00e9.",
-        "items": [
-          "Solicitudes de residentes para hablar ante el comit\u00e9",
-          "Audiencia presupuestaria del a\u00f1o fiscal 2026 para la Comisi\u00f3n Hist\u00f3rica",
-          "Audiencia presupuestaria del a\u00f1o fiscal 2026 para el Consejo para las Artes y la Cultura",
-          "Debate sobre el presupuesto de capital",
-          "Debate sobre la pol\u00edtica de deuda",
-          "Novedades del Comit\u00e9 de Finanzas y asuntos que la presidencia no pod\u00eda prever razonablemente dentro de las 48 horas previas"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee - Meeting Agenda (Hybrid)",
@@ -142,30 +168,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d8abe16877b3f35aecf328aa36c6e62814c2334c186459f21e6511a39fee84e5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d8abe16877b3f35aecf328aa36c6e62814c2334c186459f21e6511a39fee84e5",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Discusi\u00f3n de la pol\u00edtica conjunta de iluminaci\u00f3n, con foro abierto para comentarios del p\u00fablico.",
-        "summary": "La agenda incluye una discusi\u00f3n de la pol\u00edtica conjunta de iluminaci\u00f3n. El foro abierto para comentarios del p\u00fablico tambi\u00e9n est\u00e1 en la agenda.",
-        "items": [
-          "Foro abierto para comentarios del p\u00fablico",
-          "Discusi\u00f3n de la pol\u00edtica conjunta de iluminaci\u00f3n",
-          null
-        ],
-        "short_headline": "Discusi\u00f3n de la pol\u00edtica conjunta de iluminaci\u00f3n"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Trustees of Memorial Park",
@@ -178,31 +190,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "28d5f2b10fe66cf7ca7a835b5d5ed12beeaf3cc4e705eba20e523cf9204767bc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 28d5f2b10fe66cf7ca7a835b5d5ed12beeaf3cc4e705eba20e523cf9204767bc",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Actualizaci\u00f3n sobre la propuesta del Distrito Hist\u00f3rico Local de James Smith House y revisi\u00f3n de una solicitud de ingreso propuesta.",
-        "summary": "La agenda incluye una actualizaci\u00f3n sobre la propuesta de James Smith House y una revisi\u00f3n de una solicitud de ingreso propuesta. Se retir\u00f3 de esta agenda una discusi\u00f3n sobre reglamentos propuestos.",
-        "items": [
-          "Actualizaci\u00f3n sobre el Distrito Hist\u00f3rico Local propuesto de James Smith House",
-          "Revisi\u00f3n de la solicitud de ingreso propuesta",
-          "Discusi\u00f3n de reglamentos propuestos, continuada y retirada de esta agenda",
-          "Nuevo punto de agenda revisado, sin descripci\u00f3n"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
@@ -215,37 +212,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "98d02ce700a05a1352ceb4ccdfb2d7b7e6a089058c3d182d69a1e79c6557eb2c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 98d02ce700a05a1352ceb4ccdfb2d7b7e6a089058c3d182d69a1e79c6557eb2c",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Votaciones sobre expositores y aceptaci\u00f3n de donaciones, adem\u00e1s de una presentaci\u00f3n sobre el traslado del apoyo tecnol\u00f3gico de la biblioteca al departamento de ITS de la ciudad.",
-        "summary": "La direcci\u00f3n de la biblioteca presentar\u00e1 un informe mensual. Los Friends of the Library y la Library Foundation of Needham tambi\u00e9n presentar\u00e1n informes.",
-        "items": [
-          "Comentarios del p\u00fablico",
-          null,
-          "Informe de la direcci\u00f3n",
-          "Votaci\u00f3n para aceptar la lista de donaciones",
-          "Asuntos pendientes",
-          "Votaci\u00f3n sobre expositores, del informe del Comit\u00e9 de Arte y Exposiciones de la Biblioteca",
-          "Serie McIver",
-          "Informe de Friends of the Library",
-          "Informe de la Library Foundation of Needham",
-          "Comentarios de los fideicomisarios"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Library Trustees - Hybrid",
@@ -258,34 +234,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-5",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "266e15c50206f9d46230df3de12283fb4655c5baf4fd3be0ff1363af7b50a5d4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 266e15c50206f9d46230df3de12283fb4655c5baf4fd3be0ff1363af7b50a5d4",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Solicitud de presupuesto operativo escolar del a\u00f1o fiscal 2028 y nuevos requisitos de graduaci\u00f3n de la escuela secundaria en Massachusetts.",
-        "summary": "Discusi\u00f3n de la solicitud de presupuesto operativo escolar del a\u00f1o fiscal 2028 de la superintendencia y de los nuevos requisitos estatales de graduaci\u00f3n de la escuela secundaria. Tambi\u00e9n se programan votaciones sobre traslados de presupuesto del a\u00f1o fiscal 2027 y dos informes financieros.",
-        "items": [
-          null,
-          "Traslados de presupuesto del a\u00f1o fiscal 2027",
-          "Nuevos requisitos de graduaci\u00f3n de la escuela secundaria en Massachusetts",
-          "Solicitud de presupuesto operativo escolar del a\u00f1o fiscal 2028 de la superintendencia",
-          "Informe financiero de cierre del a\u00f1o fiscal 2026 del Departamento de Educaci\u00f3n Primaria y Secundaria de Massachusetts",
-          "Informe de la tesorer\u00eda de ACCEPT",
-          "Actualizaci\u00f3n financiera del primer trimestre del a\u00f1o fiscal 2027 de ACCEPT"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
@@ -298,30 +256,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "81d359b7c0f02c30c84368734b5c30e417493ef9f2d566aa1a7adc71daa53b8c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 81d359b7c0f02c30c84368734b5c30e417493ef9f2d566aa1a7adc71daa53b8c",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Proyecto de Pollard Middle School, y novedades sobre Center at the Heights Fase I y el mantenimiento de la flota de Obras P\u00fablicas (DPW).",
-        "summary": "Los comentarios del p\u00fablico sobre el proyecto de Pollard Middle School se tratar\u00e1n en la reuni\u00f3n del Comit\u00e9 de Construcci\u00f3n de Escuelas que sigue. Tambi\u00e9n aparecen en la agenda facturas y una orden de cambio para el mantenimiento de la flota de Obras P\u00fablicas (DPW), junto con una factura de Center at the Heights Fase I.",
-        "items": [
-          "Novedades sobre el mantenimiento de la flota de Obras P\u00fablicas (DPW), facturas y orden de cambio",
-          "Novedades sobre Center at the Heights Fase I y una factura",
-          "Proyecto de Pollard Middle School, enviado a la agenda del Comit\u00e9 de Construcci\u00f3n de Escuelas"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee - Hybrid",
@@ -334,31 +278,16 @@
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "892d626527b5653652d65d743da782411ee9191adbcc5ee121f629c5eaaaa6d0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 892d626527b5653652d65d743da782411ee9191adbcc5ee121f629c5eaaaa6d0",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Actualizaci\u00f3n del mantenimiento de la flota de Obras P\u00fablicas, facturas y una orden de cambio, adem\u00e1s del proyecto de Pollard Middle School.",
-        "summary": "La agenda incluye una actualizaci\u00f3n sobre el mantenimiento de la flota de Obras P\u00fablicas, junto con facturas y una orden de cambio. Los comentarios del p\u00fablico sobre el proyecto de Pollard Middle School se recibir\u00e1n en la reuni\u00f3n de Pollard Middle School / Comit\u00e9 de Construcci\u00f3n Escolar.",
-        "items": [
-          "Mantenimiento de la flota de Obras P\u00fablicas: actualizaci\u00f3n de la situaci\u00f3n",
-          "Mantenimiento de la flota de Obras P\u00fablicas: facturas y orden de cambio",
-          null,
-          "Reuni\u00f3n de Pollard Middle School / Comit\u00e9 de Construcci\u00f3n Escolar, ver esa agenda"
-        ],
-        "short_headline": "Flota de Obras P\u00fablicas, facturas, orden de cambio"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -371,32 +300,16 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "translation",
+      "custom_id": "tr-8",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "403cf7b7da67621f70fb5015fda4de9faf2148805634b447aa29a6a15e95a4fc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 403cf7b7da67621f70fb5015fda4de9faf2148805634b447aa29a6a15e95a4fc",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Actualizaciones de estado y facturas sobre Center at the Heights Phase I, Newman Theater System Upgrade y otros dos proyectos.",
-        "summary": "Hay cuatro proyectos en la agenda, con actualizaciones de estado para tres y facturas para los cuatro. Los comentarios del p\u00fablico sobre el Pollard Middle School Project se tratar\u00e1n en una reuni\u00f3n separada.",
-        "items": [
-          null,
-          "Center at the Heights Phase I: actualizaci\u00f3n de estado y facturas",
-          "Newman Theater System Upgrade: actualizaci\u00f3n de estado, facturas, \u00f3rdenes de cambio",
-          "Library Young Adult Area Renovation: factura",
-          "Pollard Middle School Project, en la reuni\u00f3n del Comit\u00e9 de Construcci\u00f3n Escolar"
-        ],
-        "short_headline": "Avances y facturas: Center at the Heights Phase I"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -409,33 +322,16 @@
       }
     },
     {
-      "custom_id": "tr-11",
-      "type": "translation",
+      "custom_id": "tr-9",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e2ddde8c5c0f10832ff4a80f7efc6a4ff5fb4e9acf0b520d76a14761b8710721",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e2ddde8c5c0f10832ff4a80f7efc6a4ff5fb4e9acf0b520d76a14761b8710721",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se habl\u00f3 del calendario de Pollard Middle School; las votaciones sobre la tarifa de $1.1 millones de LiRo-Hill y la propuesta de $25.5 millones de HMFH est\u00e1n pendientes.",
-        "summary": "El equipo present\u00f3 el calendario del proyecto, con licitaci\u00f3n alrededor de marzo de 2028 y ocupaci\u00f3n de la Fase 1 en agosto de 2030. Los integrantes tambi\u00e9n hablaron sobre control de calidad, planificaci\u00f3n de TI y una tarifa inicial de revisi\u00f3n de $2,600 bajo un acuerdo propuesto con la MBTA. Las enmiendas al contrato se someter\u00e1n a votaci\u00f3n en la pr\u00f3xima reuni\u00f3n, y se aprobaron las actas de la reuni\u00f3n del 13 de octubre.",
-        "decisions": [
-          "Se aceptaron las actas de la reuni\u00f3n del 13 de octubre de 2026 tal como se presentaron, y se archivaron.",
-          "El Sr. Chandler se ofreci\u00f3 como enlace para las reuniones de coordinaci\u00f3n de TI."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Actas de la reuni\u00f3n del 13 de octubre de 2026",
-          "Enlace para las reuniones de coordinaci\u00f3n de TI"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -448,32 +344,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "translation",
+      "custom_id": "tr-10",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bb5286cd7d0f81c5e95b04a18d6c1ec8ddff20c4427ec2a89875082933cad138",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c bb5286cd7d0f81c5e95b04a18d6c1ec8ddff20c4427ec2a89875082933cad138",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Actualizaciones de estado y facturas sobre el mantenimiento de la flota del DPW, Center at the Heights Fase I y la mejora del sistema del Teatro Newman.",
-        "summary": "Tambi\u00e9n hay facturas y \u00f3rdenes de cambio en la agenda, incluida una factura por el reemplazo de la RTU en Eliot y Broadmeadow. Los comentarios del p\u00fablico sobre el proyecto de la escuela intermedia Pollard se ver\u00e1n en una reuni\u00f3n del Comit\u00e9 de Edificios Escolares que sigue.",
-        "items": [
-          "Mantenimiento de la flota del DPW: actualizaci\u00f3n de estado, facturas y orden de cambio",
-          "Center at the Heights Fase I: actualizaci\u00f3n de estado, facturas y orden de cambio",
-          "Reemplazo de la RTU en Eliot y Broadmeadow: factura",
-          "Mejora del sistema del Teatro Newman: actualizaci\u00f3n de estado, facturas y orden de cambio",
-          "Proyecto de la escuela intermedia Pollard, que se ver\u00e1 en la reuni\u00f3n del Comit\u00e9 de Edificios Escolares"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -486,35 +366,16 @@
       }
     },
     {
-      "custom_id": "tr-13",
-      "type": "translation",
+      "custom_id": "tr-11",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e2be86f3cca1be601ad07f9701c31e447c8d03867e515396b8daecc728433374",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e2be86f3cca1be601ad07f9701c31e447c8d03867e515396b8daecc728433374",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "El Comit\u00e9 de Finanzas vot\u00f3 4-3 a favor del proyecto Pollard; se pospone la apertura de la sala de ejercicios.",
-        "summary": null,
-        "decisions": [
-          "Se aprob\u00f3 la agenda de consentimiento del 10 de septiembre de 2026 por votaci\u00f3n oral un\u00e1nime.",
-          "El Comit\u00e9 de Finanzas vot\u00f3 4-3 a favor de los art\u00edculos del proyecto Pollard.",
-          "Se acord\u00f3 posponer la apertura de la sala de ejercicios, con el lunes 26 de octubre como fecha tentativa de apertura."
-        ],
-        "short_headline": "Comit\u00e9 de Finanzas 4-3 a favor del proyecto Pollard",
-        "decision_titles": [
-          "Agenda de consentimiento del 10 de septiembre de 2026",
-          "Art\u00edculos de la renovaci\u00f3n Pollard",
-          "Fecha de apertura de la sala de ejercicios"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging",
@@ -527,31 +388,16 @@
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "translation",
+      "custom_id": "tr-12",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7377b24a0e0d33a82d6f84d5195c1748b8026b71e6d9b63b477f5d79d7dca1d3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 7377b24a0e0d33a82d6f84d5195c1748b8026b71e6d9b63b477f5d79d7dca1d3",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": null,
-        "items": [
-          "Facturas de mantenimiento de flota del DPW",
-          "Facturas de la Fase I de Center at the Heights",
-          null,
-          null
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -564,49 +410,16 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "translation",
+      "custom_id": "tr-13",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "69804054a469e3f40121bf8769373c0e0d1432b7bdb0cb8eed22485bc90193bc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 69804054a469e3f40121bf8769373c0e0d1432b7bdb0cb8eed22485bc90193bc",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprob\u00f3 $54,450 para servicios de desempe\u00f1o posteriores a la ocupaci\u00f3n en el Edificio de Mantenimiento de Flotas del DPW, adem\u00e1s de varios pagos de facturas.",
-        "summary": "El personal dio informes de avance sobre Center at the Heights, Newman Theater y el \u00e1rea para j\u00f3venes adultos de la Biblioteca. Se encontr\u00f3 una fuga de glicol en un circuito de calefacci\u00f3n radiante en Fire Station No. 2. Podr\u00eda haber una orden de cambio de $40,000 a $50,000 para protecci\u00f3n contra ca\u00eddas, que se discutir\u00e1 en la pr\u00f3xima reuni\u00f3n.",
-        "decisions": [
-          "Se aceptaron las actas de la reuni\u00f3n del 14 de septiembre de 2026, tal como se presentaron.",
-          "Se aprob\u00f3 el PSS #4 de Weston & Sampson por $54,450 en servicios de desempe\u00f1o posteriores a la ocupaci\u00f3n, 7-0.",
-          "Se aprob\u00f3 el pago de $1,026.25 a LiRo Engineers por la puesta en marcha de agosto de 2026, 7-0.",
-          "Se aprob\u00f3 el pago de $11,248.00 a Bargmann Hendrie + Archetype por servicios de agosto de 2026, 7-0.",
-          "Se aprob\u00f3 el PSS #8 de Hewshott International por $1,250 para una sesi\u00f3n de capacitaci\u00f3n, 6-0.",
-          "Se aprob\u00f3 el pago de $6,930.00 a Whalley Computer Assoc. por los conmutadores de red Aruba, 6-0.",
-          "Se aprob\u00f3 el pago de $182.50 a Utile Incorporated por servicios de agosto de 2026, 6-0.",
-          "Se aprob\u00f3 el pago de $846.00 a NV5 por la puesta en marcha hasta el 12 de septiembre de 2026, 6-0.",
-          "Se aprobaron dos facturas de Whalley Computer Assoc. por conmutadores de red Aruba, de $11,334.50 y $13,392.00, 6-0.",
-          "Se aprob\u00f3 el pago de $6,138.00 a Bargmann Hendrie + Archetype por servicios de agosto de 2026, 5-0."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Actas de la reuni\u00f3n del 14 de septiembre de 2026",
-          "PSS #4 de Weston & Sampson, $54,450 por servicios posteriores a la ocupaci\u00f3n",
-          "Factura de LiRo Engineers por la puesta en marcha de agosto de 2026, $1,026.25",
-          "Servicios de Bargmann Hendrie + Archetype de agosto de 2026, $11,248.00",
-          "PSS #8 de Hewshott International, sesi\u00f3n de capacitaci\u00f3n, $1,250",
-          "Factura de Whalley Computer Assoc. por conmutadores Aruba, $6,930.00",
-          "Servicios de Utile Incorporated de agosto de 2026, $182.50",
-          "Factura de NV5 por la puesta en marcha hasta el 12 de septiembre de 2026, $846.00",
-          "Facturas de Whalley Computer Assoc. por conmutadores Aruba, $11,334.50 y $13,392.00",
-          "Servicios de Bargmann Hendrie + Archetype de agosto de 2026, $6,138.00"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -619,35 +432,16 @@
       }
     },
     {
-      "custom_id": "tr-16",
-      "type": "translation",
+      "custom_id": "tr-14",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ba0db32735da9abc949fa73fa2fd27322711477168eefdd92ca9484d667dc165",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ba0db32735da9abc949fa73fa2fd27322711477168eefdd92ca9484d667dc165",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprob\u00f3 la requisici\u00f3n de $25,000 para Pollard Middle School, adem\u00e1s de facturas de HMFH Architects y LiRo Hill.",
-        "summary": "El personal revis\u00f3 la posible subvenci\u00f3n estatal de unos $80.6 millones para el proyecto y su impacto estimado en los impuestos. Los votantes decidir\u00e1n en una asamblea municipal especial (town meeting) en octubre y en la boleta del 3 de noviembre.",
-        "decisions": [
-          "Se aprob\u00f3 la requisici\u00f3n Req #5 de Bond Building Construction por $25,000.00, con votaci\u00f3n de 8-0.",
-          "Se aprobaron las facturas de HMFH Architects de agosto de 2026, por $21,250.00 y $1,223.75, con votaci\u00f3n de 8-0.",
-          "Se aprob\u00f3 la factura de servicios de LiRo Hill de julio de 2026, por $5,735.00, con votaci\u00f3n de 7-0."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Req #5 de Bond Building Construction, $25,000.00",
-          "Facturas de HMFH Architects de agosto de 2026, $21,250.00 y $1,223.75",
-          "Factura de servicios de LiRo Hill de julio de 2026, $5,735.00"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -660,41 +454,16 @@
       }
     },
     {
-      "custom_id": "tr-17",
-      "type": "translation",
+      "custom_id": "tr-15",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a89914587251c2ce29486de30163f66aeed6911603b0408cff3aa6683c5a3592",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c a89914587251c2ce29486de30163f66aeed6911603b0408cff3aa6683c5a3592",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprob\u00f3 la orden de cambio #6 por $6,613.03 para trabajos de sonido e iluminaci\u00f3n del Newman Theater, y cuatro facturas por un total de $20,905.00.",
-        "summary": "Los informes de avance cubrieron cinco proyectos de edificios. Una filtraci\u00f3n de agua en la bah\u00eda de veh\u00edculos de Fire Station No. 2 llev\u00f3 a una investigaci\u00f3n estructural programada para el jueves. Los ingenieros dijeron que no hay una amenaza inmediata de falla estructural.",
-        "decisions": [
-          "Se aprob\u00f3 la factura de LiRo Engineers por $6,363.75 por pruebas de materiales, 8-0.",
-          "Se aprob\u00f3 la factura de Bargmann Hendrie & Archetype por $9,212.00 por servicios de julio de 2026, 9-0.",
-          "Se aprob\u00f3 la orden de cambio #6 de Annese Electrical, por $6,613.03, 8-0.",
-          "Se aprob\u00f3 la factura de Utile Inc. por $3,150.00 por servicios de abril de 2026, 9-0.",
-          "Se aprob\u00f3 la factura de NV5 Services por $2,179.25 por servicios hasta julio de 2026, 8-0.",
-          "Se aceptaron las actas de la reuni\u00f3n del 10 de agosto de 2026 tal como se presentaron."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Factura de $6,363.75 de LiRo Engineers por pruebas de materiales",
-          "Factura de $9,212.00 de Bargmann Hendrie & Archetype de julio de 2026",
-          "Orden de cambio #6, Annese Electrical, $6,613.03",
-          "Factura de $3,150.00 de Utile Inc. por servicios de abril de 2026",
-          "Factura de $2,179.25 de NV5 Services",
-          "Actas de la reuni\u00f3n del 10 de agosto de 2026"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
