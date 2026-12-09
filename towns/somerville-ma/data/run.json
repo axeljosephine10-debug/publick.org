@@ -1,47 +1,47 @@
 {
   "town": "somerville",
   "folder": "somerville-ma",
-  "run": "20261208T233635.924017Z-6df843d8",
-  "started_at": "2026-12-08T23:36:35+00:00",
-  "finished_at": "2026-12-08T23:38:57+00:00",
-  "engine": "v1.125.0",
+  "run": "20261209T120741.165916Z-ee9783b5",
+  "started_at": "2026-12-09T12:07:41+00:00",
+  "finished_at": "2026-12-09T12:10:00+00:00",
+  "engine": "v1.126.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 69.9
+      "seconds": 43.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.0
+      "seconds": 12.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.9
+      "seconds": 63.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.5
+      "seconds": 19.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "somerville",
     "sources": "all",
-    "started_at": "2026-12-08T23:36:36+00:00",
+    "started_at": "2026-12-09T12:07:41+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": false,
         "required": false,
         "error": "refused by a bot manager or network block (HTTP 403): https://webapi.legistar.com/v1/somervillema/events; exited with status 1",
-        "seconds": 5.2,
+        "seconds": 4.8,
         "network_block": [
           "https://webapi.legistar.com/v1/somervillema/events"
         ],
@@ -148,7 +148,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 29.8,
+        "seconds": 4.9,
         "cadence": "continuous"
       },
       {
@@ -196,7 +196,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.5,
+        "seconds": 17.8,
         "cadence": "continuous"
       },
       {
@@ -204,7 +204,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -214,16 +214,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.7,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -232,7 +231,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 11 days ago; checked every 30 days"
+        "skipped": "checked 12 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -241,7 +240,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 11 days ago; checked every 30 days"
+        "skipped": "checked 12 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -250,14 +249,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -265,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -309,7 +308,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.7,
+        "seconds": 6.4,
         "cadence": "continuous"
       },
       {
@@ -317,7 +316,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 3.6,
+        "seconds": 4.0,
         "cadence": "continuous"
       }
     ]
@@ -329,26 +328,56 @@
       "file": "meetings/status.json",
       "updated_at": "2026-12-06T04:17:28-05:00",
       "max_days": 2,
-      "stale": true
+      "stale": true,
+      "behind": "Legistar (webapi.legistar.com) has refused automated readers since December 8, 2026, so what it posts for the City Council, Finance Committee, Land Use Committee, Legislative Matters Committee and 7 more boards isn't updated here",
+      "network_block": {
+        "checked": {
+          "webapi.legistar.com": "2026-12-09T12:07:41+00:00"
+        },
+        "checked_at": "2026-12-09T12:07:41+00:00",
+        "hosts": [
+          "webapi.legistar.com"
+        ],
+        "runs": {
+          "webapi.legistar.com": 2
+        },
+        "since": "2026-12-08T23:36:36+00:00",
+        "urls": [
+          "https://webapi.legistar.com/v1/somervillema/events"
+        ]
+      },
+      "boards": [
+        "City Council",
+        "Confirmation of Appointments and Personnel Matters Committee",
+        "Finance Committee",
+        "Housing, Community Development and Equity Committee",
+        "Land Use Committee",
+        "Legislative Matters Committee",
+        "Licenses and Permits Committee",
+        "Public Health and Public Safety Committee",
+        "School Building Facilities and Maintenance Committee",
+        "Sustainability and Infrastructure Committee",
+        "Traffic and Parking Committee"
+      ]
     },
     {
       "label": "School Committee documents (city events calendar)",
       "file": "meetings/meetingdocs_status.json",
-      "updated_at": "2026-12-08T18:36:42-05:00",
+      "updated_at": "2026-12-09T07:07:47-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests (open data portal)",
       "file": "311/status.json",
-      "updated_at": "2026-12-08T07:14:04.101000+00:00",
+      "updated_at": "2026-12-09T07:11:41.163000+00:00",
       "max_days": 3,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-08T18:37:42-05:00",
+      "updated_at": "2026-12-09T07:08:20-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -391,13 +420,13 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-12-02T04:11:40-05:00",
+      "updated_at": "2026-12-09T07:08:12-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "September 2026 rate",
-      "next": "October 2026 rate usually by December 10, 2026",
+      "latest": "October 2026 rate",
+      "next": "November 2026 rate usually by January 10, 2027",
       "behind": null
     },
     {
@@ -437,15 +466,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 141.3,
+  "seconds": 139.2,
   "last_good_at": "2026-12-08T20:56:10+00:00",
-  "full_fetch_at": "2026-12-08T23:38:57+00:00",
-  "data_bytes": 43078653,
-  "data_bytes_added": 40857917,
+  "full_fetch_at": "2026-12-09T12:10:00+00:00",
+  "data_bytes": 43391992,
+  "data_bytes_added": 40914075,
   "activity": {
     "boards": 16,
     "meetings_by_date": {
-      "2026-12-08": 2,
       "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-16": 1,
@@ -454,19 +482,19 @@
     }
   },
   "fact_checks": {
-    "summaries": 79,
-    "ok": 60,
-    "failed": 19,
-    "weak": 0,
+    "summaries": 84,
+    "ok": 65,
+    "failed": 18,
+    "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 19,
-    "entries_not_shown": 30,
-    "vote_counts_left_out": 181
+    "held_back": 18,
+    "entries_not_shown": 28,
+    "vote_counts_left_out": 183
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
+    "since": "2026-12-02",
+    "until": "2026-12-08",
     "held": 1,
     "next_day": 0,
     "steps": {
@@ -485,16 +513,16 @@
         "date": "2026-12-07",
         "board": "School Committee",
         "step": "unmatched",
-        "detail": "youtube-65Bd-cY_1wI"
+        "detail": "youtube-65Bd-cY_1wI, youtube-r4XftoL2eL4"
       }
     ]
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "City Council",
     "all": {
-      "held": 19,
+      "held": 18,
       "found": 3
     },
     "governing": {
@@ -509,15 +537,15 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 16,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
-    "held": 59,
+    "since": "2026-09-10",
+    "until": "2026-12-08",
+    "held": 61,
     "boards": 16,
     "counts": {
       "no_documents": 0,
@@ -546,10 +574,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
-    "held": 37,
-    "with_agenda": 37,
+    "since": "2026-10-10",
+    "until": "2026-12-08",
+    "held": 39,
+    "with_agenda": 39,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -561,7 +589,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T14:37:42-05:00",
+    "at": "2026-12-09T04:24:29-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:23:57-05:00"
@@ -572,39 +600,46 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 10,
-    "given": 37,
-    "taken_away": 0,
-    "grouped": 2,
-    "counted": 6,
+    "agendas": 12,
+    "given": 61,
+    "taken_away": 1,
+    "grouped": 4,
+    "counted": 8,
     "one_action": 2,
     "shown": {
-      "vote": 0,
+      "vote": 21,
       "hearing": 0,
       "continued": 0,
       "referred": 14,
-      "information": 5,
-      "unstated": 0
+      "information": 7,
+      "unstated": 11
     },
     "mix": {
-      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 0,
+        "vote": 21,
         "hearing": 0,
         "continued": 0,
-        "referred": 14,
-        "information": 5,
-        "unstated": 0
+        "referred": 13,
+        "information": 6,
+        "unstated": 11
       }
     },
-    "baseline": null
+    "baseline": {
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
+      "shown": {
+        "vote": 21,
+        "hearing": 0,
+        "continued": 0,
+        "referred": 13,
+        "information": 6,
+        "unstated": 11
+      }
+    }
   },
   "count_errors": null,
   "platforms": {},
   "problems_since": {
     "platform:legistar|network_block": "2026-12-08T20:56:10+00:00"
-  },
-  "published_at": "2026-12-09T04:59:31+00:00",
-  "published_seconds": 47.9,
-  "published_engine": "v1.125.0"
+  }
 }
