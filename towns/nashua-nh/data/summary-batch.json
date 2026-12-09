@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013scPezygLjQps52qmMPQpv",
-  "sent_at": "2026-12-09T18:02:30+00:00",
+  "id": "msgbatch_01V7uHzGkq48eaT3wFydXPtT",
+  "sent_at": "2026-12-09T18:04:47+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 12,
-        "text_pages": 8,
-        "text_chars": 14145
+      "source_hash": "3e394648c579909ccc095e66e1220d4e66a7e1414f84f090e241b372fd9bc9a2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 6b5af23a628fa469 3e394648c579909ccc095e66e1220d4e66a7e1414f84f090e241b372fd9bc9a2",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Aldermen",
@@ -27,20 +33,24 @@
       },
       "doc": {
         "id": "civicclerk-15255",
-        "sha256": "4dcebb13e9ec2a18d84896d2b68e70bd04604588d444bf8c8e4e98de1352584f",
-        "file": "civicclerk-15255.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+        "sha256": "4dcebb13e9ec2a18d84896d2b68e70bd04604588d444bf8c8e4e98de1352584f"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 13,
-        "text_pages": 9,
-        "text_chars": 7415
+      "source_hash": "ecdf4730da880c1567d0dc5161e390633bbe0431913b4f940d84a40708340c09",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 6b5af23a628fa469 ecdf4730da880c1567d0dc5161e390633bbe0431913b4f940d84a40708340c09",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Special Board of Aldermen - 12/08/26 - Budget Discussion",
@@ -49,20 +59,24 @@
       },
       "doc": {
         "id": "civicclerk-15252",
-        "sha256": "5226330709f5f41ed1d30a0cd5f94b62cb409f6ee99cbad6c1d2908fe86e993a",
-        "file": "civicclerk-15252.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15252,plainText=false)"
+        "sha256": "5226330709f5f41ed1d30a0cd5f94b62cb409f6ee99cbad6c1d2908fe86e993a"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2388
+      "source_hash": "c80f55f5552ec32031f35dc5c39bfc36244177317ac86120212a78cc568ba933",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 6b5af23a628fa469 c80f55f5552ec32031f35dc5c39bfc36244177317ac86120212a78cc568ba933",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Joint Meeting - Committee on Infrastructure and Board of Public Works",
@@ -71,31 +85,33 @@
       },
       "doc": {
         "id": "civicclerk-15251",
-        "sha256": "37de05bafc7bdf566fbd0bc868cb4a6e2c42a59e4fcec7ad2ded806f283518c5",
-        "file": "civicclerk-15251.pdf",
-        "source_url": "https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15251,plainText=false)"
+        "sha256": "37de05bafc7bdf566fbd0bc868cb4a6e2c42a59e4fcec7ad2ded806f283518c5"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "b63fc27bf6e78d264f70073f1e4dd8e34d03728351f1a024cb90b16075e32136",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 6b5af23a628fa469 b63fc27bf6e78d264f70073f1e4dd8e34d03728351f1a024cb90b16075e32136",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Adjustment",
         "date": "2026-12-08",
-        "body": "Zoning Board of Adjustment",
-        "agendas": [
-          {
-            "sha256": "44abb9eb666e04dc4224c9567bccc8c2cf0dbf29422f454b3cdb981fc6955cc6"
-          }
-        ]
+        "body": "Zoning Board of Adjustment"
       },
       "doc": {
         "id": "youtube--xAWzVLDKYM",
-        "sha256": "316bbbd0061efc22c69aa0d95fd566a65c905d9453077c33eff760a00fc01ffc",
-        "file": "youtube--xAWzVLDKYM.txt",
-        "source_url": "https://www.youtube.com/watch?v=-xAWzVLDKYM"
+        "sha256": "316bbbd0061efc22c69aa0d95fd566a65c905d9453077c33eff760a00fc01ffc"
       }
     }
   ]
