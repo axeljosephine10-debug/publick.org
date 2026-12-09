@@ -3,7 +3,7 @@
   "summary": "La solicitud de Wendy's para abrir hasta las 4:00 a. m. en 23 Mason Street fue denegada por votación oral unánime. Los concejales aprobaron 26 renovaciones de licencias de tatuajes y de venta de comidas (victualling license), una nueva licencia para un café en 176 Columbus Avenue y una fiesta el 26 de diciembre en 120 High Street.",
   "decisions": [
     "Aprobó las actas de la sesión del 10 de noviembre de 2026, según las preparó el Secretario.",
-    "Aprobó la agenda de consentimiento (consent agenda) de 26 renovaciones de licencias de tatuajes y de venta de comidas por votación oral unánime.",
+    "Aprobó la agenda de consentimiento (consent agenda) de 26 renovaciones de licencias de tatuajes y de licencias de venta de comidas (victualling license) por votación oral unánime.",
     "Recibió y archivó un informe de actividad policial sobre Wendy's Properties LLC, 120 Broad Street.",
     "Denegó la solicitud de Wendy's de abrir hasta las 4:00 a. m. en 23 Mason Street por votación oral unánime.",
     "Otorgó la renovación de la licencia Clase A de Stateline Wine & Spirits, 880 Central Ave., por votación oral unánime.",
@@ -14,7 +14,7 @@
   "short_headline": "Denegó abrir hasta 4:00 a. m. en 23 Mason Street",
   "decision_titles": [
     "Actas de la sesión del 10 de noviembre de 2026",
-    "Agenda de consentimiento de renovaciones de licencias de tatuajes y de venta de comidas",
+    "Agenda de consentimiento (consent agenda) de renovaciones de licencias de tatuajes y de licencias de venta de comidas (victualling license)",
     "Informe de actividad policial de 120 Broad Street",
     "Solicitud de Wendy's para abrir hasta las 4:00 a. m.",
     "Renovación de la licencia Clase A de Stateline Wine & Spirits",
@@ -51,13 +51,13 @@
       "a5a15cd4565b5d8c"
     ]
   },
-  "check": "decisions 2: \"victualling license\" isn't written \"licencia de venta de comidas (victualling license)\"",
+  "check": "short_headline: Wendy not in the translation",
   "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "0b2a00eb9a8ad93a",
-  "generated_at": "2026-12-09T07:23:30-05:00",
+  "generated_at": "2026-12-09T07:32:58-05:00",
   "reviewed": [
     "0dfb26234ede143c"
   ]

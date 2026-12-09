@@ -28,10 +28,18 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: The English says 'the chair said he set the meeting', but the translation gives the chair's gender by writing 'él fijó' (the translation of 'he'). It also writes 'del Presidente Mercer', which gives a gender for President Mercer, whose gender the English doesn't state. Per the rules, no gender-giving word should be used; write 'la presidencia dijo que fijó la reunión a petición de Mercer, quien preside el concejo' or similar. Note: the English does give 'he' for the chair, so 'él' is acceptable there, but 'Presidente Mercer' is not.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "0b2a00eb9a8ad93a",
-  "generated_at": "2026-12-09T07:23:30-05:00"
+  "generated_at": "2026-12-09T07:32:58-05:00",
+  "reviewed": [
+    "54d32daac8217c1c",
+    "b15499266c635ef2",
+    "b1c4fc97ac41450f",
+    "e40b9c87ea1c8c1a",
+    "f3f819d346156acf",
+    "fb5603731d5e5043"
+  ]
 }
