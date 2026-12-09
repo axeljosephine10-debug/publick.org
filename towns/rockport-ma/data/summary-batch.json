@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QHSF8RJz6Yz6LtiEpBq4tX",
-  "sent_at": "2026-12-09T12:11:52+00:00",
+  "id": "msgbatch_01F8xtZZQvvWVjLdqho5M5ax",
+  "sent_at": "2026-12-09T12:15:24+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "63934aa72ffbea98986d3984a1dcd7fe08908de951707d9c515d3fa23388d0e1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 63934aa72ffbea98986d3984a1dcd7fe08908de951707d9c515d3fa23388d0e1",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Tree Project Incorporated present\u00f3 un plan para plantar \u00e1rboles en parques y playas con una subvenci\u00f3n de $100,000.",
-        "summary": "La subvenci\u00f3n de $100,000 estar\u00e1 disponible para el DPW en enero de 2027. Beta Group preparar\u00eda una solicitud de propuestas para que el DPW la revise a mediados de enero, si el DPW as\u00ed lo decide. Quienes hablaron dijeron que los \u00e1rboles deben pedirse a principios de 2027 y plantarse en abril o mayo. Tambi\u00e9n se aprob\u00f3 la venta de tres lotes del cementerio.",
-        "decisions": [
-          "Se aprob\u00f3 la venta de tres lotes del cementerio."
-        ],
-        "discussion": [
-          "Calendario del proyecto de \u00e1rboles: Quienes hablaron dijeron que los \u00e1rboles deben pedirse a principios de 2027 y plantarse en abril o mayo. Pidieron una reuni\u00f3n con el DPW y con la persona consultora poco despu\u00e9s de las fiestas.",
-          "Detalles del mapa de \u00e1rboles: Los comisionados pidieron un mapa con los sitios de los \u00e1rboles, sus tama\u00f1os y sus especies. Pidieron que la informaci\u00f3n se enviara dos semanas antes de la reuni\u00f3n.",
-          "Fondos para Phillips Avenue: El personal dijo que no se le otorgaron fondos a Phillips por los costos de materiales y los aumentos en la construcci\u00f3n. El presupuesto se volver\u00e1 a evaluar despu\u00e9s de terminar los proyectos de Great Hill y Mommy and Way.",
-          "Niveles de agua: El personal dijo que la lluvia ha elevado los niveles de agua desde que se trasladaron unos 2,500,000 galones de Steel Derek a Carlson's Quarry.",
-          "Comit\u00e9 de luces de calle: La Junta de Gobierno nombr\u00f3 un comit\u00e9 especial para las luces de calle. Sus recomendaciones se deben entregar a la Junta de Gobierno en unos 90 d\u00edas."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Venta de tres lotes del cementerio"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "DPW Commissioners Meeting",
