@@ -17,10 +17,22 @@
   "source_sha256": "25a9ca97dc0dad83b5c2ca9216dd18239be6da8e2406fbcb5a3e251d3417821d",
   "source_hash": "f5a842184b8fea76eb4333a48ba77cee97684811ec9e562d6e340f591c159476",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 7: \"Drop Off Location\" means where students are dropped off, but \"lugar de recogida\" means pick-up location. This reverses the meaning. It should be \"lugar de entrega\" or \"lugar de dejada/descenso\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:54:55-05:00"
+  "generated_at": "2026-12-09T01:05:55-05:00",
+  "reviewed": [
+    "1089ef549a0f1127",
+    "1b2e2d5257063d9d",
+    "272494a11f1c8114",
+    "551ac67af70fb48f",
+    "5903a493092b45ce",
+    "5f138347dcc189c9",
+    "686e4afc883ebaa0",
+    "780207263aebea82",
+    "bfe6163d146e725e",
+    "d164fbf6edecb76f"
+  ]
 }
