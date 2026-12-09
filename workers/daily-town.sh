@@ -1,0 +1,194 @@
+#!/usr/bin/env bash
+# One town's daily run (or a collect of its summaries, or a publish), by a worker on AWS Batch rather than by
+# network.yml's towns job: for a town whose config says `[runs] daily = "aws"` and keeps its data in the town data
+# bucket alone ([town_data] mode = "store"). network.yml's aws job puts an item a town on the daily queue
+# (workers/daily_aws.py dispatch); the queue's feeder submits a job for it, whose command checks out this repository
+# at the item's commit (refused unless it's on main), this folder only, and runs this script in the engine's daily
+# image, which holds the engine at /engine (its Dockerfile, FLAVOR=daily).
+#
+# The script checks out the town's config, the network's defaults and states at that commit; refuses to run when the
+# image isn't the engine engine-version pins, or the town isn't set as above; then, as the town data's daily writer
+# (the publish writer, for a publish): takes the town's lock, pulls its data, runs pipeline.network run as the towns
+# job runs it, with the item's options, pushes, and lets the lock go. A run whose summaries went out as a batch puts
+# a collect on the queue, due half an hour later, behind this item in the town's group; a collect not ready yet puts
+# the next, and the last waits for it or gives it up, as the towns job's last collect does.
+#
+# The item is deleted (daily_aws.py finish) once the run is over, whatever its result, so a day's fetch and its
+# summaries never run twice: a source that failed is the next day's to try again, as on GitHub. So is a refusal (the
+# wrong image, a town not set to "aws", its lock held), a run out of its own time, and a push that failed. Only a run
+# stopped by a signal (a Spot instance's two-minute notice, Batch's timeout) leaves its item, after pushing what it
+# finished: the job's next attempt, or the queue's next receive, runs the town again. The vendors' turns are the
+# engine's (PUBLICK_VENDOR_GATE), through daily_aws.py gate.
+#
+# Given by the job: ITEM (workers/daily_aws.py), RECEIPT_HANDLE and QUEUE_URL (the feeder's), AWS_BATCH_JOB_ID
+# (the same on each attempt, so an attempt retried after its instance was stopped takes back its own lock),
+# TOWN_DATA_BUCKET, TOWN_DATA_REGION, DAILY_QUEUE_URL and DAILY_TABLE; the keys the towns job gives a run come from
+# the job's secrets.
+set -euo pipefail
+
+: "${ITEM:?}" "${RECEIPT_HANDLE:?}" "${QUEUE_URL:?}" "${AWS_BATCH_JOB_ID:?}" "${TOWN_DATA_BUCKET:?}"
+# The run's own deadline, half an hour inside the job's (3 hours).
+HOURS="${HOURS:-2.5}"
+export AWS_DEFAULT_REGION="${TOWN_DATA_REGION:-${AWS_DEFAULT_REGION:-}}"
+
+root=$(git -C "$(dirname "$0")" rev-parse --show-toplevel)
+aws_py() { python3 "$root/workers/daily_aws.py" "$@"; }
+# The item is over: deleted, with the town's queued mark, and the job ends with this status.
+give_up() {
+  echo "$1" >&2
+  aws_py finish || true
+  exit "${2:-1}"
+}
+
+if ! fields=$(python3 - <<'PY'
+import json, os, re, shlex
+item = json.loads(os.environ["ITEM"])
+town, kind = item.get("town", ""), item.get("kind", "")
+if not re.fullmatch(r"[a-z0-9-]+", town) or kind not in ("daily", "collect", "publish"):
+    raise SystemExit(f"Not an item this script runs: {item!r}")
+sources = item.get("sources") or ""
+if not re.fullmatch(r"[a-z0-9,]*", sources):
+    raise SystemExit(f"Not a list of sources: {sources!r}")
+for share in ("allowance_share", "backlog_share"):
+    if not re.fullmatch(r"[0-9.]*", str(item.get(share) or "")):
+        raise SystemExit(f"Not a share: {item.get(share)!r}")
+attempt = item.get("attempt", 0)
+if not isinstance(attempt, int):
+    raise SystemExit(f"Not an attempt: {attempt!r}")
+values = {"FOLDER": town, "KIND": kind, "NETWORK_COMMIT": item.get("commit", ""), "SOURCES": sources,
+          "FETCH": "1" if item.get("fetch") else "", "DEPLOY": "1" if item.get("deploy") else "",
+          "SAMPLE": "1" if item.get("sample") else "", "FORCE": "1" if item.get("force") else "",
+          "BATCH": "1" if item.get("batch") else "", "ALLOWANCE_SHARE": str(item.get("allowance_share") or ""),
+          "BACKLOG_SHARE": str(item.get("backlog_share") or ""), "ATTEMPT": str(attempt)}
+print("\n".join(f"{k}={shlex.quote(v)}" for k, v in values.items()))
+PY
+); then
+  give_up "The item can't be read."
+fi
+eval "$fields"
+
+# Given again with a handle that had gone stale (its job's attempt outlived the item's hiding): already run.
+set +e
+aws_py ran
+seen=$?
+set -e
+[ "$seen" = 4 ] && give_up "Already run; finished again with this handle." 0
+
+[ "$(git -C "$root" rev-parse HEAD)" = "$NETWORK_COMMIT" ] || give_up "The checkout isn't at $NETWORK_COMMIT."
+# Files people write once, at setup, stay in git (the engine's town_data.IN_GIT); the rest comes from the bucket.
+git -C "$root" sparse-checkout set --no-cone /workers/ /defaults/ /states/ /engine-version "/towns/$FOLDER/config/" \
+  "/towns/$FOLDER/data/README.md" "/towns/$FOLDER/data/static/"
+[ -d "$root/towns/$FOLDER/config" ] || give_up "No town folder towns/$FOLDER at $NETWORK_COMMIT."
+
+pinned=$(cat "$root/engine-version")
+if [ "$pinned" != "${PUBLICK_ENGINE_VERSION:-}" ] || [ "${PUBLICK_IMAGE_FLAVOR:-}" != daily ]; then
+  give_up "The image is engine ${PUBLICK_ENGINE_VERSION:-unknown} (${PUBLICK_IMAGE_FLAVOR:-no flavor}); engine-version pins $pinned, daily. Not run."
+fi
+
+export PUBLICK_TOWN_DIR="$root/towns/$FOLDER" PUBLICK_NETWORK_DIR="$root"
+# The engine's TOWN is the town's config file's name, not its folder's.
+TOWN=$(basename "$PUBLICK_TOWN_DIR"/config/*.toml .toml)
+export TOWN
+cd /engine
+
+set +e
+python - <<'PY'
+import sys
+from pipeline import town_data
+from pipeline.config import DEFAULT_TOWN, load_config
+config = load_config(DEFAULT_TOWN)
+on = (config.get("runs") or {}).get("daily", "github")
+kept = town_data.mode(config)
+if on != "aws" or kept != "store":
+    print(f"{DEFAULT_TOWN}: [runs] daily is {on!r} and [town_data] mode is {kept or 'git'!r}: set back since it was "
+          f"sent, so the towns job runs it. Not run here.")
+    sys.exit(3)
+PY
+checked=$?
+set -e
+[ "$checked" = 3 ] && give_up "Not set to AWS." 0
+[ "$checked" = 0 ] || give_up "The town's config couldn't be read. Not run."
+
+# The item stays hidden while the run goes on.
+python3 "$root/workers/daily_aws.py" keep &
+keeper=$!
+
+writer=daily; [ "$KIND" = publish ] && writer=publish
+data="$PUBLICK_TOWN_DIR/data"
+town_data() {
+  python -m pipeline.town_data "$1" --data "$data" --writer "$writer" --run "$AWS_BATCH_JOB_ID" "${@:2}"
+}
+if ! out=$(town_data lock --hours "$(python3 -c "print($HOURS + 1)")" 2>&1); then
+  echo "$out"
+  kill "$keeper" 2>/dev/null || true
+  # Another run of the town (one on GitHub, or by hand) has it, or a job killed outright left its lock to run out.
+  give_up "$TOWN's $writer data is locked; not run."
+fi
+echo "$out"
+trap 'kill "$keeper" 2>/dev/null || true; town_data unlock || echo "The town data lock was not let go; it runs out at its time."' EXIT
+town_data pull || give_up "$TOWN's data couldn't be pulled; not run."
+
+# The run as the towns job gives it (network.yml), with the vendors' turns taken through the gate.
+export PUBLICK_VENDOR_GATE="python3 $root/workers/daily_aws.py gate"
+if [ -n "$ALLOWANCE_SHARE" ]; then
+  export PUBLICK_SUMMARY_ALLOWANCE_SHARE="$ALLOWANCE_SHARE" PUBLICK_SUMMARY_BACKLOG_SHARE="$BACKLOG_SHARE" \
+    PUBLICK_SUMMARY_ALLOWANCE=0 PUBLICK_SUMMARY_BACKLOG_ALLOWANCE=0
+fi
+[ -n "$BATCH" ] && export PUBLICK_SUMMARY_BATCH=1
+args=(--root "$root" --towns "$FOLDER" --reports /tmp/reports)
+[ -n "$DEPLOY" ] && args+=(--deploy)
+last_collect=$(python3 -c "import sys; sys.path.insert(0, '$root/workers'); import daily_aws; print(daily_aws.COLLECT_ATTEMPTS)")
+case "$KIND" in
+  daily)
+    [ -n "$FETCH" ] && args+=(--fetch)
+    [ -n "$SOURCES" ] && [ "$SOURCES" != all ] && args+=(--sources "$SOURCES")
+    [ -n "$FORCE" ] && args+=(--force)
+    [ -n "$SAMPLE" ] && args+=(--sample-checks)
+    ;;
+  collect)
+    # The last try waits for the batch, or gives it up, as the towns job's last collect does.
+    args+=(--collect --sample-checks)
+    [ "$ATTEMPT" -lt "$last_collect" ] && args+=(--ready)
+    ;;
+  publish) [ -n "$SAMPLE" ] && args+=(--sample-checks) ;;
+esac
+
+# In its own process group, in the background, so a signal reaches this script at once (bash runs a trap only
+# between commands) and reaches every step of the run: the run is stopped whole before what it finished is pushed,
+# so no step is still writing a file while it's uploaded.
+setsid python -m pipeline.network run "${args[@]}" &
+run=$!
+stop_run() {
+  kill -TERM -- "-$run" 2>/dev/null || true
+  wait "$run" || true
+}
+stopped() {
+  echo "Stopped: saving what the run finished; the job's next attempt runs the town again."
+  stop_run
+  town_data push || true
+  kill "$keeper" 2>/dev/null || true
+  aws_py hold || echo "The item couldn't be held for the next attempt; the queue gives it again." >&2
+  exit 143
+}
+out_of_time() {
+  echo "Out of time: saving what the run finished."
+  stop_run
+  town_data push || true
+  give_up "$TOWN's run took longer than $HOURS hours; the next day's run goes on from what it saved." 124
+}
+trap stopped TERM
+trap out_of_time USR1
+(sleep "$(python3 -c "print(int($HOURS * 3600))")" && kill -USR1 $$) &
+timer=$!
+status=0
+wait "$run" || status=$?
+trap - TERM USR1
+kill "$timer" 2>/dev/null || true
+town_data push || give_up "$TOWN's run finished but its data couldn't be pushed."
+
+# Summaries sent as a batch are collected once it's due: a collect, behind this item in the town's group.
+if [ "$KIND" != publish ] && [ -n "$BATCH" ] && [ -f "$data/summary-batch.json" ]; then
+  aws_py follow "$data/summary-batch.json" || status=1
+fi
+aws_py finish
+exit "$status"
