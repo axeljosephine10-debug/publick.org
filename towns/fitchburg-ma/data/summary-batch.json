@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HSYvVQdQ3YwB2t97pFbhwb",
-  "sent_at": "2026-12-08T23:55:07+00:00",
+  "id": "msgbatch_01K4RRdF77Pqzn8HoEgTy4Wb",
+  "sent_at": "2026-12-09T06:05:12+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,157 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "db14fbed1a684f74c73ee831f4cb9ae0c7dc6a4264815f04149b2a1e586c6556",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-12-10",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "5515-202612031529",
-        "sha256": "5144fcb289c3c7174547413391756b0ff8d0a5c3d4186b4279a3efa838445f1a"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4e1d1c8937bad10d659baaab2521798e5d0ff624f9acac46bdf87fd9e6e03562",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-12-09",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "5511-202612031047",
-        "sha256": "c399bf4b461df1ebae1c790ca549664658c1a49f60ca6574b47264e41cc0fb45"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "13e8152e35edea8e31c018d43370756572823d2b89522c323b3edb66e8abc177",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Library Trustees Meeting",
-        "date": "2026-12-09",
-        "body": "Library Trustees"
-      },
-      "doc": {
-        "id": "5516-202612040908",
-        "sha256": "46ed28344b92c1fadb509570303137360d955c0e88e58c85d4ce76dcb5f36cb3"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7ba88ee751f3754794d6d57c93fd42b3483f6d95d1ae33a7b3cb2174df9215a4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Human Rights Commission Meeting",
+        "title": "Zoning Board of Appeals Meeting",
         "date": "2026-12-08",
-        "body": "Human Rights Commission"
+        "body": "Zoning Board of Appeals",
+        "agendas": [
+          {
+            "sha256": "10903f40965d402e25f5025b429f5d2e0e8745b072a1038b30c35545a0c4a6da"
+          }
+        ]
       },
       "doc": {
-        "id": "5503-202611300914",
-        "sha256": "7f7e454293d6b04f3d5a43847749b63b74698dd1733e208dd1719c5f98b28312"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "0f10e24faa480ac673aaa8fb2ac12e9440565faa6eb2bcd9dfce27bcca9b4358",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Agricultural Commission Meeting",
-        "date": "2026-12-02",
-        "body": "Agricultural Commission"
-      },
-      "doc": {
-        "id": "telvue-1071651",
-        "sha256": "2465a0ecf0c02b8be74d749104184eb4bedcae51db44a3bdf1ad0500a9207070"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "c8a621118cfca3d425b0b4355c443d311e714665ca67e2942f1859ac61bc4c1c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-11-25",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "telvue-1070391",
-        "sha256": "ea70e297cf5b4128a19308047bda70a420f8b38f9a9f49c05dcf332d0b2af93e"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "9c564e50507b42cf7ac4c84af4bf841147dfed940ce83aa202ce2d729ec25a96",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-11-24",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "telvue-1070230",
-        "sha256": "aac9749b9b8d2b3bfd6c80510f90d16516d7658d70a216c9634005aced218d4e"
+        "id": "telvue-1072484",
+        "sha256": "aa5f14843e4e40439707cdd773bb04bec9afec49e044af6fbde3f0efbb5b3789",
+        "file": "telvue-1072484.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1072484"
       }
     }
   ]
