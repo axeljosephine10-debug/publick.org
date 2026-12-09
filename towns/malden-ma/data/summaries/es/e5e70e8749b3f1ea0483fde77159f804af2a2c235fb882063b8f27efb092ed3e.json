@@ -1,19 +1,27 @@
 {
-  "headline": "Citas para reducciones de cargos por agua en 16 direcciones, desde 88 Hubbard St. hasta 56–58 Presley St.",
-  "summary": "La agenda incluye 16 citas para reducciones de cargos por agua, con 115 Russel St. programada dos veces.",
+  "headline": "Citas para reducciones de impuestos (abatement) por agua en 16 direcciones, desde 88 Hubbard St. hasta 56–58 Presley St.",
+  "summary": "La agenda incluye 16 citas para reducciones de impuestos (abatement) por agua, con 115 Russel St. programada dos veces.",
   "items": [
-    "Citas programadas para reducciones de cargos por agua en 16 direcciones"
+    "Citas programadas para reducciones de impuestos (abatement) por agua en 16 direcciones"
   ],
-  "short_headline": "Citas por reducciones de agua en 16 direcciones",
+  "short_headline": "Citas de reducción de impuestos (abatement) por agua",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "e5e70e8749b3f1ea0483fde77159f804af2a2c235fb882063b8f27efb092ed3e",
   "source_hash": "d1527b9fa6e8d2034a0b46b7c5e099b33d1056af1ed6aff6271302f23225553e",
-  "check": "ok",
-  "review": "headline: Según las reglas, 'abatement' debe traducirse como 'reducción de impuestos (abatement)', con el inglés entre paréntesis la primera vez que aparece en el texto. Aquí se usó 'reducciones de cargos por agua', que no es el término indicado y no incluye el inglés entre paréntesis.; summary: 'Abatement' se tradujo como 'reducciones de cargos por agua' y no con el término indicado, 'reducción de impuestos (abatement)'. Además, el término se usa solo en español, aunque la regla pide el inglés entre paréntesis la primera vez que aparece.; items 1: 'Abatement' se tradujo como 'reducciones de cargos por agua' y no con el término indicado, 'reducción de impuestos (abatement)'. El término se usa solo en español, aunque la regla pide el inglés entre paréntesis la primera vez que aparece.; short_headline: 'Abatement' se tradujo como 'reducciones de agua', que no es el término indicado, 'reducción de impuestos (abatement)'. Además, 'reducciones de agua' puede entenderse como una reducción del suministro de agua y no como una reducción de cargos.",
-  "attempts": 1,
+  "source_entries": {
+    "headline": "440072ab02cb3fc2",
+    "summary": "ac78b8d240092442",
+    "items": [
+      "4995891ab1704e1f"
+    ],
+    "short_headline": "52afc88b96c4141f"
+  },
+  "check": "short_headline: 16 not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:11:17-05:00"
+  "generated_at": "2026-12-09T07:27:47-05:00"
 }
