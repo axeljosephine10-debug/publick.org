@@ -16,15 +16,19 @@
   "source_sha256": "5fc2a79347ea224d0c3d9fe2c632a0fed790e494f808861a5bb3276640699799",
   "source_hash": "2d01a465cc38217ff23c08554b7eda89e8e6bde7e8428eb29e210b3add7586a9",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "items 3: 'Archivist's report' is rendered 'Informe de archivos', which drops the archivist's role. The Spanish says 'report on archives' and not the report of the person in charge. It should be 'Informe de la persona a cargo del archivo' or 'Informe de la archivística' without a gender, e.g. 'Informe de la oficina de archivo'.; short_headline: The translation leaves out 'for class families' (para familias de la clase), so the audience is lost.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:58:28-05:00",
+  "generated_at": "2026-12-09T07:13:44-05:00",
   "reviewed": [
     "0027451c25bba877",
     "1a877d245e57377f",
+    "2028cef73c822f91",
+    "233bc90eb2f866cc",
+    "3524a1b36837f899",
+    "57df8bee301a7508",
     "a98f1da0d4bbfa87",
     "c7b4d72986a76c61"
   ]

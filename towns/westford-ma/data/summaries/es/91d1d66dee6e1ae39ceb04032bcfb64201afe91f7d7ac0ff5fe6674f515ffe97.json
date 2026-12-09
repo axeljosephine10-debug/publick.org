@@ -10,10 +10,15 @@
   "source_sha256": "91d1d66dee6e1ae39ceb04032bcfb64201afe91f7d7ac0ff5fe6674f515ffe97",
   "source_hash": "c2e67e65848c6c6de2a5397474ae003aa40aca08cdcc5f739f465f2ea1043194",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The translation leaves out \"applications\" (solicitudes). The English is about applications for tax relief, but the Spanish only says \"alivio de impuestos TREAD\", which could be read as the program itself.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:58:28-05:00"
+  "generated_at": "2026-12-09T07:13:44-05:00",
+  "reviewed": [
+    "2869d8edd2ca2796",
+    "c83ce6e46bc635a8",
+    "da9e5a096844646c"
+  ]
 }

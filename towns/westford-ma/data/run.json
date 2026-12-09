@@ -1,47 +1,47 @@
 {
   "town": "westford",
   "folder": "westford-ma",
-  "run": "20261208T234241.510056Z-e10c3b1b",
-  "started_at": "2026-12-08T23:42:41+00:00",
-  "finished_at": "2026-12-08T23:44:58+00:00",
-  "engine": "v1.125.0",
+  "run": "20261209T121306.215853Z-dc580ad2",
+  "started_at": "2026-12-09T12:13:06+00:00",
+  "finished_at": "2026-12-09T12:14:43+00:00",
+  "engine": "v1.126.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 82.4
+      "seconds": 54.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.7
+      "seconds": 9.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 27.5
+      "seconds": 30.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 5.1
+      "seconds": 2.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "westford",
     "sources": "all",
-    "started_at": "2026-12-08T23:42:41+00:00",
+    "started_at": "2026-12-09T12:13:06+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 45.9,
+        "seconds": 35.9,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.9,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 27.1,
+        "seconds": 14.9,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.4,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 30 days"
+        "skipped": "checked 4 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -229,7 +229,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -310,7 +310,7 @@
     {
       "label": "Meetings (town calendar and Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-08T18:42:42-05:00",
+      "updated_at": "2026-12-09T07:13:06-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -399,36 +399,36 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 136.6,
-  "last_good_at": "2026-12-09T05:01:34+00:00",
-  "full_fetch_at": "2026-12-08T23:44:58+00:00",
-  "data_bytes": 1506975,
-  "data_bytes_added": 8828,
+  "seconds": 97.0,
+  "last_good_at": "2026-12-09T12:14:43+00:00",
+  "full_fetch_at": "2026-12-09T12:14:43+00:00",
+  "data_bytes": 1545340,
+  "data_bytes_added": -60,
   "activity": {
     "boards": 63,
     "meetings_by_date": {
-      "2026-12-08": 3,
       "2026-12-09": 4,
       "2026-12-10": 2,
       "2026-12-16": 1,
       "2026-12-17": 2,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2026-12-22": 1
     }
   },
   "fact_checks": {
-    "summaries": 53,
-    "ok": 44,
-    "failed": 7,
+    "summaries": 57,
+    "ok": 47,
+    "failed": 8,
     "weak": 2,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 7,
-    "entries_not_shown": 6,
+    "held_back": 8,
+    "entries_not_shown": 7,
     "vote_counts_left_out": 40
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
+    "since": "2026-12-02",
+    "until": "2026-12-08",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -445,35 +445,35 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "Select Board",
     "all": {
       "held": 42,
       "found": 0
     },
     "governing": {
-      "held": 2,
+      "held": 1,
       "found": 0
     },
     "main": {
-      "held": 5,
+      "held": 4,
       "found": 0
     }
   },
   "governing_body": {
     "governing_body": "Select Board",
     "configured": true,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 56,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
-    "held": 161,
-    "boards": 53,
+    "since": "2026-09-10",
+    "until": "2026-12-08",
+    "held": 162,
+    "boards": 54,
     "counts": {
       "no_documents": 0,
       "no_minutes": 13,
@@ -483,16 +483,12 @@
     "no_documents": [],
     "no_minutes": [
       {
-        "board": "Clean Energy and Sustainability Committee",
-        "meetings": 3
-      },
-      {
-        "board": "Conservation Commission",
-        "meetings": 3
-      },
-      {
         "board": "School Committee Policy Subcommittee",
         "meetings": 3
+      },
+      {
+        "board": "Clean Energy and Sustainability Committee",
+        "meetings": 2
       },
       {
         "board": "Commission on Disability",
@@ -500,6 +496,10 @@
       },
       {
         "board": "Community Behavioral and Mental Health Committee",
+        "meetings": 2
+      },
+      {
+        "board": "Conservation Commission",
         "meetings": 2
       },
       {
@@ -541,10 +541,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
-    "held": 97,
-    "with_agenda": 96,
+    "since": "2026-10-10",
+    "until": "2026-12-08",
+    "held": 100,
+    "with_agenda": 99,
     "share": 0.99,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -573,37 +573,34 @@
     }
   },
   "agenda_actions": {
-    "agendas": 15,
-    "given": 30,
+    "agendas": 17,
+    "given": 24,
     "taken_away": 3,
     "grouped": 2,
-    "counted": 13,
+    "counted": 14,
     "one_action": 0,
     "shown": {
       "vote": 3,
       "hearing": 0,
       "continued": 0,
       "referred": 0,
-      "information": 12,
+      "information": 9,
       "unstated": 6
     },
     "mix": {
-      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 3,
+        "vote": 0,
         "hearing": 0,
         "continued": 0,
         "referred": 0,
-        "information": 12,
-        "unstated": 6
+        "information": 3,
+        "unstated": 1
       }
     },
     "baseline": null
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T05:01:34+00:00",
-  "published_seconds": 44.2,
-  "published_engine": "v1.125.0"
+  "problems_since": {}
 }
