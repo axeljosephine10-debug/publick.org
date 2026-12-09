@@ -26,10 +26,27 @@
   "source_sha256": "5d5d7472b637e2aa30b952db7cc1bd8bf6217791ab581d28706dad25bc3a1f8f",
   "source_hash": "21edad5748cdadcd26c8689f08d3b79e579d4b82e8cf120f7f7ec28b0dbc0ee5",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"The city manager ... would prepare\" is rendered as \"La administración de la ciudad, junto con la asesoría legal de la ciudad, preparará\". The tense changes from conditional to a definite future, which presents a proposal as settled. \"La administración de la ciudad\" also renders the city manager's office loosely. The conditional \"prepararía\" should be used.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "22cce8937292d052",
-  "generated_at": "2026-12-08T18:57:45-05:00"
+  "generated_at": "2026-12-09T01:06:10-05:00",
+  "reviewed": [
+    "0574274b85420545",
+    "1478523b45cb2c1b",
+    "2431e0c5c72450d4",
+    "389f38bfa7124000",
+    "407626d5548f8454",
+    "57399f557675d060",
+    "61e1e8164b712f40",
+    "a33a905a900d6084",
+    "b59c4208c9d6e5f9",
+    "c629da063f498970",
+    "cbc953db6f062e46",
+    "df5fedc0dde3e166",
+    "e2abaa789ad22292",
+    "ee85a3ae28d69483",
+    "efc8146a65ef2ca2"
+  ]
 }

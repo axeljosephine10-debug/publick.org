@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VSBvZchipy8ao8Y31VEBvx",
-  "sent_at": "2026-12-08T23:58:06+00:00",
+  "id": "msgbatch_013PMB65gM8m5yjPtG4gZF9T",
+  "sent_at": "2026-12-09T06:06:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,42 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "f3f72e1a5d17fb8c6a974f8d7ca31c54bbb4003585eb82f118bfbacadc92675e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Special City Council Workshop",
-        "date": "2026-12-11",
-        "body": "City Council Workshop"
+        "title": "Board of Appeals Hearing",
+        "date": "2026-12-08",
+        "body": "Board of Appeals",
+        "agendas": [
+          {
+            "sha256": "ad17e55822f1b8354aab52bfbff4a61c5f177bce192fd04ed0d7237aebcae718"
+          }
+        ]
       },
       "doc": {
-        "id": "1005",
-        "sha256": "7749ed3d932b40d48bbcfa600f2a0508194392ee09b4a4ac6edb34dfcc2f6957"
+        "id": "youtube-mJ9E6KrSEe0",
+        "sha256": "506a63446be1faa60d5a212772980136ccd290d644561a5257453203d772bd6d",
+        "file": "youtube-mJ9E6KrSEe0.txt",
+        "source_url": "https://www.youtube.com/watch?v=mJ9E6KrSEe0"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-0",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "cd69df92d8ab49252ea52f9d1ff7958e7b6591aea5198894b1d1c7f56bb02abf",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 cd69df92d8ab49252ea52f9d1ff7958e7b6591aea5198894b1d1c7f56bb02abf",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Historic Preservation Commission",
@@ -55,16 +59,20 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "aa74c031f9ceef5951d70fa062f53f3f7bb52fd9d24c8f5a49951a81dee35e08",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 aa74c031f9ceef5951d70fa062f53f3f7bb52fd9d24c8f5a49951a81dee35e08",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Parks, Recreation & Harbor Advisory Committee",
@@ -77,16 +85,20 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8e14238d94a53d9c5a2e916d781a90c895da60e67f4e42619708f6ee10a0f86e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 8e14238d94a53d9c5a2e916d781a90c895da60e67f4e42619708f6ee10a0f86e",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Special City Council Workshop",
@@ -99,38 +111,20 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "85766f3ce2954a2466c34c8d32fb5e4bb3dccc5101a5e03931fa74a48a3f85c3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee",
-        "date": "2026-12-09",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1002",
-        "sha256": "e27ed64b9cff5c3afd3a4b5d4b25539535971f4d53088b3dda8d6fb14cfe1eae"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "967c8725ba6115ea8292f9709b073653899ff61ca8a03ac850d924338d28a053",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 967c8725ba6115ea8292f9709b073653899ff61ca8a03ac850d924338d28a053",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Advisory Committee on Homelessness",
@@ -143,86 +137,20 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "2508b65d016ac9fd2073325011ea711ec6521551fd6e1895b35ecf99ccb2f5cc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Appeals Hearing",
-        "date": "2026-12-08",
-        "body": "Board of Appeals"
-      },
-      "doc": {
-        "id": "1000",
-        "sha256": "ad17e55822f1b8354aab52bfbff4a61c5f177bce192fd04ed0d7237aebcae718"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "67c3dbd3484f5fad6a78e14f962ae006da6ad149bde6db59eafdd136ee9220d6",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Business & Economic Development Committee",
-        "date": "2026-12-07",
-        "body": "City Council Business and Economic Development Committee"
-      },
-      "doc": {
-        "id": "youtube-gQgC5KASlEY",
-        "sha256": "a141946f8fc0a9dc11cd915e6dfeed2f798238091840ecf58c0429470eec031a"
-      }
-    },
-    {
-      "custom_id": "tr-8",
+      "custom_id": "tr-4",
       "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
-      "source_hash": "5ab1d3bb87c5e0ede635417354010499338ce4eba05401f8535e4a7cd6fa5162",
+      "source_hash": "21edad5748cdadcd26c8689f08d3b79e579d4b82e8cf120f7f7ec28b0dbc0ee5",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 22cce8937292d052 5ab1d3bb87c5e0ede635417354010499338ce4eba05401f8535e4a7cd6fa5162",
+        "key": "7 22cce8937292d052 21edad5748cdadcd26c8689f08d3b79e579d4b82e8cf120f7f7ec28b0dbc0ee5",
         "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Finance Committee",
-        "date": "2026-12-07",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "youtube-d0_7KmLcmro",
-        "sha256": "bec632f0a93e81b1812540d463509e5dd34c2d12ea64debd3a80fd57c4608c20"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "21edad5748cdadcd26c8689f08d3b79e579d4b82e8cf120f7f7ec28b0dbc0ee5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "Government Operations Committee",
@@ -235,16 +163,20 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "bf5c21080b8b5899f5dc0dc9a2edb4fac79e564e4a71b67c19d92fd2bb25cb38",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 bf5c21080b8b5899f5dc0dc9a2edb4fac79e564e4a71b67c19d92fd2bb25cb38",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Infrastructure Committee",
@@ -257,16 +189,20 @@
       }
     },
     {
-      "custom_id": "tr-11",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "db3af2181c0ed6c99033f2bc77814b292ed0a143963c47ce531a5ffbe03e4363",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 db3af2181c0ed6c99033f2bc77814b292ed0a143963c47ce531a5ffbe03e4363",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Planning Board",
@@ -279,20 +215,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "1564e870483709a3b1eec352fc1245936116f32495de3ac60200a7b95e8dc61f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 1564e870483709a3b1eec352fc1245936116f32495de3ac60200a7b95e8dc61f",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Advisory Committee on Homelessness",

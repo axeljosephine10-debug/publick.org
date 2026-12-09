@@ -11,10 +11,16 @@
   "source_sha256": "5dfbcedc549c32bd921fb2b3a0ec76d847dc5878f06a792452233f69a7a9a410",
   "source_hash": "cd69df92d8ab49252ea52f9d1ff7958e7b6591aea5198894b1d1c7f56bb02abf",
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Commissioners\" is translated as \"Los integrantes\", which leaves out that they are commissioners. The English says the commissioners will hear the information, and the Spanish names no commission or role. \"Los integrantes\" could be read as members of any body. It should say \"Los comisionados\" or \"Los integrantes de la comisión\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "22cce8937292d052",
-  "generated_at": "2026-12-08T18:57:45-05:00"
+  "generated_at": "2026-12-09T01:06:10-05:00",
+  "reviewed": [
+    "127b7472d3eea0e1",
+    "1d968e3cf78d75e0",
+    "25b802dd44e158c6",
+    "a74dbe48f6f20a27"
+  ]
 }
