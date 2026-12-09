@@ -32,10 +32,20 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The English says a requisition ('requisition') was approved; the translation says only 'Se aprobó $25,000 para Pollard Middle School', which drops the requisition and makes it sound like a general funding approval. It should name the requisition (e.g. 'Se aprobó la requisición de $25,000 para Pollard Middle School').",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:19:08-05:00"
+  "generated_at": "2026-12-09T07:26:40-05:00",
+  "reviewed": [
+    "1e6a282d414d907f",
+    "55778f3fb67481f1",
+    "60f4c304e3fa1e3a",
+    "643cabf6a57d34be",
+    "6df908fe3964ee6f",
+    "bfc284b1889397ef",
+    "c676fb355a652e92",
+    "deac6a0be1e562eb"
+  ]
 }
