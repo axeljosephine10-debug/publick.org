@@ -1,18 +1,27 @@
 {
-  "headline": "Sesión ejecutiva sobre reducciones de impuestos (abatements), exenciones y solicitudes de terrenos clasificados bajo los capítulos 61, 61A y 61B de las Leyes Generales de Massachusetts (M.G.L.).",
-  "summary": "Después de los asuntos de apertura, la reunión pasa a sesión ejecutiva y no volverá a la sesión abierta. La sesión cerrada incluye la aprobación de las actas de la sesión ejecutiva y el análisis de reducciones de impuestos, exenciones y solicitudes de terrenos clasificados bajo los capítulos 61, 61A y 61B.",
+  "headline": "Sesión ejecutiva sobre reducciones de impuestos (abatement), exenciones y solicitudes de terrenos del capítulo.",
+  "summary": "Primero habrá una votación para pasar a sesión ejecutiva. Allí, la reunión aprobará las actas de sesiones ejecutivas anteriores y discutirá reducciones de impuestos, exenciones y solicitudes de terrenos del capítulo.",
   "items": [
-    "Sesión ejecutiva para aprobar las actas de la sesión ejecutiva y analizar reducciones de impuestos, exenciones y solicitudes de terrenos clasificados bajo los capítulos 61, 61A y 61B"
+    "Votación para pasar a sesión ejecutiva para aprobar actas y discutir reducciones de impuestos, exenciones y solicitudes de terrenos del capítulo"
   ],
+  "short_headline": "Sesión ejecutiva sobre reducciones de impuestos",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "a5d2478a78612645ad4e710b52868f12983a15c5b82a1451a770ece9480d981f",
-  "source_hash": "3ab8259ac9db51e076930e4e418a0a2ebc65fe6364d0d95b1c5647b0b74eb8b4",
-  "check": "headline: amounts' scale differs (million, billion)",
-  "review": "not reviewed: the check failed",
-  "attempts": 2,
+  "source_hash": "fc34dd5abfe6e31db99688c5cc479b4dcc9430bb7358abad7bd5946c9c29ffaf",
+  "source_entries": {
+    "headline": "e2684f4e6a0b1f47",
+    "summary": "0ba88c227611cb74",
+    "items": [
+      "c75cc4f74e452f47"
+    ],
+    "short_headline": "a1704178da943c89"
+  },
+  "check": "ok",
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 1,
   "model": "claude-haiku-5-5",
-  "prompt_version": 7,
+  "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-04T04:23:29-05:00"
+  "generated_at": "2026-12-09T07:19:04-05:00"
 }
