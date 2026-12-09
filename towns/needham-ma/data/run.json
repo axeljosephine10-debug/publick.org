@@ -17,19 +17,19 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 11.9
+      "seconds": 10.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 42.1
+      "seconds": 41.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.5
+      "seconds": 3.1
     },
     {
       "name": "Check live site",
@@ -399,7 +399,7 @@
   "corrections": [],
   "ok": true,
   "seconds": 230.0,
-  "last_good_at": "2026-12-09T18:05:48+00:00",
+  "last_good_at": "2026-12-09T18:08:56+00:00",
   "full_fetch_at": "2026-12-09T12:20:44+00:00",
   "data_bytes": 6182801,
   "data_bytes_added": 3390041,
@@ -573,5 +573,8 @@
   "platforms": {},
   "problems_since": {
     "platform:civicclerk|reader_error": "2026-12-08T23:49:47+00:00"
-  }
+  },
+  "published_at": "2026-12-09T18:08:56+00:00",
+  "published_seconds": 178.9,
+  "published_engine": "v1.126.0"
 }

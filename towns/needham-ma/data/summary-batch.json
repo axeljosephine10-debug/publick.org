@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01FYw7pP9C22jZe6rbUeEiFg",
-  "sent_at": "2026-12-09T18:04:42+00:00",
+  "id": "msgbatch_014c7iuYSvvtLCVfGCpgM4qR",
+  "sent_at": "2026-12-09T18:07:56+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,39 +11,46 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "50025c608803a396b801fe1482e923d22ade072b1ab5aacd0f5cb0dd56850067",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 50025c608803a396b801fe1482e923d22ade072b1ab5aacd0f5cb0dd56850067",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Select Board - Regular Meeting (hybrid)",
         "date": "2026-12-08",
-        "body": "Select Board",
-        "agendas": [
-          {
-            "sha256": "91dc48cdd026688c6d0a998228bbe696c6df3442b057d7d7d24af14a9c243f17"
-          },
-          {
-            "sha256": "f76807e02270eebba697acb7278dae109cad19f149e8ce42a7fb98a184f15ec8"
-          }
-        ]
+        "body": "Select Board"
       },
       "doc": {
         "id": "telvue-1072519",
-        "sha256": "0420de80c76c0029d39e2f6746bef975d6e5cdd039194ec1c667ee2b8e1fb3ea",
-        "file": "telvue-1072519.txt",
-        "source_url": "https://videoplayer.telvue.com/player/O7e6JrKKSJ3H_TX3VgEvpbSSL7Dbnrk2/media/1072519"
+        "sha256": "0420de80c76c0029d39e2f6746bef975d6e5cdd039194ec1c667ee2b8e1fb3ea"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 8,
-        "text_pages": 8,
-        "text_chars": 19199
+      "source_hash": "d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Needham School Committee Hybrid Meeting",
@@ -52,20 +59,24 @@
       },
       "doc": {
         "id": "sharpschool-202612091543-b5b69a0a",
-        "sha256": "b5b69a0ae2be3b7067dbc9a518ebab631daa5da5d1db771c93888dd74e4a8940",
-        "file": "sharpschool-202612091543-b5b69a0a.pdf",
-        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=0DhhBU7C"
+        "sha256": "b5b69a0ae2be3b7067dbc9a518ebab631daa5da5d1db771c93888dd74e4a8940"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1281
+      "source_hash": "c25c43375b9401f0987763ebec7966e35309b4d17dd6c1ca3d47db724444e6bb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c25c43375b9401f0987763ebec7966e35309b4d17dd6c1ca3d47db724444e6bb",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "SELECT BOARD AGENDA - Special Meeting",
@@ -74,20 +85,24 @@
       },
       "doc": {
         "id": "15752",
-        "sha256": "7c446b0c10e93685547768b6db547c4f1b289f980eea6753b50c74ac6a247687",
-        "file": "15752.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15752"
+        "sha256": "7c446b0c10e93685547768b6db547c4f1b289f980eea6753b50c74ac6a247687"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 8,
-        "text_pages": 8,
-        "text_chars": 17101
+      "source_hash": "eba20d9638f859b4c48cb193fef0b35f6b3441cde53e17149c4ec05f9b63a449",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c eba20d9638f859b4c48cb193fef0b35f6b3441cde53e17149c4ec05f9b63a449",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee - Hybrid",
@@ -96,20 +111,24 @@
       },
       "doc": {
         "id": "sharpschool-202612091541-22bea871",
-        "sha256": "22bea871185c861f9cefc41c763d7274a445126f92e7267d4b1290e113f94d27",
-        "file": "sharpschool-202612091541-22bea871.pdf",
-        "source_url": "https://www.needham.k12.ma.us/common/pages/GetFile.ashx?key=zjhhBVDC"
+        "sha256": "22bea871185c861f9cefc41c763d7274a445126f92e7267d4b1290e113f94d27"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1906
+      "source_hash": "8a2b1e86e93174c1935ff779a7bbd7b30fce2c638203478be0299ce155cc9684",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8a2b1e86e93174c1935ff779a7bbd7b30fce2c638203478be0299ce155cc9684",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Select Board",
@@ -118,361 +137,7 @@
       },
       "doc": {
         "id": "15751",
-        "sha256": "7e0054ddefe5af24e6e09bf1d8b8d3758cb52379dd910e5bf3c871732c565f30",
-        "file": "15751.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15751"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "37998cab956ac543d38bbd91bf2a6a7e6c1891f064aef30fa2e86021cc5a5349",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Technology Advisory Board Posting and Agenda - Hybrid",
-        "date": "2026-12-10",
-        "body": "Technology Advisory Board"
-      },
-      "doc": {
-        "id": "page-27854-3d9a59ab",
-        "sha256": "3d9a59abd4f173c12443b4de827c9e2629dbcaaff05e16ad551a0608b93520b7"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "5d70e1e9d85b063d911ed4ef0c4da1e92b38a9f1631ae3c6d58760757446600a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Committee - Meeting Agenda (Hybrid)",
-        "date": "2026-12-09",
-        "body": "Finance Committee"
-      },
-      "doc": {
-        "id": "page-27873-4f16ac95",
-        "sha256": "4f16ac95404f0b7085ea2e92330c50ced737fd30421f91edab2f4e3c6081c647"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "d8abe16877b3f35aecf328aa36c6e62814c2334c186459f21e6511a39fee84e5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Trustees of Memorial Park",
-        "date": "2026-12-09",
-        "body": "Trustees of Memorial Park"
-      },
-      "doc": {
-        "id": "page-27869-b60158a0",
-        "sha256": "b60158a0261dce56a36620e38c7a4254f4c4de5884dce1ca406cc5c41c23b65c"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "28d5f2b10fe66cf7ca7a835b5d5ed12beeaf3cc4e705eba20e523cf9204767bc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "civicclerk-77",
-        "sha256": "bbdbd1da37a6c15bba916075d22b1b0ab7a718011b976cb26806a098bb314f38"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "98d02ce700a05a1352ceb4ccdfb2d7b7e6a089058c3d182d69a1e79c6557eb2c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Library Trustees - Hybrid",
-        "date": "2026-12-08",
-        "body": "Library Board of Trustees"
-      },
-      "doc": {
-        "id": "page-27868-c960cffa",
-        "sha256": "c960cffa2d3a4fc10c5b61956878e19791eafa788652ec4cc88e67d65bf2ce20"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "266e15c50206f9d46230df3de12283fb4655c5baf4fd3be0ff1363af7b50a5d4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
-        "date": "2026-12-08",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "sharpschool-202612042119-f1c5add4",
-        "sha256": "f1c5add4093ca500c417a6805211d17f0071703bdf7130d90e3ed212a6c93a29"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "81d359b7c0f02c30c84368734b5c30e417493ef9f2d566aa1a7adc71daa53b8c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee - Hybrid",
-        "date": "2026-12-07",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15734",
-        "sha256": "a73371b3b7f9b2c22c4ff3434bc592285b854e0fbfaaddb3d6ff3a978181ee32"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "892d626527b5653652d65d743da782411ee9191adbcc5ee121f629c5eaaaa6d0",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-11-23",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15732",
-        "sha256": "f9d042937dda582cf3416417958095c07fa6f4bbd96d918348887d4a06579a3b"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "403cf7b7da67621f70fb5015fda4de9faf2148805634b447aa29a6a15e95a4fc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-11-09",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15730",
-        "sha256": "d5ca656a9b9cd483be33033bcaa6d166833d6868149ffbeed9f3db08f4574081"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "e2ddde8c5c0f10832ff4a80f7efc6a4ff5fb4e9acf0b520d76a14761b8710721",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-11-09",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15743",
-        "sha256": "4506423ef4cd6c5ea9998faac2f5dd9142e81cd55008e8d6c58edb43c306165d"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bb5286cd7d0f81c5e95b04a18d6c1ec8ddff20c4427ec2a89875082933cad138",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-10-13",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15728",
-        "sha256": "be8408bf2c8dd25fd8fecdf1afebdc310ea1c19cefd0271fe4ba68d47d8e5d35"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "e2be86f3cca1be601ad07f9701c31e447c8d03867e515396b8daecc728433374",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council on Aging",
-        "date": "2026-10-08",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "15723",
-        "sha256": "e3da144a740b36606b41c16bb7c9098237393bc71d1df4cbb6e48789ae2846ad"
-      }
-    },
-    {
-      "custom_id": "tr-12",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7377b24a0e0d33a82d6f84d5195c1748b8026b71e6d9b63b477f5d79d7dca1d3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-09-28",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15727",
-        "sha256": "b54b1606f629904fe817d83db5afd27ee5c62918cdb57505eaae6458baa94af7"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "69804054a469e3f40121bf8769373c0e0d1432b7bdb0cb8eed22485bc90193bc",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-09-28",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15739",
-        "sha256": "012dcc01e3095bf088e19942d211ebda50dca28a9a37a2836c6206976387d000"
-      }
-    },
-    {
-      "custom_id": "tr-14",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "ba0db32735da9abc949fa73fa2fd27322711477168eefdd92ca9484d667dc165",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-09-14",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15738",
-        "sha256": "c9af49bf951e37fd96390b08f741aedf6ea9277f4cb7d8906d8ef604af533cc5"
-      }
-    },
-    {
-      "custom_id": "tr-15",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "a89914587251c2ce29486de30163f66aeed6911603b0408cff3aa6683c5a3592",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Permanent Public Building Committee",
-        "date": "2026-08-24",
-        "body": "Permanent Public Building Committee"
-      },
-      "doc": {
-        "id": "15736",
-        "sha256": "b0be35debf4edad48a5be19bcf0a07e92c31f025ea1801e5ccc585ae1b49ccf9"
+        "sha256": "7e0054ddefe5af24e6e09bf1d8b8d3758cb52379dd910e5bf3c871732c565f30"
       }
     }
   ]
