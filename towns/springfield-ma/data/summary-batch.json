@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019uUbPNHWkubMWhpzYAQh8S",
-  "sent_at": "2026-12-09T18:02:08+00:00",
+  "id": "msgbatch_01LMGF9mwdxVobewXbCrxJMn",
+  "sent_at": "2026-12-09T18:04:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "1e38ecb353ea9956138554a0195bd154320d0548f853913c5eca992b7d4d38f5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1e38ecb353ea9956138554a0195bd154320d0548f853913c5eca992b7d4d38f5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-12-08",
-        "body": "Conservation Commission",
-        "agendas": [
-          {
-            "sha256": "ce49e6ed3620130c483a51ff8ea2bcd8fb4d7793a5af1b9becc91fefbac9a770"
-          }
-        ]
+        "body": "Conservation Commission"
       },
       "doc": {
         "id": "youtube-rGTl6e2jrAk",
-        "sha256": "5aac00e6f6b0aacd2b0c361c2b8af78c196a0a5cdd82e418dbcb35bc5abe143d",
-        "file": "youtube-rGTl6e2jrAk.txt",
-        "source_url": "https://www.youtube.com/watch?v=rGTl6e2jrAk"
+        "sha256": "5aac00e6f6b0aacd2b0c361c2b8af78c196a0a5cdd82e418dbcb35bc5abe143d"
       }
     }
   ]
