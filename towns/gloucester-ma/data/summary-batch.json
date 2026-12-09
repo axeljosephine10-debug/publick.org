@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017tDYshUbwWyPbbJcuXdVXZ",
-  "sent_at": "2026-12-09T12:19:35+00:00",
+  "id": "msgbatch_01EsoqV1ZTaXpQTk2YTSAApp",
+  "sent_at": "2026-12-09T12:28:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,29 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ef4ea959c9629ddd40305536f398c792cf20b64a6254a99fa3da5fd400a48bd5",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ef4ea959c9629ddd40305536f398c792cf20b64a6254a99fa3da5fd400a48bd5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Propuesta de estacionamiento para veteranos discapacitados y personas con discapacidad en las calles Middle, Taylor o Prospect, y una nueva intersecci\u00f3n con se\u00f1al de alto en las calles Willow y Cleveland.",
+        "summary": "Hay tres \u00f3rdenes para tomar una decisi\u00f3n. Dos agregar\u00edan estacionamiento para veteranos discapacitados y personas con discapacidad. Una agregar\u00eda una intersecci\u00f3n con se\u00f1al de alto en las calles Willow y Cleveland.",
+        "items": [
+          "Agregar Willow Street en su cruce con Cleveland Street como intersecci\u00f3n con se\u00f1al de alto",
+          "Agregar estacionamiento para veteranos discapacitados y personas con discapacidad en Middle Street, cerca de 73 Middle Street",
+          "Agregar estacionamiento para veteranos discapacitados y personas con discapacidad en Taylor Street, o en Prospect Street como alternativa"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Traffic Commission Meeting",
@@ -34,59 +48,29 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "2f3c3d17ec728f061d3c6b92d1f038a80c0c0d3881942bba8964b99eb99c606b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "SFL Corporate Communications Committee",
-        "date": "2026-12-15",
-        "body": "SFL Corporate Communications Committee"
-      },
-      "doc": {
-        "id": "20335",
-        "sha256": "892220f7b47baf71006c2de826c981761b2a459840d0a7b62cc935e7fc99907d"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "11a8419bc3c3381695483e0ffb3a5fda03e20095944dc67e472e5e844293547a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Shellfish Advisory Commission",
-        "date": "2026-12-15",
-        "body": "Shellfish Advisory Commission"
-      },
-      "doc": {
-        "id": "20348",
-        "sha256": "b5c806afd1b03f518fae593c9e76dd8f64ee63e88b0f1c9dc33116dacab4c75c"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "eefabe199eaf65c6200c1b256b0d85d2c0c2f45f071f80a47a8ea0e360b5b192",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c eefabe199eaf65c6200c1b256b0d85d2c0c2f45f071f80a47a8ea0e360b5b192",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Audiencia p\u00fablica sobre la renovaci\u00f3n de la licencia de televisi\u00f3n por cable de Comcast, y discusi\u00f3n de un per\u00edodo de negociaci\u00f3n con Comcast.",
+        "summary": "La audiencia p\u00fablica recibir\u00e1 testimonios sobre si Comcast cumple por completo con su licencia actual y sobre las necesidades futuras de cable de las cuatro comunidades. Luego, el comit\u00e9 discutir\u00e1 los comentarios y un per\u00edodo de negociaci\u00f3n para nuevos convenios de franquicia con Comcast.",
+        "items": [
+          "Audiencia p\u00fablica sobre la renovaci\u00f3n de la licencia de televisi\u00f3n por cable de Comcast",
+          "Discusi\u00f3n de los testimonios y comentarios recogidos en la audiencia p\u00fablica",
+          "Discusi\u00f3n de un per\u00edodo de negociaci\u00f3n con Comcast para cuatro convenios de franquicia de cable sucesores"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Cape Ann Regional Cable Advisory Committee",
@@ -99,38 +83,28 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "70b400230dcd416fb684bdbf1175ea496aef1df600f382349e59fa1482be15d2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Community Preservation Committee",
-        "date": "2026-12-14",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "20352",
-        "sha256": "83ee56521d3f64f3caa0093f4b75280b80d4867b64a39d9757f1ae9ed0d84116"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3597b0365fa86bf28e1b7c9cc9e35056b11d6cf7fde6432989119ad6012b38e2",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 3597b0365fa86bf28e1b7c9cc9e35056b11d6cf7fde6432989119ad6012b38e2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": "Est\u00e1 en la agenda una votaci\u00f3n sobre gastar dinero en materiales y estantes adicionales. La agenda tambi\u00e9n incluye la aprobaci\u00f3n de las actas del 29 de mayo de 2026.",
+        "items": [
+          null
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Archives Committee Meeting",
@@ -143,16 +117,35 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b699fa13134ae95c0eda2baaaac1024e9be40406aeb00c57a79b4774f7befd9a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b699fa13134ae95c0eda2baaaac1024e9be40406aeb00c57a79b4774f7befd9a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Revisiones de cumplimiento del registro de alquileres para 53 Bass Ave y 7-9 Riggs St, y una apelaci\u00f3n por multa de tabaco.",
+        "summary": "Cape Ann Investment Group LLC y Riggs Street LLC figuran por no registrar las unidades de alquiler dentro del plazo requerido. La apelaci\u00f3n se refiere a presuntas ventas de productos de tabaco saborizados por Mobile Energy North.",
+        "items": [
+          "Apelaci\u00f3n de infracci\u00f3n y multa por tabaco, Mobile Energy North",
+          null,
+          null,
+          "Informe del equipo de prevenci\u00f3n",
+          "Informe sobre enfermedades transmisibles",
+          "Subvenci\u00f3n de Excelencia en Salud P\u00fablica (PHE)",
+          "Actualizaci\u00f3n de las subdirecciones",
+          "Aprobaci\u00f3n del calendario de reuniones de la Junta de Salud para 2027"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Board of Health Meeting",
@@ -165,60 +158,31 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ba7006defa1b4c9474226bd2d966ff1a25f654d6f1a24f72ef15723c5624af08",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cape Ann Public Health Alliance PHE Advisory Board Meeting",
-        "date": "2026-12-10",
-        "body": "Cape Ann Public Health Alliance PHE Advisory Board"
-      },
-      "doc": {
-        "id": "20280-8570dd01",
-        "sha256": "8570dd01a284c6328d7c1c9852e5761a23dc6a793ee267e6839402a41ac815b2"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "08a35b0f7a1c276a6c4a2c2facdfa87295849efc4b1882334fe8930c6fc1829c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Gloucester Lyceum & SFL Board of Trustees Executive Committee",
-        "date": "2026-12-10",
-        "body": "Gloucester Lyceum & SFL Board of Trustees Executive Committee"
-      },
-      "doc": {
-        "id": "20346",
-        "sha256": "36d21534d0fd2dee9269d9b8d6ae76f683740eef1ae0116d99d053104a0714e3"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "68a37ed2bc31ea24ed74fccdb7755a7146215d997c7b14c53deefbd8c34122a4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 68a37ed2bc31ea24ed74fccdb7755a7146215d997c7b14c53deefbd8c34122a4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Actualizaciones sobre el programa de Celebraci\u00f3n y los grupos de trabajo sobre el Estado de la Salud Mundial, y una discusi\u00f3n sobre visi\u00f3n a futuro.",
+        "summary": "Primero viene un balance del evento del 12 de noviembre. M\u00e1s adelante hay actualizaciones de dos grupos de trabajo y una discusi\u00f3n sobre visi\u00f3n a futuro.",
+        "items": [
+          "Balance del evento del 12 de noviembre",
+          "Actualizaci\u00f3n del grupo de trabajo del programa de Celebraci\u00f3n",
+          "Actualizaci\u00f3n del grupo de trabajo sobre el Estado de la Salud Mundial",
+          "Discusi\u00f3n sobre visi\u00f3n a futuro"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Gloucester Lyceum Committee",
@@ -231,16 +195,29 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4f0bf053f52402ba59703ddef26026e42faf6f3366129c8d6b460302d89916c4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 4f0bf053f52402ba59703ddef26026e42faf6f3366129c8d6b460302d89916c4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Discusi\u00f3n de la Ordenanza de Desarrollo Residencial con Espacio Abierto/Cottage Cluster y un posible distrito de zonificaci\u00f3n 40R de Crecimiento Inteligente.",
+        "summary": "Contin\u00faa la discusi\u00f3n de la ordenanza, que aparece primero, seguida de la introducci\u00f3n de un posible distrito 40R. Las actas del 5 de noviembre de 2026 tambi\u00e9n se presentan para aprobaci\u00f3n.",
+        "items": [
+          "Continuaci\u00f3n de la discusi\u00f3n de la Ordenanza de Desarrollo Residencial con Espacio Abierto/Cottage Cluster",
+          "Introducci\u00f3n del posible distrito de zonificaci\u00f3n 40R de Crecimiento Inteligente"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Planning Board Subcommittee - REMOTE MEETING",
@@ -253,77 +230,16 @@
       }
     },
     {
-      "custom_id": "tr-11",
+      "custom_id": "tr-6",
       "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b69f449cb34eb350601315f5ad2c020dff8fcccfab5f47644181cd371e107cb8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-12-10",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "20334",
-        "sha256": "9c14d2cb092752aa1cacda973f82fac515bcb7fd01c5967143d8f67c74df6429"
-      }
-    },
-    {
-      "custom_id": "tr-12",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "092a7a89d8782d1127719cb5adaa2ba91eef82ff56f4b1a10ca1c84ebd768a47",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council on Aging Board Meeting",
-        "date": "2026-12-09",
-        "body": "Council on Aging Board"
-      },
-      "doc": {
-        "id": "20328",
-        "sha256": "ef08c4fa4a84d6d7e2dded7e09fd3b80d054c18e1e755aa9c17b0b404e763c1a"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9aeaad34c252716aa95272e6b0ebe8bcf263dfac8247a0cb2c85d966ec512aff",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 9aeaad34c252716aa95272e6b0ebe8bcf263dfac8247a0cb2c85d966ec512aff",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": null,
-        "items": [
-          "Reglamento interno",
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cape Ann Transportation Authority Advisory Board",
@@ -336,16 +252,31 @@
       }
     },
     {
-      "custom_id": "tr-14",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7d1d67dfcb2a18cc029e9e88214c1505f244f1e7bb7ed3c9ef9244c9d78d03eb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7d1d67dfcb2a18cc029e9e88214c1505f244f1e7bb7ed3c9ef9244c9d78d03eb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Revisi\u00f3n de 11 solicitudes de subvenci\u00f3n restantes de 2027 para determinar montos, adem\u00e1s de informes de subvenciones y proyectos futuros.",
+        "summary": "Once solicitudes de subvenci\u00f3n de 2027 quedan por revisar para determinar los montos. Tambi\u00e9n aparecen en la agenda los informes de finalizaci\u00f3n de subvenciones y m\u00e1s comunicaci\u00f3n con los beneficiarios de subvenciones de 2026 que a\u00fan no han sido pagados.",
+        "items": [
+          "M\u00e1s comunicaci\u00f3n con beneficiarios de subvenciones de 2026 que no han sido pagados",
+          "Informes de finalizaci\u00f3n de subvenciones",
+          "Revisi\u00f3n de 11 solicitudes de subvenci\u00f3n restantes de 2027 para determinar montos",
+          "Discusi\u00f3n de proyectos futuros"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Gloucester Cultural Council",
@@ -358,16 +289,41 @@
       }
     },
     {
-      "custom_id": "tr-15",
-      "type": "review",
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d8ada5c8861e85b87307dc71e6e8a6793476fbb113c221bcbb0f29412c15c7b3",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d8ada5c8861e85b87307dc71e6e8a6793476fbb113c221bcbb0f29412c15c7b3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Aprobaciones para el reemplazo del techo de GHA, trabajo de estufas y medidores en Lincoln y Poplar Parks y subvenci\u00f3n para el \u00e1rea de juegos en Willowood Gardens.",
+        "summary": "La agenda incluye aprobaciones de un contrato de manejo de plagas, una compra de 906M Cat Loaded 2017-2020 y un seguro de propiedad. Tambi\u00e9n incluye \u00f3rdenes de cambio en Lincoln y Poplar Parks y una actualizaci\u00f3n sobre proyectos de modernizaci\u00f3n.",
+        "items": [
+          "Informe de la direcci\u00f3n ejecutiva",
+          "Desembolsos mensuales rotativos de noviembre",
+          "Actualizaci\u00f3n de proyectos de modernizaci\u00f3n",
+          "Informe de puntos de referencia de desempe\u00f1o",
+          "Propuestas y adjudicaci\u00f3n de contrato para servicios integrados de manejo de plagas",
+          "Orden de cambio de cr\u00e9dito #9, Proyecto EOHLC 107137, TASCO Construction, Inc.",
+          "Cancelaci\u00f3n de cuentas desocupadas",
+          "Orden de cambio #2, Proyecto EOHLC 107139, CDS Contracting Services, Inc., reemplazo de medidor maestro y de estufas en Lincoln y Poplar Parks",
+          "Aceptaci\u00f3n del premio del Fondo de Prevenci\u00f3n de P\u00e9rdidas 2026 de HAI Group para equipo de \u00e1rea de juegos en Willowood Gardens",
+          "Cotizaciones y adjudicaci\u00f3n de contrato para compra y entrega de 906M Cat Loaded 2017-2020",
+          "Revisi\u00f3n de gesti\u00f3n del desempe\u00f1o de EOHLC, a\u00f1o fiscal 2026",
+          "Certificado de finalizaci\u00f3n sustancial y final del reemplazo del techo de GHA",
+          "Orden de cambio #3, Proyecto EOHLC 107139, reemplazo de medidor maestro y de estufas en Lincoln y Poplar Parks",
+          "Seguro de propiedad para vivienda p\u00fablica con ayuda estatal"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Gloucester Housing Authority",
@@ -380,16 +336,33 @@
       }
     },
     {
-      "custom_id": "tr-16",
-      "type": "review",
+      "custom_id": "tr-9",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "90177cc00bc23a2f056979d22474e75e0cb7f1b26aae4c25a6462fe5cb333c58",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 90177cc00bc23a2f056979d22474e75e0cb7f1b26aae4c25a6462fe5cb333c58",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Actualizaci\u00f3n del presupuesto del a\u00f1o fiscal 2027, calendario del presupuesto del a\u00f1o fiscal 2028 y transferencias presupuestarias, adem\u00e1s de tarifas para suplentes y patrulla de autobuses.",
+        "summary": "Tres de los puntos son seguimientos de temas anteriores. Los dem\u00e1s puntos tratan sobre el presupuesto, incluida la actualizaci\u00f3n del presupuesto del a\u00f1o fiscal 2027 y las transferencias presupuestarias.",
+        "items": [
+          null,
+          "Tarifas para suplentes, seguimiento",
+          "Patrulla de autobuses, seguimiento",
+          "Actualizaci\u00f3n del presupuesto del a\u00f1o fiscal 2027",
+          "Calendario del presupuesto del a\u00f1o fiscal 2028, seguimiento",
+          "Transferencias presupuestarias"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Gloucester Public Schools B&F Subcommittee",
@@ -402,16 +375,33 @@
       }
     },
     {
-      "custom_id": "tr-17",
-      "type": "review",
+      "custom_id": "tr-10",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "27446f713d785e74e2137d58d93b9b259aa77273746de232f14ab3111e950a77",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 27446f713d785e74e2137d58d93b9b259aa77273746de232f14ab3111e950a77",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Actualizaciones del presupuesto de los a\u00f1os fiscales 2027 y 2028, adem\u00e1s de seguimiento de tarifas para suplentes y patrullaje de autobuses.",
+        "summary": "La direcci\u00f3n financiera principal presentar\u00e1 un informe. La agenda tambi\u00e9n incluye transferencias presupuestarias, y varios puntos est\u00e1n marcados como seguimiento.",
+        "items": [
+          "Informe de la direcci\u00f3n financiera principal",
+          "Tarifas para suplentes, seguimiento",
+          "Patrullaje de autobuses, seguimiento",
+          "Actualizaci\u00f3n del presupuesto del a\u00f1o fiscal 2027",
+          "Calendario del presupuesto del a\u00f1o fiscal 2028, seguimiento",
+          "Transferencias presupuestarias"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "School Committee Building & Finance Subcommittee",
@@ -424,16 +414,28 @@
       }
     },
     {
-      "custom_id": "tr-18",
-      "type": "review",
+      "custom_id": "tr-11",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fc34dd5abfe6e31db99688c5cc479b4dcc9430bb7358abad7bd5946c9c29ffaf",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c fc34dd5abfe6e31db99688c5cc479b4dcc9430bb7358abad7bd5946c9c29ffaf",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Sesi\u00f3n ejecutiva sobre reducciones de impuestos (abatement), exenciones y solicitudes de terrenos del cap\u00edtulo.",
+        "summary": "Primero habr\u00e1 una votaci\u00f3n para pasar a sesi\u00f3n ejecutiva. All\u00ed, la reuni\u00f3n aprobar\u00e1 las actas de sesiones ejecutivas anteriores y discutir\u00e1 reducciones de impuestos, exenciones y solicitudes de terrenos del cap\u00edtulo.",
+        "items": [
+          "Votaci\u00f3n para pasar a sesi\u00f3n ejecutiva para aprobar actas y discutir reducciones de impuestos, exenciones y solicitudes de terrenos del cap\u00edtulo"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Board of Assessors",
@@ -446,20 +448,16 @@
       }
     },
     {
-      "custom_id": "tr-19",
-      "type": "translation",
+      "custom_id": "tr-12",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b82f78bb3e2b10616c86cc98cc54c11e55212f41eef1b805106b3626d8c228bb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c b82f78bb3e2b10616c86cc98cc54c11e55212f41eef1b805106b3626d8c228bb",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -472,16 +470,34 @@
       }
     },
     {
-      "custom_id": "tr-20",
-      "type": "review",
+      "custom_id": "tr-13",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e9047c688e9a550354deed221f37e9dec415adb4b78882d495cc03e618d14e3d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e9047c688e9a550354deed221f37e9dec415adb4b78882d495cc03e618d14e3d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Presentaci\u00f3n sobre una instalaci\u00f3n de almacenamiento en 58 Great Republic Drive, adem\u00e1s de actualizaciones sobre Jodrey State Fish Pier y Cape Ann Industrial Park.",
+        "summary": "Tristan Cottarel de Bahlmann Group har\u00e1 la presentaci\u00f3n. Otras actualizaciones tratan sobre Jodrey State Fish Pier, el Subcomit\u00e9 de Capacitaci\u00f3n de la Fuerza Laboral y el sitio web de la Corporaci\u00f3n de Desarrollo Econ\u00f3mico e Industrial.",
+        "items": [
+          "Estado de la lista de contactos actualizada de Cape Ann Industrial Park",
+          "Presentaci\u00f3n de Tristan Cottarel, de Bahlmann Group, sobre una instalaci\u00f3n de almacenamiento en 58 Great Republic Drive",
+          "Actualizaci\u00f3n sobre las actividades de MassDevelopment en Jodrey State Fish Pier",
+          "Seguimiento del proceso I4C2 relacionado con Jodrey State Fish Pier",
+          "Informe del Subcomit\u00e9 de Capacitaci\u00f3n de la Fuerza Laboral",
+          "Actualizaciones del sitio web de la Corporaci\u00f3n de Desarrollo Econ\u00f3mico e Industrial",
+          "Actualizaci\u00f3n de las finanzas"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "EDIC Board Meeting",
@@ -494,38 +510,42 @@
       }
     },
     {
-      "custom_id": "tr-21",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "41cd3dc44efb6a2bb10866896942b62551954397c7eadb194eae7c5de741838a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "20336",
-        "sha256": "e258acb09a713ef40fb186e4e41f0a1667c430477c48334f51d508c9a1f764c0"
-      }
-    },
-    {
-      "custom_id": "tr-22",
-      "type": "review",
+      "custom_id": "tr-14",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "53f73c362108bb8e0a753aa039ab5fc300cbb1dada25af8fd0de46326b9aa06a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 53f73c362108bb8e0a753aa039ab5fc300cbb1dada25af8fd0de46326b9aa06a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Audiencia p\u00fablica sobre una nueva licencia de vinos y bebidas de malta para Mehfil en 226 Washington St., adem\u00e1s de renovaciones de licencias de alcohol y entretenimiento.",
+        "summary": "El punto principal es una audiencia p\u00fablica sobre la licencia propuesta de vinos y bebidas de malta para Mehfil en 226 Washington St. La mayor\u00eda de los dem\u00e1s puntos son renovaciones de licencias de alcohol, entretenimiento y m\u00e1quinas recreativas. Tambi\u00e9n figura una discusi\u00f3n sobre el requisito del esc\u00e1ner de identificaci\u00f3n, con vigencia desde el 1 de julio de 2027.",
+        "items": [
+          "Audiencia p\u00fablica sobre una nueva licencia anual de la Secci\u00f3n 12 para vinos y bebidas de malta para Gloucester Restaurant Group, que opera como Mehfil, en 226 Washington St.",
+          "Extender el servicio de alcohol el jueves 31 de diciembre de 2026, para Short and Main (36 Main St.) y Drift Caf\u00e9 (3 Main St.)",
+          null,
+          "Licencia de vinos y malta convertida en licencia para todo tipo de bebidas alcoh\u00f3licas, renovaci\u00f3n para 272 Main LLC (272 Main St.)",
+          "Renovaci\u00f3n de licencia de vinos, bebidas de malta y cordiales y licores para Salted Cod Arthouse LLC (53 Rocky Neck Ave.)",
+          "Renovaci\u00f3n de licencia de vinos y bebidas de malta para Maria's LLC, que opera como Marias Restaurant (35 Pearl St.)",
+          "Renovaci\u00f3n de licencia de hotel o posada para todo tipo de bebidas alcoh\u00f3licas para Beauport Hospitality LLC (55 Commercial St.)",
+          "Renovaci\u00f3n de licencia de tienda de licores para vinos y bebidas de malta para AS Partners 786 Enterprise Inc., que opera como Richdale (120 East Main St.)",
+          "Renovaci\u00f3n de licencias de club de veteranos para todo tipo de bebidas alcoh\u00f3licas para VFW Post 1624 y Elks Lodge 892",
+          "Renovaci\u00f3n de licencias de club para todo tipo de bebidas alcoh\u00f3licas para Gloucester Fraternity Club y Saint Peters Club",
+          "Renovaci\u00f3n de licencias de restaurante para todo tipo de bebidas alcoh\u00f3licas para 8 negocios",
+          "Renovaci\u00f3n de licencias de entretenimiento para 13 negocios",
+          "Renovaci\u00f3n de licencias de entretenimiento los domingos para 11 negocios",
+          "Renovaci\u00f3n de licencias de m\u00e1quinas recreativas autom\u00e1ticas para 6 negocios",
+          "Discusi\u00f3n del requisito de esc\u00e1ner de identificaci\u00f3n para los titulares de licencias, con vigencia desde el 1 de julio de 2027"
+        ],
+        "short_headline": "Audiencia p\u00fablica sobre Mehfil, 226 Washington St."
       },
       "meeting": {
         "title": "Licensing Board Meeting",
@@ -538,38 +558,33 @@
       }
     },
     {
-      "custom_id": "tr-23",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "97eb6a9eddd2acf703976dadd00ddfc6d48235b0a4aa32ec8a65f6ffc514b0cb",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Budget & Finance Meeting",
-        "date": "2026-12-03",
-        "body": "City Council Budget & Finance Committee"
-      },
-      "doc": {
-        "id": "20354",
-        "sha256": "25cd59614eb6c23f0fafd8c29337f76cacd9027e73c55e6aaf217c5ebb86e598"
-      }
-    },
-    {
-      "custom_id": "tr-24",
-      "type": "review",
+      "custom_id": "tr-15",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "23290511ddcbc874bdaccf489124d3d191ad88477a0111fe303899bc939b73ce",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 23290511ddcbc874bdaccf489124d3d191ad88477a0111fe303899bc939b73ce",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se recomend\u00f3 confirmar que los cambios en el muelle de carga y el generador de Gloucester Crossing no son sustanciales; se aplazaron los cambios de zonificaci\u00f3n multifamiliar.",
+        "summary": null,
+        "decisions": [
+          "Se recomend\u00f3 que el Concejo Municipal confirme que los cambios de Gloucester Crossing no son sustanciales, 3-0.",
+          "Se aplaz\u00f3 la enmienda de la Secci\u00f3n 3.2.2 sobre los requisitos dimensionales multifamiliares hasta el 20 de enero de 2027."
+        ],
+        "short_headline": "Muelle de carga y generador de Gloucester Crossing",
+        "decision_titles": [
+          "Cambios en el muelle de carga y el generador de Gloucester Crossing",
+          null
+        ]
       },
       "meeting": {
         "title": "Planning & Development Meeting",
@@ -579,28 +594,6 @@
       "doc": {
         "id": "20351",
         "sha256": "89312c439ebdff96c8897606c8f2b03a3cf0e15b94e6fd6e378dd313dc3b9f86"
-      }
-    },
-    {
-      "custom_id": "tr-25",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "6c52bffa01c01c5483fdab9d146cd3180846fedc41cef0938f089399b01a653f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cemeteries Advisory Committee",
-        "date": "2026-10-20",
-        "body": "Cemeteries Advisory Committee"
-      },
-      "doc": {
-        "id": "20355",
-        "sha256": "8f98eaf5bc93bf4c1433505da9aa0a572c11aa6010f8783f70edd934ded9cf1f"
       }
     }
   ]
