@@ -1,8 +1,8 @@
 {
   "headline": "Aprobar el calendario de reuniones de 2027 y los informes de gastos de octubre; informes de comités y del personal.",
-  "summary": "Una sola votación de consentimiento cubre las actas del 2 de noviembre, los informes de gastos de octubre y el calendario de reuniones de 2027. Los informes de comités, del personal y de la presidencia también están en la agenda.",
+  "summary": "Una sola votación de la agenda de consentimiento (consent agenda) cubre las actas del 2 de noviembre, los informes de gastos de octubre y el calendario de reuniones de 2027. Los informes de comités, del personal y de la presidencia también están en la agenda.",
   "items": [
-    "Aprobar el calendario regular de reuniones de 2027 de la Comisión de Desarrollo Económico",
+    "Aprobar el calendario regular de reuniones de 2027 de la EDC",
     "Aprobar los informes mensuales de gastos de octubre de 2026",
     "Informes de comités, del personal y de la presidencia"
   ],
@@ -12,12 +12,12 @@
   "source_sha256": "4cb42c6518792136ea9c9800ac2ddc28f05bfcb41d6e4392037eed8586e94a9f",
   "source_hash": "65bca2f5483c66c596955e9ac80f9196a48b0187fc198289f8496a7cfe3383c4",
   "check": "ok",
-  "review": "summary: The term 'consent' (consent agenda) is rendered as 'votación de consentimiento'. The 'consent agenda' term was not given as 'agenda de consentimiento (consent agenda)'. The English says 'single consent vote', so the translation loses the consent agenda term and the required parenthetical English on first use.; items 1: 'EDC' was expanded to 'Comisión de Desarrollo Económico', but the English doesn't say what EDC stands for (it could be Economic Development Corporation/Council/Commission). This adds a specific name not in the English.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-08T18:49:59-05:00",
+  "generated_at": "2026-12-08T19:00:58-05:00",
   "reviewed": [
     "b47c4e13cf560f3e",
     "b4cf2daadef70d78",
