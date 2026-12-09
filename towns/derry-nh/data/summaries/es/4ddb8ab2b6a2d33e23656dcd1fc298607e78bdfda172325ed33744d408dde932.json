@@ -48,12 +48,12 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"the town engineer\" is translated as \"la persona a cargo de ingeniería de la ciudad\". This changes \"town\" to \"ciudad\" and invents an office, so it is a mistranslation. It should say something like \"el ingeniero\" without gender: \"la ingeniería del pueblo/municipio\".; short_headline: \"Conditional approval\" is left out. The translation reads \"Subdivisión condicional\", which drops the approval and could suggest the subdivision itself is conditional rather than approved with conditions.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-09T07:10:44-05:00",
+  "generated_at": "2026-12-09T07:16:57-05:00",
   "reviewed": [
     "017d8ff9f91bbcdb",
     "1fc394429c831608",
