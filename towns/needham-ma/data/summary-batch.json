@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TiDy56EnsX5271M4XHBDqV",
-  "sent_at": "2026-12-08T23:57:25+00:00",
+  "id": "msgbatch_01Y7dLnrWnXmxXNoSZhYC1BP",
+  "sent_at": "2026-12-09T12:19:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f0efeb1e860952e737ffe8f0b6208a644fcaf7d3a9fc63940b9711f2ae69893b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c f0efeb1e860952e737ffe8f0b6208a644fcaf7d3a9fc63940b9711f2ae69893b",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "COMMUNITY PRESERVATION COMMITTEE - Hybrid",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "efbcee9d067345bd645e204cdbca19262d2fff128911e8a2bc2836461fc4fd39",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c efbcee9d067345bd645e204cdbca19262d2fff128911e8a2bc2836461fc4fd39",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee and Finance Committee FY28 Budget Workshop",
@@ -90,19 +82,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8fe0e2e705549254a02e9a187ab9f60006cf64dac8500c58008a189e7073fa0a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8fe0e2e705549254a02e9a187ab9f60006cf64dac8500c58008a189e7073fa0a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council of Economic Advisors",
@@ -116,19 +104,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6250d000ffd06355ed53257835773ac907c23601e9cdf50037f39836769b7b94",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 6250d000ffd06355ed53257835773ac907c23601e9cdf50037f39836769b7b94",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Newman School Council Advisory Agenda",
@@ -142,19 +126,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7f3a7d2bc36e779fdb5dd00244ba3548fa5b11d2dd2979e487f0081cf846b764",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 7f3a7d2bc36e779fdb5dd00244ba3548fa5b11d2dd2979e487f0081cf846b764",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Needham Community Revitalization Trust Fund Committee",
@@ -194,19 +174,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4c6dcca99c1f4dd314332ccfbea396757c9689d9f9c5013f8a762a073023f8cc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 4c6dcca99c1f4dd314332ccfbea396757c9689d9f9c5013f8a762a073023f8cc",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
@@ -220,19 +196,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5449ba817197073f9e4e2822bde02fc3bca34e1f1252ed403773ecd5b841dd5e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 5449ba817197073f9e4e2822bde02fc3bca34e1f1252ed403773ecd5b841dd5e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board & Zoning Board of Appeals Appointment Subcommittee (zoom)",
@@ -246,19 +218,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "37998cab956ac543d38bbd91bf2a6a7e6c1891f064aef30fa2e86021cc5a5349",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 37998cab956ac543d38bbd91bf2a6a7e6c1891f064aef30fa2e86021cc5a5349",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Technology Advisory Board Posting and Agenda - Hybrid",
@@ -272,19 +240,15 @@
     },
     {
       "custom_id": "tr-10",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f4565372838ca5d5ca00b83c6f4f9e9fed84963195e2d7b53b73163092b4074a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c f4565372838ca5d5ca00b83c6f4f9e9fed84963195e2d7b53b73163092b4074a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit -ZOOM",
@@ -298,19 +262,15 @@
     },
     {
       "custom_id": "tr-11",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5d70e1e9d85b063d911ed4ef0c4da1e92b38a9f1631ae3c6d58760757446600a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 5d70e1e9d85b063d911ed4ef0c4da1e92b38a9f1631ae3c6d58760757446600a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee - Meeting Agenda (Hybrid)",
@@ -324,19 +284,15 @@
     },
     {
       "custom_id": "tr-12",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "157be65c0b1c89c3bbafb1e3e6ed7026b77176004fd215c94d7dd0f8a9cbe251",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 157be65c0b1c89c3bbafb1e3e6ed7026b77176004fd215c94d7dd0f8a9cbe251",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Transportation Safety Committee",
@@ -350,19 +306,15 @@
     },
     {
       "custom_id": "tr-13",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d8abe16877b3f35aecf328aa36c6e62814c2334c186459f21e6511a39fee84e5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d8abe16877b3f35aecf328aa36c6e62814c2334c186459f21e6511a39fee84e5",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Trustees of Memorial Park",
@@ -376,19 +328,15 @@
     },
     {
       "custom_id": "tr-14",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "28d5f2b10fe66cf7ca7a835b5d5ed12beeaf3cc4e705eba20e523cf9204767bc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 28d5f2b10fe66cf7ca7a835b5d5ed12beeaf3cc4e705eba20e523cf9204767bc",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
@@ -402,19 +350,15 @@
     },
     {
       "custom_id": "tr-15",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "98d02ce700a05a1352ceb4ccdfb2d7b7e6a089058c3d182d69a1e79c6557eb2c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 98d02ce700a05a1352ceb4ccdfb2d7b7e6a089058c3d182d69a1e79c6557eb2c",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Library Trustees - Hybrid",
@@ -428,19 +372,15 @@
     },
     {
       "custom_id": "tr-16",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8fa8a9b213f6a58212a90a34a1434b6713f64817ad8c8dffec155168e3083d03",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8fa8a9b213f6a58212a90a34a1434b6713f64817ad8c8dffec155168e3083d03",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Minuteman School Committee - Regular Meeting -zoom Only",
@@ -454,19 +394,15 @@
     },
     {
       "custom_id": "tr-17",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "266e15c50206f9d46230df3de12283fb4655c5baf4fd3be0ff1363af7b50a5d4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 266e15c50206f9d46230df3de12283fb4655c5baf4fd3be0ff1363af7b50a5d4",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
@@ -480,19 +416,15 @@
     },
     {
       "custom_id": "tr-18",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6abbc617dd4f83829b18bcbd686a10f3fc94de6e4b9b891b65fd60b55dccc050",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 6abbc617dd4f83829b18bcbd686a10f3fc94de6e4b9b891b65fd60b55dccc050",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board - Regular Meeting (hybrid)",
@@ -506,19 +438,15 @@
     },
     {
       "custom_id": "tr-19",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "81d359b7c0f02c30c84368734b5c30e417493ef9f2d566aa1a7adc71daa53b8c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 81d359b7c0f02c30c84368734b5c30e417493ef9f2d566aa1a7adc71daa53b8c",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee - Hybrid",
@@ -558,19 +486,15 @@
     },
     {
       "custom_id": "tr-21",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "892d626527b5653652d65d743da782411ee9191adbcc5ee121f629c5eaaaa6d0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 892d626527b5653652d65d743da782411ee9191adbcc5ee121f629c5eaaaa6d0",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -584,19 +508,15 @@
     },
     {
       "custom_id": "tr-22",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "27c844d8ece2ab6ae82f88460f57e59f7a3aaf2e994b5fb6bcc844c05f0eba51",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 27c844d8ece2ab6ae82f88460f57e59f7a3aaf2e994b5fb6bcc844c05f0eba51",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -610,19 +530,15 @@
     },
     {
       "custom_id": "tr-23",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "403cf7b7da67621f70fb5015fda4de9faf2148805634b447aa29a6a15e95a4fc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 403cf7b7da67621f70fb5015fda4de9faf2148805634b447aa29a6a15e95a4fc",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -636,19 +552,15 @@
     },
     {
       "custom_id": "tr-24",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e2ddde8c5c0f10832ff4a80f7efc6a4ff5fb4e9acf0b520d76a14761b8710721",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e2ddde8c5c0f10832ff4a80f7efc6a4ff5fb4e9acf0b520d76a14761b8710721",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -662,19 +574,15 @@
     },
     {
       "custom_id": "tr-25",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bb5286cd7d0f81c5e95b04a18d6c1ec8ddff20c4427ec2a89875082933cad138",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c bb5286cd7d0f81c5e95b04a18d6c1ec8ddff20c4427ec2a89875082933cad138",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -688,19 +596,15 @@
     },
     {
       "custom_id": "tr-26",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "456205a9357e9c9dd510df91813ae3465be7dc496e83fcb2e96d8080bfcd2106",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 456205a9357e9c9dd510df91813ae3465be7dc496e83fcb2e96d8080bfcd2106",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -714,19 +618,15 @@
     },
     {
       "custom_id": "tr-27",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e2be86f3cca1be601ad07f9701c31e447c8d03867e515396b8daecc728433374",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e2be86f3cca1be601ad07f9701c31e447c8d03867e515396b8daecc728433374",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging",
@@ -740,19 +640,15 @@
     },
     {
       "custom_id": "tr-28",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7377b24a0e0d33a82d6f84d5195c1748b8026b71e6d9b63b477f5d79d7dca1d3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 7377b24a0e0d33a82d6f84d5195c1748b8026b71e6d9b63b477f5d79d7dca1d3",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -766,19 +662,15 @@
     },
     {
       "custom_id": "tr-29",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "69804054a469e3f40121bf8769373c0e0d1432b7bdb0cb8eed22485bc90193bc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 69804054a469e3f40121bf8769373c0e0d1432b7bdb0cb8eed22485bc90193bc",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -792,19 +684,15 @@
     },
     {
       "custom_id": "tr-30",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0d1d1edb2148b84a5237fcca58ae5ffa81d84af0c05468ff29aa7ae2a7c8a7cd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 0d1d1edb2148b84a5237fcca58ae5ffa81d84af0c05468ff29aa7ae2a7c8a7cd",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -818,19 +706,15 @@
     },
     {
       "custom_id": "tr-31",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ba0db32735da9abc949fa73fa2fd27322711477168eefdd92ca9484d667dc165",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ba0db32735da9abc949fa73fa2fd27322711477168eefdd92ca9484d667dc165",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -844,19 +728,15 @@
     },
     {
       "custom_id": "tr-32",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a89914587251c2ce29486de30163f66aeed6911603b0408cff3aa6683c5a3592",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c a89914587251c2ce29486de30163f66aeed6911603b0408cff3aa6683c5a3592",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",
@@ -870,19 +750,15 @@
     },
     {
       "custom_id": "tr-33",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "392e40c72f9738a99fe1741c908347ce2dcf1ffe2ed491fcd9d9c09ad19779fa",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 392e40c72f9738a99fe1741c908347ce2dcf1ffe2ed491fcd9d9c09ad19779fa",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Permanent Public Building Committee",

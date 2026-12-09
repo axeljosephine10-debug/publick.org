@@ -1,31 +1,37 @@
 {
-  "headline": "Solicitudes sobre exceso de velocidad en Wellesley Ave cerca de Elliot School, un letrero de alto en Stratford Rd y un cruce peatonal cerca de 300 Chestnut St.",
-  "summary": "La agenda también incluye un informe sobre el estado de los cambios pendientes en la reglamentación y la prohibición temporal de estacionar en Manning St, además de solicitudes de cuenta de gastos y de fondos. Cada solicitante puede presentar durante hasta 15 minutos, y en la mayoría de los casos la decisión queda para la próxima reunión.",
+  "headline": "Solicitudes de residentes para un cruce peatonal cerca de 300 Chestnut St, una señal de alto en Stratford Rd y exceso de velocidad en Wellesley Ave.",
+  "summary": "Cada solicitante tiene hasta 15 minutos para presentar, y el comité generalmente pide más información antes de decidir en una reunión posterior. La agenda también incluye un informe de situación sobre cambios pendientes en la reglamentación y la prohibición temporal de estacionar en Manning St, además de solicitudes de cuenta de gastos y de fondos.",
   "items": [
-    "Asuntos anteriores: informe sobre el estado de los cambios pendientes en la reglamentación y la prohibición temporal de estacionar en Manning St",
-    "Exceso de velocidad en Wellesley Ave cerca de Elliot School (Kraig Williams)",
-    "Letrero de alto en Stratford Rd en Country Way (Stanley Keller)",
-    "Cruce peatonal cerca de 300 Chestnut St (Zac Cragan)",
-    "Solicitudes de cuenta de gastos y de fondos del Comité de Seguridad en el Transporte",
-    "Asuntos no previstos por la presidencia dentro de 48 horas"
+    "Informe de situación sobre cambios pendientes en la reglamentación y prohibición temporal de estacionar en Manning St",
+    "Solicitud de Kraig Williams sobre exceso de velocidad en Wellesley Ave cerca de Elliot School",
+    "Solicitud de Stanley Keller para una señal de alto en Stratford Rd en Country Way",
+    "Solicitud de Zac Cragan para un cruce peatonal cerca de 300 Chestnut St",
+    "Solicitudes de cuenta de gastos y de fondos",
+    "Asuntos no previstos por la presidencia dentro de las 48 horas"
   ],
+  "short_headline": "Cruce peatonal cerca de 300 Chestnut St",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "c08bb006a1c19b93e2b3aaac8faa8c040ef20193d0048fb36bcc517bb04de2e4",
-  "source_hash": "d592ee5984818a378a37de9de403bc05675110bb9dd2b0632989f89edaa6e48a",
+  "source_hash": "157be65c0b1c89c3bbafb1e3e6ed7026b77176004fd215c94d7dd0f8a9cbe251",
+  "source_entries": {
+    "headline": "052ad5fdda551b7e",
+    "summary": "be7ef8d04983f96d",
+    "items": [
+      "0d83e0cfcb204034",
+      "2daf4cce4a7b8f01",
+      "61315f8b34836f20",
+      "0104744a6ceb6748",
+      "b04fae6864d32e65",
+      "8e02c80d99f98694"
+    ],
+    "short_headline": "26b053e9dd595ddc"
+  },
   "check": "ok",
-  "review": "headline: 'Stop sign' is a traffic sign, so it should be 'señal de alto', not 'letrero de alto'. The glossary's 'letrero' is for signs on buildings or roads such as business signs, while a 'señal' is a traffic sign.; items 3: 'Stop sign' is a traffic sign and should be 'señal de alto', not 'letrero de alto'. The glossary reserves 'letrero' for business signs and the like, and a 'señal' is a traffic sign.",
+  "review": "not reviewed: waiting for its review in the next batch",
   "attempts": 1,
   "model": "claude-haiku-5-5",
-  "prompt_version": 7,
+  "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-08T18:47:54-05:00",
-  "reviewed": [
-    "0cb18caf85e63aa3",
-    "0faa0fc84912d217",
-    "3315ccf4707009a2",
-    "a4e89571bb55a019",
-    "d3004f68cecd8125",
-    "e01830cca0085070"
-  ]
+  "generated_at": "2026-12-09T07:19:08-05:00"
 }
