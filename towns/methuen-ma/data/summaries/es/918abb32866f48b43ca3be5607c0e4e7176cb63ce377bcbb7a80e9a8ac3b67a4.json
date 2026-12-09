@@ -8,18 +8,30 @@
     "Permiso especial para una jaula de bateo en 89 Swan St, con estacionamiento fuera de la calle al otro lado de la calle",
     "Variación para una ampliación de 12 por 15.9 pies, 82 Butternut Ln"
   ],
-  "short_headline": "Zonificación: 11 Tobey Ave y 89 Swan St",
+  "short_headline": "Solicitudes de zonificación, 11 Tobey Ave",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "918abb32866f48b43ca3be5607c0e4e7176cb63ce377bcbb7a80e9a8ac3b67a4",
   "source_hash": "4075ba28464aef75587d2382c2033865fc4a800e61b7a3f84df11d3e0661faac",
-  "check": "ok",
-  "review": "short_headline: The translation drops the word 'requests'. 'Zonificación: 11 Tobey Ave y 89 Swan St' doesn't say these are requests, so it could be read as a decision or a general topic.",
-  "attempts": 1,
+  "source_entries": {
+    "headline": "ddd69b7d3542971c",
+    "summary": "84c8bcb34ae23777",
+    "items": [
+      "a8caaee50f48410d",
+      "71a5fe8492976a0d",
+      "4396800b1b55f5fe",
+      "7cddc67c9866895d",
+      "e1650cbc5789cd53"
+    ],
+    "short_headline": "011bf4cc11b3c22c"
+  },
+  "check": "short_headline: St not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:12:35-05:00",
+  "generated_at": "2026-12-09T07:21:18-05:00",
   "reviewed": [
     "20dee44f69898916",
     "3b7d8098bc6886aa",
