@@ -17,25 +17,25 @@
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 9.7
+      "seconds": 10.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 43.0
+      "seconds": 41.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 8.4
+      "seconds": 3.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.5
     }
   ],
   "update": {
@@ -634,5 +634,8 @@
   "platforms": {},
   "problems_since": {
     "platform:legistar|network_block": "2026-12-08T23:59:15+00:00"
-  }
+  },
+  "published_at": "2026-12-09T12:29:07+00:00",
+  "published_seconds": 78.1,
+  "published_engine": "v1.126.0"
 }

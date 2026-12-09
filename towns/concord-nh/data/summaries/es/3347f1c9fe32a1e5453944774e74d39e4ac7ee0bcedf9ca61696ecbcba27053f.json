@@ -28,10 +28,16 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"gerente municipal\" for \"City Manager\" is acceptable, but the English says \"a new City Manager is in place\" (a person in the role), and the translation says \"la ciudad tenga un nuevo gerente municipal\". \"gerente\" is gender-neutral, but \"nuevo\" is masculine and gives a gender.; summary: \"un nuevo gerente municipal\" uses masculine \"nuevo\", which gives a gender for the unspecified City Manager. It should use a neutral wording such as \"hasta que se nombre a alguien para la gerencia municipal\".; decisions 2: \"un nuevo gerente municipal\" uses masculine \"nuevo\", which gives a gender for the unspecified City Manager.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-09T07:18:27-05:00"
+  "generated_at": "2026-12-09T07:27:50-05:00",
+  "reviewed": [
+    "1af161ea8f5f13d6",
+    "3cc49e556f80e1f3",
+    "61c81a13c01df734",
+    "ad81b22ebcf80c9e"
+  ]
 }

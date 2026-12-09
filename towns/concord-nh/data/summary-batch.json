@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PDbgo2rHg3QVvDH2cD6ycS",
-  "sent_at": "2026-12-09T12:18:46+00:00",
+  "id": "msgbatch_011WKoKzgekAiiJgKPwCqX7C",
+  "sent_at": "2026-12-09T12:28:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,28 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ecbaaa4619bd1391f15478aaee89eac9011eefc1012dd28d4cae71b926d4887f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Architectural Design Review Committee",
-        "date": "2027-01-05",
-        "body": "Architectural Design Review Committee"
-      },
-      "doc": {
-        "id": "9470",
-        "sha256": "03d6a38fb41d2b3e5033df7d9119d203ed2628d8eb73c387db5ccede67bc4650"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1d59380e291cc110ccb8d9a66e974c17af880c82d0df9b345240cb078af13c58",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 1d59380e291cc110ccb8d9a66e974c17af880c82d0df9b345240cb078af13c58",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Tarifas del a\u00f1o fiscal 2028 y un proyecto de refrigeraci\u00f3n.",
+        "summary": "La agenda incluye dos puntos. No da detalles sobre ninguno de los dos.",
+        "items": [
+          "Tarifas del a\u00f1o fiscal 2028",
+          "Proyecto de refrigeraci\u00f3n"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Everett Arena Advisory Committee Meeting",
@@ -55,38 +46,34 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1c82b6f0f488fe63a577cc879618b7efddda582dbb918e39322d37b17498c9c1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Golf Course Advisory Committee Meeting",
-        "date": "2026-12-10",
-        "body": "Golf Course Advisory Committee"
-      },
-      "doc": {
-        "id": "9791",
-        "sha256": "d31afd6bcccf3cf5dc62c31e95c3a7a7c9a5cb9c5c6884de6fc82b8a50e0900b"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9d971ca4af580a9fb7ffdd0998bbb8429ab0a812ae21a3ad6a466020ea126f7d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 9d971ca4af580a9fb7ffdd0998bbb8429ab0a812ae21a3ad6a466020ea126f7d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Planes de la Junta de Planificaci\u00f3n para CUP-270 y CUP-282 en Loudon Rd, y mitigaci\u00f3n de WEFT junto a 74 Currier Rd.",
+        "summary": "Se enumeran los an\u00e1lisis de drenaje, los juegos de planos y los archivos complementarios para CUP-270 y CUP-282 en Loudon Rd. Otros puntos incluyen la mitigaci\u00f3n de WEFT junto a 74 Currier Rd y volver a nombrar a Philippe para un mandato de un a\u00f1o.",
+        "items": [
+          "Fechas de reuniones de 2027",
+          "Volver a nombrar a Philippe para un mandato de un a\u00f1o",
+          "An\u00e1lisis de drenaje, juego de planos y materiales complementarios de la Junta de Planificaci\u00f3n para CUP-282 en Loudon Rd",
+          "An\u00e1lisis de drenaje, juego de planos y materiales complementarios de la Junta de Planificaci\u00f3n para CUP-270 en Loudon Rd",
+          "Parte de la mitigaci\u00f3n de WEFT junto a 74 Currier Rd",
+          "Informe de avance sobre Richards Forest Trail, West End Farm Trail y el seguimiento del sendero de servidumbre de 16 pies",
+          "Sesi\u00f3n no p\u00fablica bajo los Estatutos Revisados Anotados (RSA) 91-A:3 II (d)"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Conservation Commission",
@@ -99,82 +86,29 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "cacdf92c6dc110ccb88a5e2d837ba0a777402aea42ef2a8d0b2b541486eb4415",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission - Trails Subcommittee",
-        "date": "2026-12-09",
-        "body": "Conservation Commission Trails Subcommittee"
-      },
-      "doc": {
-        "id": "9779",
-        "sha256": "14cc4674387a5d023682439aa05915a04f0a28cec6dbfdbd95ef8a954870f0f8"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "38317b9433b407d70eb94ea7f0153cf0e0d9e05c77d37749ff97882eaf7ca19c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "TPAC - Public Transportation Subcommittee Meeting",
-        "date": "2026-12-09",
-        "body": "TPAC Public Transportation Subcommittee"
-      },
-      "doc": {
-        "id": "9795",
-        "sha256": "d07ec43d90bd6794962ba8c82bb8d951c5cf0ede3b2117370d56361b7c2dc90a"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0841842773e2c4f800454790d834e7c1e78594dfd213e63e92d1dcff5ed124af",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Master Plan Subcommittee Meeting",
-        "date": "2026-12-08",
-        "body": "Master Plan Subcommittee"
-      },
-      "doc": {
-        "id": "9785",
-        "sha256": "f01bb753cfdf8648d62f2f8762cf1c6afdaa4f53b6f7c0a719e91e8cc06d2cc8"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "cf2c945341ae17de0a1f7a64c222bb53158d8c3364cc6e9e25b25595364beb41",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c cf2c945341ae17de0a1f7a64c222bb53158d8c3364cc6e9e25b25595364beb41",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Postura preliminar del grupo de trabajo sobre vivienda sobre el lenguaje propuesto de planificaci\u00f3n maestra.",
+        "summary": "Los integrantes responder\u00e1n preguntas y adoptar\u00e1n comentarios sobre el borrador antes de que pase a la Junta de Planificaci\u00f3n. Tambi\u00e9n se abre la palabra para comentarios del p\u00fablico sobre los temas tratados.",
+        "items": [
+          "Lenguaje propuesto para la planificaci\u00f3n maestra, postura del grupo de trabajo sobre vivienda",
+          "Comentarios del p\u00fablico sobre los temas tratados o las preocupaciones planteadas"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Committee for Concord's Plan to End Homelessness",
@@ -187,38 +121,35 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "aaa47e9cf93cc09a9627b0cc15c0c28a48958c71bf59cbcd788acab77286e987",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Meeting",
-        "date": "2026-12-07",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "youtube-78FqioRKrok",
-        "sha256": "d87262abd6352bfefa8e77dddc994c678939bff2d078d8bc7404375fccf50332"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "58da41f338d29b44eda9544916f11b175132755e5a81613f9c72ca2971745de0",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 58da41f338d29b44eda9544916f11b175132755e5a81613f9c72ca2971745de0",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": "Los integrantes revisaron proyectos del Plan Maestro y hablaron de posibles proyectos nuevos, como una reevaluaci\u00f3n de Storrs Street. El personal inform\u00f3 al grupo sobre el trabajo en el cruce peatonal de North Main Street y las paradas de autob\u00fas, el puente de Loudon Road y una reuni\u00f3n p\u00fablica sobre el corredor de Pembroke Road. El grupo tambi\u00e9n repas\u00f3 los logros de 2026 y habl\u00f3 de las metas para 2027.",
+        "decisions": [
+          "Se aprob\u00f3 el acta de la reuni\u00f3n del 22 de octubre de 2026 por consentimiento un\u00e1nime.",
+          null,
+          "Se aprob\u00f3 por unanimidad la carta constitutiva del subcomit\u00e9 de transporte p\u00fablico y los nombramientos de sus integrantes."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Actas del 22 de octubre de 2026",
+          "Discusi\u00f3n sobre el corredor de Loudon Road",
+          "Carta constitutiva del subcomit\u00e9 de transporte p\u00fablico y nombramientos de integrantes"
+        ]
       },
       "meeting": {
         "title": "Transportation Policy Advisory Committee",
@@ -231,38 +162,33 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "29c7d14a284c4e6ed0e146307179285b9c87e6b573f106704f728ab7086cf493",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Architectural Design Review Committee",
-        "date": "2026-12-01",
-        "body": "Architectural Design Review Committee"
-      },
-      "doc": {
-        "id": "9796",
-        "sha256": "32440686a5451b69c999d426cd213ddb06ff2625a969dc61a76354b192222d70"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ac1ce909680be16605be73bb405e191f3e836acd4d50e113df8bfa3ef3785476",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c ac1ce909680be16605be73bb405e191f3e836acd4d50e113df8bfa3ef3785476",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "decisions": [
+          "Se aprobaron las actas preliminares de la reuni\u00f3n del 20 de octubre de 2026, sin votos en contra.",
+          null
+        ],
+        "short_headline": "Las agendas se publicar\u00e1n los mi\u00e9rcoles",
+        "decision_titles": [
+          "Actas preliminares de la reuni\u00f3n del 20 de octubre de 2026",
+          "Publicar agendas los mi\u00e9rcoles; dejar en espera otras recomendaciones"
+        ]
       },
       "meeting": {
         "title": "Rules Committee Meeting",
@@ -275,16 +201,33 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "2b3e20c2529c797633fb66261b05a6a7ecefe8bedb5092f0b124500a0f7db86a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 2b3e20c2529c797633fb66261b05a6a7ecefe8bedb5092f0b124500a0f7db86a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se analizaron las reglas y tarifas propuestas para el distrito social, adem\u00e1s de aumentos y exenciones de tarifas por impacto.",
+        "summary": "El personal describi\u00f3 las reglas propuestas para el distrito social, basadas en la ley estatal y en la experiencia de Laconia. Los integrantes analizaron c\u00f3mo afectar\u00edan los eventos del centro de la ciudad. Luego, Kurtz, concejal, present\u00f3 una moci\u00f3n para que el comit\u00e9 recomiende al concejo adoptar el borrador de reglas y eximir las tarifas caso por caso. El comit\u00e9 tambi\u00e9n analiz\u00f3 los aumentos propuestos de tarifas por impacto y las nuevas exenciones, y acord\u00f3 seguir revis\u00e1ndolos el 22 de diciembre.",
+        "decisions": [
+          "Se aprobaron por unanimidad las actas del 27 de octubre de 2026.",
+          "Se acord\u00f3 reunirse el 22 de diciembre de 2026 para seguir revisando los hallazgos sobre tarifas por impacto y las recomendaciones preliminares."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Actas de la reuni\u00f3n del 27 de octubre de 2026",
+          "Hallazgos sobre tarifas por impacto y recomendaciones preliminares"
+        ]
       },
       "meeting": {
         "title": "Economic Development Advisory Committee Meeting",
@@ -294,50 +237,6 @@
       "doc": {
         "id": "9789",
         "sha256": "b95ef5811dd027360c8730bf4b9f2bd5b650293963125cb4d71d35bfc782e012"
-      }
-    },
-    {
-      "custom_id": "tr-13",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "d0271eb631ad37dd87a5e8be5fe69a357929c895e9770302f66f381b588a4ac8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Meeting",
-        "date": "2026-11-02",
-        "body": "Board of Education"
-      },
-      "doc": {
-        "id": "9de3217c12ba4778-f0bb4fb9",
-        "sha256": "f0bb4fb99c1427d43c07e94a869a82a2f02de9655d1a819cfb9c1897c464213f"
-      }
-    },
-    {
-      "custom_id": "tr-14",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3898e0eac660fb3e33d92a947af6df3791b2cea5fca2ad637a01bff3cbad9b02",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Heritage Commission",
-        "date": "2026-10-01",
-        "body": "Heritage Commission"
-      },
-      "doc": {
-        "id": "9667",
-        "sha256": "0277f028f5212cf29d944f6f6aa55cb1cbe69692c4f7e1d0c0d53e551ff85bef"
       }
     }
   ]
