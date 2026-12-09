@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_016daSgNaq58GCcAQFGRmXvY",
-  "sent_at": "2026-12-09T23:49:39+00:00",
+  "id": "msgbatch_019mm1euwrhr73hXFPCzvaTM",
+  "sent_at": "2026-12-09T23:54:21+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,36 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 1541
+      "source_hash": "5613a35aa54dbd4e8b369cf67e05592f55c354788745257934cdf6b8ea158531",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Park and Recreation Commission - Hybrid",
-        "date": "2026-12-14",
-        "body": "Park and Recreation Commission"
-      },
-      "doc": {
-        "id": "page-27886-a1a85a75",
-        "sha256": "a1a85a7511b47758364204ac0751605924c3818314f3976da7ed294ffda0ce5c",
-        "file": "page-27886-a1a85a75.pdf",
-        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27886"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 912
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5613a35aa54dbd4e8b369cf67e05592f55c354788745257934cdf6b8ea158531",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
@@ -49,47 +33,94 @@
       },
       "doc": {
         "id": "15753",
-        "sha256": "3762627156921bd359b2cf654051b171f6b92d13b947b9cf99aa72703fe8086c",
-        "file": "15753.pdf",
-        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15753"
+        "sha256": "3762627156921bd359b2cf654051b171f6b92d13b947b9cf99aa72703fe8086c"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "8e562bf371074789763b89116ae2532366132a341d709ef3cbe454b308fb7ee2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8e562bf371074789763b89116ae2532366132a341d709ef3cbe454b308fb7ee2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Park and Recreation Commission - Hybrid",
+        "date": "2026-12-14",
+        "body": "Park and Recreation Commission"
+      },
+      "doc": {
+        "id": "page-27886-a1a85a75",
+        "sha256": "a1a85a7511b47758364204ac0751605924c3818314f3976da7ed294ffda0ce5c"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "ee2d2ebd9a1721d179278d047d8ba126a9141b8136d8fd4433e6eff229e593ae",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ee2d2ebd9a1721d179278d047d8ba126a9141b8136d8fd4433e6eff229e593ae",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
         "date": "2026-12-08",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "5e6526e1ef764d4dc253e43360a6f364e00f0af58a57db8362be9de846a21a4e"
-          },
-          {
-            "sha256": "f1c5add4093ca500c417a6805211d17f0071703bdf7130d90e3ed212a6c93a29"
-          }
-        ]
+        "body": "School Committee"
       },
       "doc": {
         "id": "telvue-1072550",
-        "sha256": "4c878334c27a115d4868f92f821240c59aae176cff1e3c78747b30c60d57b8ae",
-        "file": "telvue-1072550.txt",
-        "source_url": "https://videoplayer.telvue.com/player/O7e6JrKKSJ3H_TX3VgEvpbSSL7Dbnrk2/media/1072550"
+        "sha256": "4c878334c27a115d4868f92f821240c59aae176cff1e3c78747b30c60d57b8ae"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "50025c608803a396b801fe1482e923d22ade072b1ab5aacd0f5cb0dd56850067",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 50025c608803a396b801fe1482e923d22ade072b1ab5aacd0f5cb0dd56850067",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Katie King, gerente municipal, present\u00f3 un presupuesto de capital preliminar para el a\u00f1o fiscal 2028, basado en un estimado de $14 millones en efectivo disponible (free cash).",
+        "summary": "La estimaci\u00f3n de efectivo disponible del personal a\u00fan no ha sido certificada por el estado, dejando unos $5 millones para proyectos con efectivo del fondo general. El plan incluye $6.5 millones para el Programa de Infraestructura de Obras P\u00fablicas y propone $1.8 millones en fondos del Cap\u00edtulo 90 para la intersecci\u00f3n de Central y Great Plain. Entre los proyectos recomendados est\u00e1n $3.6 millones para el Action Sports Park, que depende de la financiaci\u00f3n del Comit\u00e9 de Preservaci\u00f3n Comunitaria. La junta votar\u00e1 sobre el plan en su pr\u00f3xima reuni\u00f3n.",
+        "decisions": [
+          "Se aprob\u00f3 la agenda de consentimiento (consent agenda) por votaci\u00f3n de voz."
+        ],
+        "discussion": [
+          "Presentaci\u00f3n del presupuesto de capital: Integrantes de la junta pidieron volver a revisar el dise\u00f1o de Great Plain Avenue de $1.3 millones y ver primero arreglos de seguridad m\u00e1s peque\u00f1os. La junta votar\u00e1 sobre el plan en su pr\u00f3xima reuni\u00f3n.",
+          "Dise\u00f1o de Great Plain Avenue: Una persona del p\u00fablico pidi\u00f3 a la junta que detenga el contrato de dise\u00f1o actual y que traslade $1.18 millones de fondos del Cap\u00edtulo 90 a la repavimentaci\u00f3n de calles del vecindario.",
+          "Revisi\u00f3n de casas grandes: Una persona del p\u00fablico dijo que la Junta de Planificaci\u00f3n decidi\u00f3 no considerar el trabajo de un comit\u00e9 de estudio, despu\u00e9s de que se gastaron unos $60,000 en fondos del municipio.",
+          "Estudio de desarrollo econ\u00f3mico: Un estudio de $50,000 con el Metropolitan Area Planning Council incluir\u00eda al menos cuatro reuniones p\u00fablicas. La discusi\u00f3n se inclin\u00f3 por tratar Needham Heights como un \u00e1rea de estudio aparte, y la asignaci\u00f3n vence el 1 de julio.",
+          "Matriz de comunicaci\u00f3n: El personal revis\u00f3 un borrador de matriz que ordena los proyectos de Obras P\u00fablicas (DPW) seg\u00fan cu\u00e1nto aviso y retroalimentaci\u00f3n necesita cada uno. Integrantes pidieron aviso con anticipaci\u00f3n de las reuniones de vecindario y de los trabajos nocturnos de marcado de pavimento."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Agenda de consentimiento"
+        ]
       },
       "meeting": {
         "title": "Select Board - Regular Meeting (hybrid)",
@@ -102,16 +133,35 @@
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se aprobaron $30,325 en subvenciones de oto\u00f1o de Needham Education Foundation y una pol\u00edtica sobre abuso y negligencia infantil.",
+        "summary": "Nueve subvenciones fueron para seis escuelas del distrito, y el Comit\u00e9 escuch\u00f3 una presentaci\u00f3n sobre liderazgo de atletas estudiantiles. Las opciones de cuotas para los deportes generaron discusi\u00f3n, pero el Comit\u00e9 no vot\u00f3 sobre ellas. La administraci\u00f3n se enfocar\u00e1 en las Opciones 1 y 2 al redactar el plan de presupuesto del a\u00f1o fiscal 2028.",
+        "decisions": [
+          "Se aprobaron tres puntos de consentimiento, incluidas dos becas y la disposici\u00f3n de bienes sobrantes, por consentimiento un\u00e1nime.",
+          "Se aprobaron $30,325 en subvenciones de oto\u00f1o de Needham Education Foundation, 5-0.",
+          "Se aprob\u00f3 la Pol\u00edtica sobre Abuso y Negligencia Infantil (JLF), 5-0."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Dos becas y disposici\u00f3n de bienes sobrantes",
+          "$30,325 en subvenciones de oto\u00f1o de Needham Education Foundation",
+          "Pol\u00edtica sobre Abuso y Negligencia Infantil - JLF"
+        ]
       },
       "meeting": {
         "title": "Needham School Committee Hybrid Meeting",
@@ -124,42 +174,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
+      "custom_id": "tr-5",
       "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "c25c43375b9401f0987763ebec7966e35309b4d17dd6c1ca3d47db724444e6bb",
+      "source_hash": "eba20d9638f859b4c48cb193fef0b35f6b3441cde53e17149c4ec05f9b63a449",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "SELECT BOARD AGENDA - Special Meeting",
-        "date": "2026-11-14",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15752",
-        "sha256": "7c446b0c10e93685547768b6db547c4f1b289f980eea6753b50c74ac6a247687"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "eba20d9638f859b4c48cb193fef0b35f6b3441cde53e17149c4ec05f9b63a449",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c eba20d9638f859b4c48cb193fef0b35f6b3441cde53e17149c4ec05f9b63a449",
-        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee - Hybrid",
@@ -169,28 +193,6 @@
       "doc": {
         "id": "sharpschool-202612091541-22bea871",
         "sha256": "22bea871185c861f9cefc41c763d7274a445126f92e7267d4b1290e113f94d27"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "8a2b1e86e93174c1935ff779a7bbd7b30fce2c638203478be0299ce155cc9684",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board",
-        "date": "2026-10-19",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "15751",
-        "sha256": "7e0054ddefe5af24e6e09bf1d8b8d3758cb52379dd910e5bf3c871732c565f30"
       }
     }
   ]
