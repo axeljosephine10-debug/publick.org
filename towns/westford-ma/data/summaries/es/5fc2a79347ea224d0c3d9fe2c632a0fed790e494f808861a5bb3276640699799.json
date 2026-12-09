@@ -4,24 +4,38 @@
   "items": [
     "Informe de la tesorería de noviembre y diciembre de 2026",
     "Informe de la secretaría de correspondencia",
-    "Informe de archivos",
+    "Informe de la oficina de archivo",
     "Informe de mantenimiento del edificio, interior y exterior",
     "Informe de la coordinación de uso del edificio",
     "Actualización sobre la maestra escolar",
     "Jornada de puertas abiertas adicional el 23 de mayo, para familias de la clase"
   ],
-  "short_headline": "Puertas abiertas adicionales el 23 de mayo",
+  "short_headline": "Jornada extra el 23 de mayo, familias de la clase",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "5fc2a79347ea224d0c3d9fe2c632a0fed790e494f808861a5bb3276640699799",
   "source_hash": "2d01a465cc38217ff23c08554b7eda89e8e6bde7e8428eb29e210b3add7586a9",
+  "source_entries": {
+    "headline": "ac0676d62e67738c",
+    "summary": "d794b3a73bcaee5e",
+    "items": [
+      "a2db903b432cd0c8",
+      "6ad30f30bfa99923",
+      "07755fbf62502fac",
+      "390a8711d80baa3d",
+      "7fd267062b0a12eb",
+      "110595ff01357a11",
+      "388a18611841c8c5"
+    ],
+    "short_headline": "f14bf1507ff97f78"
+  },
   "check": "ok",
-  "review": "items 3: 'Archivist's report' is rendered 'Informe de archivos', which drops the archivist's role. The Spanish says 'report on archives' and not the report of the person in charge. It should be 'Informe de la persona a cargo del archivo' or 'Informe de la archivística' without a gender, e.g. 'Informe de la oficina de archivo'.; short_headline: The translation leaves out 'for class families' (para familias de la clase), so the audience is lost.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:13:44-05:00",
+  "generated_at": "2026-12-09T07:19:42-05:00",
   "reviewed": [
     "0027451c25bba877",
     "1a877d245e57377f",
