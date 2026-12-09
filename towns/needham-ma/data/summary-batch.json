@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_014c7iuYSvvtLCVfGCpgM4qR",
-  "sent_at": "2026-12-09T18:07:56+00:00",
+  "id": "msgbatch_016daSgNaq58GCcAQFGRmXvY",
+  "sent_at": "2026-12-09T23:49:39+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,85 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1541
+      },
+      "meeting": {
+        "title": "Park and Recreation Commission - Hybrid",
+        "date": "2026-12-14",
+        "body": "Park and Recreation Commission"
+      },
+      "doc": {
+        "id": "page-27886-a1a85a75",
+        "sha256": "a1a85a7511b47758364204ac0751605924c3818314f3976da7ed294ffda0ce5c",
+        "file": "page-27886-a1a85a75.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27886"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 912
+      },
+      "meeting": {
+        "title": "Select Board Subcommittee Meeting",
+        "date": "2026-12-15",
+        "body": "Select Board"
+      },
+      "doc": {
+        "id": "15753",
+        "sha256": "3762627156921bd359b2cf654051b171f6b92d13b947b9cf99aa72703fe8086c",
+        "file": "15753.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15753"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
+        "date": "2026-12-08",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "5e6526e1ef764d4dc253e43360a6f364e00f0af58a57db8362be9de846a21a4e"
+          },
+          {
+            "sha256": "f1c5add4093ca500c417a6805211d17f0071703bdf7130d90e3ed212a6c93a29"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1072550",
+        "sha256": "4c878334c27a115d4868f92f821240c59aae176cff1e3c78747b30c60d57b8ae",
+        "file": "telvue-1072550.txt",
+        "source_url": "https://videoplayer.telvue.com/player/O7e6JrKKSJ3H_TX3VgEvpbSSL7Dbnrk2/media/1072550"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "50025c608803a396b801fe1482e923d22ade072b1ab5aacd0f5cb0dd56850067",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 50025c608803a396b801fe1482e923d22ade072b1ab5aacd0f5cb0dd56850067",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board - Regular Meeting (hybrid)",
@@ -38,19 +103,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Needham School Committee Hybrid Meeting",
@@ -64,19 +125,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "c25c43375b9401f0987763ebec7966e35309b4d17dd6c1ca3d47db724444e6bb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c c25c43375b9401f0987763ebec7966e35309b4d17dd6c1ca3d47db724444e6bb",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "SELECT BOARD AGENDA - Special Meeting",
@@ -116,19 +173,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8a2b1e86e93174c1935ff779a7bbd7b30fce2c638203478be0299ce155cc9684",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8a2b1e86e93174c1935ff779a7bbd7b30fce2c638203478be0299ce155cc9684",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board",
