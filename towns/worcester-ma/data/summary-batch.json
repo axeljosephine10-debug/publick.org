@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PtZJaQ8LdqBBJz51ySKRNw",
-  "sent_at": "2026-12-09T12:16:18+00:00",
+  "id": "msgbatch_01376jzFkvQbbAfzEQ236cg5",
+  "sent_at": "2026-12-09T12:27:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,31 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "77143e3def242c561fd18eb0a1807d3c9df8d033bb3dfe1afebb2ba383690fb3",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 77143e3def242c561fd18eb0a1807d3c9df8d033bb3dfe1afebb2ba383690fb3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Actualizaciones sobre proyectos de sostenibilidad de la ciudad, el Plan Maestro de Cero Desperdicio y el informe anual 2025 del Green Worcester Plan.",
+        "summary": "Una orden de la presidencia pide revisar el testimonio sobre la Pol\u00edtica de Redes Sociales de la ciudad y las publicaciones del Departamento de Polic\u00eda de Worcester en una p\u00e1gina de Facebook del sindicato de polic\u00edas. Tambi\u00e9n aparecen cuatro comunicaciones del gerente municipal.",
+        "items": [
+          "Actualizaci\u00f3n de proyectos del Departamento de Sostenibilidad y Resiliencia",
+          "Informe anual 2025 del Green Worcester Plan",
+          "Actualizaci\u00f3n de proyectos del Departamento de Sostenibilidad y Resiliencia sobre resiliencia clim\u00e1tica y programas de cero desperdicio",
+          "Plan Maestro de Cero Desperdicio",
+          "Revisi\u00f3n del testimonio sobre la Pol\u00edtica de Redes Sociales y las publicaciones del Departamento de Polic\u00eda de Worcester"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Standing Committee on Urban Technologies, Innovation and Environment Committee",
@@ -34,59 +50,28 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "779f22c8a797e148c2d1f4b7517599c6a401e39a3aacac651a60e156b72e143a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Standing Committee on Public Works",
-        "date": "2026-12-15",
-        "body": "Standing Committee on Public Works"
-      },
-      "doc": {
-        "id": "primegov-22829-20261124202719",
-        "sha256": "82ce6e7ff748a9270c2e2b229ab0413442f19b75d3c88f364491eb24100f11e9"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "658d7a8d836244245fd68313b29d88b2142977577af08f81a1eb8f2102470df5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Public Schools Standing Committee on Teaching, Learning and Student Success",
-        "date": "2026-12-09",
-        "body": "School Committee Standing Committee on Teaching, Learning and Student Success"
-      },
-      "doc": {
-        "id": "primegov-22888-20261207140503",
-        "sha256": "91738cdac3863cae8d8198fbf1ac9cf65bb6afc4e0f4f35d25c7f8caaddfb42f"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "319dbfc9adfe4cf7ba6861a68ddf17ad91ef93f294749bc50a1b2e607e81f746",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 319dbfc9adfe4cf7ba6861a68ddf17ad91ef93f294749bc50a1b2e607e81f746",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Solicitudes de licencia de bebidas alcoh\u00f3licas y entretenimiento de un d\u00eda de Ecotarium, en 222 Harrington Way, y de Christian Stone.",
+        "summary": "Hay dos solicitudes de licencia de bebidas alcoh\u00f3licas de un d\u00eda: una de Ecotarium y otra de Christian Stone, para bebidas alcoh\u00f3licas y entretenimiento en varias fechas de diciembre.",
+        "items": [
+          "Solicitud de licencia de bebidas alcoh\u00f3licas de un d\u00eda, Ecotarium, 222 Harrington Way",
+          "Solicitud de licencia de bebidas alcoh\u00f3licas y entretenimiento de un d\u00eda, Christian Stone, fechas 9 de diciembre de 2026, 11 de diciembre de 2026, 13 de diciembre de 2026"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "License Commission",
@@ -99,38 +84,36 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "59386f87c643648801714b4ac0b827c87646a5b9688a4dad11b0efc7a925d2a2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Standing Committee on Public Health and Human Services",
-        "date": "2026-12-07",
-        "body": "Standing Committee on Public Health and Human Services"
-      },
-      "doc": {
-        "id": "youtube-oensipVzoNw",
-        "sha256": "a85f3007147480f8264c34040284652d3ce518b114ae0f0a2149b0c4ccf29f01"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "b3ac54fa600eaeb3643e80ff051e985d120688b49acde959017c5e9bfda88078",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b3ac54fa600eaeb3643e80ff051e985d120688b49acde959017c5e9bfda88078",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Permiso especial y variaci\u00f3n para 1 Shale Street corregidos para mostrar una votaci\u00f3n de 4-1",
+        "summary": null,
+        "decisions": [
+          "Se pospusieron las audiencias de 39 Lamartine Street y Lincoln Street a enero de 2027.",
+          "Se corrigi\u00f3 la decisi\u00f3n sobre 1 Shale Street para agregar las condiciones 1-L y 1-M y mostrar una votaci\u00f3n de 4-1 para aprobar."
+        ],
+        "discussion": [
+          "Correcci\u00f3n de 1 Shale Street: El personal de la Divisi\u00f3n de Planificaci\u00f3n dijo que la decisi\u00f3n no inclu\u00eda todas las condiciones de aprobaci\u00f3n y que no registr\u00f3 bien la votaci\u00f3n."
+        ],
+        "short_headline": "Permiso especial de 1 Shale Street corregido a 4-1",
+        "decision_titles": [
+          "Posponer audiencias de 39 Lamartine Street y Lincoln Street",
+          "Correcci\u00f3n de error de transcripci\u00f3n para 1 Shale Street"
+        ]
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
@@ -143,16 +126,70 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "a2354dc8165560334430cefae408f1d3dc8c97f4dddc51344a9aefb06672695e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a2354dc8165560334430cefae408f1d3dc8c97f4dddc51344a9aefb06672695e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Paku, 215 Chandler Street, aprobada la licencia de entretenimiento una vez que la polic\u00eda reciba y apruebe los documentos solicitados",
+        "summary": "La solicitud cubre televisi\u00f3n, radio y m\u00fasica grabada, sin DJ y sin nada al aire libre, de 10:00 a. m. a 12:00 a. m., de lunes a domingo. La polic\u00eda dijo que no hab\u00eda recibido los papeles del pr\u00e9stamo de la SBA ni los registros de propiedad que pidi\u00f3 el 17 de julio. La licencia no entrar\u00e1 en vigor hasta que la polic\u00eda apruebe esos documentos. Se recomend\u00f3 una suspensi\u00f3n de dos semanas para Martitza Bar & Grill, 152 Millbury Street.",
+        "decisions": [
+          "Se aprob\u00f3 la licencia de bebidas alcoh\u00f3licas por un d\u00eda para Saint Spyridon Cathedral, 102 Russell Street, para el 30 de enero de 2027.",
+          "Se aprob\u00f3 la retirada de la solicitud de IC Gaming Mart, 117 Lovell Street.",
+          "Se aprob\u00f3 la licencia de servicio de alimentos para Domino's Pizza, 947 West Boylston Street.",
+          "Se aprob\u00f3 el cambio de gerente para Clark University, 950 Main Street.",
+          "Se aprob\u00f3 la transferencia de la licencia para todo tipo de bebidas alcoh\u00f3licas del restaurante a Seven Hills Abby, LLC, 144 Main Street.",
+          "Se pospuso la solicitud de licencia de restaurante para todo tipo de bebidas alcoh\u00f3licas de Caf\u00e9 Edee LLC, 643 Chandler Street, hasta la pr\u00f3xima reuni\u00f3n.",
+          "Se aprob\u00f3 la licencia de entretenimiento para Paku, 215 Chandler Street, con vigencia solo despu\u00e9s de que la polic\u00eda reciba y apruebe los documentos solicitados.",
+          "Se aprob\u00f3 agregar DJ y karaoke en L&D Entertainment, 5 Saugus Place, sujeto a los permisos de Bomberos y de C\u00f3digos.",
+          "Se aprob\u00f3 la licencia de casa de hu\u00e9spedes para WPI, 10 Elbridge Street.",
+          "Se pospuso la audiencia de estatus de Creed, 41 Pleasant St., hasta la pr\u00f3xima reuni\u00f3n.",
+          "Se pospuso la actualizaci\u00f3n de estatus de O'Connor's, 1160 West Boylston St., hasta la reuni\u00f3n de febrero.",
+          "Se pospuso la licencia de bebidas alcoh\u00f3licas por un d\u00eda para Ecotarium, 222 Harrington Way, hasta la reuni\u00f3n especial del lunes.",
+          "Se pospuso la enmienda para el espect\u00e1culo burlesco de The Cedar Box, 15 Hamilton Street, hasta la pr\u00f3xima reuni\u00f3n.",
+          "Se determin\u00f3 que la violaci\u00f3n de la Regla 21 ocurri\u00f3 en Martitza Bar & Grill, 152 Millbury Street.",
+          "Se recomend\u00f3 una suspensi\u00f3n de dos semanas para Martitza Bar & Grill, 152 Millbury Street.",
+          "Se determin\u00f3 que la violaci\u00f3n ocurri\u00f3 en Anokye Krom, 687 Millbury Street, seg\u00fan las Reglas 14 y 28.",
+          "Se aprob\u00f3 una suspensi\u00f3n de la licencia por un d\u00eda para Anokye Krom, 687 Millbury Street, el viernes, d\u00eda 11."
+        ],
+        "discussion": [
+          "Licencia de entretenimiento de Paku: La polic\u00eda dijo que no hab\u00eda recibido los registros del pr\u00e9stamo de la SBA ni los documentos de propiedad que pidi\u00f3 el 17 de julio. El abogado del solicitante dijo que la persona propietaria ten\u00eda un contador que todav\u00eda no pod\u00eda entregar las notas. La licencia se aprob\u00f3 sujeta a los documentos.",
+          "Violaci\u00f3n de Martitza: La polic\u00eda inform\u00f3 de un aparente club fuera de horario el 26 de octubre de 2026, y de violaciones en una inspecci\u00f3n de cumplimiento el 29 de octubre de 2026, que inclu\u00edan televisi\u00f3n y m\u00fasica sin licencia y dos \u00e1reas para dormir. La due\u00f1a dijo que no sab\u00eda que una televisi\u00f3n necesitaba licencia y que los perros se hab\u00edan entregado a la oficina de control animal.",
+          "Licencias de un d\u00eda de Taqueria Restaurant: Un abogado plante\u00f3 un punto de orden sobre las solicitudes de un d\u00eda para eventos el 9 de diciembre, el 11 de diciembre y el 13 de diciembre. Servicios de Inspecci\u00f3n dijo que no ten\u00eda claro si el espacio pod\u00eda usarse como sal\u00f3n para eventos, y se habl\u00f3 de una reuni\u00f3n especial el 7 de diciembre para las otras dos fechas.",
+          null,
+          "Venta de O'Connor's: Las personas due\u00f1as dijeron que el restaurante ha estado cerrado desde marzo y que la licencia se quedar\u00eda con la propiedad. Dijeron que han llegado dos o tres ofertas verbales y que esperan volver a abrir en la primavera."
+        ],
+        "short_headline": "Paku, 215 Chandler Street, aprobada con condiciones",
+        "decision_titles": [
+          "Licencia de bebidas alcoh\u00f3licas por un d\u00eda para Saint Spyridon Cathedral, 102 Russell Street",
+          "Retirada de la solicitud de IC Gaming Mart, 117 Lovell Street",
+          "Licencia de servicio de alimentos para Domino's Pizza, 947 West Boylston Street",
+          "Cambio de gerente para Clark University, 950 Main Street",
+          "Transferencia de licencia a Seven Hills Abby, LLC, 144 Main Street",
+          "Licencia de restaurante para todo tipo de bebidas alcoh\u00f3licas de Caf\u00e9 Edee LLC, 643 Chandler Street",
+          "Licencia de entretenimiento para Paku, 215 Chandler Street",
+          "Agregar DJ y karaoke en L&D Entertainment, 5 Saugus Place",
+          "Licencia de casa de hu\u00e9spedes para WPI, 10 Elbridge Street",
+          "Audiencia de estatus de Creed, 41 Pleasant St.",
+          "Actualizaci\u00f3n de estatus de O'Connor's, 1160 West Boylston St.",
+          "Licencia de bebidas alcoh\u00f3licas por un d\u00eda para Ecotarium, 222 Harrington Way",
+          "Enmienda para el espect\u00e1culo burlesco de The Cedar Box, 15 Hamilton Street",
+          "Violaci\u00f3n de la Regla 21 en Martitza Bar & Grill, 152 Millbury Street",
+          "Suspensi\u00f3n de dos semanas para Martitza Bar & Grill, 152 Millbury Street",
+          "Violaciones de las Reglas 14 y 28 en Anokye Krom, 687 Millbury Street",
+          "Suspensi\u00f3n por un d\u00eda para Anokye Krom, 687 Millbury Street"
+        ]
       },
       "meeting": {
         "title": "License Commission",
@@ -165,75 +202,75 @@
       }
     },
     {
-      "custom_id": "tr-7",
+      "custom_id": "tr-4",
       "type": "translation",
       "lang": "es",
-      "kind": "recording",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "c28847a3d29c277c9ff6f92edc7f278ad32cd84d3f381a6fb00f754642cd9bbc",
+      "source_hash": "37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c c28847a3d29c277c9ff6f92edc7f278ad32cd84d3f381a6fb00f754642cd9bbc",
+        "key": "7 7f8b3bb0bfba9e5c 37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
         "how": "claude-haiku-5-5 high 32000"
       },
       "keep": {
-        "headline": null,
-        "summary": null,
+        "headline": "Se fijaron las tasas de impuestos del a\u00f1o fiscal 2027 en $12.87 residencial y $28.35 comercial, se aprobaron las tablas de impuestos Versi\u00f3n 2, y se remiti\u00f3 un cambio de zonificaci\u00f3n para licencias para perreras.",
+        "summary": "Los concejales fijaron la tasa de impuestos del a\u00f1o fiscal 2027 en $12.87 para la propiedad residencial y en $28.35 para la propiedad comercial, industrial y personal, por votaci\u00f3n de 6-5. Antes, optaron por la Versi\u00f3n 2 de las tablas de impuestos, por 10-1, despu\u00e9s de rechazar dos mociones sobre tasas. Tambi\u00e9n enmendaron la Regla 39 sobre participaci\u00f3n p\u00fablica.",
         "decisions": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "discussion": [
-          null,
-          null,
-          null,
-          null
+          "Se aprob\u00f3 la Versi\u00f3n 2 de las tablas de impuestos del a\u00f1o fiscal 2027, destinando el crecimiento nuevo por encima del presupuesto al Fondo de la Nueva Escuela Secundaria, 10-1.",
+          "Se rechaz\u00f3 una moci\u00f3n para fijar la tasa de impuestos del a\u00f1o fiscal 2027 en $13.28 residencial y $26.85 comercial, industrial y personal, 4-7.",
+          "Se rechaz\u00f3 una moci\u00f3n para fijar la tasa de impuestos del a\u00f1o fiscal 2027 en $13.16 residencial y $27.29 comercial, industrial y personal, 5-6.",
+          "Se fij\u00f3 la tasa de impuestos del a\u00f1o fiscal 2027 en $12.87 residencial y $28.35 comercial, industrial y personal, 6-5.",
+          "Se rechaz\u00f3 reconsiderar la votaci\u00f3n sobre la tasa de impuestos del a\u00f1o fiscal 2027, 0-11.",
+          "Se aprob\u00f3 la orden de ajuste presupuestario Versi\u00f3n 2 del a\u00f1o fiscal 2027, 11-0.",
+          "Se aprob\u00f3 una orden sobre el Programa de Exenci\u00f3n para Adultos Mayores, 11-0.",
+          "Se remiti\u00f3 a la Junta de Planificaci\u00f3n una solicitud para permitir licencias para perreras en el distrito RS-7, 11-0.",
+          "Se remiti\u00f3 a la gerencia municipal una revisi\u00f3n de las pol\u00edticas sobre la publicaci\u00f3n de grabaciones de la polic\u00eda y de llamadas al 911, 11-0.",
+          "Se aprob\u00f3 un cambio a la Regla 39 sobre participaci\u00f3n p\u00fablica, 11-0.",
+          "Se aprob\u00f3 con enmiendas una solicitud de informe de la Asesor\u00eda Legal de la Ciudad sobre la negaci\u00f3n de permisos de construcci\u00f3n para viviendas en suelo contaminado, 11-0.",
+          "Se aprob\u00f3 una solicitud de pol\u00edtica municipal sobre horarios de acceso p\u00fablico gratuito a los campos deportivos, 11-0.",
+          "Se aprob\u00f3 una solicitud para hablar con los propietarios de LaGrange Mill Lofts sobre volver a traer a Optiline Enterprises, 10-0.",
+          "Se aprob\u00f3 una solicitud para aumentar el personal de la unidad de tr\u00e1nsito de la Polic\u00eda de Worcester y crear un Plan Maestro de Control de Tr\u00e1nsito, 11-0.",
+          "Se aprob\u00f3 una solicitud para explorar una tienda de abarrotes en el antiguo sitio de CVS, 110 Front St., 10-0.",
+          "Se aprob\u00f3 extender por tres a\u00f1os el contrato de alojamiento del sitio web de Apptegy por $157,500, 9-0, con Ojeda fuera de la votaci\u00f3n.",
+          "Se aprob\u00f3 una renovaci\u00f3n de tres a\u00f1os con CDW Government para el filtrado web Lightspeed, 9-0, con Ojeda fuera de la votaci\u00f3n.",
+          "Se aprob\u00f3 un arrendamiento de hasta cinco a\u00f1os para 1,000 MacBook Air del personal y 6,000 Chromebooks, 9-0, con Ojeda fuera de la votaci\u00f3n.",
+          "Se aprob\u00f3 dar de baja partes de Mill St. como v\u00eda p\u00fablica y renunciar a los derechos de servidumbre de la ciudad, 10-0.",
+          "Se vot\u00f3 publicar un aviso sobre 25 ordenanzas propuestas de estacionamiento y tr\u00e1nsito, 10-0.",
+          "Se remiti\u00f3 a la Junta de Planificaci\u00f3n los cambios al mapa de zonificaci\u00f3n de 416 Belmont St. y de parcelas cercanas, 10-0.",
+          "Se suspendi\u00f3 la Regla 54, el toque de queda de medianoche, 8-3.",
+          "Se aprob\u00f3 una solicitud de informe a la gerencia municipal sobre el efecto de la regla de HUD en familias inmigrantes de estatus mixto, 10-0."
         ],
         "short_headline": null,
         "decision_titles": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          "Reservoir Point en 195 Mill Street",
-          null,
-          null,
-          null
+          "Versi\u00f3n 2 de las tablas de impuestos del a\u00f1o fiscal 2027 y Fondo de la Nueva Escuela Secundaria",
+          "Tasa del a\u00f1o fiscal 2027 de $13.28 residencial, $26.85 comercial",
+          "Tasa del a\u00f1o fiscal 2027 de $13.16 residencial, $27.29 comercial",
+          "Tasa del a\u00f1o fiscal 2027 de $12.87 residencial, $28.35 comercial",
+          "Reconsideraci\u00f3n de la votaci\u00f3n sobre la tasa del a\u00f1o fiscal 2027",
+          "Orden de ajuste presupuestario Versi\u00f3n 2 del a\u00f1o fiscal 2027",
+          "Orden sobre el Programa de Exenci\u00f3n para Adultos Mayores",
+          "Licencias para perreras en el distrito residencial RS-7",
+          "Publicaci\u00f3n de grabaciones de c\u00e1maras corporales y llamadas al 911 con funcionarios",
+          "Cambio a la Regla 39 sobre participaci\u00f3n p\u00fablica",
+          "Informe sobre permisos de construcci\u00f3n para viviendas en suelo contaminado",
+          "Horarios de acceso p\u00fablico gratuito a los campos deportivos municipales",
+          "Conversaciones con propietarios de LaGrange Mill Lofts, 50 Lagrange St.",
+          "Personal de la unidad de tr\u00e1nsito y Plan Maestro de Control de Tr\u00e1nsito",
+          "Tienda de abarrotes en el antiguo sitio de CVS, 110 Front St.",
+          "Extensi\u00f3n del contrato de alojamiento del sitio web de Apptegy, $157,500",
+          "Renovaci\u00f3n del filtrado web Lightspeed con CDW Government",
+          "Arrendamiento de 1,000 MacBook Air para personal y 6,000 Chromebooks",
+          "Baja de partes de Mill St. como v\u00eda p\u00fablica",
+          "Ordenanzas de estacionamiento y tr\u00e1nsito, puntos 18b a 18z",
+          "Cambios al mapa de zonificaci\u00f3n en 416 Belmont St. y parcelas cercanas",
+          "Suspensi\u00f3n de la Regla 54, toque de queda de medianoche",
+          "Informe sobre la regla de HUD para familias inmigrantes de estatus mixto"
         ]
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals",
-        "date": "2026-11-30",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "youtube-KkryaXp_Dm4",
-        "sha256": "bc4e77a17e756e53ca7c5d2555fac786a453d4d38cf10d923c2c226830a7cff8"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "37b850a2e5bdd925fa64a73d3ec1ae0f8df0949c495f6d682837084d760bfcef",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council",
@@ -246,16 +283,87 @@
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "7e37555dc77da73f2d7054213d59bd4404e939c7c4727dcbfef69c0f3faae5cb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7e37555dc77da73f2d7054213d59bd4404e939c7c4727dcbfef69c0f3faae5cb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se aplaz\u00f3 hasta el 24 de noviembre la audiencia de impuestos del a\u00f1o fiscal 2027, se vot\u00f3 10-1 para anunciar una ordenanza sobre campamentos p\u00fablicos y se aprob\u00f3 el aumento de tarifas de quitanieve privado.",
+        "summary": "Las solicitudes de reparaci\u00f3n de calles, aceras, cambios de tr\u00e1nsito y canchas de parques se enviaron a comit\u00e9s. El concejo suspendi\u00f3 su regla del toque de queda de medianoche por 8-3 y neg\u00f3 una solicitud de informe sobre la recogida de estudiantes en Roosevelt Elementary School. El borrador de la ordenanza sobre rodeos se archiv\u00f3.",
+        "decisions": [
+          "Se aprobaron las actas del concejo del 20 de octubre de 2026.",
+          "Se aprobaron permisos de conductos para National Grid en 116 y 124 de Rodney St.",
+          "Se aplaz\u00f3 hasta el 24 de noviembre de 2026, a las 6:30 p. m., la audiencia sobre la clasificaci\u00f3n de impuestos del a\u00f1o fiscal 2027, 11-0.",
+          "Se retuvo bajo privilegio la solicitud de cambio en el mapa de zonificaci\u00f3n de 9 Alvarado Ave.",
+          "Se envi\u00f3 a la Junta de Planificaci\u00f3n la solicitud de zonificaci\u00f3n sobre el tama\u00f1o de lotes unifamiliares.",
+          "Se enviaron cinco solicitudes sobre calles, aceras y alumbrado p\u00fablico al Comit\u00e9 de Obras P\u00fablicas.",
+          "Se enviaron nueve solicitudes de tr\u00e1nsito y estacionamiento al Comit\u00e9 de Tr\u00e1nsito y Estacionamiento.",
+          "Se enviaron las solicitudes de canchas de pickleball y de la cancha de Logan Field al Comit\u00e9 de Monumentos a los Veteranos, Parques y Recreaci\u00f3n.",
+          "Se fijaron para el 24 de noviembre de 2026 audiencias sobre una tuber\u00eda principal de gas en Wigwam Ave. y un conducto en Dewey St.",
+          "Se confirmaron los nombramientos de Michelle Glaser y Ettore Torti, 11-0.",
+          "Se devolvi\u00f3 a la gerencia municipal la revisi\u00f3n del drenaje pluvial de Juniper Road y Olean Street.",
+          "Se aprob\u00f3 un aumento de tarifas de quitanieve de invierno para contratistas privados, 8-3.",
+          "Se neg\u00f3 enviar el borrador de la ordenanza sobre campamentos al Comit\u00e9 de Salud P\u00fablica y Servicios Humanos, 4-7.",
+          "Se vot\u00f3 10-1 para anunciar el borrador de la Ordenanza sobre Campamentos P\u00fablicos.",
+          "Se neg\u00f3 una segunda moci\u00f3n para enviar el borrador de la ordenanza sobre campamentos a un comit\u00e9, 5-6.",
+          "Se aprobaron tres subvenciones: $14,000 de MassDOT, $30,000 para chalecos de la polic\u00eda y $59,649.32 para control de tr\u00e1nsito.",
+          "Se aument\u00f3 a $100,000 el l\u00edmite de gasto del a\u00f1o fiscal 2027 para reemplazar libros de la biblioteca, 11-0.",
+          "Se retuvo la petici\u00f3n de cambio en el mapa de zonificaci\u00f3n de parcelas en Belmont St., Alvarado Ave. y Coburn Ave., 9-2.",
+          "Se archiv\u00f3 el borrador de la ordenanza sobre rodeos, 8-3.",
+          "Se aprob\u00f3 una solicitud para que la gerencia municipal revise las mejores pr\u00e1cticas de seguridad en bicicletas y bicicletas el\u00e9ctricas, 11-0.",
+          "Se archiv\u00f3 el tema de los artefactos del World War II Museum, 11-0.",
+          "Se neg\u00f3 un informe sobre la recogida y entrega de estudiantes en Roosevelt Elementary School, 3-8.",
+          "Se aprob\u00f3 un informe sobre c\u00f3mo se instalan los reductores de velocidad, 11-0.",
+          "Se aprob\u00f3 un informe sobre el uso de drones para rastrear a ciclistas imprudentes y a usuarios de bicicletas el\u00e9ctricas, 11-0.",
+          "Se aprob\u00f3 una asignaci\u00f3n adicional de nuevo crecimiento del a\u00f1o fiscal 2027 como Orden N.\u00ba 2 de la Audiencia sobre Clasificaci\u00f3n de Impuestos, dentro del paquete de impuestos, 11-0.",
+          "Se pidi\u00f3 un paquete de impuestos para dividir el nuevo crecimiento por encima del presupuesto, cincuenta por ciento para cada uno de dos fondos.",
+          "Se pidi\u00f3 un informe sobre el uso del nuevo crecimiento adicional del a\u00f1o fiscal 2027 para personas sin hogar, baches, aceras y ba\u00f1os.",
+          "Se aprob\u00f3 un informe sobre los obst\u00e1culos que enfrenta el equipo de Alcance para Personas Sin Hogar.",
+          "Se suspendi\u00f3 la Regla 54, el toque de queda de medianoche, 8-3."
+        ],
+        "short_headline": "Vot\u00f3 10-1 para anunciar ordenanza sobre campamentos",
+        "decision_titles": [
+          "Actas de la reuni\u00f3n del 20 de octubre de 2026",
+          "Conductos de National Grid en 116 y 124 de Rodney St.",
+          "Audiencia de clasificaci\u00f3n de impuestos del a\u00f1o fiscal 2027",
+          "Cambio en el mapa de zonificaci\u00f3n de 9 Alvarado Ave.",
+          "Cambio de zonificaci\u00f3n para lotes unifamiliares (Pregunta 7)",
+          "Cinco solicitudes de calles, aceras y alumbrado p\u00fablico",
+          "Nueve solicitudes de tr\u00e1nsito y estacionamiento",
+          "Renovaci\u00f3n de canchas de pickleball y de la cancha de Logan Field",
+          "Audiencias sobre la tuber\u00eda de gas de Wigwam Ave. y el conducto de Dewey St.",
+          "Nombramientos de Michelle Glaser y Ettore Torti",
+          "Revisi\u00f3n del drenaje pluvial de Juniper Road y Olean Street",
+          "Aumento de tarifas para contratistas privados de quitanieve",
+          "Env\u00edo del tema de la ordenanza sobre campamentos a un comit\u00e9",
+          "Borrador de la Ordenanza sobre Campamentos P\u00fablicos",
+          "Segunda solicitud de env\u00edo de la ordenanza sobre campamentos",
+          "Tres subvenciones: $14,000, $30,000 y $59,649.32",
+          "L\u00edmite de gasto de $100,000 para reemplazo de libros de la biblioteca",
+          "Petici\u00f3n de cambio en el mapa de zonificaci\u00f3n para el \u00e1rea de 416 Belmont St.",
+          "Borrador de ordenanza sobre rodeos",
+          "Mejores pr\u00e1cticas para la seguridad de bicicletas y bicicletas el\u00e9ctricas",
+          "Artefactos del World War II Museum",
+          "Informe sobre la recogida de estudiantes en Roosevelt Elementary",
+          "Informe sobre el proceso para instalar reductores de velocidad",
+          "Informe sobre drones para rastrear a ciclistas imprudentes",
+          null,
+          "Paquete de impuestos que divide el nuevo crecimiento, cincuenta por ciento a cada fondo",
+          "Informe sobre fondos adicionales de nuevo crecimiento del a\u00f1o fiscal 2027",
+          "Informe sobre obst\u00e1culos del equipo de Alcance para Personas Sin Hogar",
+          "Suspensi\u00f3n de la Regla 54, toque de queda de medianoche"
+        ]
       },
       "meeting": {
         "title": "City Council",
