@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Whfu1dyAS8QebaoVgfw3mK",
-  "sent_at": "2026-12-09T12:14:45+00:00",
+  "id": "msgbatch_01EJwUGTqA7MCbY7LTziDFZD",
+  "sent_at": "2026-12-09T12:18:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,46 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2629200a925c4dc4e44a83723ca32e01ed1e759dbc9d36920d159ecc6f12f275",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 2629200a925c4dc4e44a83723ca32e01ed1e759dbc9d36920d159ecc6f12f275",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Estadio de Hearts of Pine en 92 Cassidy Point Drive: no se recomienda cambiar la zonificaci\u00f3n, pero s\u00ed se recomienda el uso de estadio en la zona B5.",
-        "summary": "Hearts of Pine LLC quiere cambiar la zonificaci\u00f3n de unos 13.8 acres de 92 Cassidy Point Drive, de WPDZ a B5, para un estadio de f\u00fatbol. El solicitante dice que el estadio tendr\u00eda capacidad para unas 10,000 personas y que el muelle de 600 pies seguir\u00eda siendo de uso mar\u00edtimo, mientras que unos 9.2 acres en los bordes sur y oeste seguir\u00edan como WPDZ. El Concejo Municipal tomar\u00e1 la decisi\u00f3n final sobre el cambio de zonificaci\u00f3n. Antes, se aprob\u00f3 la subdivisi\u00f3n de 74 Elm Street en tres lotes, y se eligi\u00f3 a Kelsey Robertson para presidir a partir de enero de 2027.",
-        "decisions": [
-          "Se eligi\u00f3 a Kelsey Robertson para presidir a partir de enero de 2027.",
-          "Se eligi\u00f3 a Nicholas Messina para la vicepresidencia a partir de enero de 2027, 7-0.",
-          "Se aprob\u00f3 la subdivisi\u00f3n de 74 Elm Street en tres lotes nuevos.",
-          "Se adoptaron las conclusiones y la carta de aprobaci\u00f3n para 74 Elm Street, 7-0.",
-          "Se recomend\u00f3 agregar los estadios como uso permitido en la zona B5.",
-          "Se recomend\u00f3 no cambiar la zonificaci\u00f3n de parte de 92 Cassidy Point Drive a B5, 4-3."
-        ],
-        "discussion": [
-          "Ajuste con el plan integral: Las opiniones se dividieron sobre si el cambio de zonificaci\u00f3n encaja con el plan. Algunas personas citaron sus pol\u00edticas sobre el frente costero de trabajo, y otras, sus metas de espacio abierto, econom\u00eda y acceso p\u00fablico.",
-          "Comentarios del p\u00fablico: Quienes apoyan citaron la base de aficionados del equipo, un antiguo sitio de carb\u00f3n que fue limpiado y un nuevo acceso p\u00fablico al frente costero. Quienes se oponen citaron la p\u00e9rdida de terreno de aguas profundas para trabajo costero y un memorando de la Maine Port Authority.",
-          "Condici\u00f3n de cinco a\u00f1os: El solicitante propuso que el Concejo Municipal pidiera a la Junta de Planificaci\u00f3n que considere devolver la zonificaci\u00f3n a WPDZ si un estadio no empieza la construcci\u00f3n en cinco a\u00f1os. La asesor\u00eda legal de la ciudad dijo que eso parec\u00eda un contrato o una zona condicional, y que debe seguir siendo coherente con los usos permitidos en la zona actual.",
-          "Alternativas de zonificaci\u00f3n: El informe del personal enumer\u00f3 un uso de estadio en WPDZ, una zona por contrato y un cambio de zonificaci\u00f3n a OSR. La asesor\u00eda legal del solicitante dijo que quitar hoteles y usos residenciales de B5 ser\u00eda m\u00e1s f\u00e1cil que reescribir WPDZ."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Elecci\u00f3n de presidencia a partir de enero de 2027",
-          "Elecci\u00f3n de vicepresidencia a partir de enero de 2027",
-          "Subdivisi\u00f3n de 74 Elm Street en tres lotes",
-          "Carta de aprobaci\u00f3n para 74 Elm Street",
-          "Agregar estadios como uso permitido en la zona B5",
-          "Cambio de zonificaci\u00f3n de parte de 92 Cassidy Point Drive a B5"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Hybrid Planning Board Meeting 12-8-2026",
