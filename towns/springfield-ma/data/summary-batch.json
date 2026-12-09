@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01WurXyqvBwgZLXmqK5BwfEW",
-  "sent_at": "2026-12-09T06:06:14+00:00",
+  "id": "msgbatch_01Da3TVDRSiRco2D1dndAz6X",
+  "sent_at": "2026-12-09T06:10:18+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,42 +11,16 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "Springfield School Committee - SEZP Student Reps. & Regular Meeting",
-        "date": "2026-12-03",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "fca2d90cd741c8631f44f7030b2194d96237efd37d00cd4d157dca16a09c0ab1"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-FZHhbpbfy-k",
-        "sha256": "3211a5adcf63d5b402cddb78fd00088b994779e42e872c2c60141987be735434",
-        "file": "youtube-FZHhbpbfy-k.txt",
-        "source_url": "https://www.youtube.com/watch?v=FZHhbpbfy-k"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d1c98dce43d61460dfbe8dfcf84501580f5b994ba238d05841f26859632a38ca",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d1c98dce43d61460dfbe8dfcf84501580f5b994ba238d05841f26859632a38ca",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -60,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "70a141bed307ccf6ae7bd744ec227bbff100f21304d829d192b6ef72a4e86185",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 70a141bed307ccf6ae7bd744ec227bbff100f21304d829d192b6ef72a4e86185",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -86,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "07fb51cc24a500d532bc33b7ddd8219ca0b564276568d30fc0375fba58ae6a14",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 07fb51cc24a500d532bc33b7ddd8219ca0b564276568d30fc0375fba58ae6a14",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Works Meeting",
@@ -112,19 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ac2052529a71bed4b3b53e1171d9c40d160f6d938775a8068dce1280847afe67",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ac2052529a71bed4b3b53e1171d9c40d160f6d938775a8068dce1280847afe67",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Retirement Board Meeting",
@@ -138,19 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b7ec9c0560ecdd684055340e9b2c5df214141ee788ee8c66295e83f6d12f86b1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c b7ec9c0560ecdd684055340e9b2c5df214141ee788ee8c66295e83f6d12f86b1",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Building Commission Meeting",
@@ -166,39 +124,13 @@
       "custom_id": "tr-5",
       "type": "review",
       "lang": "es",
-      "kind": "minutes",
+      "kind": "agenda",
       "older": false,
-      "source_hash": "a32bc882684d10568c2737e2dbdf1488c15874c7e354500f8348e33b5ceae38a",
+      "source_hash": "f5a842184b8fea76eb4333a48ba77cee97684811ec9e562d6e340f591c159476",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Building Commission Meeting",
-        "date": "2026-12-09",
-        "body": "School Building Commission"
-      },
-      "doc": {
-        "id": "civicclerk-25849",
-        "sha256": "195b231b3f4e0268a241d7e375f26a67841d7025a86df82d20c8e6802b8d77ef"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "f5a842184b8fea76eb4333a48ba77cee97684811ec9e562d6e340f591c159476",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c f5a842184b8fea76eb4333a48ba77cee97684811ec9e562d6e340f591c159476",
-        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Springfield School Committee - Joint Subcommittee Meeting",
@@ -211,20 +143,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8f9c73381b5a9f53b8f20566c8baa9b1d165c98cae633d06a172dd211d7855db",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8f9c73381b5a9f53b8f20566c8baa9b1d165c98cae633d06a172dd211d7855db",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission",
@@ -237,20 +165,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2ab32985183c133e7ccbac44d5858f513fceba22421441035d828d55d7ae219e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 2ab32985183c133e7ccbac44d5858f513fceba22421441035d828d55d7ae219e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Regular Meeting",
@@ -263,20 +187,42 @@
       }
     },
     {
-      "custom_id": "tr-9",
+      "custom_id": "tr-8",
       "type": "translation",
       "lang": "es",
-      "kind": "minutes",
+      "kind": "recording",
       "older": false,
-      "source_hash": "1434d94feb49e284ede583cb2a79db5799fb9fceb825eb1c58f91b969fe4209c",
+      "source_hash": "7f6e6daaf1aec62686923c334536cfdf31d99d68acd3283686a5f6be5bf80955",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 1434d94feb49e284ede583cb2a79db5799fb9fceb825eb1c58f91b969fe4209c",
+        "key": "7 7f8b3bb0bfba9e5c 7f6e6daaf1aec62686923c334536cfdf31d99d68acd3283686a5f6be5bf80955",
         "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Springfield School Committee - SEZP Student Reps. & Regular Meeting",
+        "date": "2026-12-03",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "youtube-FZHhbpbfy-k",
+        "sha256": "3211a5adcf63d5b402cddb78fd00088b994779e42e872c2c60141987be735434"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "review",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "1434d94feb49e284ede583cb2a79db5799fb9fceb825eb1c58f91b969fe4209c",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board",
@@ -286,54 +232,6 @@
       "doc": {
         "id": "civicclerk-25841",
         "sha256": "9d29be829805041fe1e3f45d780b9249b7d89824d9707a0055484f04599a823e"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "0eadb03127d82ba28a4935cd8b87da7d9fd7277d9835fab1afd22b8f3a35332c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Public Hearing /Tax Rate",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "youtube-4ih2rhfQ9DM",
-        "sha256": "4fbecaaadedca7cbf6efa077f621b1e1859497193c9db1e750ff68ced41ab39c"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "82f98ff1aa5e9a6ed14f343356a769389a1398a799dd37cb8ea50eff6465fba1",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 82f98ff1aa5e9a6ed14f343356a769389a1398a799dd37cb8ea50eff6465fba1",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Special Meeting - Setting the FY27 Tax Rate",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "civicclerk-25811",
-        "sha256": "5225ebb59ea7588500c34f20f5bb31adbfd4cd5af42bbdcabf4712c20b357174"
       }
     }
   ]

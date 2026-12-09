@@ -6,7 +6,7 @@
     "Se aprobó la transferencia de $3,000,000.00 de efectivo disponible certificado del año fiscal 2026 a los ingresos estimados del año fiscal 2027, 12-0.",
     "Se aprobó el factor de impuestos del año fiscal 2027 de .7846, residencial 15.3 y comercial 33.96, 9-2 con una abstención."
   ],
-  "short_headline": "Aprobó tasa de impuestos 2027 de .7846; $3,000,000",
+  "short_headline": "Se aprobó transferir $3,000,000 para año fiscal 2027",
   "decision_titles": [
     "Transferencia al fondo de estabilización para la recaudación de impuestos; intereses de las letras del Tesoro",
     "Transferencia de $3,000,000.00 de efectivo disponible certificado del año fiscal 2026 a ingresos del año fiscal 2027",
@@ -16,13 +16,13 @@
   "kind": "minutes",
   "source_sha256": "5225ebb59ea7588500c34f20f5bb31adbfd4cd5af42bbdcabf4712c20b357174",
   "source_hash": "82f98ff1aa5e9a6ed14f343356a769389a1398a799dd37cb8ea50eff6465fba1",
-  "check": "ok",
-  "review": "short_headline: Se perdió el contexto del año fiscal: \"2027\" solo no indica año fiscal (debe decir \"año fiscal 2027\"). Además, \"Aprobó\" sin sujeto es incorrecto; debe ser \"Se aprobó\". Falta también indicar que los $3,000,000 son una transferencia.",
-  "attempts": 1,
+  "check": "short_headline: 7846 not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T01:05:55-05:00",
+  "generated_at": "2026-12-09T01:07:33-05:00",
   "reviewed": [
     "0082a519f2b8c717",
     "024408c0e173545f",
