@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01WnEyUt6bmUXJZBNiX9JAMM",
-  "sent_at": "2026-12-09T00:00:26+00:00",
+  "id": "msgbatch_01BZGX6ywnUHU3hL1xmyvMEm",
+  "sent_at": "2026-12-09T12:13:47+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,19 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5d800d99eae275fd1bedbd48f40fb0330462567b0305c0d583950ba5a75ee1a2",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5d800d99eae275fd1bedbd48f40fb0330462567b0305c0d583950ba5a75ee1a2",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Library Trustees",
@@ -34,15 +38,19 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c0e5e1bed4cc63c9b940d19d88c0cb61b6ee6407e12f71cf8e9a34b2e42116ae",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c0e5e1bed4cc63c9b940d19d88c0cb61b6ee6407e12f71cf8e9a34b2e42116ae",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Assessors",
@@ -56,37 +64,19 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a2ba3ef76b6c99e7a773ffe1988b8315116a91306c0219fec1b2a78eff051a7c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Select Board",
-        "date": "2026-12-08",
-        "body": "Select Board"
-      },
-      "doc": {
-        "id": "506-202612031144",
-        "sha256": "7823f7fd0752b3261a5ff56fa3c8eca654230e4caba4751ed0fa00bce4606684"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a77688b5c271e71de6583152115009c3f33ee5ac4130cb9ebef6be2b5e71b67d",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a77688b5c271e71de6583152115009c3f33ee5ac4130cb9ebef6be2b5e71b67d",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Sewer Commission",
@@ -99,16 +89,20 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "11620f6ded3116541f67581cf02b547aa43c75679af2fce04c194edd63ecd44a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 11620f6ded3116541f67581cf02b547aa43c75679af2fce04c194edd63ecd44a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Planning Board",
@@ -121,16 +115,20 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "14904a6043caa7dd2f49d8b03f9130dbc5c2bde2b763bd2728fbb48ffb6dc757",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 14904a6043caa7dd2f49d8b03f9130dbc5c2bde2b763bd2728fbb48ffb6dc757",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Zoning Board of Appeals",
@@ -143,16 +141,20 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "52210b598a617a5e7f4aafb565e4d7646ec79160b37330a7a4247c7cb4a0cc15",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 52210b598a617a5e7f4aafb565e4d7646ec79160b37330a7a4247c7cb4a0cc15",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Assessors",
@@ -165,16 +167,20 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "d3d637085c3485491cbf64c22ed66ff66bd1b0f12a8c5c05a404e271e6bdfee9",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d3d637085c3485491cbf64c22ed66ff66bd1b0f12a8c5c05a404e271e6bdfee9",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Select Board",
