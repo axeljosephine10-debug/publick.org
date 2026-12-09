@@ -1,6 +1,6 @@
 {
   "headline": "Permiso especial y variación para 1 Shale Street corregidos para mostrar una votación de 4-1",
-  "summary": "Se agregaron las condiciones 1-L y 1-M al caso ZB-2026-093, y la decisión ahora muestra una votación de 4 a 1 para aprobar, no 5-0. Las audiencias para 39 Lamartine Street y Lincoln Street se pospusieron al 4 de enero de 2027 y al 11 de enero de 2027. Los plazos para la concesión constructiva se extendieron al 12 de enero de 2027 y al 2 de febrero de 2027.",
+  "summary": "Se agregaron las condiciones 1-L y 1-M al caso ZB-2026-093, y la decisión ahora muestra una votación de 4 a 1 para aprobar, no 5-0. Las audiencias para 39 Lamartine Street y Lincoln Street se pospusieron al 4 de enero de 2027 y al 11 de enero de 2027. Los plazos para la aprobación automática se extendieron al 12 de enero de 2027 y al 2 de febrero de 2027.",
   "decisions": [
     "Se pospusieron las audiencias de 39 Lamartine Street y Lincoln Street a enero de 2027.",
     "Se corrigió la decisión sobre 1 Shale Street para agregar las condiciones 1-L y 1-M y mostrar una votación de 4-1 para aprobar."
@@ -34,12 +34,12 @@
     ]
   },
   "check": "ok",
-  "review": "summary: 'Constructive grant' deadlines were translated as 'concesión constructiva', which is a literal rendering of a legal term that likely misleads. It is a constructive grant (automatic approval if the board fails to act in time), and 'concesión constructiva' does not convey that to a Spanish reader.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:26:50-05:00",
+  "generated_at": "2026-12-09T13:06:23-05:00",
   "reviewed": [
     "0c5714a8111a567d",
     "35830ea66e656d81",
