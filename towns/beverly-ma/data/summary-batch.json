@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01MADPgj5RHyv1CNiPCUyXPF",
-  "sent_at": "2026-12-08T23:51:22+00:00",
+  "id": "msgbatch_01WQ9yCjK95V7eHacBDrk4va",
+  "sent_at": "2026-12-09T00:07:17+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,163 +11,21 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "meeting": {
-        "title": "Beverly Golf and Tennis Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Beverly Golf & Tennis Club Commission"
+      "source_hash": "8dd6650a64e74702a6593c4752c239652de1065e921c69dc525b47b3a65942a4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "doc": {
-        "id": "3027-202612021512",
-        "sha256": "cd9cce3164ce8280cd0ebc05c9c85b386146a4c5c8c659f8cf9a72044d58d625",
-        "file": "3027-202612021512.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3027"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Public Srvices/Committee of the Whole Meeting Agenda",
-        "date": "2026-12-08",
-        "body": "City Council Public Services Committee"
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8dd6650a64e74702a6593c4752c239652de1065e921c69dc525b47b3a65942a4",
+        "how": "claude-haiku-5-5 high 32000"
       },
-      "doc": {
-        "id": "3032-202612031755",
-        "sha256": "77cc22b1ff8a3596501568f4dc1cd9b16653dcd1f50e548109959b79b27d8f3d",
-        "file": "3032-202612031755.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3032"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "3031-202612031439",
-        "sha256": "3e0aba98aa71bcd410cfcc7f67d3812af02d0173f6a2aad93c4ea3c513792148",
-        "file": "3031-202612031439.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3031"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Beverly Airport Subcommission on Governance and Internal Policy Meeting",
-        "date": "2026-12-09",
-        "body": "Airport Commission Subcommittee"
-      },
-      "doc": {
-        "id": "3028-202612031139",
-        "sha256": "a169da03ce0b6f02ea68e273bba994422423b3ac2e053d147458b04625d0c2c3",
-        "file": "3028-202612031139.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3028"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Historic Districts Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "3035-202612071305",
-        "sha256": "5f384d420e4312aac1ae11d1daca3c884a836638fddcc0d2943bde6431509a34",
-        "file": "3035-202612071305.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3035"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Commission on Disabilities Meeting",
-        "date": "2026-12-10",
-        "body": "Commission on Disabilities"
-      },
-      "doc": {
-        "id": "3030-202612031318",
-        "sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4",
-        "file": "3030-202612031318.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3030"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Financial Forecast Committee Meeting",
-        "date": "2026-12-10",
-        "body": "Financial Forecasting Committee"
-      },
-      "doc": {
-        "id": "2998-202611061229",
-        "sha256": "2273d4714743ea74f224c072881a0d231666abd685b3f6e4a4231b351e97535e",
-        "file": "2998-202611061229.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-2998"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Human Rights Committee Meeting Agenda",
-        "date": "2026-12-10",
-        "body": "Human Rights Committee"
-      },
-      "doc": {
-        "id": "3033-202612040859",
-        "sha256": "99e04448398d1678c31594c7518dd0f09448ed7b3c41602cdb403e680252c182",
-        "file": "3033-202612040859.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3033"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "meeting": {
-        "title": "Northeast Massachusetts Mosquito Control Meeting",
-        "date": "2026-12-10",
-        "body": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District"
-      },
-      "doc": {
-        "id": "3034-202612070900",
-        "sha256": "5f75cea962c2e83453b697e5b1c967b0b32bf18cc592ebc35f8591c2a138aabc",
-        "file": "3034-202612070900.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3034"
-      }
-    },
-    {
-      "custom_id": "doc-9",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
       "meeting": {
         "title": "Community Preservation Committee Meeting",
         "date": "2026-12-17",
@@ -175,31 +33,241 @@
       },
       "doc": {
         "id": "3036-202612071307",
-        "sha256": "e32e5171423f84ba1a2287382a32b07af7f2f535a12401525ea63709d3a25463",
-        "file": "3036-202612071307.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3036"
+        "sha256": "e32e5171423f84ba1a2287382a32b07af7f2f535a12401525ea63709d3a25463"
       }
     },
     {
-      "custom_id": "doc-10",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "56306715db4f23f686ad5ea992c5d84bfe90ff175af0b369fa9409570801de04",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 56306715db4f23f686ad5ea992c5d84bfe90ff175af0b369fa9409570801de04",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
-        "title": "Regular City Council Meeting",
-        "date": "2026-12-07",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "e5bf181e7e15b480f93526a0ee9b34a19e639214592e44523e78394e2c3a3cab"
-          }
-        ]
+        "title": "Commission on Disabilities Meeting",
+        "date": "2026-12-10",
+        "body": "Commission on Disabilities"
       },
       "doc": {
-        "id": "youtube-rcKzLAdHpzw",
-        "sha256": "3a96a943fbe3f2b1bc47f980a618deb2c11737599241641c45207f8ac407eebd",
-        "file": "youtube-rcKzLAdHpzw.txt",
-        "source_url": "https://www.youtube.com/watch?v=rcKzLAdHpzw"
+        "id": "3030-202612031318",
+        "sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "fdc3178577bc127bf297972eef6cd4f574bbdc74fca13b24e875ce28494a2a24",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c fdc3178577bc127bf297972eef6cd4f574bbdc74fca13b24e875ce28494a2a24",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Financial Forecast Committee Meeting",
+        "date": "2026-12-10",
+        "body": "Financial Forecasting Committee"
+      },
+      "doc": {
+        "id": "2998-202611061229",
+        "sha256": "2273d4714743ea74f224c072881a0d231666abd685b3f6e4a4231b351e97535e"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "b4719dfe5bae4a7ad309dbddb0fc8185a88c0adfb416029578adaf2c761c0770",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b4719dfe5bae4a7ad309dbddb0fc8185a88c0adfb416029578adaf2c761c0770",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Human Rights Committee Meeting Agenda",
+        "date": "2026-12-10",
+        "body": "Human Rights Committee"
+      },
+      "doc": {
+        "id": "3033-202612040859",
+        "sha256": "99e04448398d1678c31594c7518dd0f09448ed7b3c41602cdb403e680252c182"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1e05f8f82771b3f9bac70c044786ccd90711835fe0850d3203bad162490715b6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1e05f8f82771b3f9bac70c044786ccd90711835fe0850d3203bad162490715b6",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Northeast Massachusetts Mosquito Control Meeting",
+        "date": "2026-12-10",
+        "body": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District"
+      },
+      "doc": {
+        "id": "3034-202612070900",
+        "sha256": "5f75cea962c2e83453b697e5b1c967b0b32bf18cc592ebc35f8591c2a138aabc"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "dae39182e51b1cca581d8ae524a4e80f2efff04b3d9a49e1096736039a45650d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c dae39182e51b1cca581d8ae524a4e80f2efff04b3d9a49e1096736039a45650d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Beverly Airport Subcommission on Governance and Internal Policy Meeting",
+        "date": "2026-12-09",
+        "body": "Airport Commission Subcommittee"
+      },
+      "doc": {
+        "id": "3028-202612031139",
+        "sha256": "a169da03ce0b6f02ea68e273bba994422423b3ac2e053d147458b04625d0c2c3"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "faeb8e17c219950623209a8ff04a376b1b522e58965f3adde23b2125fc344e68",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c faeb8e17c219950623209a8ff04a376b1b522e58965f3adde23b2125fc344e68",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Historic Districts Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "3035-202612071305",
+        "sha256": "5f384d420e4312aac1ae11d1daca3c884a836638fddcc0d2943bde6431509a34"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "bc27d849c32b24d9a90526a03e9900983a70e24884a698946131953e0f13fb93",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c bc27d849c32b24d9a90526a03e9900983a70e24884a698946131953e0f13fb93",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Beverly Golf and Tennis Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Beverly Golf & Tennis Club Commission"
+      },
+      "doc": {
+        "id": "3027-202612021512",
+        "sha256": "cd9cce3164ce8280cd0ebc05c9c85b386146a4c5c8c659f8cf9a72044d58d625"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "a3024e47c1b4d8d3a7d45a21d8a53726c0625bc309586ad66f64cbc1adc73e5b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a3024e47c1b4d8d3a7d45a21d8a53726c0625bc309586ad66f64cbc1adc73e5b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Public Srvices/Committee of the Whole Meeting Agenda",
+        "date": "2026-12-08",
+        "body": "City Council Public Services Committee"
+      },
+      "doc": {
+        "id": "3032-202612031755",
+        "sha256": "77cc22b1ff8a3596501568f4dc1cd9b16653dcd1f50e548109959b79b27d8f3d"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "53eb54e4248a5503dfcc5d1ba98b7c3f26d8c6db859e3459ba2377119b277c4b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 53eb54e4248a5503dfcc5d1ba98b7c3f26d8c6db859e3459ba2377119b277c4b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "3031-202612031439",
+        "sha256": "3e0aba98aa71bcd410cfcc7f67d3812af02d0173f6a2aad93c4ea3c513792148"
       }
     }
   ]
