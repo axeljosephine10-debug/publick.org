@@ -7,7 +7,7 @@
     "Resumen del proceso de búsqueda",
     "Calendarios y próximas reuniones"
   ],
-  "short_headline": "Descripción del puesto de secretaría, aprobación",
+  "short_headline": "Descripción de secretaría municipal, por aprobar",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "5568dfb8d860874f1805230354d8c67af7ee30be56114ea75e2bdefc5bb47874",
@@ -24,12 +24,12 @@
     "short_headline": "e194f2bbc513c24f"
   },
   "check": "ok",
-  "review": "short_headline: Se omitió \"municipal\" (city clerk). Además, \"aprobación\" sin \"pendiente de\" o \"para\" no dice que la descripción aún está por aprobarse y puede entenderse como que ya se aprobó.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:36:12-05:00",
+  "generated_at": "2026-12-09T13:02:14-05:00",
   "reviewed": [
     "335e1b1ab02f85bd",
     "757fdfeb1163bf1d",

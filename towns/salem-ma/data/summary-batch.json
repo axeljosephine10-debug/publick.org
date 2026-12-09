@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Mx2RWk3ievd49gy1gTea6Q",
-  "sent_at": "2026-12-09T12:36:45+00:00",
+  "id": "msgbatch_01GCCbNY59YwmaYbRktCozFZ",
+  "sent_at": "2026-12-09T18:02:41+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,31 +11,60 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 3,
+        "text_chars": 4417
+      },
+      "meeting": {
+        "title": "Salem City Council Special Meeting January 4, 2027",
+        "date": "2027-01-04",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "8563",
+        "sha256": "a251bb44487a410038d5f83abd0fe31e19086449da97b04f6b114a221a423b50",
+        "file": "8563.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_01042027-8563"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Health Meeting 12/8/2026",
+        "date": "2026-12-08",
+        "body": "Board of Health",
+        "agendas": [
+          {
+            "sha256": "cc4047cd72adf5e82219c3dcb81050010e4ad85619a30ff49d5b8bfc88c83058"
+          }
+        ]
+      },
+      "doc": {
+        "id": "cablecast-47373",
+        "sha256": "fded5d6ff4a499b6e7141c3112a1c7c7d11d7ecf22887841ad401ff159d78461",
+        "file": "cablecast-47373.txt",
+        "source_url": "http://cc.satvonline.org/internetchannel/show/47373"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "603812ab3d2b82ea3084d28d9fed2a09676cd009afd9114cacd267ee21618a35",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 603812ab3d2b82ea3084d28d9fed2a09676cd009afd9114cacd267ee21618a35",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Descripci\u00f3n del puesto de secretar\u00eda municipal, pendiente de aprobaci\u00f3n.",
-        "summary": "La agenda tambi\u00e9n incluye el papel del grupo, un resumen del proceso de b\u00fasqueda de personal y el calendario de pr\u00f3ximas reuniones.",
-        "items": [
-          "Bienvenida y discusi\u00f3n sobre el papel del comit\u00e9",
-          "Revisi\u00f3n y aprobaci\u00f3n de la descripci\u00f3n del puesto",
-          "Resumen del proceso de b\u00fasqueda",
-          "Calendarios y pr\u00f3ximas reuniones"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -53,48 +82,11 @@
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "29efef9daf612d3c554f8d053ec48c690f36e58c5c841a1d6a26d2f3640a251d",
+      "source_hash": "cea2656ff4ffbfc40b447378a941a5201ab06390367820a12b811a81ee71ae8c",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council on Aging Board Meeting",
-        "date": "2026-12-16",
-        "body": "Council on Aging Board"
-      },
-      "doc": {
-        "id": "8561-202612081504",
-        "sha256": "3c756c892e39758b9de77be06d18a1ba330776223f6d95732d40b2c9910c422f"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "cea2656ff4ffbfc40b447378a941a5201ab06390367820a12b811a81ee71ae8c",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c cea2656ff4ffbfc40b447378a941a5201ab06390367820a12b811a81ee71ae8c",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Certificados de idoneidad para tejas arquitect\u00f3nicas de techo en 124 Derby Street y 177-179 Federal Street.",
-        "summary": "Cada solicitud se revisa como un cambio menor. Si ning\u00fan colindante se opone, se emite un certificado el 4 de diciembre de 2026 para 124 Derby Street y el 14 de diciembre de 2026 para 177-179 Federal Street. La agenda tambi\u00e9n incluye asuntos pendientes de la reuni\u00f3n anterior, pero no los nombra.",
-        "items": [
-          "Asuntos pendientes de la reuni\u00f3n anterior",
-          "Certificado de idoneidad para tejas arquitect\u00f3nicas de techo, 124 Derby Street (124 Derby Street LLC)",
-          "Certificado de idoneidad para tejas arquitect\u00f3nicas de techo, 177-179 Federal Street (Theodore Laskaris)",
-          "Otros asuntos: infracciones y correspondencia"
-        ],
-        "short_headline": null
       },
       "meeting": {
         "title": "Historical Commission meeting",
@@ -107,31 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1c1d3f5726373463a416ac55ccbb73bbf6cfe166033370f7ccdc05a3c8192429",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 1c1d3f5726373463a416ac55ccbb73bbf6cfe166033370f7ccdc05a3c8192429",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Revisi\u00f3n del Informe del Grupo de Trabajo sobre el Sello de la Ciudad y de la historia del sello.",
-        "summary": "Primero habr\u00e1 presentaciones. Luego, el grupo ver\u00e1 sus procesos y fijar\u00e1 metas. La agenda tambi\u00e9n incluye la historia del Sello de la Ciudad y el Informe del Grupo de Trabajo sobre el Sello de la Ciudad.",
-        "items": [
-          "Presentaci\u00f3n e informaci\u00f3n de fondo de los integrantes del comit\u00e9",
-          "Organizaci\u00f3n, procesos y fijaci\u00f3n de metas",
-          "Historia del Sello de la Ciudad",
-          "Revisi\u00f3n del Informe del Grupo de Trabajo sobre el Sello de la Ciudad"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem City Council City Seal Ad Hoc Committee",
@@ -144,35 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bea5bd59b80eda3801f222063b6b590a890d0aba3cd7207e5b80ef8ae1f84608",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c bea5bd59b80eda3801f222063b6b590a890d0aba3cd7207e5b80ef8ae1f84608",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencias p\u00fablicas sobre los l\u00edmites de humedales en 17-27 First St, traslado del Museo Pioneer Village a 85 Memorial Drive y solicitud de permiso para 9 Everett Road.",
-        "summary": "La agenda tambi\u00e9n tiene novedades sobre 115 Swampscott Road, 159 Marlborough Road y el proyecto Off-Shore Wind Terminal. Tambi\u00e9n incluye un cambio que agrega un c\u00f3digo de conducta y \u00e9tica a las reglas de la comisi\u00f3n.",
-        "items": [
-          "Audiencia p\u00fablica sobre l\u00edmites de humedales y zonas de amortiguamiento en 17-27 First St",
-          "Audiencia p\u00fablica sobre el traslado del Museo Pioneer Village Living History a 85 Memorial Drive",
-          null,
-          "Novedades y visita al sitio de 115 Swampscott Road",
-          "Novedades sobre una infracci\u00f3n en 159 Marlborough Road",
-          "Novedades sobre el proyecto Off-Shore Wind Terminal",
-          "Novedades sobre el puente peatonal del Forest River Conservation Area",
-          "Actualizaci\u00f3n de las reglas y reglamentos de la comisi\u00f3n para incluir un c\u00f3digo de conducta y \u00e9tica"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission Meetings",
@@ -185,30 +143,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f02cb46305c63d677d2cb98523a6afe9287a1711dd4b6b8896932dc7e06bac03",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c f02cb46305c63d677d2cb98523a6afe9287a1711dd4b6b8896932dc7e06bac03",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Visita especial: David Greenbaum, agente de salud, adem\u00e1s de actualizaciones de asociaciones de vecinos y de la ciudad.",
-        "summary": "David Greenbaum, agente de salud, es la visita especial. Tambi\u00e9n se incluyen actualizaciones de asociaciones de vecinos y actualizaciones de la ciudad.",
-        "items": [
-          "Visita especial: David Greenbaum, agente de salud, Junta de Salud de Salem",
-          "Actualizaciones de asociaciones de vecinos",
-          "Actualizaciones de la ciudad"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Neighborhood Improvement Advisory Council Meeting - Wednesday, December 9, 2026",
@@ -221,29 +165,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-5",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4251271261b081ee1d4fb2df77a52dd87fd64415e800d8cf7f462b465c59a99d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 4251271261b081ee1d4fb2df77a52dd87fd64415e800d8cf7f462b465c59a99d",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Propuestas de aumento de tarifas de estacionamiento y horario ampliado de control en estacionamientos municipales y en la calle; resumen de la planificaci\u00f3n de octubre.",
-        "summary": "El personal presentar\u00e1 propuestas de aumento de tarifas de estacionamiento y horario ampliado de control en estacionamientos municipales y en la calle. Los fondos adicionales ir\u00edan al programa Salem Skipper. Tambi\u00e9n se presentar\u00e1 un resumen del trabajo de planificaci\u00f3n de octubre.",
-        "items": [
-          "Propuestas de aumento de tarifas de estacionamiento y horario ampliado de control en estacionamientos municipales y en la calle",
-          null
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Transportation Commission Meeting",
@@ -256,34 +187,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "bb6e636bad577682840acc6abb9dd024af2405aa31d2e27aae52a43308f91655",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c bb6e636bad577682840acc6abb9dd024af2405aa31d2e27aae52a43308f91655",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": "Tambi\u00e9n aparecen en la agenda nuevos integrantes del comit\u00e9, listas de agradecimiento a voluntarios y patrocinadores, y una actualizaci\u00f3n sobre los ganadores del concurso de colorear de 2026. La agenda incluye la Gu\u00eda del Comit\u00e9 de Embellecimiento, junto con la actualizaci\u00f3n financiera.",
-        "items": [
-          "Actualizaci\u00f3n sobre los ganadores del concurso de colorear de 2026 de la reuni\u00f3n de noviembre",
-          "Actualizaci\u00f3n financiera y Gu\u00eda del Comit\u00e9 de Embellecimiento (Michael)",
-          "Almacenamiento en Artist Row",
-          "Nuevos integrantes del comit\u00e9",
-          "Lista de agradecimiento a voluntarios y lista de agradecimiento a patrocinadores",
-          null,
-          "Establecimiento de metas para 2027"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Beautification Committee Meeting",
@@ -296,32 +209,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9046d2b75cd68a9f75733e1d5a34149135d4c6c6b60d58ff0a0b33e442aadfb5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 9046d2b75cd68a9f75733e1d5a34149135d4c6c6b60d58ff0a0b33e442aadfb5",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencia p\u00fablica sobre la propuesta de Reglamento de Servicios Corporales #35; tambi\u00e9n actualizaciones del Reglamento #24 y un borrador de carta sobre los enlaces del concejo.",
-        "summary": null,
-        "items": [
-          "Discusi\u00f3n sobre las propuestas de actualizaci\u00f3n del Reglamento #24 de la Junta de Salud, presentado por Joyce Redford",
-          null,
-          "Audiencia p\u00fablica sobre la propuesta del Reglamento #35 de la Junta de Salud, el Reglamento de Servicios Corporales",
-          "Informes de enfermer\u00eda de salud p\u00fablica, del agente de salud y administrativos, y actualizaciones de los enlaces del concejo",
-          "Asuntos nuevos y programaci\u00f3n de futuros temas de la agenda"
-        ],
-        "short_headline": "Audiencia: Reglamento de Servicios Corporales #35"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting 12/8/2026",
@@ -334,32 +231,16 @@
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "translation",
+      "custom_id": "tr-8",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c18619374c3531514b2b6460398fd5fc2396bac82ca5bef0f51e49d9773173ee",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c c18619374c3531514b2b6460398fd5fc2396bac82ca5bef0f51e49d9773173ee",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": null,
-        "items": [
-          "Comentario p\u00fablico, limitado a 15 minutos",
-          null,
-          "Informe de operaciones diarias del cementerio",
-          "Actualizaci\u00f3n sobre el marcador de Elijah Sanderson",
-          "Asuntos nuevos"
-        ],
-        "short_headline": "Actualizaci\u00f3n sobre el marcador de Elijah Sanderson"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cemetery Commission Meeting",
@@ -372,33 +253,16 @@
       }
     },
     {
-      "custom_id": "tr-10",
-      "type": "translation",
+      "custom_id": "tr-9",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9c9d9afe708e1d9a10a5256f416bfe9139d177af0fc09a06ebcbf7ae634adf53",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 9c9d9afe708e1d9a10a5256f416bfe9139d177af0fc09a06ebcbf7ae634adf53",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Votaciones sobre solicitudes de Preservaci\u00f3n Comunitaria y sobre el plan final de Preservaci\u00f3n Comunitaria.",
-        "summary": "Las determinaciones de elegibilidad de las solicitudes recibidas est\u00e1n listas para revisi\u00f3n y votaci\u00f3n. Otros asuntos incluyen comentarios del p\u00fablico, elegir la presidencia y la vicepresidencia, y una actualizaci\u00f3n sobre la disponibilidad de fondos.",
-        "items": [
-          "Comentarios del p\u00fablico",
-          "Votaci\u00f3n sobre si las solicitudes recibidas son elegibles",
-          "Revisi\u00f3n y votaci\u00f3n sobre las solicitudes recibidas",
-          "Revisi\u00f3n de los comentarios del p\u00fablico y votaci\u00f3n sobre el plan final",
-          "Elecci\u00f3n de presidencia y vicepresidencia",
-          "Actualizaci\u00f3n sobre la disponibilidad de fondos"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Community Preservation Committee Meeting",
@@ -411,39 +275,16 @@
       }
     },
     {
-      "custom_id": "tr-11",
-      "type": "translation",
+      "custom_id": "tr-10",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e7dbc2122171a8b59516ce9d40bc63fddd0b83a97b7498bf5bb950cba08962b8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e7dbc2122171a8b59516ce9d40bc63fddd0b83a97b7498bf5bb950cba08962b8",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Fij\u00f3 las tasas de impuestos del a\u00f1o fiscal 2027 en $10.87 para residencial y $21.76 para comercial; orden\u00f3 destinar $306,373.67 del excedente de la reserva para ajustes para reducir la recaudaci\u00f3n de impuestos.",
-        "summary": null,
-        "decisions": [
-          "Se aprob\u00f3 la solicitud de copias de peticiones de sucesi\u00f3n, 3-0.",
-          "Se fijaron las tasas de impuestos del a\u00f1o fiscal 2027 en $10.87 para residencial y $21.76 para comercial.",
-          "Se aprob\u00f3 el cambio del CIP en 1.73, o .864130 MRF.",
-          "No se aprobaron las tres opciones de pol\u00edtica de impuestos, que fracasaron.",
-          "Se aprob\u00f3 la asignaci\u00f3n de $306,373.67 del excedente de la reserva para ajustes para reducir la recaudaci\u00f3n de impuestos."
-        ],
-        "short_headline": "Impuestos: $10.87 residencial, $21.76 comercial",
-        "decision_titles": [
-          "Solicitud de copias de peticiones de sucesi\u00f3n",
-          "Tasas de impuestos del a\u00f1o fiscal 2027: $10.87 residencial, $21.76 comercial",
-          "Cambio del CIP",
-          "Opciones de exenci\u00f3n para comercios peque\u00f1os, espacio abierto y residencial",
-          "Asignaci\u00f3n de $306,373.67 del excedente de la reserva para ajustes"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting 12-03-2026",
@@ -456,67 +297,16 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "translation",
+      "custom_id": "tr-11",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ce491302ae7d0b663774d35eead3e19fb47b35194f4c15582f051b11a63929d9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ce491302ae7d0b663774d35eead3e19fb47b35194f4c15582f051b11a63929d9",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencias p\u00fablicas sobre trabajos de National Grid en Evertt Road y sobre la recaudaci\u00f3n de impuestos (levy) a la propiedad; una ordenanza de zonificaci\u00f3n contra inundaciones costeras.",
-        "summary": "Se realizar\u00e1n audiencias p\u00fablicas sobre un plan de National Grid para instalar instalaciones subterr\u00e1neas en Evertt Road y sobre c\u00f3mo se reparte la recaudaci\u00f3n de impuestos sobre la propiedad entre cuatro clases de propiedad. Tambi\u00e9n habr\u00e1 votaciones sobre varias transferencias de dinero, incluido $5,662,323.45 de efectivo disponible (free cash), y sobre las opciones de exenci\u00f3n para 2027.",
-        "items": [
-          "Audiencia p\u00fablica sobre la orden de National Grid para instalar instalaciones subterr\u00e1neas en Evertt Road",
-          "Audiencia p\u00fablica sobre la distribuci\u00f3n de la recaudaci\u00f3n de impuestos del a\u00f1o fiscal 2027 entre cuatro clases de propiedad, y las opciones de exenci\u00f3n",
-          "Confirmar a Natalie Iknaian para el Comit\u00e9 de Embellecimiento",
-          "Confirmar a Andrew Diaz para el Comit\u00e9 de Sostenibilidad, Energ\u00eda y Resiliencia",
-          "Confirmar a Gabriel Sanchez para el Comit\u00e9 de Embellecimiento",
-          null,
-          "Confirmar a Dr. S. Mariah Lancaster para el Comit\u00e9 de Sostenibilidad, Energ\u00eda y Resiliencia",
-          "Transferir $5,662,323.45 de efectivo disponible a fondos de ingresos especiales",
-          "Usar $2,144,933.00 de cuentas reservadas de ingresos para reducir el monto de la tasa de impuestos",
-          "Recaudar y asignar $4,135,336.00 del Fondo General para el subsidio del Fondo de Empresa de Basura del a\u00f1o fiscal 2027",
-          "Usar $1,000,000.00 de efectivo disponible para reducir el d\u00e9ficit de nieve y hielo del a\u00f1o fiscal 2026",
-          "Usar $1,000,000.00 de efectivo disponible para reducir el monto de la tasa de impuestos del a\u00f1o fiscal 2027",
-          "Usar $306,373 del super\u00e1vit de la reserva de sobrecarga para reducir el monto recaudado por impuestos",
-          "Pagar $46,125.00 de las ganancias retenidas de agua y alcantarillado para la reparaci\u00f3n de emergencia de agua en 15 Cedarview Street y la reparaci\u00f3n de alcantarillado en 5 Jefferson Ave",
-          "Pagar $42,500.00 de las ganancias retenidas de agua y alcantarillado para una manga de encapsulado de la tuber\u00eda principal de agua en el Danvers River",
-          "Mover $42,309.00 de efectivo disponible al Fondo de Estabilizaci\u00f3n",
-          "Pagar $1,300.00 de facturas de a\u00f1os fiscales anteriores del presupuesto de Recursos Humanos del a\u00f1o fiscal 2027",
-          "Aceptar las exenciones de la Secci\u00f3n 4, Cap\u00edtulo 73 de las Leyes de 1986 al 100% de los montos legales para el a\u00f1o fiscal 2027",
-          "Carta de la alcald\u00eda que recomienda la tasa de impuestos del a\u00f1o fiscal actual",
-          "Premio de Liderazgo C\u00edvico Sam Zoll para Evan Dooley",
-          "Pedir al Departamento de Ingenier\u00eda y a Gesti\u00f3n de Residuos que analicen la recolecci\u00f3n de basura y reciclaje en el comit\u00e9 de Servicios Gubernamentales",
-          "Factor residencial de .864130 (86.413%) para el a\u00f1o fiscal 2027",
-          "No adoptar una exenci\u00f3n de espacio abierto para el a\u00f1o fiscal 2027",
-          "No adoptar una exenci\u00f3n residencial para el a\u00f1o fiscal 2027",
-          "No adoptar una exenci\u00f3n para peque\u00f1os comercios para el a\u00f1o fiscal 2027",
-          "El Comit\u00e9 Plenario (Committee of the Whole) se reunir\u00e1 con el personal de Planificaci\u00f3n sobre un estudio de viviendas eficientes",
-          "Acuerdo con Danvers y Peabody para un estudio de viabilidad de un sendero en antigua v\u00eda f\u00e9rrea",
-          "Ponerle al puente de Congress Street sobre el South River el nombre de State Trooper Kevin Trainor Memorial Bridge",
-          "Cambio de zonificaci\u00f3n al Distrito de Superposici\u00f3n de Resiliencia Costera (Secci\u00f3n 8.9)",
-          "Informe del comit\u00e9 sobre la petici\u00f3n de autonom\u00eda municipal para un cargo de impuesto especial a los alquileres de corta duraci\u00f3n",
-          "Informe del comit\u00e9 sobre energ\u00eda instalada en techos",
-          "Licencia para Seaworms, Joe Mendonca; el comit\u00e9 recomienda otorgarla",
-          "Informes del comit\u00e9 para dejar en comit\u00e9 las reglas de adaptaciones por discapacidad y las reglas de veh\u00edculos motorizados",
-          "Informes del comit\u00e9 que recomiendan suspender la Regla 29B para que varios asuntos se trasladen a 2027",
-          "Laura Nash para prestar servicios personales al Grupo de Trabajo del Fondo del Acuerdo por Opioides, hasta 500 horas al a\u00f1o",
-          "Petici\u00f3n para reubicar un poste de propiedad compartida en Hanson Street; audiencia fijada para el 14 de enero de 2027",
-          "Ocho reclamaciones incluidas en la petici\u00f3n del poste de Hanson Street",
-          "Licencia de instalador de drenajes para Capitol Service LLC",
-          "Fianza de instalador de drenajes para Capitol Services",
-          "Ordenanza sobre prohibiciones de estacionamiento y zona de remolque en Pratt Street, segunda aprobaci\u00f3n"
-        ],
-        "short_headline": "Audiencia p\u00fablica: National Grid en Evertt Road"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem City Council Regular Meeting December 3, 2026",
@@ -529,38 +319,16 @@
       }
     },
     {
-      "custom_id": "tr-13",
-      "type": "translation",
+      "custom_id": "tr-12",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "321dd4eb7308428ca63c04b65d84b6f71fd02b86558fcf3cae5001c5c3b96d7a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 321dd4eb7308428ca63c04b65d84b6f71fd02b86558fcf3cae5001c5c3b96d7a",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Ordenanza sobre energ\u00eda e\u00f3lica en techos queda en comit\u00e9 tras las revisiones presentadas por King, concejal.",
-        "summary": null,
-        "decisions": [
-          "Se mantuvo la ordenanza sobre energ\u00eda e\u00f3lica instalada en techos en comit\u00e9, con cuatro votos a favor."
-        ],
-        "discussion": [
-          "Cambios a la ordenanza: Se presentaron revisiones en tres \u00e1reas: conflictos con el c\u00f3digo de bater\u00edas, comentarios de la Junta de Planificaci\u00f3n y del comit\u00e9 de sostenibilidad, y reglas estructurales y de desmantelamiento. Se quit\u00f3 la palabra almacenamiento de la definici\u00f3n de sistema e\u00f3lico para separarlo de la ordenanza de bater\u00edas.",
-          "L\u00edmites de ruido, sombra y vibraci\u00f3n: Los l\u00edmites propuestos son 40 dBA de ruido en la l\u00ednea de propiedad, 30 minutos al d\u00eda o 30 horas al a\u00f1o de parpadeo de sombra, y 0.02 in/s de velocidad m\u00e1xima de part\u00edcula en la l\u00ednea de propiedad.",
-          "Permisos especiales en zonas residenciales: Una propuesta exigir\u00eda permisos especiales en las zonas RC, R1, R2 y R3, en lugar de permitir los sistemas autom\u00e1ticamente. Los integrantes dijeron que los permisos especiales podr\u00edan permitir que los vecinos opinen, y la idea todav\u00eda no se ha redactado.",
-          "Comentarios del p\u00fablico sobre las mediciones: Personas del p\u00fablico preguntaron d\u00f3nde se mide el sonido y si la vibraci\u00f3n deber\u00eda revisarla un ingeniero de vibraci\u00f3n. Una persona del p\u00fablico dijo que la tolerancia de 5 pies de altura sobre los techos es demasiado vaga.",
-          "Solicitudes de aprobaci\u00f3n de departamentos: Los integrantes quieren la aprobaci\u00f3n de departamentos de la ciudad, incluidos bomberos y planificaci\u00f3n, antes de que la ordenanza avance. Los integrantes tambi\u00e9n preguntaron con qu\u00e9 frecuencia se har\u00edan las revisiones de ruido y de estructura."
-        ],
-        "short_headline": "Energ\u00eda e\u00f3lica en techos: ordenanza queda en comit\u00e9",
-        "decision_titles": [
-          "Ordenanza sobre sistemas de energ\u00eda e\u00f3lica instalados en techos"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem City Council Committee on Ordinances, Licenses and Legal Affairs co-posted with the Committee of the Whole December 2, 2026",
