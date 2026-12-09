@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0155muesqmfQ5HJAtVbeShbm",
-  "sent_at": "2026-12-09T13:50:26+00:00",
+  "id": "msgbatch_01Bx8Zkh4TKabRt7isnVujja",
+  "sent_at": "2026-12-09T23:49:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,280 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1421
+      },
+      "meeting": {
+        "title": "Human Rights & Relations Commission Regular Meeting",
+        "date": "2026-12-10",
+        "body": "Human Rights & Relations Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14483",
+        "sha256": "4b67951c53baf2fab3835ff71d8b0fc6e4e8fa663c74a85417273da753be540f",
+        "file": "civicclerk-14483.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14483,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1875
+      },
+      "meeting": {
+        "title": "Board of Education Curriculum Committee Meeting",
+        "date": "2026-12-16",
+        "body": "Board of Education Curriculum Committee"
+      },
+      "doc": {
+        "id": "e0d46df8ba1d8629-daf4b13b",
+        "sha256": "daf4b13bf2b5761638e98b5b2422b489dccb74d756823b0ee5ce2d251baf6883",
+        "file": "e0d46df8ba1d8629-daf4b13b.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/curriculum_agenda-dec16_2026.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-12-08",
+        "body": "Board of Education",
+        "agendas": [
+          {
+            "sha256": "aa7d520c62df598be078690fbff47c0e4df80874a1805b0ab94c3ddcb8ec70e6"
+          }
+        ]
+      },
+      "doc": {
+        "id": "zoom-74e3204c7ecf8d30",
+        "sha256": "33f9b79c1541c99e1c767f01aebfbbf84f8f9f65b7fc6f769d3cf522480d4449",
+        "file": "zoom-74e3204c7ecf8d30.txt",
+        "source_url": "https://hamden.zoom.us/rec/share/ZvKZyRJuMkUfqfoc6rXJZgV9Pm722SyT-VBMQZGfcMBVGsaDKQ-votfEYQLw-q5p.6R5euRaaXNraGGAO"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1393
+      },
+      "meeting": {
+        "title": "Board of Education Finance Committee Meeting",
+        "date": "2026-12-08",
+        "body": "Board of Education Finance Committee"
+      },
+      "doc": {
+        "id": "31e46140d875a187-b25fd8c2",
+        "sha256": "b25fd8c2a97a6d6a60db861bfcad4584b104f8b11b39f3cdcf36194641032aa4",
+        "file": "31e46140d875a187-b25fd8c2.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_minutes_128.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1589
+      },
+      "meeting": {
+        "title": "Hamden Plains Cemetery Committee Regular Meeting",
+        "date": "2026-12-08",
+        "body": "Hamden Plains Cemetery Committee"
+      },
+      "doc": {
+        "id": "civicclerk-14479",
+        "sha256": "e9352dff359fc734834c1d241ea1ebdb9e15c2c8f730d9530503afb17e16452f",
+        "file": "civicclerk-14479.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14479,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 2,
+        "text_chars": 2262
+      },
+      "meeting": {
+        "title": "Arts Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Arts Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14488",
+        "sha256": "ed95d97adf10d748241587714ed1b39ba350cc9013061665423d09ecd1a08f98",
+        "file": "civicclerk-14488.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14488,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 7025
+      },
+      "meeting": {
+        "title": "Inland Wetlands Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14490",
+        "sha256": "b838a0f8b6ea071814889b1458102b39c0c88c35a430d9d59885de938ada3656",
+        "file": "civicclerk-14490.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14490,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3367
+      },
+      "meeting": {
+        "title": "Audit Committee - December 2, 2026",
+        "date": "2026-12-02",
+        "body": "Legislative Council Audit Committee"
+      },
+      "doc": {
+        "id": "civicclerk-14491",
+        "sha256": "c9801de422ccc840635f28a7b45a1923a04d643aa0023296e95296e9c408c5ae",
+        "file": "civicclerk-14491.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14491,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 807
+      },
+      "meeting": {
+        "title": "Veterans Commission Regular Meeting",
+        "date": "2026-12-02",
+        "body": "Veterans Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14486",
+        "sha256": "c836f8b727b42fbed5b4c0e4d1a67fe1be910be1979bf8b31d27e4db06e35220",
+        "file": "civicclerk-14486.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14486,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 3412
+      },
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-11-10",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "02c094cfd10ad37c-f2ce70d2",
+        "sha256": "f2ce70d20a6c6e4a39b2dcef7c8f1819b3b25a4351d19de3a0d7878219ed2281",
+        "file": "02c094cfd10ad37c-f2ce70d2.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/hamden_board_of_education_minutes_111026.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 1287
+      },
+      "meeting": {
+        "title": "Board of Education Finance Committee Meeting",
+        "date": "2026-11-10",
+        "body": "Board of Education Finance Committee"
+      },
+      "doc": {
+        "id": "aa90310573e62045-376df598",
+        "sha256": "376df598b4bb17d442a6a176ed1a8eb23850d380516c062ef7f8dc2d2d1992b9",
+        "file": "aa90310573e62045-376df598.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/finance_minutes_1110_1.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-11",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3031
+      },
+      "meeting": {
+        "title": "Board of Education",
+        "date": "2026-10-13",
+        "body": "Board of Education"
+      },
+      "doc": {
+        "id": "e4c73f65f313b682-ad6cb347",
+        "sha256": "ad6cb347a7d53ee2531bf51cce6c77538df299466329a1d56470d400b5e623b5",
+        "file": "e4c73f65f313b682-ad6cb347.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/boe_minutes_10132026.pdf"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b65287b7633ed7179d8c3fb7748722669c3607b872b791890280df0a7e1b24ff",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 b65287b7633ed7179d8c3fb7748722669c3607b872b791890280df0a7e1b24ff",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Tree Commission Regular Meeting - December 15, 2026",
@@ -38,19 +298,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "970a2dc73755b441b88e5cc4896fcdd6a8e2b7e6c4d48f104ab13ff26e96c069",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 970a2dc73755b441b88e5cc4896fcdd6a8e2b7e6c4d48f104ab13ff26e96c069",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Economic Development Commission Regular Meeting",
@@ -60,58 +316,6 @@
       "doc": {
         "id": "zoom-8f5681949108a058",
         "sha256": "47301a5a8c986ba6b4cac21ebac9e1e41c9d35d3e0ca1a7311836a25681afbc0"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "59f496758fb74d2df9e3f56703cb11d8ff37ab1f5aa0f7b08333f97858492308",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 59f496758fb74d2df9e3f56703cb11d8ff37ab1f5aa0f7b08333f97858492308",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Arts Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Arts Commission"
-      },
-      "doc": {
-        "id": "zoom-5f7402d4d3460047",
-        "sha256": "95a3d5a8b1edc32d1a3147f4fcdb08ff73719b49921a74bf25ae44f8a8ab33b7"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "aad5850c0670d137043c90dd556d39426325e46a7e01dd66ea40ad881f4f1121",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 aad5850c0670d137043c90dd556d39426325e46a7e01dd66ea40ad881f4f1121",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "meeting": {
-        "title": "Audit Committee - December 2, 2026",
-        "date": "2026-12-02",
-        "body": "Legislative Council Audit Committee"
-      },
-      "doc": {
-        "id": "zoom-7110ee43a3175f89",
-        "sha256": "103ed74469c690efb01eb12b786d13f4b20f3cb4810585116bb2d101340cce70"
       }
     }
   ]
