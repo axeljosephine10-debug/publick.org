@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HebjfS9aDBsEGituR4nJr2",
-  "sent_at": "2026-12-09T12:18:10+00:00",
+  "id": "msgbatch_01EU1cExB6F5BKMvyJVK5iRs",
+  "sent_at": "2026-12-09T12:23:46+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1d6256cdab8e0f8c4a9d2dc8b0a8ba95d113f476f4fc3ac9e21630c22fb03df2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 1d6256cdab8e0f8c4a9d2dc8b0a8ba95d113f476f4fc3ac9e21630c22fb03df2",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cable Television Advisory Board",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "eec4d488844a4846a69893945da7ba2b8f1db5cacc5ffa0abe84aadb5784665b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 eec4d488844a4846a69893945da7ba2b8f1db5cacc5ffa0abe84aadb5784665b",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Greeley Park Advisory Committee",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "fcdd2eaefd5c7117b8bf3c3726c42c7d022694dbc1c3f9cc1d45eaed4889267a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 fcdd2eaefd5c7117b8bf3c3726c42c7d022694dbc1c3f9cc1d45eaed4889267a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Nashua Public Library Board of Trustees",
@@ -90,19 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e8271df4873e337e10b2efa946d62a1661fb702a89cbb02b72d416f81e62ef92",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 e8271df4873e337e10b2efa946d62a1661fb702a89cbb02b72d416f81e62ef92",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Arts Commission meeting",
@@ -116,19 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "7949d3b87a820ade28e1b6ed7168f3f9b24b1eb49c34e58205932a70d31c4e81",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 7949d3b87a820ade28e1b6ed7168f3f9b24b1eb49c34e58205932a70d31c4e81",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Aldermen",
@@ -142,19 +122,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "19d78e9b2750626540bca95e16b082860d79b3dc5deabc8471e2566bbdcb0dfc",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 19d78e9b2750626540bca95e16b082860d79b3dc5deabc8471e2566bbdcb0dfc",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Joint Meeting - Committee on Infrastructure and Board of Public Works",
@@ -168,19 +144,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "550a6a3ace0a3db323495436c72b762a6516d29cf9907fa260094d986c7f0731",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 550a6a3ace0a3db323495436c72b762a6516d29cf9907fa260094d986c7f0731",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Greater Nashua Revolving Loan Fund",
@@ -194,19 +166,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "52f64e3417052d3ac653d91bbb6c9d2ffe34d830758c6218c5fa39c6e06eea16",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 52f64e3417052d3ac653d91bbb6c9d2ffe34d830758c6218c5fa39c6e06eea16",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Mine Falls Advisory Committee",
@@ -220,19 +188,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "5e364084f51dca9754f26e0b8107057002986b54942e7abca32b523a2e9ae0c0",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 5e364084f51dca9754f26e0b8107057002986b54942e7abca32b523a2e9ae0c0",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Assessors Meeting",
@@ -246,19 +210,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "c553896ee8720df4e7d64b1b65419643a41e10c7d7a639ef761fa0d28299f39e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 c553896ee8720df4e7d64b1b65419643a41e10c7d7a639ef761fa0d28299f39e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -272,19 +232,15 @@
     },
     {
       "custom_id": "tr-10",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4eb3dd04d3eb122f088966e44f7c32fbdc0793af5c620874f8f5f2611efa9304",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 4eb3dd04d3eb122f088966e44f7c32fbdc0793af5c620874f8f5f2611efa9304",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
@@ -298,19 +254,15 @@
     },
     {
       "custom_id": "tr-11",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e123d0c0bd19111669b8dabede494d17bf3d3962837d11edd4302bba29c88feb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 e123d0c0bd19111669b8dabede494d17bf3d3962837d11edd4302bba29c88feb",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Edgewood/Suburban Trustees",
@@ -324,19 +276,15 @@
     },
     {
       "custom_id": "tr-12",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "41a73a362765720b08b3364967b7a6fbb333147cffb779398ccf331998338dee",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 41a73a362765720b08b3364967b7a6fbb333147cffb779398ccf331998338dee",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "NPAC Corp Meeting",
@@ -350,19 +298,15 @@
     },
     {
       "custom_id": "tr-13",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "060f9d801967e1fa1527ca51f3770eea5bbeb074f3a225ceb9dc5a7698f41d75",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 060f9d801967e1fa1527ca51f3770eea5bbeb074f3a225ceb9dc5a7698f41d75",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Adjustment",
@@ -376,19 +320,15 @@
     },
     {
       "custom_id": "tr-14",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d506824f52a02e1486aff58f8f0f97e8560c9f56acda588cfc0d4276e8083d6f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 d506824f52a02e1486aff58f8f0f97e8560c9f56acda588cfc0d4276e8083d6f",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Aldermen",
@@ -402,19 +342,15 @@
     },
     {
       "custom_id": "tr-15",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "6edd37d285b22e22cbdbc48d58d3f6d80162218dafabcb063a54f6818b144005",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 6b5af23a628fa469 6edd37d285b22e22cbdbc48d58d3f6d80162218dafabcb063a54f6818b144005",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Board of Aldermen - School Finances - 11/24/26",
