@@ -24,10 +24,18 @@
     "short_headline": "6544a0352bf892c0"
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The translation drops \"de la Ciudad\" from the report's name, which reads \"Informe del Grupo de Trabajo del Sello\" instead of \"Informe del Grupo de Trabajo sobre el Sello de la Ciudad\". The reader no longer knows it is the City Seal. This leaves out part of the name.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T07:19:00-05:00"
+  "generated_at": "2026-12-09T07:36:12-05:00",
+  "reviewed": [
+    "5175fe1b9411b7ef",
+    "52b3d81e6ed1f222",
+    "67959039b2d8b333",
+    "b604cea31ec14dd2",
+    "d44c5b41cd0b37ad",
+    "e09602cdd73ec717"
+  ]
 }
