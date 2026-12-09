@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01UxgtFAQRCzrZwaeWx5KELV",
-  "sent_at": "2026-12-09T18:01:11+00:00",
+  "id": "msgbatch_01LRmSrV5eSSpm5gdUPxYCQt",
+  "sent_at": "2026-12-09T18:03:38+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,13 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "source_hash": "9bd967eac9f61c9f00f582d1b3932b190f3dea8c204fc515cf768260c32370bd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 9bd967eac9f61c9f00f582d1b3932b190f3dea8c204fc515cf768260c32370bd",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Public Utilities Commission Meeting",
@@ -26,31 +33,33 @@
       },
       "doc": {
         "id": "filelist-12304",
-        "sha256": "c5bef767cd434825c42a0f654402ea55fc7a9ac32e2e62c5fc1c22a78be4f1d9",
-        "file": "filelist-12304.pdf",
-        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12304"
+        "sha256": "c5bef767cd434825c42a0f654402ea55fc7a9ac32e2e62c5fc1c22a78be4f1d9"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "c41b827140bf0b37dfd50510ba1caf214b0f3195a8dd4ae961f647d064b9fe2e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 c41b827140bf0b37dfd50510ba1caf214b0f3195a8dd4ae961f647d064b9fe2e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Town Council Meeting",
         "date": "2026-12-08",
-        "body": "Town Council",
-        "agendas": [
-          {
-            "sha256": "50765ebe59ad078bbe151a6ee80298ee0b3b1aa221e65a0b590f8f46e1a5f5eb"
-          }
-        ]
+        "body": "Town Council"
       },
       "doc": {
         "id": "youtube-m-S56EAUS8M",
-        "sha256": "e8c3d6a0c4c27dfb0e6df1346471c814a1bda81d1590ee125804496425880664",
-        "file": "youtube-m-S56EAUS8M.txt",
-        "source_url": "https://www.youtube.com/watch?v=m-S56EAUS8M"
+        "sha256": "e8c3d6a0c4c27dfb0e6df1346471c814a1bda81d1590ee125804496425880664"
       }
     }
   ]
