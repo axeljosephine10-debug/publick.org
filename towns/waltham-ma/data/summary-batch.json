@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BsoGFyCZjyJgULTsZ76Dfu",
-  "sent_at": "2026-12-09T23:48:06+00:00",
+  "id": "msgbatch_01LCatxPaVa3fTw3nC4Z7HH3",
+  "sent_at": "2026-12-09T23:50:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 420
+      "source_hash": "93538632391280d14f42620c23bce8aa527655eb4d53b0f667be272cc527937f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 93538632391280d14f42620c23bce8aa527655eb4d53b0f667be272cc527937f",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -27,27 +33,33 @@
       },
       "doc": {
         "id": "1SIhDqlLU-evuoGNq_XCJUFaOU7zywUZ6-aaaeeaa1",
-        "sha256": "aaaeeaa1f2a0b9fa82d9e0d405d13d8b0f2cd965180619983418d20452209c17",
-        "file": "1SIhDqlLU-evuoGNq_XCJUFaOU7zywUZ6-aaaeeaa1.pdf",
-        "source_url": "https://drive.google.com/file/d/1SIhDqlLU-evuoGNq_XCJUFaOU7zywUZ6/view?usp=sharing"
+        "sha256": "aaaeeaa1f2a0b9fa82d9e0d405d13d8b0f2cd965180619983418d20452209c17"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "45a3ee7e1bdd0bac65bf2df70f8fa8e4b551002d2fcb03aa89877b5d92fdbf43",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 45a3ee7e1bdd0bac65bf2df70f8fa8e4b551002d2fcb03aa89877b5d92fdbf43",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Zoning Board of Appeals Public Meeting",
         "date": "2026-12-08",
-        "body": "Zoning Board of Appeals",
-        "agendas": []
+        "body": "Zoning Board of Appeals"
       },
       "doc": {
         "id": "telvue-1072567",
-        "sha256": "b3636deed5b37b92ff7a77238ad57c43018dc74288e6bb60b33f4bcf7f472e0b",
-        "file": "telvue-1072567.txt",
-        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1072567"
+        "sha256": "b3636deed5b37b92ff7a77238ad57c43018dc74288e6bb60b33f4bcf7f472e0b"
       }
     }
   ]
