@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_018LaKmjmkqf258pjTDMq3Nr",
-  "sent_at": "2026-12-09T00:03:09+00:00",
+  "id": "msgbatch_01Vuh7rwADXTX3mZe94dHYSp",
+  "sent_at": "2026-12-09T12:16:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6bff5b572dace9ca9fa51a993a12c4c2018582744a60cfc770d0ef5eaeeeaab8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 6bff5b572dace9ca9fa51a993a12c4c2018582744a60cfc770d0ef5eaeeeaab8",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "ZBA Public Hearing",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b206aa16376f06306d8fa04fae4c871348c4184f81b26b6cda281c8f90318d3f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 b206aa16376f06306d8fa04fae4c871348c4184f81b26b6cda281c8f90318d3f",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Committee on Athletics Meeting",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "ae29477a15ba07aa08a705eb9900ec1336ecf1d3327d8d4f713323d2d198dc02",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 ae29477a15ba07aa08a705eb9900ec1336ecf1d3327d8d4f713323d2d198dc02",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Special Committee on Education Legislation Meeting",
@@ -90,19 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9743fced4e1a4c937d7eed5f9384d906b453db1d810dc7c2763d3fa0f8f3e24a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 9743fced4e1a4c937d7eed5f9384d906b453db1d810dc7c2763d3fa0f8f3e24a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Committee on Joint School Buildings Meeting",
@@ -116,19 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3c72055949af25135f07173fc01b1c250f809bcc2fc3e1802178bd47c1b766bd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 3c72055949af25135f07173fc01b1c250f809bcc2fc3e1802178bd47c1b766bd",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
@@ -142,19 +122,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "26534e76f1c80487d01afc0ad70bccf128c385fff69215d8f4d98c39acb389ed",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 26534e76f1c80487d01afc0ad70bccf128c385fff69215d8f4d98c39acb389ed",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Trustees of Trust Funds",
@@ -168,19 +144,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "32cf1031b12563bb1e15724a31778f4e9966da767d4a1e865a965c558c3db5b4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 32cf1031b12563bb1e15724a31778f4e9966da767d4a1e865a965c558c3db5b4",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Public Hearings",
@@ -208,6 +180,35 @@
         "key": "7 dfe3e38189624f78 d49897b7ce21c39957d4af593187a2a7dd51a6f048fa3803fc2b37d521ceabad",
         "how": "claude-haiku-5-5 high 32000"
       },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "decisions": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "discussion": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          null,
+          null,
+          null,
+          "Enmienda al acuerdo de compra de Hackett Hill con William Sohad Development LLC",
+          null,
+          null,
+          null
+        ]
+      },
       "meeting": {
         "title": "Board of Mayor and Aldermen",
         "date": "2026-12-01",
@@ -220,19 +221,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4c1b24092afe9b00d99defeb79c88151edf7d00f91f87cceb6818022bc761ce9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 4c1b24092afe9b00d99defeb79c88151edf7d00f91f87cceb6818022bc761ce9",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Committee on Community Improvement",
@@ -246,19 +243,15 @@
     },
     {
       "custom_id": "tr-9",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a87068763b3098164ba324a4c879bcfa548ac7d4b7e4aec7750352f39dddf327",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 a87068763b3098164ba324a4c879bcfa548ac7d4b7e4aec7750352f39dddf327",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Committee on Human Resources/Insurance",
@@ -272,19 +265,15 @@
     },
     {
       "custom_id": "tr-10",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "55a8cc3e7f8b426a049614a2f1984373bf0c020d3488fe3bcdce605ea335da11",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 dfe3e38189624f78 55a8cc3e7f8b426a049614a2f1984373bf0c020d3488fe3bcdce605ea335da11",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Committee on Public Safety, Health & Traffic",
