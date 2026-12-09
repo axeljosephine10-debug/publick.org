@@ -1,47 +1,47 @@
 {
   "town": "concord",
   "folder": "concord-nh",
-  "run": "20261208T235252.277341Z-f118a458",
-  "started_at": "2026-12-08T23:52:52+00:00",
-  "finished_at": "2026-12-08T23:59:15+00:00",
-  "engine": "v1.125.0",
+  "run": "20261209T121413.429818Z-cd7e3974",
+  "started_at": "2026-12-09T12:14:13+00:00",
+  "finished_at": "2026-12-09T12:20:13+00:00",
+  "engine": "v1.126.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 332.9
+      "seconds": 297.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 12.9
+      "seconds": 9.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.5
+      "seconds": 43.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 8.4
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "concord",
     "sources": "all",
-    "started_at": "2026-12-08T23:52:52+00:00",
+    "started_at": "2026-12-09T12:14:13+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": false,
         "required": false,
         "error": "refused by a bot manager or network block (HTTP 403): https://webapi.legistar.com/v1/concordnh/events; exited with status 1",
-        "seconds": 230.9,
+        "seconds": 225.8,
         "network_block": [
           "https://webapi.legistar.com/v1/concordnh/events"
         ],
@@ -80,7 +80,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 35.5,
+        "seconds": 25.6,
         "cadence": "continuous"
       },
       {
@@ -108,7 +108,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.1,
+        "seconds": 1.0,
         "cadence": "continuous"
       },
       {
@@ -196,7 +196,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 25.0,
+        "seconds": 22.9,
         "cadence": "continuous"
       },
       {
@@ -204,7 +204,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -214,7 +214,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -223,7 +223,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -232,7 +232,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch budget figures",
@@ -241,15 +241,16 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -264,7 +265,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -282,7 +283,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.6,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -290,7 +291,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -298,7 +299,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.2,
+        "seconds": 18.1,
         "cadence": "continuous"
       },
       {
@@ -316,7 +317,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.0,
+        "seconds": 1.3,
         "cadence": "continuous"
       }
     ]
@@ -328,26 +329,49 @@
       "file": "meetings/status.json",
       "updated_at": "2026-12-06T04:25:28-05:00",
       "max_days": 2,
-      "stale": true
+      "stale": true,
+      "behind": "Legistar (webapi.legistar.com) has refused automated readers since December 8, 2026, so what it posts for the City Council, Planning Board, Finance Committee and Fiscal Policy Advisory Committee isn't updated here",
+      "network_block": {
+        "checked": {
+          "webapi.legistar.com": "2026-12-09T12:14:13+00:00"
+        },
+        "checked_at": "2026-12-09T12:14:13+00:00",
+        "hosts": [
+          "webapi.legistar.com"
+        ],
+        "runs": {
+          "webapi.legistar.com": 2
+        },
+        "since": "2026-12-08T23:52:52+00:00",
+        "urls": [
+          "https://webapi.legistar.com/v1/concordnh/events"
+        ]
+      },
+      "boards": [
+        "City Council",
+        "Finance Committee",
+        "Fiscal Policy Advisory Committee",
+        "Planning Board"
+      ]
     },
     {
       "label": "Board of Education meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-08T18:57:19-05:00",
+      "updated_at": "2026-12-09T07:18:25-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-08T18:58:15-05:00",
+      "updated_at": "2026-12-09T07:18:51-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-08T18:58:24-05:00",
+      "updated_at": "2026-12-09T07:19:09-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -436,15 +460,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 382.8,
+  "seconds": 359.8,
   "last_good_at": "2026-12-08T12:28:19+00:00",
-  "full_fetch_at": "2026-12-08T23:59:15+00:00",
-  "data_bytes": 5810443,
-  "data_bytes_added": 2308967,
+  "full_fetch_at": "2026-12-09T12:20:13+00:00",
+  "data_bytes": 5839907,
+  "data_bytes_added": 2301415,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
-      "2026-12-08": 3,
       "2026-12-09": 3,
       "2026-12-10": 1,
       "2026-12-14": 1,
@@ -455,8 +478,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 177,
-    "ok": 157,
+    "summaries": 178,
+    "ok": 158,
     "failed": 17,
     "weak": 3,
     "unchecked": 0,
@@ -466,8 +489,8 @@
     "vote_counts_left_out": 42
   },
   "recordings": {
-    "since": "2026-12-01",
-    "until": "2026-12-07",
+    "since": "2026-12-02",
+    "until": "2026-12-08",
     "held": 2,
     "next_day": 1,
     "steps": {
@@ -490,11 +513,11 @@
     ]
   },
   "recording_share": {
-    "since": "2026-11-10",
-    "until": "2026-12-07",
+    "since": "2026-11-11",
+    "until": "2026-12-08",
     "governing_body": "City Council",
     "all": {
-      "held": 24,
+      "held": 23,
       "found": 2
     },
     "governing": {
@@ -509,16 +532,16 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-09",
+    "since": "2026-09-10",
     "boards": 35,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-09",
-    "until": "2026-12-07",
-    "held": 75,
-    "boards": 32,
+    "since": "2026-09-10",
+    "until": "2026-12-08",
+    "held": 76,
+    "boards": 33,
     "counts": {
       "no_documents": 0,
       "no_minutes": 0,
@@ -539,13 +562,18 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-09",
-    "until": "2026-12-07",
-    "held": 51,
-    "with_agenda": 45,
-    "share": 0.882,
-    "boards_without_agendas": [],
-    "boards_without_agendas_count": 0,
+    "since": "2026-10-10",
+    "until": "2026-12-08",
+    "held": 54,
+    "with_agenda": 47,
+    "share": 0.87,
+    "boards_without_agendas": [
+      {
+        "board": "Board of Assessors",
+        "meetings": 2
+      }
+    ],
+    "boards_without_agendas_count": 1,
     "min_share": 0.7,
     "governing_body": "City Council",
     "governing_body_without_agendas": false,
@@ -554,7 +582,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-08T14:37:56-05:00",
+    "at": "2026-12-09T04:24:20-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T08:24:38-05:00"
@@ -566,28 +594,28 @@
   "filed_by_title": null,
   "agenda_actions": {
     "agendas": 74,
-    "given": 112,
-    "taken_away": 1,
-    "grouped": 14,
-    "counted": 51,
+    "given": 118,
+    "taken_away": 2,
+    "grouped": 15,
+    "counted": 50,
     "one_action": 1,
     "shown": {
       "vote": 14,
       "hearing": 51,
       "continued": 1,
       "referred": 0,
-      "information": 31,
-      "unstated": 38
+      "information": 35,
+      "unstated": 42
     },
     "mix": {
-      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 14,
-        "hearing": 51,
-        "continued": 1,
+        "vote": 1,
+        "hearing": 0,
+        "continued": 0,
         "referred": 0,
-        "information": 31,
-        "unstated": 38
+        "information": 4,
+        "unstated": 5
       }
     },
     "baseline": {
@@ -606,8 +634,5 @@
   "platforms": {},
   "problems_since": {
     "platform:legistar|network_block": "2026-12-08T23:59:15+00:00"
-  },
-  "published_at": "2026-12-09T04:54:53+00:00",
-  "published_seconds": 54.0,
-  "published_engine": "v1.125.0"
+  }
 }
