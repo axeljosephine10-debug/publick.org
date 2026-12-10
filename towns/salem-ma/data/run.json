@@ -1,47 +1,47 @@
 {
   "town": "salem",
   "folder": "salem-ma",
-  "run": "20261209T180104.355564Z-1af470b0",
-  "started_at": "2026-12-09T18:01:04+00:00",
-  "finished_at": "2026-12-09T18:04:39+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031607.916866Z-8c81308e",
+  "started_at": "2026-12-10T03:16:07+00:00",
+  "finished_at": "2026-12-10T03:20:11+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 103.8
+      "seconds": 127.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 20.0
+      "seconds": 19.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 79.9
+      "seconds": 79.3
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 5.3
+      "seconds": 8.7
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 1.2
     }
   ],
   "update": {
     "town": "salem",
-    "sources": "meetings",
-    "started_at": "2026-12-09T18:01:04+00:00",
+    "sources": "all",
+    "started_at": "2026-12-10T03:16:08+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 66.9,
+        "seconds": 71.1,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 32.3,
+        "seconds": 31.9,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -270,7 +270,33 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 17.2,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 3.2,
         "cadence": "continuous"
       }
     ]
@@ -280,21 +306,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T13:01:05-05:00",
+      "updated_at": "2026-12-09T22:16:08-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:20:02-05:00",
+      "updated_at": "2026-12-09T22:17:55-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:32:23-05:00",
+      "updated_at": "2026-12-09T22:18:12-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,25 +409,25 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 214.8,
-  "last_good_at": "2026-12-09T18:09:53+00:00",
-  "full_fetch_at": "2026-12-09T12:34:10+00:00",
-  "data_bytes": 14586804,
-  "data_bytes_added": 9239241,
+  "seconds": 243.5,
+  "last_good_at": "2026-12-10T03:20:11+00:00",
+  "full_fetch_at": "2026-12-10T03:20:11+00:00",
+  "data_bytes": 14687920,
+  "data_bytes_added": 9357997,
   "activity": {
     "boards": 58,
     "meetings_by_date": {
-      "2026-12-09": 4,
       "2026-12-11": 1,
-      "2026-12-15": 4,
+      "2026-12-14": 1,
+      "2026-12-15": 5,
       "2026-12-16": 6,
       "2026-12-17": 1,
       "2026-12-21": 1
     }
   },
   "fact_checks": {
-    "summaries": 243,
-    "ok": 219,
+    "summaries": 245,
+    "ok": 221,
     "failed": 22,
     "weak": 2,
     "unchecked": 0,
@@ -471,9 +497,9 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 143,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 145,
     "boards": 49,
     "counts": {
       "no_documents": 0,
@@ -485,7 +511,7 @@
     "no_minutes": [
       {
         "board": "Licensing Board",
-        "meetings": 4
+        "meetings": 5
       },
       {
         "board": "Beautification Committee",
@@ -523,7 +549,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T12:26:53-05:00",
+    "at": "2026-12-09T18:26:53-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T12:35:22-05:00"
@@ -535,7 +561,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 1,
-      "listed": 480,
+      "listed": 483,
       "baseline": 1,
       "rows": [
         "agendacenter-8558 (2026-12-11): Tree Commission -> Tree Commission Site Visit"
@@ -543,8 +569,8 @@
     }
   },
   "agenda_actions": {
-    "agendas": 38,
-    "given": 83,
+    "agendas": 39,
+    "given": 86,
     "taken_away": 24,
     "grouped": 5,
     "counted": 21,
@@ -582,8 +608,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T18:09:53+00:00",
-  "published_seconds": 307.3,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }

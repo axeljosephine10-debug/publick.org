@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Qeye5sLWvwUHCmXDBJhKVx",
-  "sent_at": "2026-12-09T18:08:02+00:00",
+  "id": "msgbatch_01AoZ5BSjCiPbjfKCn7GV8DS",
+  "sent_at": "2026-12-10T03:17:42+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,81 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 19,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Buildings and Grounds Subcommittee Meeting",
+        "date": "2026-12-14",
+        "body": "School Committee Buildings and Grounds Subcommittee"
+      },
+      "doc": {
+        "id": "8565-202612091527",
+        "sha256": "49a2a2462aa62be645e2d1b4fde848b1ad2c2a5014171330dabc595b8c76a0bf",
+        "file": "8565-202612091527.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12142026-8565"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 53,
+        "text_pages": 27,
+        "text_chars": 35738
+      },
+      "meeting": {
+        "title": "Salem School Committee - Policy Subcommittee Meeting",
+        "date": "2026-12-15",
+        "body": "School Committee Policy Subcommittee"
+      },
+      "doc": {
+        "id": "8566-202612091605",
+        "sha256": "dd2f02ad0f878970222fc62dba358f2cf4cc60e94574fa8654a022f3bb7b5b64",
+        "file": "8566-202612091605.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12152026-8566"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 4,
+        "text_chars": 8397
+      },
+      "meeting": {
+        "title": "Zoning Board of Appeals Meeting",
+        "date": "2026-12-16",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "8564-202612091515",
+        "sha256": "ad2f9352a99655def8d4349c20bb7a3b7d14739b3047622c517c97a42340424c",
+        "file": "8564-202612091515.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12162026-8564"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9dfa0e3ae7a41b18debbfa11c6ad0d5b41ac3834801ddbf9070326c0669655d4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 9dfa0e3ae7a41b18debbfa11c6ad0d5b41ac3834801ddbf9070326c0669655d4",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem City Council Special Meeting January 4, 2027",
@@ -38,19 +99,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "944dc6b3b90172f5712c39fda07d096830b96e316e1daa8f8da1b2aa759d9272",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 944dc6b3b90172f5712c39fda07d096830b96e316e1daa8f8da1b2aa759d9272",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting 12/8/2026",
