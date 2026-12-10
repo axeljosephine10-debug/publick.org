@@ -1,9 +1,9 @@
 {
   "town": "bangor",
   "folder": "bangor-me",
-  "run": "20261210T031023.148163Z-973a1828",
-  "started_at": "2026-12-10T03:10:23+00:00",
-  "finished_at": "2026-12-10T03:13:31+00:00",
+  "run": "20261210T043437.946767Z-97cbee70",
+  "started_at": "2026-12-10T04:34:37+00:00",
+  "finished_at": "2026-12-10T04:37:24+00:00",
   "engine": "v1.130.0",
   "fetched": true,
   "steps": [
@@ -11,37 +11,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 119.8
+      "seconds": 88.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 12.4
+      "seconds": 14.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 47.8
+      "seconds": 55.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.1
+      "seconds": 3.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 0.6
     }
   ],
   "update": {
     "town": "bangor",
-    "sources": "all",
-    "started_at": "2026-12-10T03:10:23+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-10T04:34:38+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 70.8,
+        "seconds": 71.2,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.1,
+        "seconds": 13.0,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -226,8 +226,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -270,32 +271,6 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 8.7,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 1.0,
-        "cadence": "continuous"
       }
     ]
   },
@@ -304,7 +279,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:10:23-05:00",
+      "updated_at": "2026-12-09T23:34:38-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -395,11 +370,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 188.1,
-  "last_good_at": "2026-12-10T03:13:31+00:00",
+  "seconds": 166.2,
+  "last_good_at": "2026-12-10T04:37:24+00:00",
   "full_fetch_at": "2026-12-10T03:13:31+00:00",
-  "data_bytes": 5081445,
-  "data_bytes_added": 1976227,
+  "data_bytes": 5082121,
+  "data_bytes_added": 1978205,
   "activity": {
     "boards": 36,
     "meetings_by_date": {
@@ -551,10 +526,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:23:52-05:00",
+    "at": "2026-12-09T23:17:54-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-09T00:24:11-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-09T23:17:54-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T21:18:46-05:00",

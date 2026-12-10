@@ -1,0 +1,36 @@
+{
+  "id": "msgbatch_011VoyrpiyQWTd8fs2VQNdYm",
+  "sent_at": "2026-12-10T04:35:58+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Advisory Committee on Homelessness",
+        "date": "2026-12-08",
+        "body": "Advisory Committee on Homelessness",
+        "agendas": [
+          {
+            "sha256": "a1f6bda61e5c4b81874cd749f69e1cc618274d71fedaaa86c8ae326c75633265"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-ZlTgHYuHlHY",
+        "sha256": "d375d5787e9aa3339e7a0bfb3d44bfcb087c089627a4f2e8205b508ef982b498",
+        "file": "youtube-ZlTgHYuHlHY.txt",
+        "source_url": "https://www.youtube.com/watch?v=ZlTgHYuHlHY"
+      }
+    }
+  ]
+}
