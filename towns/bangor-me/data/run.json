@@ -1,47 +1,47 @@
 {
   "town": "bangor",
   "folder": "bangor-me",
-  "run": "20261209T121108.268653Z-ca422dae",
-  "started_at": "2026-12-09T12:11:08+00:00",
-  "finished_at": "2026-12-09T12:13:41+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031023.148163Z-973a1828",
+  "started_at": "2026-12-10T03:10:23+00:00",
+  "finished_at": "2026-12-10T03:13:31+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 100.7
+      "seconds": 119.8
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.8
+      "seconds": 12.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 38.4
+      "seconds": 47.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.9
+      "seconds": 4.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.5
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "bangor",
     "sources": "all",
-    "started_at": "2026-12-09T12:11:08+00:00",
+    "started_at": "2026-12-10T03:10:23+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 70.6,
+        "seconds": 70.8,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.0,
+        "seconds": 13.1,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -191,7 +191,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -226,7 +226,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 22.6,
         "cadence": "monthly"
       },
       {
@@ -234,7 +234,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -242,7 +242,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -260,7 +260,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -268,7 +268,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -276,7 +276,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.6,
+        "seconds": 8.7,
         "cadence": "continuous"
       },
       {
@@ -294,7 +294,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.0,
         "cadence": "continuous"
       }
     ]
@@ -304,21 +304,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:11:08-05:00",
+      "updated_at": "2026-12-09T22:10:23-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:12:39-05:00",
+      "updated_at": "2026-12-09T22:12:13-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:12:47-05:00",
+      "updated_at": "2026-12-09T22:12:22-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -361,13 +361,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-12-02T08:46:08-05:00",
+      "updated_at": "2026-12-09T22:11:49-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates",
-      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
+      "latest": "2025 building permits; ACS 2024 5-year estimates",
+      "next": "2026 building permits usually by June 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026",
       "behind": null
     },
     {
@@ -395,19 +395,18 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 153.4,
-  "last_good_at": "2026-12-09T12:22:30+00:00",
-  "full_fetch_at": "2026-12-09T12:13:41+00:00",
-  "data_bytes": 5074285,
-  "data_bytes_added": 1970735,
+  "seconds": 188.1,
+  "last_good_at": "2026-12-10T03:13:31+00:00",
+  "full_fetch_at": "2026-12-10T03:13:31+00:00",
+  "data_bytes": 5081445,
+  "data_bytes_added": 1976227,
   "activity": {
     "boards": 36,
     "meetings_by_date": {
-      "2026-12-09": 2,
       "2026-12-10": 2,
       "2026-12-11": 1,
       "2026-12-14": 2,
-      "2026-12-15": 4,
+      "2026-12-15": 3,
       "2026-12-17": 1,
       "2026-12-21": 3,
       "2026-12-22": 1
@@ -448,7 +447,7 @@
     "governing_body": "City Council",
     "all": {
       "held": 27,
-      "found": 15
+      "found": 16
     },
     "governing": {
       "held": 1,
@@ -468,9 +467,9 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 87,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 86,
     "boards": 29,
     "counts": {
       "no_documents": 2,
@@ -491,7 +490,7 @@
     "no_minutes": [
       {
         "board": "City Council Workshop",
-        "meetings": 4
+        "meetings": 5
       },
       {
         "board": "City Council Finance Committee",
@@ -552,7 +551,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:24:01-05:00",
+    "at": "2026-12-09T18:23:52-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-09T00:24:11-05:00"
@@ -611,8 +610,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T12:22:30+00:00",
-  "published_seconds": 109.4,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
