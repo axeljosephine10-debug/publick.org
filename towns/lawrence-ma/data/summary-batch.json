@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01KU26ULzaZ1xmiB5mYfma4E",
-  "sent_at": "2026-12-10T23:54:37+00:00",
+  "id": "msgbatch_01Mzf9Txnn66xvEejXNpn3ZM",
+  "sent_at": "2026-12-10T23:57:05+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 1404
+      "source_hash": "afa40ce1076b5ce4c84f3a7b2940ae905476f64e850ffd5ed691d56059b1c85d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c afa40ce1076b5ce4c84f3a7b2940ae905476f64e850ffd5ed691d56059b1c85d",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Lawrence Redevelopment Authority",
@@ -27,34 +33,33 @@
       },
       "doc": {
         "id": "2035-202612101429",
-        "sha256": "35b4b968b45e519a5bba78f7355397cdcc7edfdad02291455a04d19fbc75b6d0",
-        "file": "2035-202612101429.pdf",
-        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12212026-2035"
+        "sha256": "35b4b968b45e519a5bba78f7355397cdcc7edfdad02291455a04d19fbc75b6d0"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "ed81b78fe3cc296a969a305580921bf33ba018eff87cff34d858536c3def1566",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ed81b78fe3cc296a969a305580921bf33ba018eff87cff34d858536c3def1566",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Licensing Board Meeting",
         "date": "2026-12-09",
-        "body": "Licensing Board",
-        "agendas": [
-          {
-            "sha256": "524738559ff09d32d8b1eb42b012cbcdec6114f8dc31a0d272a8f38553b2c6d3"
-          },
-          {
-            "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070"
-          }
-        ]
+        "body": "Licensing Board"
       },
       "doc": {
         "id": "youtube-N_QQSkndULk",
-        "sha256": "b0289b9b901a56cc1669382e54772cb3f40b5b08141528b46ae0d31efb622164",
-        "file": "youtube-N_QQSkndULk.txt",
-        "source_url": "https://www.youtube.com/watch?v=N_QQSkndULk"
+        "sha256": "b0289b9b901a56cc1669382e54772cb3f40b5b08141528b46ae0d31efb622164"
       }
     }
   ]
