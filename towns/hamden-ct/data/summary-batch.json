@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Gs2WDhFgZUjH8B1JnoSXVk",
-  "sent_at": "2026-12-10T03:11:16+00:00",
+  "id": "msgbatch_01N5RqApzwmqkMESEsFrm6T7",
+  "sent_at": "2026-12-10T03:24:41+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,28 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 5,
-        "text_pages": 5,
-        "text_chars": 6984
-      },
-      "meeting": {
-        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
-        "date": "2026-11-30",
-        "body": "Legislative Council"
-      },
-      "doc": {
-        "id": "civicclerk-14493",
-        "sha256": "f7a1724a4eefa10f683c31718eac4bcaa8871e6d50e04f45e578188829a9acf1",
-        "file": "civicclerk-14493.pdf",
-        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14493,plainText=false)"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "60f0cb58c50f73d2487044121f442981e88d6149569e9e74c58d0f162ac15b2a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 60f0cb58c50f73d2487044121f442981e88d6149569e9e74c58d0f162ac15b2a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Cambios de nombre de cursos en Hamden High School, para aprobaci\u00f3n.",
+        "summary": "Cuatro cursos recibir\u00edan nombres nuevos. Math Explorations pasar\u00eda a llamarse Applied Math, e Intro to Computing pasar\u00eda a llamarse Commercial Graphic Production.",
+        "items": [
+          "Aprobaci\u00f3n de cambios de nombre de cursos en Hamden High School"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Board of Education Curriculum Committee Meeting",
@@ -56,59 +46,43 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b65287b7633ed7179d8c3fb7748722669c3607b872b791890280df0a7e1b24ff",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Tree Commission Regular Meeting - December 15, 2026",
-        "date": "2026-12-15",
-        "body": "Tree Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14478",
-        "sha256": "5b73cc51454c05e9c48315c3355b536747b02bb829af5397c785c8d256380d7d"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "98c3a1c9aa26781a08408cc4c6daba815c52be4cd97eec1db70b8d2a48b3ac2c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Human Rights & Relations Commission Regular Meeting",
-        "date": "2026-12-10",
-        "body": "Human Rights & Relations Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14483",
-        "sha256": "4b67951c53baf2fab3835ff71d8b0fc6e4e8fa663c74a85417273da753be540f"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "c65b1dea59ecf14135490d1c7ee3546e9e84e50be62a2f189bb2acc22ec0fb75",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 c65b1dea59ecf14135490d1c7ee3546e9e84e50be62a2f189bb2acc22ec0fb75",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Aprobada donaci\u00f3n de $68,404.60 de DiMatio Family Foundation para la sala de pesas de Hamden High School",
+        "summary": "El dinero pagar\u00e1 un piso nuevo y equipo de reemplazo. La \u00fanica petici\u00f3n del donante es un letrero que diga que las renovaciones fueron donadas por la fundaci\u00f3n familiar. La superintendencia dijo que el distrito fue aprobado para una subvenci\u00f3n de $200,000 LEAP para reducir el ausentismo cr\u00f3nico. Las solicitudes de uso de edificios y la agenda de consentimiento (consent agenda) fueron aprobadas por unanimidad, y se retir\u00f3 el calendario de reuniones de 2027.",
+        "decisions": [
+          "Se sac\u00f3 de la agenda el calendario de reuniones de 2027 y se pospuso (tabled) sin objeciones.",
+          "Se aprobaron por unanimidad los puntos 2, 3, 4, 5 y 6 de uso de edificios.",
+          "Se aprob\u00f3 por unanimidad la donaci\u00f3n de $68,404.60 de DiMatio Family Foundation, Inc. para la sala de pesas de Hamden High School.",
+          "Se aprob\u00f3 por unanimidad la agenda de consentimiento, con el punto de transferencias de presupuesto eliminado."
+        ],
+        "discussion": [
+          "Donaci\u00f3n para la sala de pesas: El dinero cubrir\u00eda un piso nuevo y equipo de reemplazo. Se habl\u00f3 de si hab\u00eda que reparar una gotera antes de instalar el equipo.",
+          "Calendario de reuniones de 2027: El documento mencionaba 2028 en algunas partes, y algunas fechas estaban mal por un d\u00eda. Los integrantes dijeron que la reuni\u00f3n del 12 de enero necesitaba una votaci\u00f3n, as\u00ed que el punto se retir\u00f3 para aclararlo en enero.",
+          "Subvenci\u00f3n LEAP: La superintendencia dijo que el distrito fue aprobado para una subvenci\u00f3n de $200,000 para reducir el ausentismo cr\u00f3nico. La subvenci\u00f3n debe usarse principalmente para comunicarse con las familias cuando los estudiantes est\u00e1n ausentes.",
+          "Informe de finanzas: El informe dijo que los gastos de educaci\u00f3n especial est\u00e1n alrededor de un mill\u00f3n de d\u00f3lares fuera de lo previsto. Tambi\u00e9n dijo que todav\u00eda no hay claridad sobre el dinero para arreglar el techo de la escuela secundaria.",
+          "Informe estudiantil: Las goteras en el tercer piso del ala D de Hamden High se est\u00e1n manejando con botes de basura en el pasillo. Los estudiantes piden una pol\u00edtica sobre IA, y una petici\u00f3n para detener el uso de IA en los anuarios tiene m\u00e1s de 600 firmas."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Calendario de reuniones de 2027 de la Junta de Educaci\u00f3n",
+          "Puntos 2, 3, 4, 5 y 6 de uso de edificios",
+          "Donaci\u00f3n de $68,404.60 para la sala de pesas de Hamden High School",
+          "Agenda de consentimiento"
+        ]
       },
       "meeting": {
         "title": "Board of Education",
@@ -121,16 +95,26 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "6e8ffed3c655f91f07e6921ebf2538839c94b9b1ecdef467c1e1d46c4b268928",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 6e8ffed3c655f91f07e6921ebf2538839c94b9b1ecdef467c1e1d46c4b268928",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "decisions": [],
+        "short_headline": "Educaci\u00f3n Especial registra exceso de 1M"
       },
       "meeting": {
         "title": "Board of Education Finance Committee Meeting",
@@ -143,38 +127,33 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "970a2dc73755b441b88e5cc4896fcdd6a8e2b7e6c4d48f104ab13ff26e96c069",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Economic Development Commission Regular Meeting",
-        "date": "2026-12-08",
-        "body": "Economic Development Commission"
-      },
-      "doc": {
-        "id": "zoom-8f5681949108a058",
-        "sha256": "47301a5a8c986ba6b4cac21ebac9e1e41c9d35d3e0ca1a7311836a25681afbc0"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "05d6b222a691f86f6f6c7ed412a10002e56250365d430650c82c8a6d90cf8ed7",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 05d6b222a691f86f6f6c7ed412a10002e56250365d430650c82c8a6d90cf8ed7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se aprob\u00f3 la limpieza de oto\u00f1o por $7,400 a cargo de McGrath Landscaping, incluida la remoci\u00f3n de 3 \u00e1rboles.",
+        "summary": "Las reparaciones de los monumentos se retrasaron por el mal tiempo y se atender\u00e1n en la primavera de 2027. Se revis\u00f3 una queja sobre el monumento de una tumba; el tema ha surgido 3 veces hasta ahora. Se obtendr\u00e1n cotizaciones para la remoci\u00f3n de nieve.",
+        "decisions": [
+          "Se aprobaron las actas de la reuni\u00f3n anterior.",
+          "Se aprob\u00f3 la limpieza de oto\u00f1o a cargo de McGrath Landscaping por un costo de $7,400."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Actas de la reuni\u00f3n anterior",
+          "Limpieza de oto\u00f1o por $7,400 a cargo de McGrath Landscaping"
+        ]
       },
       "meeting": {
         "title": "Hamden Plains Cemetery Committee Regular Meeting",
@@ -187,38 +166,35 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "b031900df2ea77faf06f8fe506faef039c5c47c413f9c60fa02299848e6b0540",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Arts Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Arts Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14488",
-        "sha256": "ed95d97adf10d748241587714ed1b39ba350cc9013061665423d09ecd1a08f98"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
+      "custom_id": "tr-4",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "13fafb61c04f78d43e0bb39480f7b43e7571b000736193714f32027f0facd198",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 13fafb61c04f78d43e0bb39480f7b43e7571b000736193714f32027f0facd198",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Demolici\u00f3n de edificio escolar vac\u00edo en 560 Newhall Street pospuesta (tabled) hasta la inspecci\u00f3n del terreno.",
+        "summary": "Stephen White, a cargo de Ingenier\u00eda Municipal, present\u00f3 planes para demoler los edificios vac\u00edos del gimnasio y de los salones de clase de la antigua escuela intermedia de Hamden. CT DEEP suspendi\u00f3 temporalmente una restricci\u00f3n ambiental sobre el uso de la tierra en el terreno. Esa restricci\u00f3n debe restablecerse despu\u00e9s de la demolici\u00f3n. El asunto fue pospuesto hasta una inspecci\u00f3n del terreno. Adem\u00e1s, se aprobaron las actas del 7 de octubre de 2026 y el calendario de reuniones de 2027.",
+        "decisions": [
+          "Se pospuso la demolici\u00f3n en 560 Newhall Street hasta una inspecci\u00f3n del terreno, con todos los integrantes con voto a favor.",
+          "Se aprobaron las actas de la reuni\u00f3n del 7 de octubre de 2026 tal como fueron escritas; todos estuvieron a favor.",
+          "Se aprob\u00f3 el calendario de reuniones ordinarias de 2027 tal como se propuso; todos estuvieron a favor."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Demolici\u00f3n de edificio escolar vac\u00edo en 560 Newhall Street",
+          "Actas de la reuni\u00f3n ordinaria del 7 de octubre de 2026",
+          "Calendario de reuniones ordinarias de 2027"
+        ]
       },
       "meeting": {
         "title": "Inland Wetlands Commission Regular Meeting",
@@ -231,64 +207,42 @@
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "f33264104c3c2876b0d22b838e8a0474e33527c46d63a883a3a23b2c0d91a2ab",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Audit Committee - December 2, 2026",
-        "date": "2026-12-02",
-        "body": "Legislative Council Audit Committee"
-      },
-      "doc": {
-        "id": "civicclerk-14491",
-        "sha256": "c9801de422ccc840635f28a7b45a1923a04d643aa0023296e95296e9c408c5ae"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "c17be4bdf89aed0b1ee5b6f49cc3cffa3bfbb16a0b1f9004397b4c6d249fed43",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Veterans Commission Regular Meeting",
-        "date": "2026-12-02",
-        "body": "Veterans Commission"
-      },
-      "doc": {
-        "id": "civicclerk-14486",
-        "sha256": "c836f8b727b42fbed5b4c0e4d1a67fe1be910be1979bf8b31d27e4db06e35220"
-      }
-    },
-    {
-      "custom_id": "tr-11",
+      "custom_id": "tr-5",
       "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "2ea834f95a61ab773d350d4ba19d7cc0728db789da39fedab36fc1928207c172",
+      "source_hash": "a2156196084ae80c6b398302872b160986e177c803a11ac6c8f14255574faa79",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 15e785ad511105f0 2ea834f95a61ab773d350d4ba19d7cc0728db789da39fedab36fc1928207c172",
+        "key": "7 15e785ad511105f0 a2156196084ae80c6b398302872b160986e177c803a11ac6c8f14255574faa79",
         "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Legislative Council with Committees Regular Meeting - Nov 30",
+        "date": "2026-11-30",
+        "body": "Legislative Council"
+      },
+      "doc": {
+        "id": "civicclerk-14493",
+        "sha256": "f7a1724a4eefa10f683c31718eac4bcaa8871e6d50e04f45e578188829a9acf1"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "review",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "2ea834f95a61ab773d350d4ba19d7cc0728db789da39fedab36fc1928207c172",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education",
@@ -301,16 +255,31 @@
       }
     },
     {
-      "custom_id": "tr-12",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "0724065b3f29f5c65c941657b4276c9b8fcc02f8188337b49056fea64de6db43",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 0724065b3f29f5c65c941657b4276c9b8fcc02f8188337b49056fea64de6db43",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "decisions": [
+          "Se aprobaron transferencias presupuestarias por votaci\u00f3n un\u00e1nime."
+        ],
+        "short_headline": "Aprueban por unanimidad traslados presupuestarios",
+        "decision_titles": [
+          "Transferencias presupuestarias"
+        ]
       },
       "meeting": {
         "title": "Board of Education Finance Committee Meeting",
@@ -323,20 +292,16 @@
       }
     },
     {
-      "custom_id": "tr-13",
-      "type": "translation",
+      "custom_id": "tr-8",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "77199da197a0241f3b89b8cfd05a3884e9168ab9dacca47ff55bcf3726e1da21",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 77199da197a0241f3b89b8cfd05a3884e9168ab9dacca47ff55bcf3726e1da21",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education",

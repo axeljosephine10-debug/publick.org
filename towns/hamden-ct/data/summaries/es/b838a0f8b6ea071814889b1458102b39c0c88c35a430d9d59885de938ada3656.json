@@ -32,10 +32,20 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The English says the item was tabled 'pending inspection'; the translation drops 'pending inspection' (hasta la inspección), omitting information. Also the first use of 'tabled' lacks the required '(tabled)' parenthetical, which is a term rule, though the text is a separate item.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T22:10:55-05:00"
+  "generated_at": "2026-12-09T22:24:19-05:00",
+  "reviewed": [
+    "06f76fe1789bae71",
+    "0d0af50fbf5df4d8",
+    "115807ac4574bd17",
+    "1751d6de54382afc",
+    "42a2c0f7d5470a62",
+    "78b865adf8cacb0a",
+    "e8f4007eaa2aceb4",
+    "f0ca7e2f0947e07b"
+  ]
 }

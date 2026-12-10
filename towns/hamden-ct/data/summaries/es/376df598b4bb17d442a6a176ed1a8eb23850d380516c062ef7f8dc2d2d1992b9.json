@@ -24,10 +24,15 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: '$70k' is left in English shorthand. Write it as '$70,000' or '$70 mil', since 'k' is not used in Spanish.; summary: The budget year '26/27' is written in a way that could read as a date (26 of July). The fiscal year should be written out, e.g. 'año fiscal 2027', since the rules say not to use figures like this.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T22:10:55-05:00"
+  "generated_at": "2026-12-09T22:24:19-05:00",
+  "reviewed": [
+    "204806285bec87c7",
+    "a8ac094b91718bad",
+    "b337633d8d04d042"
+  ]
 }
