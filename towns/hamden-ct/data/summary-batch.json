@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TDFrMrivf4qkn81ecVqdVY",
-  "sent_at": "2026-12-10T04:35:29+00:00",
+  "id": "msgbatch_01FEgHx25Bm1nHoSJ9pAsJgw",
+  "sent_at": "2026-12-10T04:38:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "3af2374f6b4913c745c86e54edeaa2214a5839ae66ff0da35240471e1630a00b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 3af2374f6b4913c745c86e54edeaa2214a5839ae66ff0da35240471e1630a00b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Community Development Advisory Commission Regular Meeting",
         "date": "2026-12-09",
-        "body": "Community Development Advisory Commission",
-        "agendas": [
-          {
-            "sha256": "bf64c003ee8ea22de885fa185b2a091b79abefd86352d5e73f2dec071363461a"
-          }
-        ]
+        "body": "Community Development Advisory Commission"
       },
       "doc": {
         "id": "zoom-bd37e62eed5cc403",
-        "sha256": "80fda572dde91f347cde61a6c2ff49aafd75d09d48a34d8d4fb1426ecf27ea1c",
-        "file": "zoom-bd37e62eed5cc403.txt",
-        "source_url": "https://hamden.zoom.us/rec/share/g9KHbAnKh0gLG7n0jeMCDcl6pj7sz3POb78kELspHPe6L7M77B0dPEyH_3fSglXW.iTiWbx1b-i-bWLZY?pwd=DDOFU_bHDMFish-vsQAAIAAAAEfsyxpxu183Py_9CSU910FT8GWklzw4X85N4g7LE6juBlg_An_llJl8KDN20nYRQDAwMDAwNA&from=hub"
+        "sha256": "80fda572dde91f347cde61a6c2ff49aafd75d09d48a34d8d4fb1426ecf27ea1c"
       }
     }
   ]
