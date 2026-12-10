@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013T9hnzi7xPvR11jR5bJAMx",
-  "sent_at": "2026-12-10T04:34:47+00:00",
+  "id": "msgbatch_01ERPQB4mo26eTPD64vXLMTH",
+  "sent_at": "2026-12-10T04:37:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "90424d21c6dde51f5252afef6f6cd1ea3270b2db170f3e7345ba44354e4550b8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 90424d21c6dde51f5252afef6f6cd1ea3270b2db170f3e7345ba44354e4550b8",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
         "date": "2026-12-09",
-        "body": "City Council Finance Committee",
-        "agendas": [
-          {
-            "sha256": "c399bf4b461df1ebae1c790ca549664658c1a49f60ca6574b47264e41cc0fb45"
-          }
-        ]
+        "body": "City Council Finance Committee"
       },
       "doc": {
         "id": "telvue-1072643",
-        "sha256": "c83c10040b528c37af5ef86908ed00ff412bc702536d81c2ff2cca6cafb57393",
-        "file": "telvue-1072643.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1072643"
+        "sha256": "c83c10040b528c37af5ef86908ed00ff412bc702536d81c2ff2cca6cafb57393"
       }
     }
   ]
