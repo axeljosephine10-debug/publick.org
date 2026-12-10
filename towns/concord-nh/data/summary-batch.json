@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01NcZuta5J7N2ZGC81jif1tX",
-  "sent_at": "2026-12-10T03:22:32+00:00",
+  "id": "msgbatch_01UwuB1vvG7C8hL36dnYAEma",
+  "sent_at": "2026-12-10T03:30:55+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 12,
-        "text_pages": 7,
-        "text_chars": 20644
+      "source_hash": "f1bf8cac53c8a2ffea3ab2a9eff634b8c339b525d0c527aa49000f92fe233cc7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c f1bf8cac53c8a2ffea3ab2a9eff634b8c339b525d0c527aa49000f92fe233cc7",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Zoning Board of Adjustment",
@@ -27,141 +33,7 @@
       },
       "doc": {
         "id": "9799",
-        "sha256": "53b6df990c3a280a59c758c55769b2815c1d1a4477f6db790234141c16e107b0",
-        "file": "9799.pdf",
-        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9799"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1d59380e291cc110ccb8d9a66e974c17af880c82d0df9b345240cb078af13c58",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Everett Arena Advisory Committee Meeting",
-        "date": "2026-12-15",
-        "body": "Everett Arena Advisory Committee"
-      },
-      "doc": {
-        "id": "9793",
-        "sha256": "ac5b692ca644b419e563b22f6b0d8a7430dbddd1d326c62652240a4d52c13e2b"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "9d971ca4af580a9fb7ffdd0998bbb8429ab0a812ae21a3ad6a466020ea126f7d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-12-09",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "9783",
-        "sha256": "8557ba021144bb696d290f3839578f929488eda1b3ef99280b7a4d2142cac46e"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "cf2c945341ae17de0a1f7a64c222bb53158d8c3364cc6e9e25b25595364beb41",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee for Concord's Plan to End Homelessness",
-        "date": "2026-12-08",
-        "body": "Committee for Concord's Plan to End Homelessness"
-      },
-      "doc": {
-        "id": "9787",
-        "sha256": "8a5cbd3f29740a43bef6209b99f2a65a0eb95a4cd97cd997bfc09caeaf2fc36b"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "58da41f338d29b44eda9544916f11b175132755e5a81613f9c72ca2971745de0",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Transportation Policy Advisory Committee",
-        "date": "2026-12-03",
-        "body": "Transportation Policy Advisory Committee"
-      },
-      "doc": {
-        "id": "9790",
-        "sha256": "1bec156bff499a41c0f71885ac4b0cce8f3341657e6184163071543dd1427c48"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "ac1ce909680be16605be73bb405e191f3e836acd4d50e113df8bfa3ef3785476",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Rules Committee Meeting",
-        "date": "2026-11-30",
-        "body": "Rules Committee"
-      },
-      "doc": {
-        "id": "9794",
-        "sha256": "3347f1c9fe32a1e5453944774e74d39e4ac7ee0bcedf9ca61696ecbcba27053f"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "2b3e20c2529c797633fb66261b05a6a7ecefe8bedb5092f0b124500a0f7db86a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Economic Development Advisory Committee Meeting",
-        "date": "2026-11-24",
-        "body": "Economic Development Advisory Committee"
-      },
-      "doc": {
-        "id": "9789",
-        "sha256": "b95ef5811dd027360c8730bf4b9f2bd5b650293963125cb4d71d35bfc782e012"
+        "sha256": "53b6df990c3a280a59c758c55769b2815c1d1a4477f6db790234141c16e107b0"
       }
     }
   ]
