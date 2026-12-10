@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01YVyqGX7Z5B1qxrFynzrAtF",
-  "sent_at": "2026-12-09T12:24:39+00:00",
+  "id": "msgbatch_017QJPKFZkzX8rMLaQ7nB8ri",
+  "sent_at": "2026-12-10T03:23:07+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,80 +11,14 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "6be385cff79fe485a90efe88ce5840e319f1cf01ad855921eb4bc577bc66d407",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Capital Projects / Operations Committee Meeting (Live)",
-        "date": "2026-12-09",
-        "body": "Capital Projects / Operations Committee"
-      },
-      "doc": {
-        "id": "civicclerk-10151",
-        "sha256": "bb6846aa872aaef80eba43154a1f5d38e39f7e85699b2ed661fc8e7d0632422e"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "907fa3419522c329aa5b0129c9f4aef76bf7ddd676723009a2614827324f0a05",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic Preservation Commission Meeting",
-        "date": "2026-12-09",
-        "body": "Historic Preservation Commission"
-      },
-      "doc": {
-        "id": "civicclerk-10145",
-        "sha256": "af510503532b4fa5a28eac468744921709065e406aba883170dfcb1645ed79f7"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1316f82ebd3d42fa2f65d813498b51e97010662adf75cd7ece18d0ccd867266b",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 1316f82ebd3d42fa2f65d813498b51e97010662adf75cd7ece18d0ccd867266b",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Cronograma del presupuesto, auditor\u00eda y actualizaci\u00f3n financiera, un acuerdo de adopci\u00f3n 403B, y primera y segunda lectura de una pol\u00edtica sobre las relaciones con el personal de las fuerzas del orden.",
-        "summary": "Los residentes ver\u00e1n una presentaci\u00f3n de NWEA de Mandy Cyr y una votaci\u00f3n de la agenda de consentimiento (consent agenda) sobre el nombramiento de Joseph Seger como BPS Ed Tech II. La reuni\u00f3n tambi\u00e9n incluye un punto sobre la 28.\u00aa Cumbre Anual de Liderazgo de SMAA y una sesi\u00f3n ejecutiva sobre negociaciones de contrato.",
-        "items": [
-          "Presentaci\u00f3n de NWEA por Mandy Cyr",
-          "Nombramiento de Joseph Seger como BPS Ed Tech II",
-          "Resumen de la reuni\u00f3n del Comit\u00e9 Asesor de Pol\u00edticas del 14 de octubre de 2026",
-          "Acuerdo de adopci\u00f3n 403B, Biddeford",
-          "28.\u00aa Cumbre Anual de Liderazgo de SMAA",
-          "Memorando sobre el cronograma del presupuesto",
-          "Auditor\u00eda y actualizaci\u00f3n financiera",
-          "Primera y segunda lectura de la pol\u00edtica KLGC, Relaciones con el personal de las fuerzas del orden: Limitaciones de la autoridad para dar consentimiento para entrar o para revisar registros en las escuelas",
-          "Sesi\u00f3n ejecutiva sobre negociaciones de contrato"
-        ],
-        "short_headline": null
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 2204
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -92,42 +26,45 @@
         "body": "School Committee"
       },
       "doc": {
-        "id": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-8cef1c14",
-        "sha256": "8cef1c14c9dba3582885808b1dc6592dbc65aabd0bbdf383ad491469d28822db"
+        "id": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-ead791dd",
+        "sha256": "ead791dd24b9990c8e3ee28f1ec4eee6ee426e3b4033dae39738cfe2cc904a2e",
+        "file": "1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc-ead791dd.pdf",
+        "source_url": "https://docs.google.com/document/d/1DNFvyZE2jd2VYTpBS02aehDyyoCpiAQ1TjTu7Xyfxjc/edit?usp=sharing"
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 2901
+      },
+      "meeting": {
+        "title": "Planning Board Meeting (Live)",
+        "date": "2026-12-16",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "civicclerk-10170",
+        "sha256": "e1b3378bde2034d708c6ad159a3a0fad0805d400f0970e8169ae57d672d91bf8",
+        "file": "civicclerk-10170.pdf",
+        "source_url": "https://biddefordme.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10170,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "12b64bde7c195295d3027d17f2504725ddf224afc468ff44e35ea33aff19aa07",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 12b64bde7c195295d3027d17f2504725ddf224afc468ff44e35ea33aff19aa07",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Ordenanza de zona institucional para UNE, con regla de aviso de 3,000 pies, recomendada al Concejo Municipal por votaci\u00f3n de 3-1.",
-        "summary": "El Art\u00edculo 16 propuesto establecer\u00eda reglas para las zonas institucionales, incluidos los planes maestros y lo que un campus debe presentar. Tambi\u00e9n eliminar\u00eda la antigua secci\u00f3n de plan maestro y ampliar\u00eda el aviso de proyectos de 250 pies a 3,000 pies. Los cambios pasan al Concejo Municipal el 15 de diciembre para dos lecturas y entran en vigor 30 d\u00edas despu\u00e9s, a menos que el concejo vote para adoptarlos de inmediato.",
-        "decisions": [
-          "Se recomend\u00f3 al Concejo Municipal adoptar la ordenanza de zona institucional y los cambios relacionados, 3-1."
-        ],
-        "discussion": [
-          "Distancia del aviso: Se expresaron preocupaciones de que el \u00e1rea de aviso de 3,000 pies llega mucho m\u00e1s all\u00e1 de un campus y podr\u00eda no ser adecuada para la ubicaci\u00f3n de UNE. Se sugiri\u00f3 un aviso por niveles seg\u00fan el tama\u00f1o de los edificios.",
-          "Lenguaje de alcance comunitario: Se expresaron preocupaciones de que la secci\u00f3n de alcance comunitario es vaga y podr\u00eda abarcar actividades fuera de un plan maestro. Una persona del p\u00fablico dijo que la secci\u00f3n tiene vac\u00edos que un comit\u00e9 deber\u00eda atender.",
-          "Otros colegios: Se expresaron preocupaciones de que la ordenanza podr\u00eda desalentar a otros colegios de venir a Biddeford. Otras personas sugirieron una zona b\u00e1sica para nuevos colegios que luego podr\u00eda convertirse en una zona por contrato.",
-          null
-        ],
-        "short_headline": "Zona institucional de UNE recomendada 3-1",
-        "decision_titles": [
-          "Ordenanza de zona institucional del Art\u00edculo 16 y cambios relacionados"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting (Live)",
@@ -140,49 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "cae6b7f22c3bf3789fe094d378027b0a605f516b5507cf38fa9520f1eeef5205",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 cae6b7f22c3bf3789fe094d378027b0a605f516b5507cf38fa9520f1eeef5205",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Inversionista propuso tarifas de estacionamiento m\u00e1s altas en el garaje de Three Lincoln Street.",
-        "summary": "La presentaci\u00f3n del inversionista dijo que el cambio pondr\u00eda fin a los pagos de estabilizaci\u00f3n de la ciudad, que han variado entre $130,000 y $217,000 cada seis meses. Dijo que 500 de los 644 espacios del garaje est\u00e1n en uso y que los desarrolladores han pedido 201 m\u00e1s. El concejo tambi\u00e9n escuch\u00f3 informes sobre auditor\u00edas y la Zona de Oportunidad, y aprob\u00f3 $27,000 para los servicios de limpieza de City Hall.",
-        "decisions": [
-          "Aprob\u00f3 nombrar y volver a nombrar a personas en juntas y comisiones de la ciudad, por unanimidad.",
-          "Ratific\u00f3 los resultados de la elecci\u00f3n del 3 de noviembre de 2026, por unanimidad.",
-          "Aprob\u00f3 un acuerdo de asistencia general con la Ciudad de Saco por un a\u00f1o, con enmiendas, por unanimidad.",
-          null,
-          "Acept\u00f3 una subvenci\u00f3n de $13,196.82 de la Oficina de Seguridad Vial para patrullajes con horas extra, por unanimidad de los presentes.",
-          "Aprob\u00f3 $27,000 de fondos de contingencia para servicios de limpieza de City Hall, por unanimidad.",
-          "Instruy\u00f3 a la gerencia municipal interina a implementar la aprobaci\u00f3n de la Junta de Planificaci\u00f3n del 6 de agosto de 2025 para el University of New England Marine Science Peer Project, por unanimidad de los presentes."
-        ],
-        "discussion": [
-          "Aumento de tarifas de estacionamiento en el centro: Los concejales preguntaron c\u00f3mo afectar\u00edan las tarifas m\u00e1s altas a los inquilinos, al estacionamiento en la calle y a los acuerdos con desarrolladores. Pidieron m\u00e1s cifras sobre el uso de inquilinos, el estacionamiento en la calle y la demanda proyectada.",
-          "Retrasos en la auditor\u00eda y software escolar: Los concejales preguntaron por qu\u00e9 la escuela usa un software distinto, c\u00f3mo afect\u00f3 la rotaci\u00f3n del personal al trabajo y cu\u00e1l es el calendario. La direcci\u00f3n de finanzas calcul\u00f3 que la auditor\u00eda del a\u00f1o fiscal 2025 podr\u00eda comenzar a principios de febrero, y los concejales pidieron una presentaci\u00f3n de la escuela en la pr\u00f3xima reuni\u00f3n.",
-          "Designaci\u00f3n de Zona de Oportunidad: Los concejales preguntaron si la zona podr\u00eda hacer subir el valor de las propiedades y qu\u00e9 herramientas tiene la ciudad para limitar esos efectos. Personas del p\u00fablico pidieron a la ciudad que dejara en paz Clifford Park y dijeron que los beneficios ir\u00edan a inversionistas y no a inquilinos ni comerciantes.",
-          "Financiamiento de servicios municipales y sociales: Los concejales hablaron de un nuevo proceso de solicitud para el financiamiento del a\u00f1o fiscal 2028, incluyendo si poner un l\u00edmite y si las organizaciones asociadas deber\u00edan tener acuerdos separados. Los sondeos informales mostraron apoyo para seguir con el financiamiento y usar la solicitud modelo del a\u00f1o fiscal 2028 como punto de partida."
-        ],
-        "short_headline": "Inversionista propone subir tarifas del garaje",
-        "decision_titles": [
-          "Nombrar y volver a nombrar a personas en juntas y comisiones de la ciudad",
-          "Ratificaci\u00f3n de los resultados de la elecci\u00f3n del 3 de noviembre de 2026",
-          "Acuerdo de asistencia general con la Ciudad de Saco",
-          "Acuerdo del Fondo de Vivienda Asequible con la Autoridad de Vivienda de Biddeford",
-          "Subvenci\u00f3n de $13,196.82 de la Oficina de Seguridad Vial para patrullajes con horas extra",
-          "$27,000 de fondos de contingencia para servicios de limpieza de City Hall",
-          "Orden sobre el University of New England Marine Science Peer Project"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting (Live)",
@@ -195,41 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "a4027005b9d7f80952ceea4d98677582c254cf2e0c1c995a1d2012c046d9eb1c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 a4027005b9d7f80952ceea4d98677582c254cf2e0c1c995a1d2012c046d9eb1c",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprobaron $100,000 de fondos del acuerdo por opioides para Access Direct Recovery Network, para un centro de atenci\u00f3n sin cita",
-        "summary": "El centro usar\u00eda el antiguo espacio de un centro de apoyo entre pares en mill nine para ofrecer acceso a tratamiento sin barreras. El dinero no se pagar\u00eda de una vez, y la ciudad recibir\u00eda informes durante el a\u00f1o. Se recomend\u00f3 al concejo un contrato de limpieza de $67,704 para City Hall con GDI, y se aprob\u00f3 un veh\u00edculo Dodge Durango Pursuit 2027.",
-        "decisions": [
-          "Se aprob\u00f3 un contrato de $100,000 con Access Direct Recovery Network, por unanimidad.",
-          "Se aprob\u00f3 la compra de un veh\u00edculo Dodge Durango Pursuit 2027, por unanimidad.",
-          "Se recomend\u00f3 al concejo aprobar un contrato de emergencia de limpieza para City Hall, por $67,704 con GDI."
-        ],
-        "discussion": [
-          "Condiciones del contrato de opioides: Los integrantes preguntaron c\u00f3mo se pagar\u00edan los $100,000 y pidieron datos de resultados y el n\u00famero de residentes de Biddeford atendidos. La presentaci\u00f3n dijo que el dinero no se pagar\u00eda por adelantado, sino con informes durante el a\u00f1o.",
-          "Revisi\u00f3n del concejo y sostenibilidad: Un integrante pregunt\u00f3 si la solicitud pod\u00eda ser pospuesta (tabled) para una discusi\u00f3n o taller del concejo. Los integrantes dijeron que el plan era un pago \u00fanico y que los tres solicitantes necesitar\u00edan financiamiento continuo.",
-          "Saldo del fondo de opioides y perspectiva: El fondo ten\u00eda $606,880. La presentaci\u00f3n estim\u00f3 unos $100,000 al a\u00f1o durante cuatro o cinco a\u00f1os, y despu\u00e9s menos, hasta un total de 1.8 millones.",
-          "Servicios de limpieza de City Hall: La presentaci\u00f3n dijo que la limpieza hab\u00eda sido un problema, y 13 propuestas iban de 38,400 a $185,000. La oferta de $67,704 estaba por encima de los $35,736 presupuestados, as\u00ed que $27,000 saldr\u00edan de la contingencia del concejo, lo que requiere una votaci\u00f3n de dos tercios."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Contrato de $100,000 con Access Direct Recovery Network",
-          "Compra de un veh\u00edculo Dodge Durango Pursuit 2027",
-          "Contrato de emergencia para servicios de limpieza en City Hall"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Finance Committee Meeting (Live)",
@@ -242,33 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "19c852178a3f9b8f6cfdf02c41eb7d91d939292f1eb73bd71eb92ac9d534e12c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 19c852178a3f9b8f6cfdf02c41eb7d91d939292f1eb73bd71eb92ac9d534e12c",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "La superintendencia respondi\u00f3 preguntas sobre elecciones del comit\u00e9 escolar, pago y per\u00edodos escalonados durante la revisi\u00f3n de la carta municipal.",
-        "summary": "La superintendencia dijo que el pago del comit\u00e9 escolar debe fijarse en la carta municipal. Los integrantes preguntaron sobre los esca\u00f1os generales, el l\u00edmite de dos por distrito y eliminar el requisito de residencia de la superintendencia. Una persona del p\u00fablico pidi\u00f3 un l\u00edmite al n\u00famero de candidatos que aparecen en la boleta.",
-        "decisions": [],
-        "discussion": [
-          "Elecciones del comit\u00e9 escolar: Los integrantes preguntaron sobre los esca\u00f1os generales y el l\u00edmite de dos por distrito. La superintendencia dijo que el l\u00edmite por distrito podr\u00eda hacer m\u00e1s da\u00f1o que bien y que debe explicarse en la boleta.",
-          "Pago de $10 por reuni\u00f3n: Los integrantes hablaron sobre si el pago debe estar en la carta municipal y si debe subir con la inflaci\u00f3n. Una opini\u00f3n fue que el pago bajo impide que algunos residentes se postulen.",
-          "Regla de residencia de la superintendencia: Los integrantes hablaron sobre eliminar el requisito de residencia, se\u00f1alando que el trayecto al trabajo de la superintendencia desde Saco es m\u00e1s corto que la ruta anterior a Biddeford.",
-          "Transparencia del presupuesto: Los integrantes pidieron actualizaciones peri\u00f3dicas del presupuesto al concejo. La superintendencia dijo que el presupuesto escolar est\u00e1 publicado en l\u00ednea y que m\u00e1s reuniones no dar\u00edan m\u00e1s claridad.",
-          "L\u00edmite de candidatos en la boleta: Una persona del p\u00fablico pidi\u00f3 un tope al n\u00famero de candidatos del comit\u00e9 escolar en la boleta, y dijo que los votantes no pueden investigar listas largas."
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Charter Revision Commission Meeting (Live)",
