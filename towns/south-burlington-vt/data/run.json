@@ -1,17 +1,17 @@
 {
   "town": "south-burlington",
   "folder": "south-burlington-vt",
-  "run": "20261209T180138.464172Z-bb4776e0",
-  "started_at": "2026-12-09T18:01:38+00:00",
-  "finished_at": "2026-12-09T18:03:21+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031344.625345Z-228a2405",
+  "started_at": "2026-12-10T03:13:44+00:00",
+  "finished_at": "2026-12-10T03:15:41+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 62.8
+      "seconds": 70.9
     },
     {
       "name": "Build site",
@@ -23,13 +23,13 @@
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 29.2
+      "seconds": 30.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 3.7
     },
     {
       "name": "Check live site",
@@ -40,8 +40,8 @@
   ],
   "update": {
     "town": "south-burlington",
-    "sources": "meetings",
-    "started_at": "2026-12-09T18:01:38+00:00",
+    "sources": "all",
+    "started_at": "2026-12-10T03:13:44+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 50.9,
+        "seconds": 51.1,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.5,
+        "seconds": 15.0,
         "cadence": "continuous"
       },
       {
@@ -191,7 +191,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -209,7 +209,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -218,7 +218,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -270,6 +270,36 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -278,14 +308,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T13:01:39-05:00",
+      "updated_at": "2026-12-09T22:13:45-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-09T13:02:30-05:00",
+      "updated_at": "2026-12-09T22:14:36-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -374,15 +404,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 102.8,
-  "last_good_at": "2026-12-09T18:05:16+00:00",
-  "full_fetch_at": "2026-12-09T12:11:35+00:00",
-  "data_bytes": 2158568,
-  "data_bytes_added": 2489,
+  "seconds": 117.2,
+  "last_good_at": "2026-12-10T03:15:41+00:00",
+  "full_fetch_at": "2026-12-10T03:15:41+00:00",
+  "data_bytes": 2171321,
+  "data_bytes_added": 9865,
   "activity": {
     "boards": 25,
     "meetings_by_date": {
-      "2026-12-09": 2,
       "2026-12-14": 1,
       "2026-12-15": 2,
       "2026-12-16": 4,
@@ -390,8 +419,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 123,
-    "ok": 98,
+    "summaries": 124,
+    "ok": 99,
     "failed": 22,
     "weak": 3,
     "unchecked": 0,
@@ -404,11 +433,11 @@
     "since": "2026-12-02",
     "until": "2026-12-08",
     "held": 2,
-    "next_day": 1,
+    "next_day": 2,
     "steps": {
-      "summarized": 1,
+      "summarized": 2,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -416,14 +445,7 @@
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-12-08",
-        "board": "Planning Commission",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      }
-    ]
+    "misses": []
   },
   "recording_share": {
     "since": "2026-11-11",
@@ -451,8 +473,8 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
+    "since": "2026-09-11",
+    "until": "2026-12-09",
     "held": 65,
     "boards": 22,
     "counts": {
@@ -510,9 +532,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T12:27:03-05:00",
+    "at": "2026-12-09T18:27:28-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-09T12:27:03-05:00"
   },
   "officials": {
@@ -522,7 +544,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 214,
+      "listed": 217,
       "baseline": 0,
       "rows": []
     }
@@ -557,8 +579,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T18:05:16+00:00",
-  "published_seconds": 110.6,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
