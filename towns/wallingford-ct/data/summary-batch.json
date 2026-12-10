@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TE7ADwXEWoNeejtS11cffC",
-  "sent_at": "2026-12-10T03:24:45+00:00",
+  "id": "msgbatch_011ydanWEEPEbCAY1fPGKvsf",
+  "sent_at": "2026-12-10T03:27:38+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,31 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9bd967eac9f61c9f00f582d1b3932b190f3dea8c204fc515cf768260c32370bd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 9bd967eac9f61c9f00f582d1b3932b190f3dea8c204fc515cf768260c32370bd",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Renovaci\u00f3n de contrato para servicios de apoyo en la compra de energ\u00eda al por mayor, y una resoluci\u00f3n sobre Janis Small.",
-        "summary": "El informe de la direcci\u00f3n de noviembre de 2026 tambi\u00e9n est\u00e1 pendiente de aprobaci\u00f3n. Tambi\u00e9n aparecen en la lista los informes de los comit\u00e9s y la correspondencia.",
-        "items": [
-          "Aprobaci\u00f3n del informe de la direcci\u00f3n de noviembre de 2026",
-          "Renovaci\u00f3n del contrato para servicios de apoyo en la compra de energ\u00eda al por mayor",
-          "Resoluci\u00f3n sobre Janis Small",
-          "Informes de los comit\u00e9s",
-          "Correspondencia"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Public Utilities Commission Meeting",
@@ -50,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1d6fd94c29ac3760d14d8af2ad56defba82b1318a1aedc7c51df4860223c97a5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 1d6fd94c29ac3760d14d8af2ad56defba82b1318a1aedc7c51df4860223c97a5",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission Special Meeting",
@@ -76,38 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "c41b827140bf0b37dfd50510ba1caf214b0f3195a8dd4ae961f647d064b9fe2e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 c41b827140bf0b37dfd50510ba1caf214b0f3195a8dd4ae961f647d064b9fe2e",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "El comit\u00e9 directivo revis\u00f3 el costo proyectado de la estaci\u00f3n de polic\u00eda en 100 Barnes Road.",
-        "summary": "La presidencia del comit\u00e9 directivo dio un total proyectado de $36,231,813, que es $166,186 menos que el monto de bonos autorizado. Las votaciones para emitir bonos fueron en abril de 2021 por $3.3 millones, en enero de 2023 por $31.5 millones m\u00e1s y el 11 de julio de 2023 por $1.55 millones m\u00e1s. Los integrantes tambi\u00e9n escucharon a la direcci\u00f3n de Obras P\u00fablicas sobre reparaciones de edificios y un programa de pavimentaci\u00f3n de primavera de $2.7 millones. El Concejo Municipal aprob\u00f3 la agenda de consentimiento (consent agenda) y un acuerdo en la apelaci\u00f3n de impuestos de Walmart.",
-        "decisions": [
-          "Aprob\u00f3 la agenda de consentimiento, puntos 3a al 3i, por votaci\u00f3n oral.",
-          "Aprob\u00f3 el acuerdo para resolver la apelaci\u00f3n de impuestos de Walmart Real Estate Business Trust, en votaci\u00f3n nominal."
-        ],
-        "discussion": [
-          "Cobertizo de almacenamiento del pabell\u00f3n Pragemann: Residentes dijeron que no se contact\u00f3 al Lions Club, que don\u00f3 el pabell\u00f3n, antes de convertirlo en almacenamiento. Los integrantes preguntaron si la ley estatal exig\u00eda una referencia a la Junta de Planificaci\u00f3n y Zonificaci\u00f3n, y el Departamento Legal acept\u00f3 revisarlo.",
-          "Costos de la estaci\u00f3n de polic\u00eda: Los presentadores dijeron que las estimaciones iniciales eran de unos $20 millones y que los costos de construcci\u00f3n subieron durante la pandemia de COVID. Los integrantes preguntaron c\u00f3mo subi\u00f3 el costo a unos $36 millones, y se cit\u00f3 una cifra de $49,050,356 con intereses.",
-          "Proyectos de capital y pavimentaci\u00f3n: La direcci\u00f3n de Obras P\u00fablicas dijo que las calles necesitan unos $3 millones al a\u00f1o, mientras que ahora se gastan unos $1.2 millones al a\u00f1o. Los integrantes hablaron de emitir bonos para paquetes m\u00e1s grandes de pavimentaci\u00f3n, y se dijo que los bonos cubren activos de capital, no la pavimentaci\u00f3n de calles.",
-          "Reparaci\u00f3n de aceras: Residentes dijeron que los peligros de tropiezo en las aceras est\u00e1n generalizados y pidieron un plan. La alcald\u00eda dijo que el tema se tratar\u00e1 en la primera reuni\u00f3n de enero."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Agenda de consentimiento, puntos 3a al 3i",
-          "Acuerdo para resolver la apelaci\u00f3n de impuestos de Walmart Real Estate Business Trust"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Town Council Meeting",
