@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EPLTSfwnaZ1bn3D3whh6LN",
-  "sent_at": "2026-12-09T12:33:26+00:00",
+  "id": "msgbatch_01CUDiMiKd1LsJvWYUhFkeTs",
+  "sent_at": "2026-12-10T03:21:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,39 +11,14 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "983ae1b059c5833cbebd66e205ba32f863961a8325db7ec4d7033d94de6011d2",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 983ae1b059c5833cbebd66e205ba32f863961a8325db7ec4d7033d94de6011d2",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Apertura de ofertas para las mejoras de las estaciones de bombeo Parkside y Pinecrest, y contratos para la reubicaci\u00f3n de City Hall y las obras de aguas pluviales en el estacionamiento de Freight St.",
-        "summary": "La agenda tambi\u00e9n incluye la compra a un solo proveedor de 45 c\u00e1maras corporales para la polic\u00eda y una extensi\u00f3n del contrato con Citywide Paving. Otros asuntos incluyen el servicio de remoci\u00f3n de nieve, las inspecciones de las presas de los embalses, y las compras de muebles y bater\u00edas.",
-        "items": [
-          "Apertura de ofertas para las mejoras de la estaci\u00f3n de bombeo Parkside y de la estaci\u00f3n de bombeo Pinecrest (27-004)",
-          "RFQ 24-031, enmienda al contrato de Tidewater Landing, Fase 1B, con Beta",
-          "RFP 26-033, adjudicaci\u00f3n a Pariseault para la reubicaci\u00f3n de la Oficina Administrativa de City Hall, Fase 2",
-          "Disposici\u00f3n adicional de material contaminado en 1 Moshassuck St, Vinagro",
-          "Adjudicaci\u00f3n de oferta informal para la revitalizaci\u00f3n del Skate Park, SPA Skate Parks",
-          "RFP 27-007, lista de proveedores de servicios de remoci\u00f3n de nieve y esparcido de arena para el a\u00f1o fiscal 2027",
-          "Muebles para la Fase 1 de Freight St, tercera compra mediante NASPO_MPA, WB Mason",
-          "Compra de bater\u00edas UPS para 100 Freight St, Pajan Electric",
-          "RFQ 27-001, adjudicaci\u00f3n a Fuss & O'Neil para las mejoras de aguas pluviales en el estacionamiento de Freight St",
-          "RFP 23-047, extensi\u00f3n del contrato con Citywide Paving, Vinagro",
-          "Compra de 45 c\u00e1maras corporales para la polic\u00eda, a un solo proveedor, Utility Associates",
-          "PWSB: tres inspecciones de presas de embalses, compra por medio de MPA, Pare"
-        ],
-        "short_headline": null
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1981
       },
       "meeting": {
         "title": "Purchasing Board Meeting",
@@ -51,37 +26,45 @@
         "body": "Purchasing Board"
       },
       "doc": {
-        "id": "opengov-573474-3eec927b",
-        "sha256": "3eec927b08d7d7d900880ea4a55705150d5196068eab94651e86d95143f181ab"
+        "id": "opengov-573541-2b05916b",
+        "sha256": "2b05916ba94af6e0470cde37ede7ef902f6917cea1b6eabb3979a4475bd5c7b6",
+        "file": "opengov-573541-2b05916b.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4019%5C2026%5C573541.pdf"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 4,
+        "text_chars": 7270
+      },
+      "meeting": {
+        "title": "Historic District Commission Meeting",
+        "date": "2026-12-08",
+        "body": "Historic District Commission"
+      },
+      "doc": {
+        "id": "opengov-573616-47c986f2",
+        "sha256": "47c986f2271d9f4487a8445fdfacec8de6b7908d5295f3f5d1226680f9d5999e",
+        "file": "opengov-573616-47c986f2.pdf",
+        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4011%5C2026%5C573616.pdf"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a6b5a77edaae941433a3d1251825f511bf71dad04b6a2e4371954575b3cc09f1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a a6b5a77edaae941433a3d1251825f511bf71dad04b6a2e4371954575b3cc09f1",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Discusi\u00f3n y acci\u00f3n sobre contratos y salarios de administradores, y pol\u00edticas escolares sobre asistencia, cuentas de actividades estudiantiles y volantes.",
-        "summary": "La agenda incluye cinco asuntos para discusi\u00f3n y acci\u00f3n. Uno es una plantilla para contratos de administradores y empleados.",
-        "items": [
-          "Pol\u00edtica de asistencia (JH)",
-          "Pol\u00edtica de cuentas de actividades estudiantiles",
-          "Pol\u00edtica de distribuci\u00f3n de volantes comunitarios",
-          "Plantilla de contratos de administradores y empleados",
-          "Contrato y compensaci\u00f3n de administradores (CDD)"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Policy Subcommittee Meeting",
@@ -94,58 +77,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0efcb960090c019b85cee2b1417d330d1e4ef572d9bb665efb4ff3b02a41ab51",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 0efcb960090c019b85cee2b1417d330d1e4ef572d9bb665efb4ff3b02a41ab51",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencia p\u00fablica sobre un acuerdo de estabilizaci\u00f3n de impuestos de 15 a\u00f1os para Piccadilly LLC en 30 Beecher Street.",
-        "summary": "Tambi\u00e9n se program\u00f3 votaci\u00f3n sobre ese acuerdo de impuestos y sobre dos reducciones de impuestos (abatement): $22,312.67 para abril a junio de 2026 y $152,458.08 para julio a septiembre de 2026. Los nombramientos para el Comit\u00e9 del Fondo de Artes P\u00fablicas y la Junta de Audiencias Juveniles esperan confirmaci\u00f3n.",
-        "items": [
-          "Audiencia p\u00fablica sobre un acuerdo de estabilizaci\u00f3n de impuestos de 15 a\u00f1os para Piccadilly LLC en 30 Beecher Street.",
-          "Informe de arrendamientos de la Agencia de Reurbanizaci\u00f3n de Pawtucket.",
-          "Informe de construcci\u00f3n de Pawtucket High School, presentado por Colliers Project Leaders.",
-          "Carta de Clovis Gregor, concejal, sobre las c\u00e1maras Flock.",
-          "Certificaci\u00f3n de resultados electorales de Kenneth R. McGill, a cargo del registro electoral.",
-          "Carta de la alcald\u00eda sobre el Contrato de Maestros de Pawtucket.",
-          "Petici\u00f3n para mejoras de seguridad vial en Rice Street.",
-          "Respuesta de Obras P\u00fablicas sobre las medidas de seguridad vial en Rice Street.",
-          "Respuesta de Obras P\u00fablicas sobre el estudio de tr\u00e1fico de Roosevelt Avenue.",
-          "Solicitud de la Autoridad de Vivienda de Pawtucket para reducir el periodo de su programa PILOT para los a\u00f1os fiscales 2027, 2028 y 2029.",
-          "Apoyo de la alcald\u00eda a la reducci\u00f3n temporal del PILOT de la Autoridad de Vivienda para los a\u00f1os fiscales 2027, 2028 y 2029.",
-          "Solicitud de acuerdo de estabilizaci\u00f3n de impuestos para 717-721-727 School Street.",
-          "Solicitud para comprar la propiedad de la ciudad en 575 Fountain Street.",
-          null,
-          "Ordenanza que reemplaza las escalas salariales de los puestos no clasificados y no sindicalizados, incluidos jefes de departamento y funcionarios nombrados.",
-          "Comunicaci\u00f3n de la alcald\u00eda sobre el Plan de Gesti\u00f3n de la Capitan\u00eda de Puerto.",
-          "Ordenanza que crea el Cap\u00edtulo 230 del c\u00f3digo de la ciudad, Puertos.",
-          "Reclamo de Darryl Suber por $640.12 (bache).",
-          "Reclamo de Abdul Kamara, por medio de Allstate, por $16,328.74 (veh\u00edculo de la polic\u00eda).",
-          "Designaci\u00f3n de Jose M. DaMoura por la alcald\u00eda para la Autoridad de Vivienda de Pawtucket, para ocupar el resto del mandato de Beth Roberge.",
-          "Respuesta de la polic\u00eda sobre el operativo de tr\u00e1fico en Rice Street.",
-          "Votaci\u00f3n sobre una petici\u00f3n conjunta para postes de RI Energy en South Bend Street.",
-          "Confirmar a Lance A. Hill para el Comit\u00e9 del Fondo de Artes P\u00fablicas.",
-          "Confirmar a Shawn M. Kelly para la Junta de Audiencias Juveniles.",
-          "Votaci\u00f3n sobre el acuerdo de estabilizaci\u00f3n de impuestos de 15 a\u00f1os para Piccadilly LLC en 30 Beecher Street.",
-          "Votaci\u00f3n sobre reducciones de impuestos para abril, mayo y junio de 2026, por un total de $22,312.67.",
-          "Votaci\u00f3n sobre reducciones de impuestos para julio, agosto y septiembre de 2026, por un total de $152,458.08.",
-          "Cambiar la reuni\u00f3n del Concejo Municipal del 23 de diciembre de 2026 al lunes 21 de diciembre de 2026, a las 5:00 p. m.",
-          "Ordenanza que reemplaza las escalas salariales del Local 3960, primera lectura.",
-          "Ordenanza que modifica el Cap\u00edtulo 167, Circos y Carnavales, primera lectura.",
-          "Dos reclamos por da\u00f1os devueltos por el Comit\u00e9 de Reclamos y Demandas Pendientes: Luzia Smith, por medio de Progressive Subrogation, por $136.00 (cami\u00f3n de bomberos), y Rebecca Bettencourt por $591.29 (alcantarilla)."
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -158,31 +99,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e4ed71afcc0709268fbc5da546813d7ef28eda34df3e730645ddfb7fa4cb212b",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a e4ed71afcc0709268fbc5da546813d7ef28eda34df3e730645ddfb7fa4cb212b",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Reclamaciones de veh\u00edculos por $136.00 y $591.29, y demandas pendientes en sesi\u00f3n ejecutiva.",
-        "summary": "Dos reclamaciones de veh\u00edculos est\u00e1n en la agenda, una por un cami\u00f3n de bomberos y otra por un registro de alcantarilla. Una parte de la reuni\u00f3n podr\u00eda celebrarse en sesi\u00f3n ejecutiva sobre tres casos pendientes.",
-        "items": [
-          "Per\u00edodo para comentarios del p\u00fablico",
-          "Reclamaciones de veh\u00edculos: Luzia Smith, $136.00 (cami\u00f3n de bomberos), y Rebecca Bettencourt, $591.29 (registro de alcantarilla)",
-          null,
-          "Sesi\u00f3n ejecutiva sobre tres casos pendientes, incluido Murphy Realty, Inc. vs. City of Pawtucket"
-        ],
-        "short_headline": "Reclamaciones de veh\u00edculos por $136.00 y $591.29"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Committee on Claims and Pending Suits Meeting",
@@ -195,30 +121,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "25fbbb2f693f45408f6a9205164e0aad08df52e03331851bcd98640620d679c9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 25fbbb2f693f45408f6a9205164e0aad08df52e03331851bcd98640620d679c9",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Votaciones sobre certificados de idoneidad para proyectos en 5 Lowden Street, 15 Laurel Street y 214 Beverage Hill Avenue.",
-        "summary": null,
-        "items": [
-          "Certificado de idoneidad para 5 Lowden Street: ventanas de reemplazo, cambios en la puerta y el revestimiento, nueva terraza trasera",
-          "Certificado de idoneidad para 15 Laurel Street: modificaciones y reparaciones del techo",
-          "Certificado de idoneidad para 214 Beverage Hill Avenue: reemplazo de la puerta lateral, volver a poner mortero en la fachada del garaje, reparaci\u00f3n de la puerta de carruaje"
-        ],
-        "short_headline": "Votaci\u00f3n: certificado de idoneidad, 5 Lowden Street"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
@@ -231,70 +143,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8773c165fa18da1022e353659b340a67e507e6ef18bee1c463bde67ec0a5ac17",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 8773c165fa18da1022e353659b340a67e507e6ef18bee1c463bde67ec0a5ac17",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Agenda de consentimiento (consent agenda) con el informe y la aprobaci\u00f3n de la secretar\u00eda, y el informe de la jefatura de ingenier\u00eda.",
-        "summary": "Primero habr\u00e1 comentarios del p\u00fablico. Luego, la agenda de consentimiento incluye el informe de la secretar\u00eda, para su aprobaci\u00f3n, y el informe de la jefatura de ingenier\u00eda.",
-        "items": [
-          "Informe y aprobaci\u00f3n de la secretar\u00eda, en la agenda de consentimiento",
-          "Informe de la jefatura de ingenier\u00eda, en la agenda de consentimiento"
-        ],
-        "short_headline": null
-      },
-      "meeting": {
-        "title": "Water Supply Board Meeting",
-        "date": "2026-12-08",
-        "body": "Water Supply Board"
-      },
-      "doc": {
-        "id": "opengov-572786-e389d48d",
-        "sha256": "e389d48d052b63bcb4fd67da2b29bb5245a93554d2e336933a61b6fd7ba9da13"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a6ad98f03ac79556760a95d7ad784ae7bda2571a5e35f44dc30cf74fa1be7ebd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a a6ad98f03ac79556760a95d7ad784ae7bda2571a5e35f44dc30cf74fa1be7ebd",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Aprob\u00f3 un letrero electr\u00f3nico en 459 Mineral Spring Avenue y neg\u00f3 una tercera unidad en 326 Pawtucket Avenue.",
-        "summary": "Se decidieron tres apelaciones. La votaci\u00f3n sobre la tercera unidad en 326 Pawtucket Avenue fue de 3-2, y las variaciones dimensionales relacionadas tambi\u00e9n fueron negadas. Se aprob\u00f3, 5-0, una variaci\u00f3n de altura de techo para una renovaci\u00f3n en 192 Columbus Avenue.",
-        "decisions": [
-          "Neg\u00f3 variaciones de uso y dimensionales para una tercera unidad en 326 Pawtucket Avenue, 3-2.",
-          "Aprob\u00f3 un permiso de uso especial y variaciones dimensionales para un letrero electr\u00f3nico de mensajes en 459 Mineral Spring Avenue, 5-0.",
-          "Aprob\u00f3 una variaci\u00f3n de altura de techo para una renovaci\u00f3n en 192 Columbus Avenue, 5-0."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Tercera unidad en 326 Pawtucket Avenue",
-          "Letrero electr\u00f3nico de mensajes en 459 Mineral Spring Avenue",
-          "Variaci\u00f3n de altura de techo en 192 Columbus Avenue"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
@@ -307,31 +165,16 @@
       }
     },
     {
-      "custom_id": "tr-7",
-      "type": "translation",
+      "custom_id": "tr-5",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "0c0212d70aa758c214bc8339ccbec57c6df5567814990eddb922acde949afca8",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 0c0212d70aa758c214bc8339ccbec57c6df5567814990eddb922acde949afca8",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se recomend\u00f3 no ratificar el contrato de los maestros de Pawtucket y enviarlo al concejo completo en una votaci\u00f3n de 2-1.",
-        "summary": "Dos abogados enviaron cartas sobre el contrato de los maestros. Ambas cartas se leyeron y se archivaron. La presidencia dijo que los abogados pidieron que el contrato pasara al concejo completo. El contrato cubre del 1 de septiembre de 2026 al 31 de agosto de 2029.",
-        "decisions": [
-          "Se vot\u00f3 2-1 para enviar el contrato de los maestros al concejo completo, con la recomendaci\u00f3n de no ratificarlo."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Contrato de Pawtucket Teachers' Alliance, 2026 a 2029"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Committee of the Whole Meeting",
@@ -344,37 +187,16 @@
       }
     },
     {
-      "custom_id": "tr-8",
-      "type": "translation",
+      "custom_id": "tr-6",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "a6db0897db966a05fd18783d369cc69914d6fe0c20960bb72686bed7aa0fb464",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a a6db0897db966a05fd18783d369cc69914d6fe0c20960bb72686bed7aa0fb464",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se recomend\u00f3 la estabilizaci\u00f3n de impuestos para el proyecto de vivienda de 123 unidades en 30 Beecher Street, adem\u00e1s de $22,312.67 y $152,458.08 en reducciones de impuestos (abatement).",
-        "summary": "El proyecto de $15 millones tendr\u00eda alquileres por debajo del 80% del ingreso medio del \u00e1rea (AMI) y deber\u00eda terminarse en 18 meses. Tambi\u00e9n se recomend\u00f3 una ordenanza para pasar a un Asistente de Cumplimiento de Finanzas y Subvenciones a la escala salarial del Local 3960, y ese puesto se paga con fondos de la Subvenci\u00f3n en Bloque para el Desarrollo Comunitario (CDBG). Todas las votaciones fueron de 3-0.",
-        "decisions": [
-          "Se recomend\u00f3 aprobar $22,312.67 en reducciones de impuestos para abril, mayo y junio de 2026, con votaci\u00f3n nominal de 3-0.",
-          "Se recomend\u00f3 aprobar $152,458.08 en reducciones de impuestos para julio, agosto y septiembre de 2026, con votaci\u00f3n nominal de 3-0.",
-          "Se recomend\u00f3 aprobar un acuerdo de estabilizaci\u00f3n de impuestos para Piccadilly LLC en 30 Beecher Street, con votaci\u00f3n nominal de 3-0.",
-          "Se recomend\u00f3 aprobar una ordenanza que cambia la escala salarial del Local 3960 para el Asistente de Cumplimiento de Finanzas y Subvenciones, con votaci\u00f3n nominal de 3-0."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "$22,312.67 en reducciones de impuestos para abril, mayo y junio de 2026",
-          "$152,458.08 en reducciones de impuestos para julio, agosto y septiembre de 2026",
-          "Acuerdo de estabilizaci\u00f3n de impuestos de Piccadilly LLC, 30 Beecher Street",
-          "Escala salarial del Local 3960 para el Asistente de Cumplimiento de Finanzas y Subvenciones"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
@@ -387,33 +209,16 @@
       }
     },
     {
-      "custom_id": "tr-9",
-      "type": "translation",
+      "custom_id": "tr-7",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "bf3147740c7198b607ee72a68c290f986d0d44cc218ccdbb6192a9235f91f857",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a bf3147740c7198b607ee72a68c290f986d0d44cc218ccdbb6192a9235f91f857",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Recomend\u00f3 rechazar la ratificaci\u00f3n del contrato de los maestros de Pawtucket, y enviarlo al concejo completo.",
-        "summary": null,
-        "decisions": [
-          "Recomend\u00f3 rechazar la ratificaci\u00f3n del contrato de los maestros y lo envi\u00f3 al concejo completo, 2-1.",
-          "Recibi\u00f3 y archiv\u00f3 dos cartas de abogados sobre el contrato de los maestros."
-        ],
-        "short_headline": "Recomend\u00f3 rechazar la ratificaci\u00f3n del contrato",
-        "decision_titles": [
-          "Contrato de Pawtucket Teachers' Alliance",
-          "Cartas de abogados sobre el contrato de los maestros"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",

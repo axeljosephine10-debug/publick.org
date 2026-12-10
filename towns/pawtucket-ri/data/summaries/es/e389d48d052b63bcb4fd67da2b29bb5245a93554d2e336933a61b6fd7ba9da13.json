@@ -5,7 +5,7 @@
     "Informe y aprobación de la secretaría, en la agenda de consentimiento",
     "Informe de la jefatura de ingeniería, en la agenda de consentimiento"
   ],
-  "short_headline": "Agenda de consentimiento: informes de la secretaría",
+  "short_headline": "Consentimiento: informes de secretaría e ingeniería",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "e389d48d052b63bcb4fd67da2b29bb5245a93554d2e336933a61b6fd7ba9da13",
@@ -19,13 +19,13 @@
     ],
     "short_headline": "04fef1bef335a15b"
   },
-  "check": "ok",
-  "review": "short_headline: The English names both the secretary's and the engineer's reports. The Spanish \"informes de la secretaría\" leaves out the engineer's report, so a reader would think only the secretary's reports are on the agenda.",
-  "attempts": 1,
+  "check": "short_headline: \"consent agenda\" isn't written \"agenda de consentimiento (consent agenda)\"",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "0b2a00eb9a8ad93a",
-  "generated_at": "2026-12-09T07:32:58-05:00",
+  "generated_at": "2026-12-09T22:21:26-05:00",
   "reviewed": [
     "34a2f34ca4ed3b1a",
     "add9e80aa0fc47f3",
