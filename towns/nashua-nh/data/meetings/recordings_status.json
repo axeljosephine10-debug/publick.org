@@ -1,5 +1,7 @@
 {
-  "errors": [],
+  "errors": [
+    "CivicClerk video links: https://nashuanh.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-12-06%20and%20startDateTime%20lt%202026-12-10%20and%20externalMediaUrl%20ne%20null%20and%20externalMediaUrl%20ne%20%27%27&$orderby=startDateTime%20desc: HTTPSConnectionPool(host='nashuanh.api.civicclerk.com', port=443): Read timed out. (read timeout=30.0)"
+  ],
   "gemini_stopped": null,
   "hours": {},
   "not_ready": [],
@@ -8,11 +10,11 @@
   "recordings_new": 0,
   "refused": [],
   "rematched": [],
-  "requests": 3,
+  "requests": 6,
   "since": "2026-11-25",
   "transcribed": [],
   "unmatched": [],
-  "updated_at": "2026-12-09T18:24:09-05:00",
+  "updated_at": "2026-12-09T23:18:14-05:00",
   "videos_linked": 0,
   "waiting": []
 }

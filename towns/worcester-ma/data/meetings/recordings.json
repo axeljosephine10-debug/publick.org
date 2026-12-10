@@ -713,6 +713,14 @@
     "meeting": "primegov-12967",
     "matched_at": "2026-12-09T18:24:52-05:00",
     "tries": 1,
-    "error": "storage: could not save transcripts/youtube-sPePyVwQ3Ss.parts.json: An error occurred (InternalError) when calling the PutObject operation (reached max retries: 2): We encountered an internal error. Please try again."
+    "transcript": {
+      "file": "youtube-sPePyVwQ3Ss.txt",
+      "sha256": "a57a249547d44c5e12775d5ad28f509f6a8ad2e155b9c221709196c24d5f9fa8",
+      "bytes": 60919,
+      "words": 10443,
+      "seconds": 4152,
+      "transcribed_at": "2026-12-09T23:30:05-05:00",
+      "model": "gemini-3.8-flash"
+    }
   }
 }
