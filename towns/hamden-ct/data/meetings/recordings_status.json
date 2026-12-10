@@ -1,23 +1,25 @@
 {
-  "errors": [],
+  "errors": [
+    "CivicClerk video links: https://hamdenct.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-12-06%20and%20startDateTime%20lt%202026-12-10%20and%20externalMediaUrl%20ne%20null%20and%20externalMediaUrl%20ne%20%27%27&$orderby=startDateTime%20desc: HTTPSConnectionPool(host='hamdenct.api.civicclerk.com', port=443): Read timed out. (read timeout=30.0)",
+    "civicclerk (source 1): https://hamdenct.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-11-25%20and%20hasMedia%20eq%20true&$orderby=startDateTime: HTTPSConnectionPool(host='hamdenct.api.civicclerk.com', port=443): Read timed out. (read timeout=30.0)"
+  ],
   "gemini_stopped": null,
   "hours": {
-    "zoom": 1.62
+    "zoom": 0.84
   },
   "not_ready": [],
   "recordings_listed": 11,
-  "recordings_matched": 2,
-  "recordings_new": 2,
+  "recordings_matched": 1,
+  "recordings_new": 1,
   "refused": [],
   "rematched": [],
-  "requests": 12,
+  "requests": 14,
   "since": "2026-11-25",
   "transcribed": [
-    "zoom-74e3204c7ecf8d30",
-    "zoom-5a88ef7cd3d9b72f"
+    "zoom-bd37e62eed5cc403"
   ],
   "unmatched": [],
-  "updated_at": "2026-12-09T18:25:24-05:00",
+  "updated_at": "2026-12-09T23:18:32-05:00",
   "videos_linked": 0,
   "waiting": []
 }
