@@ -1,9 +1,9 @@
 {
-  "headline": "Las agendas se publicarán los miércoles, y otras recomendaciones de la agenda esperarán hasta que la ciudad tenga un nuevo gerente municipal.",
-  "summary": "Marcy Charette pidió información financiera más clara sobre los puntos de la agenda de consentimiento (consent agenda) y que las agendas se publicaran los miércoles. Los integrantes también hablaron sobre agregar una sección de Informe de Estado para los asuntos que no involucran fondos. Otras recomendaciones se dejaron en espera hasta que la ciudad tenga un nuevo gerente municipal.",
+  "headline": "Las agendas se publicarán los miércoles, y otras recomendaciones de la agenda esperarán hasta que se nombre a alguien para la gerencia municipal.",
+  "summary": "Marcy Charette pidió información financiera más clara sobre los puntos de la agenda de consentimiento (consent agenda) y que las agendas se publicaran los miércoles. Los integrantes también hablaron sobre agregar una sección de Informe de Estado para los asuntos que no involucran fondos. Otras recomendaciones se dejaron en espera hasta que se nombre a alguien para la gerencia municipal.",
   "decisions": [
     "Se aprobaron las actas preliminares de la reunión del 20 de octubre de 2026, sin votos en contra.",
-    "Se aprobó publicar las agendas los miércoles y dejar en espera otras recomendaciones hasta que la ciudad tenga un nuevo gerente municipal, sin votos en contra."
+    "Se aprobó publicar las agendas los miércoles y dejar en espera otras recomendaciones hasta que se nombre a alguien para la gerencia municipal, sin votos en contra."
   ],
   "short_headline": "Las agendas se publicarán los miércoles",
   "decision_titles": [
@@ -28,12 +28,12 @@
     ]
   },
   "check": "ok",
-  "review": "headline: \"gerente municipal\" for \"City Manager\" is acceptable, but the English says \"a new City Manager is in place\" (a person in the role), and the translation says \"la ciudad tenga un nuevo gerente municipal\". \"gerente\" is gender-neutral, but \"nuevo\" is masculine and gives a gender.; summary: \"un nuevo gerente municipal\" uses masculine \"nuevo\", which gives a gender for the unspecified City Manager. It should use a neutral wording such as \"hasta que se nombre a alguien para la gerencia municipal\".; decisions 2: \"un nuevo gerente municipal\" uses masculine \"nuevo\", which gives a gender for the unspecified City Manager.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "a9a7f5f92f46ed4c",
-  "generated_at": "2026-12-09T07:27:50-05:00",
+  "generated_at": "2026-12-09T22:22:15-05:00",
   "reviewed": [
     "1af161ea8f5f13d6",
     "3cc49e556f80e1f3",
