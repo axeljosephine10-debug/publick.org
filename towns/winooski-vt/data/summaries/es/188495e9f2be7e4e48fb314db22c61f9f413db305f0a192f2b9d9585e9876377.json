@@ -4,7 +4,7 @@
   "decisions": [
     "Se aprobó la agenda de consentimiento (consent agenda), que incluye las actas de la reunión, las facturas y los asuntos de compensación, mediante moción.",
     "Se acordó un rango de aumento de presupuesto de 5.8%–7.9% como rango de trabajo para el año fiscal 2028, versión 3.",
-    "Se acordó quitar el escenario del promedio estatal como dato solo de referencia, no como dirección.",
+    "Se acordó quitar el escenario del promedio estatal como dato solo de referencia, no como una instrucción.",
     "Se eligió el 2 de febrero como fecha de la cena de invierno para enviar a la ciudad, salvo conflictos de los integrantes de la junta."
   ],
   "short_headline": "Aumento de presupuesto de 5.8%–7.9%, año fiscal 2028",
@@ -36,12 +36,12 @@
     ]
   },
   "check": "ok",
-  "review": "decisions 3: \"not a direction\" is rendered as \"no como dirección\", which is unclear in Spanish and could be read as a street direction or address instead of a guidance or instruction to the board. It should say something like \"no como una instrucción\".",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "f0d471d0fa31d5b9",
-  "generated_at": "2026-12-09T22:24:01-05:00",
+  "generated_at": "2026-12-09T22:27:24-05:00",
   "reviewed": [
     "19982082f6732e95",
     "303ac9ef9d0d8e20",

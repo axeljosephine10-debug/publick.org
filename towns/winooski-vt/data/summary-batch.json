@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PsCB7v9C1enc2dwkCuuUfs",
-  "sent_at": "2026-12-10T03:24:11+00:00",
+  "id": "msgbatch_01DTgYkmjiGb8YZBZ9atLofq",
+  "sent_at": "2026-12-10T03:27:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,39 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0223ff8fada08e2a17b08af2e357c0999fa1742e220aa775fa0ca3d5b7d23db9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 0223ff8fada08e2a17b08af2e357c0999fa1742e220aa775fa0ca3d5b7d23db9",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencia p\u00fablica y adopci\u00f3n de la pol\u00edtica sobre acoso, novatadas e intimidaci\u00f3n, adem\u00e1s de estimaciones del presupuesto escolar y del Spark Center.",
-        "summary": "Los integrantes votar\u00e1n sobre el uso del saldo del fondo para mejoras en atletismo y sobre la segunda lectura de los requisitos de graduaci\u00f3n basados en competencias. Luego vienen presentaciones del presupuesto y del plan de mejoras de capital, y una discusi\u00f3n sobre los resultados del mapeo de activos del Comit\u00e9 de Estudio de Fusi\u00f3n.",
-        "items": [
-          "Segunda lectura y adopci\u00f3n de la pol\u00edtica D1 sobre requisitos de graduaci\u00f3n basados en competencias",
-          "Informe de seguimiento de la pol\u00edtica 2.4 sobre planificaci\u00f3n financiera y presupuesto",
-          "Informe de seguimiento de la pol\u00edtica 4.3 sobre manejo de quejas operativas",
-          "Discusi\u00f3n de los resultados del mapeo de activos del Comit\u00e9 de Estudio de Fusi\u00f3n",
-          "Presentaci\u00f3n del presupuesto III",
-          "Discusi\u00f3n de las actividades comunitarias recientes realizadas por la junta",
-          "Actualizaci\u00f3n sobre CESA",
-          "Discusi\u00f3n de la reuni\u00f3n con legisladores",
-          "Audiencia p\u00fablica y adopci\u00f3n de la pol\u00edtica C10 sobre acoso, novatadas e intimidaci\u00f3n (HHB)",
-          "Estimaciones del Spark Center y pr\u00f3ximos pasos",
-          "Presentaci\u00f3n del plan de mejoras de capital",
-          "Uso del saldo del fondo para mejoras en atletismo (memorando)",
-          "Informe de diciembre de la superintendencia a la junta"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
@@ -58,36 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "efc81a819ef25adfb002c9d8b78c7995941fc4731e11947ebf06c6e060ba538a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 efc81a819ef25adfb002c9d8b78c7995941fc4731e11947ebf06c6e060ba538a",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se acord\u00f3 un rango de aumento de presupuesto de 5.8%\u20137.9% para el a\u00f1o fiscal 2028 y se eligi\u00f3 el 2 de febrero para la cena de invierno.",
-        "summary": "Wilmer Chavarria present\u00f3 el presupuesto del a\u00f1o fiscal 2028, versi\u00f3n II. Con un presupuesto de servicios constantes, la tasa proyectada del impuesto a la propiedad de vivienda principal es de alrededor de 1.21\u20131.22%, subiendo desde 1.16% el a\u00f1o pasado. La junta pidi\u00f3 los recortes necesarios para llegar a 5.8%, y el distrito presentar\u00e1 de nuevo una propuesta por debajo del tope de 7.9%.",
-        "decisions": [
-          "Se aprob\u00f3 la agenda de consentimiento (consent agenda), que incluye las actas de la reuni\u00f3n, las facturas y los asuntos de compensaci\u00f3n, mediante moci\u00f3n.",
-          "Se acord\u00f3 un rango de aumento de presupuesto de 5.8%\u20137.9% como rango de trabajo para el a\u00f1o fiscal 2028, versi\u00f3n 3.",
-          null,
-          "Se eligi\u00f3 el 2 de febrero como fecha de la cena de invierno para enviar a la ciudad, salvo conflictos de los integrantes de la junta."
-        ],
-        "short_headline": "Aumento de presupuesto de 5.8%\u20137.9%, a\u00f1o fiscal 2028",
-        "decision_titles": [
-          "Agenda de consentimiento",
-          "Rango de trabajo de 5.8%\u20137.9% de aumento de presupuesto para el a\u00f1o fiscal 2028",
-          "Escenario del promedio estatal, aumento de impuestos de 7.8% / aumento de presupuesto de 10.3%",
-          "Fecha de la cena de invierno: 2 de febrero"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Special Meeting",
@@ -101,47 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a56fb5fdfed8f44b8171f632cce1e5f8c0e55f2dbcb55f89f4f1ce12738c65c4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 a56fb5fdfed8f44b8171f632cce1e5f8c0e55f2dbcb55f89f4f1ce12738c65c4",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Audiencia p\u00fablica y adopci\u00f3n de pol\u00edticas sobre tabaco, alcohol estudiantil y estudio en casa; presentaci\u00f3n del presupuesto.",
-        "summary": "Otros puntos incluyen una actualizaci\u00f3n del estudio de fusi\u00f3n, una primera lectura de los requisitos de graduaci\u00f3n basados en competencias y una actualizaci\u00f3n sobre el Spark Center y el sistema HVAC. Los planes para la reuni\u00f3n con legisladores, el informe de la superintendencia y una sesi\u00f3n ejecutiva sobre contratos tambi\u00e9n necesitan una votaci\u00f3n de la junta.",
-        "items": [
-          "Aprobaci\u00f3n de facturas",
-          "Informe de monitoreo interno sobre la pol\u00edtica 2.3, Condici\u00f3n y actividades financieras",
-          "Informe trimestral de monitoreo financiero",
-          "Informe de monitoreo interno sobre la pol\u00edtica 4.2, Descripci\u00f3n de funciones de la junta",
-          "Carta complementaria que modifica las clasificaciones de categor\u00edas extracurriculares y atl\u00e9ticas en el convenio colectivo (CBA) 2025\u20132028",
-          "Segunda lectura y aprobaci\u00f3n de la pol\u00edtica C10, Acoso, novatadas e intimidaci\u00f3n",
-          "Actualizaci\u00f3n del estudio de fusi\u00f3n y de la actividad de mapeo de bienes",
-          "Presentaci\u00f3n del presupuesto",
-          "Presentaci\u00f3n del programa de visitas a domicilio",
-          "Actividades recientes de la comunidad realizadas por la junta",
-          "Reflexiones sobre la conferencia de la VSBA",
-          "Reuni\u00f3n con legisladores, incluidas las fechas y prioridades",
-          "Representante de la junta de WSD ante la junta regional de educaci\u00f3n t\u00e9cnica y profesional (CTE)",
-          "Audiencia p\u00fablica y adopci\u00f3n de la pol\u00edtica B7, Prohibici\u00f3n del tabaco",
-          "Audiencia p\u00fablica y adopci\u00f3n de la pol\u00edtica C2, Alcohol y uso indebido de sustancias entre estudiantes",
-          "Audiencia p\u00fablica y adopci\u00f3n de la pol\u00edtica C6, Estudiantes que estudian en casa",
-          "Primera lectura de la pol\u00edtica D1, Requisitos de graduaci\u00f3n basados en competencias",
-          "Actualizaci\u00f3n sobre el Spark Center y el sistema HVAC",
-          "Informe de la superintendencia de noviembre a la junta",
-          "Determinaci\u00f3n de que el conocimiento p\u00fablico prematuro pondr\u00eda a la junta o a una persona involucrada en una desventaja sustancial",
-          "Entrar a sesi\u00f3n ejecutiva para discutir contratos"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Board Meeting",
