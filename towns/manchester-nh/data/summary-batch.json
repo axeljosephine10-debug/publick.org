@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015fhebXx42kbrda6vcQvodD",
-  "sent_at": "2026-12-10T03:28:59+00:00",
+  "id": "msgbatch_01SBh4zLhJucyeKNdJZLF1Ui",
+  "sent_at": "2026-12-10T03:34:16+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 9,
-        "text_pages": 9,
-        "text_chars": 23006
+      "source_hash": "d2918ee39ba59d939e5d96857f830bf46984899b74da066765ca9ccc406e7871",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 d2918ee39ba59d939e5d96857f830bf46984899b74da066765ca9ccc406e7871",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Committee on Bills on Second Reading",
@@ -27,163 +33,7 @@
       },
       "doc": {
         "id": "civicclerk-5482",
-        "sha256": "011c6db8b091756c2f390f83b44b5c73e758977edfd5f169b0f62b5f7c22b69b",
-        "file": "civicclerk-5482.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5482,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6bff5b572dace9ca9fa51a993a12c4c2018582744a60cfc770d0ef5eaeeeaab8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "ZBA Public Hearing",
-        "date": "2026-12-10",
-        "body": "Zoning Board of Adjustment"
-      },
-      "doc": {
-        "id": "dnn-9c2bd034aab786bb",
-        "sha256": "ac8fc7cc4c7f89b0d01369c6735c598a87b972c715d28b6e75ed3fb5ad9bb8b9"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b206aa16376f06306d8fa04fae4c871348c4184f81b26b6cda281c8f90318d3f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Committee on Athletics Meeting",
-        "date": "2026-12-09",
-        "body": "Special Committee on Athletics"
-      },
-      "doc": {
-        "id": "527f8846a3c21709-4a467f1a",
-        "sha256": "4a467f1a0417fe04f11b0e4151aa4dff506cc362c6ccb63616e8295d2bfba998"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ae29477a15ba07aa08a705eb9900ec1336ecf1d3327d8d4f713323d2d198dc02",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Special Committee on Education Legislation Meeting",
-        "date": "2026-12-09",
-        "body": "Special Committee on Education Legislation"
-      },
-      "doc": {
-        "id": "a58252014f3cd001-466f723d",
-        "sha256": "466f723d9745b4b5e266fa38666a53afc04c22bac3fed95f0a3859cce67e4aec"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3c72055949af25135f07173fc01b1c250f809bcc2fc3e1802178bd47c1b766bd",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Strategic Plan Ad Hoc Committee Meeting",
-        "date": "2026-12-08",
-        "body": "School Committee Strategic Plan Ad Hoc Committee"
-      },
-      "doc": {
-        "id": "78176ab2f1e187c8-8aafb58a",
-        "sha256": "8aafb58a3dfb1eb96870cf1621b11c4a84cf56f95115e189a60656b9268cb589"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "26534e76f1c80487d01afc0ad70bccf128c385fff69215d8f4d98c39acb389ed",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Trustees of Trust Funds",
-        "date": "2026-12-08",
-        "body": "Trustees of Trust Funds"
-      },
-      "doc": {
-        "id": "dnn-6f55de4612dec71e",
-        "sha256": "a52320316a028d15e5fe7fa13f357c782983da42774066078c5815e06c9a7bb2"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "4c1b24092afe9b00d99defeb79c88151edf7d00f91f87cceb6818022bc761ce9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee on Community Improvement",
-        "date": "2026-12-01",
-        "body": "Committee on Community Improvement"
-      },
-      "doc": {
-        "id": "civicclerk-5474",
-        "sha256": "51b0d94ddef445ce8591381bcd6ddc4ad42d86b9446546afd3d9f51f30ab9544"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "55a8cc3e7f8b426a049614a2f1984373bf0c020d3488fe3bcdce605ea335da11",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee on Public Safety, Health & Traffic",
-        "date": "2026-12-01",
-        "body": "Committee on Public Safety, Health & Traffic"
-      },
-      "doc": {
-        "id": "civicclerk-5455",
-        "sha256": "05ad54b7a7d439b83172c6bb90b3d8955042e825994ebce2857471c76e74b29d"
+        "sha256": "011c6db8b091756c2f390f83b44b5c73e758977edfd5f169b0f62b5f7c22b69b"
       }
     }
   ]
