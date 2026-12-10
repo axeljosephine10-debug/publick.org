@@ -240,7 +240,15 @@
     "meeting": "2860",
     "matched_at": "2026-12-09T18:23:52-05:00",
     "tries": 1,
-    "error": "storage: could not save transcripts/youtube-ZlTgHYuHlHY.parts.json: An error occurred (InternalError) when calling the PutObject operation (reached max retries: 2): We encountered an internal error. Please try again."
+    "transcript": {
+      "file": "youtube-ZlTgHYuHlHY.txt",
+      "sha256": "d375d5787e9aa3339e7a0bfb3d44bfcb087c089627a4f2e8205b508ef982b498",
+      "bytes": 117126,
+      "words": 20769,
+      "seconds": 7790,
+      "transcribed_at": "2026-12-09T23:17:54-05:00",
+      "model": "gemini-3.8-flash"
+    }
   },
   "youtube-cnri3qJfOwY": {
     "found_at": "2026-11-16T19:52:11-05:00",

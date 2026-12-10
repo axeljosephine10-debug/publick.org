@@ -1,22 +1,24 @@
 {
-  "errors": [
-    "youtube-ZlTgHYuHlHY (Advisory Committee on Homelessness 2026-12-08): storage: could not save transcripts/youtube-ZlTgHYuHlHY.parts.json: An error occurred (InternalError) when calling the PutObject operation (reached max retries: 2): We encountered an internal error. Please try again."
-  ],
+  "errors": [],
   "gemini_stopped": null,
-  "hours": {},
+  "hours": {
+    "youtube": 2.16
+  },
   "not_ready": [
     "youtube-ifhnFWzbMag"
   ],
   "recordings_listed": 8,
-  "recordings_matched": 2,
-  "recordings_new": 2,
+  "recordings_matched": 0,
+  "recordings_new": 0,
   "refused": [],
   "rematched": [],
-  "requests": 3,
+  "requests": 9,
   "since": "2026-11-25",
-  "transcribed": [],
+  "transcribed": [
+    "youtube-ZlTgHYuHlHY"
+  ],
   "unmatched": [],
-  "updated_at": "2026-12-09T18:23:52-05:00",
+  "updated_at": "2026-12-09T23:17:54-05:00",
   "videos_linked": 0,
   "waiting": []
 }
