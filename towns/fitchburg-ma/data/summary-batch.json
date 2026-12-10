@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Pv2SJjdx1iXx2TaryJyCYW",
-  "sent_at": "2026-12-10T23:52:54+00:00",
+  "id": "msgbatch_01So3kr264BjuRHVCpbHbyyB",
+  "sent_at": "2026-12-10T23:57:52+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,98 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 1,
-        "text_chars": 378
+      "source_hash": "1193eac76b432a9fb11b6dc7938149f8fc209e0f33d81f42e6888be9c7935c1a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-10",
-        "body": "Cultural Council"
-      },
-      "doc": {
-        "id": "5510",
-        "sha256": "bd3b869b0291231da4fcfbc661dea074b8195891f7837b0025ce1bb67b346620",
-        "file": "5510.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5510"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "License Commission Meeting",
-        "date": "2026-12-10",
-        "body": "License Commission"
-      },
-      "doc": {
-        "id": "5524-202612101526",
-        "sha256": "be9d5ffa3af3b690a283a0b1a533fd041146bdc3bf1b295f3a500f20205d9fba",
-        "file": "5524-202612101526.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5524"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "License Commission Meeting",
-        "date": "2026-12-14",
-        "body": "License Commission"
-      },
-      "doc": {
-        "id": "5523",
-        "sha256": "d1000901f5a2e0e41c500392a0ce79deb8548903ed0203dfb1a3b014fa56822e",
-        "file": "5523.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12142026-5523"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Retirement Board Meeting",
-        "date": "2026-12-14",
-        "body": "Retirement Board"
-      },
-      "doc": {
-        "id": "5521-202612100842",
-        "sha256": "a16785fcfff4ded61f937d26eab1d7b8ef1691dc58fdee092cdeee203ace80e9",
-        "file": "5521-202612100842.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12142026-5521"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1193eac76b432a9fb11b6dc7938149f8fc209e0f33d81f42e6888be9c7935c1a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -111,92 +33,124 @@
       },
       "doc": {
         "id": "5522-202612100851",
-        "sha256": "d61ea0b9ae9977ff3d09a8555b82846f5b521bb3658308b9752b32f2e308f47a",
-        "file": "5522-202612100851.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12292026-5522"
+        "sha256": "d61ea0b9ae9977ff3d09a8555b82846f5b521bb3658308b9752b32f2e308f47a"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "Cultural Council Meeting",
-        "date": "2026-12-09",
-        "body": "Cultural Council",
-        "agendas": [
-          {
-            "sha256": "e8f70ec782ddf9f460d8e23d49d45ce08a9399bc0aa3e9ec1779ba6162ccf250"
-          }
-        ]
-      },
-      "doc": {
-        "id": "telvue-1072918",
-        "sha256": "ec3f3292c7ad143d34c1e6f399ba99e45382430a5d38d6b89b7424b776077ded",
-        "file": "telvue-1072918.txt",
-        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1072918"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 5585
-      },
-      "meeting": {
-        "title": "Library Trustees Meeting",
-        "date": "2026-11-18",
-        "body": "Library Trustees"
-      },
-      "doc": {
-        "id": "agendacenter-5480",
-        "sha256": "b9ab7531ea28155b7310a0c8ff9f49c21045bdcb88df666461a53946fc4a57fe",
-        "file": "agendacenter-5480.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_11182026-5480"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3339
-      },
-      "meeting": {
-        "title": "Disability Commission Meeting",
-        "date": "2026-10-14",
-        "body": "Disability Commission"
-      },
-      "doc": {
-        "id": "agendacenter-5428",
-        "sha256": "baa199a54eae923001adc482caff7441e1dba06f19efcea7e246948c1a5d3342",
-        "file": "agendacenter-5428.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_10142026-5428"
-      }
-    },
-    {
-      "custom_id": "tr-0",
+      "custom_id": "tr-1",
       "type": "translation",
       "lang": "es",
-      "kind": "recording",
+      "kind": "agenda",
       "older": false,
-      "source_hash": "90424d21c6dde51f5252afef6f6cd1ea3270b2db170f3e7345ba44354e4550b8",
+      "source_hash": "a913167e477ba7538f0e3cbd00f3a7b23d7a36e5135664ec04db5edc14e87323",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 90424d21c6dde51f5252afef6f6cd1ea3270b2db170f3e7345ba44354e4550b8",
+        "key": "7 7f8b3bb0bfba9e5c a913167e477ba7538f0e3cbd00f3a7b23d7a36e5135664ec04db5edc14e87323",
         "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-12-14",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "5523",
+        "sha256": "d1000901f5a2e0e41c500392a0ce79deb8548903ed0203dfb1a3b014fa56822e"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e5cf4fe026327c0cedd8efcc0a41aa9a2a22e67797987666b2071997c94c2501",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e5cf4fe026327c0cedd8efcc0a41aa9a2a22e67797987666b2071997c94c2501",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Retirement Board Meeting",
+        "date": "2026-12-14",
+        "body": "Retirement Board"
+      },
+      "doc": {
+        "id": "5521-202612100842",
+        "sha256": "a16785fcfff4ded61f937d26eab1d7b8ef1691dc58fdee092cdeee203ace80e9"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "b78948b34850dc6cc211df2c618df2d174284616a94b15a57378f4a983da7dfd",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b78948b34850dc6cc211df2c618df2d174284616a94b15a57378f4a983da7dfd",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-10",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5510",
+        "sha256": "bd3b869b0291231da4fcfbc661dea074b8195891f7837b0025ce1bb67b346620"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1d48915372ee53b1cc0d1909761a5b8eadeeaa14f9830c56cb4028446069bafc",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1d48915372ee53b1cc0d1909761a5b8eadeeaa14f9830c56cb4028446069bafc",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-12-10",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "5524-202612101526",
+        "sha256": "be9d5ffa3af3b690a283a0b1a533fd041146bdc3bf1b295f3a500f20205d9fba"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "review",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "90424d21c6dde51f5252afef6f6cd1ea3270b2db170f3e7345ba44354e4550b8",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
@@ -206,6 +160,84 @@
       "doc": {
         "id": "telvue-1072643",
         "sha256": "c83c10040b528c37af5ef86908ed00ff412bc702536d81c2ff2cca6cafb57393"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "50356a47851f00b7e9f01f0410ecfea8fb8b6f89645fd78191ac26f0ce0f2163",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 50356a47851f00b7e9f01f0410ecfea8fb8b6f89645fd78191ac26f0ce0f2163",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-09",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "telvue-1072918",
+        "sha256": "ec3f3292c7ad143d34c1e6f399ba99e45382430a5d38d6b89b7424b776077ded"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "88fbe53c08a52e592b5ad08dcf54f7cd3a1d3644daf76de4ef65f45c4f704d12",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 88fbe53c08a52e592b5ad08dcf54f7cd3a1d3644daf76de4ef65f45c4f704d12",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-11-18",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-5480",
+        "sha256": "b9ab7531ea28155b7310a0c8ff9f49c21045bdcb88df666461a53946fc4a57fe"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "fa5bd57900e1bc0334a64205bea85144b771e5289acbf29f90638908c60f63fb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c fa5bd57900e1bc0334a64205bea85144b771e5289acbf29f90638908c60f63fb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Disability Commission Meeting",
+        "date": "2026-10-14",
+        "body": "Disability Commission"
+      },
+      "doc": {
+        "id": "agendacenter-5428",
+        "sha256": "baa199a54eae923001adc482caff7441e1dba06f19efcea7e246948c1a5d3342"
       }
     }
   ]
