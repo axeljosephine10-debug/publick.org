@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LrJbxTozCpZxQWkEMzin7S",
-  "sent_at": "2026-12-10T03:14:22+00:00",
+  "id": "msgbatch_01HXp6efEk8owDC1QpKj71Rp",
+  "sent_at": "2026-12-10T03:19:13+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,29 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4c4c37bab61c581cdd2a1ca9ab2359e57aa875f6543587a1a860e8d96839e14e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 4c4c37bab61c581cdd2a1ca9ab2359e57aa875f6543587a1a860e8d96839e14e",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Redacci\u00f3n de un c\u00f3digo de \u00e9tica, formularios de divulgaci\u00f3n e informaci\u00f3n de la Junta de \u00c9tica de Bangor.",
-        "summary": "Los asuntos pendientes incluyen la redacci\u00f3n de un c\u00f3digo de \u00e9tica y de formularios de divulgaci\u00f3n. Informaci\u00f3n de la Junta de \u00c9tica de Bangor tambi\u00e9n est\u00e1 en la agenda.",
-        "items": [
-          "Redacci\u00f3n del c\u00f3digo de \u00e9tica",
-          "Formularios de divulgaci\u00f3n",
-          "Informaci\u00f3n de la Junta de \u00c9tica de Bangor"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Ethics Commission",
