@@ -40,10 +40,22 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The English says the cost was reviewed ('reviewed'), but the Spanish leaves it out and reads only as a title: 'Costo de la estación de policía en 100 Barnes Road'. The action is missing.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T22:11:17-05:00"
+  "generated_at": "2026-12-09T22:24:37-05:00",
+  "reviewed": [
+    "5c6c843cb658887e",
+    "67fb537491406d96",
+    "6caca0a329af30b2",
+    "6ec79041b67a3deb",
+    "7601baae9892b5bb",
+    "8fab43772e3d535f",
+    "a614ca14dda3b620",
+    "aa22e4d5dfb6c4ce",
+    "b6db77e9232649b8",
+    "ee1be675b2aad4ab"
+  ]
 }
