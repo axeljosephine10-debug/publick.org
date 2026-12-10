@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013Ekiv21WqJeiUusKDCeinM",
-  "sent_at": "2026-12-10T03:14:17+00:00",
+  "id": "msgbatch_016wsyNZbZmcToQj4gkLTGbH",
+  "sent_at": "2026-12-10T03:21:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 533
+      "source_hash": "6bf5a86b76929677e4f9944adf4b8e404f2a6576b176b3266de85545c7a2fce4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6bf5a86b76929677e4f9944adf4b8e404f2a6576b176b3266de85545c7a2fce4",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Chebacco Woods Land Management Committee",
@@ -27,20 +33,24 @@
       },
       "doc": {
         "id": "4817-202612090913",
-        "sha256": "95dcaf10e5bd4e3b11676566cd89b4043e945366fc4e6872bca294d04339a5c1",
-        "file": "4817-202612090913.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12112026-4817"
+        "sha256": "95dcaf10e5bd4e3b11676566cd89b4043e945366fc4e6872bca294d04339a5c1"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3156
+      "source_hash": "dfd620fc84639c27c1258423854f7b645692f9a4fc5dc3258ba3de290441cfad",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c dfd620fc84639c27c1258423854f7b645692f9a4fc5dc3258ba3de290441cfad",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Facilities Planning Committee Meeting",
@@ -49,9 +59,7 @@
       },
       "doc": {
         "id": "agendacenter-4758",
-        "sha256": "ee53245ce73f70196c058cf8b5d0d0e460d64d0b01c381378e2e9c115215da74",
-        "file": "agendacenter-4758.pdf",
-        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10212026-4758"
+        "sha256": "ee53245ce73f70196c058cf8b5d0d0e460d64d0b01c381378e2e9c115215da74"
       }
     }
   ]
