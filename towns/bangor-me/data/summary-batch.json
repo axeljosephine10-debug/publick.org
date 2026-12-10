@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01AEHhsb4e5VqS63PxHoeaSW",
-  "sent_at": "2026-12-10T04:37:57+00:00",
+  "id": "msgbatch_01QvKfTFgYMH41YJ3b6Fa7wo",
+  "sent_at": "2026-12-10T13:58:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,38 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Special City Council Workshop",
+        "date": "2026-12-09",
+        "body": "City Council Workshop",
+        "agendas": [
+          {
+            "sha256": "6676841eadc7cd8fda3bb1887b90eb9f4b27681eae18b06fe2ed6d0a01bf15c1"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-ifhnFWzbMag",
+        "sha256": "e7343650ea0d929e5829c461015ae10fd070b78f2fdb66262669c17524b0384b",
+        "file": "youtube-ifhnFWzbMag.txt",
+        "source_url": "https://www.youtube.com/watch?v=ifhnFWzbMag"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "639b9423d3b86297661d3cc0535de7993b42d9c2fcb7fa39e827aa72b14d2863",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 639b9423d3b86297661d3cc0535de7993b42d9c2fcb7fa39e827aa72b14d2863",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Advisory Committee on Homelessness",
