@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EsVbR93ewi53SwZBpyiGRZ",
-  "sent_at": "2026-12-10T03:32:06+00:00",
+  "id": "msgbatch_01DXU56UAXtRjUosRJG4Jt6V",
+  "sent_at": "2026-12-10T13:57:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,60 +11,77 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
       "older": false,
-      "source_hash": "f02f437e245d68537e10efb99855fc653a815d8bb82f511b4e2b1c3eaec13292",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
       "meeting": {
-        "title": "Housing Board of Review Meeting",
-        "date": "2026-12-21",
-        "body": "Housing Board of Review"
+        "title": "Burlington Electric Commission",
+        "date": "2026-12-09",
+        "body": "Burlington Electric Commission",
+        "agendas": [
+          {
+            "sha256": "651dee08f6767e23da6a53434e1bceb4430bdd9405024982e10a17f76af3011b"
+          }
+        ]
       },
       "doc": {
-        "id": "civicclerk-21905",
-        "sha256": "c78453ea6ca87c085d242a4945d0b1a4fbe40e21be823c325a97e11a906514d6"
+        "id": "youtube-CUemGg7Sglk",
+        "sha256": "fd8841c5e5defd5905a8a6260abe7db896b4802cc0722d175058befd807c779c",
+        "file": "youtube-CUemGg7Sglk.txt",
+        "source_url": "https://www.youtube.com/watch?v=CUemGg7Sglk"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-1",
       "kind": "minutes",
+      "version": 7,
       "older": false,
-      "source_hash": "050d2d125f6de61c245fd15b2a88de991a7aa7f8db952508acb2c74f4bcc9db5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 5470
       },
       "meeting": {
-        "title": "Design Advisory Board Meeting",
-        "date": "2026-12-08",
-        "body": "Design Advisory Board"
+        "title": "Conservation Board",
+        "date": "2026-12-07",
+        "body": "Conservation Board"
       },
       "doc": {
-        "id": "civicclerk-21894",
-        "sha256": "6f9a785f13efa3619076b4c33fe18846b9e65566b813abe9385ee4e278c34448"
+        "id": "civicclerk-21908",
+        "sha256": "284dabe47886438ed14bf5464a33e05ff8a09ec9b80a4da73d5f297d6f9c4b34",
+        "file": "civicclerk-21908.pdf",
+        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21908,plainText=false)"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-0",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4a20869b798d9ae1295f9dff1b0ef2105be92fd142069eb31cdbac2a9ece8a32",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 4a20869b798d9ae1295f9dff1b0ef2105be92fd142069eb31cdbac2a9ece8a32",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se habl\u00f3 del efecto de un sitio propuesto de inyecci\u00f3n segura en los servicios de emergencia; se aprob\u00f3 el calendario de reuniones de 2027.",
+        "summary": null,
+        "decisions": [
+          "Se aprobaron por unanimidad las actas de la reuni\u00f3n anterior.",
+          "Se aprob\u00f3 el calendario de reuniones de 2027, con reuniones generalmente el segundo martes de cada mes."
+        ],
+        "short_headline": "Se habl\u00f3 de un sitio propuesto de inyecci\u00f3n segura",
+        "decision_titles": [
+          "Actas de la reuni\u00f3n anterior",
+          "Calendario de reuniones de 2027"
+        ]
       },
       "meeting": {
         "title": "Fire Commission",
@@ -77,20 +94,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "c7b2b67503d07ee9fc5d0dc4c4704a66a9c94dd6bd6cf6b92fd90942443fde75",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 c7b2b67503d07ee9fc5d0dc4c4704a66a9c94dd6bd6cf6b92fd90942443fde75",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Finance Meeting",
@@ -103,16 +116,41 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e2a3ca22bbd0223a37c589e5d04631224d8a078ac7023867a7991183710ae4a7",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 e2a3ca22bbd0223a37c589e5d04631224d8a078ac7023867a7991183710ae4a7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se aprob\u00f3 el acuerdo de compra de energ\u00eda de pir\u00f3lisis de madera de McNeil, 6-5; se adopt\u00f3 el plan planBTV New North End y se aprob\u00f3 la ordenanza de reciclaje.",
+        "summary": null,
+        "decisions": [
+          "Se adopt\u00f3 la agenda de consentimiento (consent agenda) y las acciones incluidas en ella, por unanimidad.",
+          "Se adopt\u00f3 el plan planBTV New North End, por unanimidad.",
+          "Se aprob\u00f3 un acuerdo de compra de energ\u00eda de 20 a\u00f1os para un proyecto de pir\u00f3lisis de madera en McNeil Generating Station, 6-5, con una ausencia.",
+          "Se aprob\u00f3 una ordenanza sobre los requisitos de recolecci\u00f3n de reciclaje, por unanimidad.",
+          "Se adopt\u00f3 una resoluci\u00f3n para un cambio a la carta municipal el 2 de marzo de 2027 sobre las protecciones para votantes no ciudadanos, por unanimidad.",
+          "Se pospuso la resoluci\u00f3n sobre el cambio a la carta municipal para modernizar el gobierno de la ciudad hasta el 14 de diciembre de 2026, por unanimidad."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Agenda de consentimiento (consent agenda)",
+          "Plan planBTV New North End",
+          "Acuerdo de compra de energ\u00eda de 20 a\u00f1os para el proyecto de pir\u00f3lisis de madera de McNeil",
+          "Requisitos de recolecci\u00f3n de reciclaje, BCO Cap\u00edtulo 14",
+          "Cambio a la carta municipal de marzo de 2027 sobre protecciones para votantes no ciudadanos",
+          "Cambio a la carta municipal para modernizar el gobierno de la ciudad"
+        ]
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -125,38 +163,37 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "cef76a7becb2fb23ecbaf7da7e64726f313165866457ee5e2d52b90f2448fb1d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Local Control Commission Meeting",
-        "date": "2026-12-07",
-        "body": "Local Control Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21897",
-        "sha256": "4e8209bb10e3ef5d0c2c788c5e79e5de3a7026cbaccc5e224865e93712127ce9"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f7ffe933767a906003bd83e9ca74ef4057085445892295b80c2917d39a8be17e",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 f7ffe933767a906003bd83e9ca74ef4057085445892295b80c2917d39a8be17e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se recomend\u00f3 un proyecto de pir\u00f3lisis de madera en McNeil y cambios de tarifas; se aprob\u00f3 la renovaci\u00f3n del seguro de $741,500.",
+        "summary": "Personas que hablaron en la reuni\u00f3n expresaron preocupaciones sobre un proyecto propuesto de demostraci\u00f3n de pir\u00f3lisis de madera en McNeil Generating Station, incluido el costo y las emisiones. El personal describi\u00f3 un acuerdo de compra de energ\u00eda de 2.2 MW con Vermont Renewable Gas. La reuni\u00f3n tambi\u00e9n trat\u00f3 cambios de tarifas, una actualizaci\u00f3n financiera y resultados de eficiencia energ\u00e9tica.",
+        "decisions": [
+          "Se aprobaron las actas del 14 de octubre de 2026, por 3-0 con una abstenci\u00f3n.",
+          "Se recomend\u00f3 que el Concejo Municipal aprobara las enmiendas de tarifas y los nuevos programas, 4-0.",
+          "Se recomend\u00f3 la propuesta de pir\u00f3lisis de madera a la Junta de Finanzas y al Concejo Municipal, 4-0.",
+          "Se aprob\u00f3 la renovaci\u00f3n del seguro de propiedad, calderas y maquinaria, con una prima que no superar\u00e1 $741,500, 4-0."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Actas de la reuni\u00f3n del 14 de octubre de 2026",
+          "Enmiendas de tarifas y nuevo programa piloto de almacenamiento de bater\u00edas",
+          "Acuerdo de compra de energ\u00eda para el proyecto de demostraci\u00f3n de pir\u00f3lisis de madera",
+          "Renovaci\u00f3n del seguro de propiedad, calderas y maquinaria, $741,500"
+        ]
       },
       "meeting": {
         "title": "Burlington Electric Commission",

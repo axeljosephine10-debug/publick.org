@@ -28,10 +28,18 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"ladder truck deliveries\" is rendered as \"de un camión con escalera\" (singular, one truck), but the English plural \"deliveries\" doesn't say how many trucks. The Spanish adds a number the English doesn't give.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "2276695ce7030f16",
-  "generated_at": "2026-12-09T22:31:47-05:00"
+  "generated_at": "2026-12-10T08:57:18-05:00",
+  "reviewed": [
+    "4b3aa9f8eb896d6f",
+    "6afa3c6a30f0e74f",
+    "981487057e4378c1",
+    "ab6f74e5ba7fb04f",
+    "f10585a45c3b76b4",
+    "f27f48183925dcd6"
+  ]
 }
