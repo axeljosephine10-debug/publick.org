@@ -1,9 +1,9 @@
 {
   "town": "worcester",
   "folder": "worcester-ma",
-  "run": "20261210T031438.601980Z-5556316e",
-  "started_at": "2026-12-10T03:14:38+00:00",
-  "finished_at": "2026-12-10T03:18:24+00:00",
+  "run": "20261210T043437.974997Z-7d263785",
+  "started_at": "2026-12-10T04:34:37+00:00",
+  "finished_at": "2026-12-10T04:37:58+00:00",
   "engine": "v1.130.0",
   "fetched": true,
   "steps": [
@@ -11,37 +11,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 67.4
+      "seconds": 35.0
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 17.2
+      "seconds": 17.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 133.9
+      "seconds": 138.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 4.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 1.4
     }
   ],
   "update": {
     "town": "worcester",
-    "sources": "all",
-    "started_at": "2026-12-10T03:14:38+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-10T04:34:38+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.1,
+        "seconds": 4.0,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 3.2,
+        "seconds": 3.8,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.8,
+        "seconds": 22.2,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -225,9 +225,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -270,32 +269,6 @@
         "error": null,
         "seconds": 0.4,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 11.7,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 23.2,
-        "cadence": "continuous"
       }
     ]
   },
@@ -304,14 +277,14 @@
     {
       "label": "Meetings (PrimeGov)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:14:39-05:00",
+      "updated_at": "2026-12-09T23:34:38-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-09T22:14:50-05:00",
+      "updated_at": "2026-12-09T23:34:43-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -414,11 +387,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 226.4,
-  "last_good_at": "2026-12-10T03:28:31+00:00",
+  "seconds": 201.0,
+  "last_good_at": "2026-12-10T04:37:58+00:00",
   "full_fetch_at": "2026-12-10T03:18:24+00:00",
-  "data_bytes": 32701218,
-  "data_bytes_added": 27824326,
+  "data_bytes": 32719223,
+  "data_bytes_added": 27811878,
   "activity": {
     "boards": 23,
     "meetings_by_date": {
@@ -431,8 +404,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 140,
-    "ok": 115,
+    "summaries": 142,
+    "ok": 117,
     "failed": 25,
     "weak": 0,
     "unchecked": 0,
@@ -539,10 +512,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:24:52-05:00",
+    "at": "2026-12-09T23:30:05-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-12-09T12:52:03-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-09T23:30:05-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T04:16:35-05:00",
@@ -550,11 +523,11 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 16,
-    "given": 171,
-    "taken_away": 15,
+    "agendas": 18,
+    "given": 174,
+    "taken_away": 16,
     "grouped": 7,
-    "counted": 12,
+    "counted": 13,
     "one_action": 0,
     "shown": {
       "vote": 65,
@@ -589,8 +562,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T03:28:31+00:00",
-  "published_seconds": 174.2,
-  "published_engine": "v1.130.0"
+  "problems_since": {}
 }
