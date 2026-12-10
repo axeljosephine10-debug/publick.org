@@ -1,47 +1,47 @@
 {
   "town": "fitchburg",
   "folder": "fitchburg-ma",
-  "run": "20261210T043435.193598Z-a4eebdfe",
-  "started_at": "2026-12-10T04:34:35+00:00",
-  "finished_at": "2026-12-10T04:36:16+00:00",
-  "engine": "v1.130.0",
+  "run": "20261210T235108.966960Z-e0938a29",
+  "started_at": "2026-12-10T23:51:08+00:00",
+  "finished_at": "2026-12-10T23:55:28+00:00",
+  "engine": "v1.132.1",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 17.6
+      "seconds": 111.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 11.6
+      "seconds": 9.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 66.5
+      "seconds": 51.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.3
+      "seconds": 3.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 81.6
     }
   ],
   "update": {
     "town": "fitchburg",
     "sources": "meetings",
-    "started_at": "2026-12-10T04:34:35+00:00",
+    "started_at": "2026-12-10T23:51:09+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.5,
+        "seconds": 61.1,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 31.0,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.9,
+        "seconds": 16.4,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 26 days ago; checked every 30 days"
+        "skipped": "checked 27 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 26 days ago; checked every 30 days"
+        "skipped": "checked 27 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -229,7 +229,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -244,7 +244,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -280,7 +280,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T23:34:36-05:00",
+      "updated_at": "2026-12-10T18:51:09-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,33 +383,34 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 101.5,
-  "last_good_at": "2026-12-10T04:38:42+00:00",
+  "seconds": 259.9,
+  "last_good_at": "2026-12-10T23:55:28+00:00",
   "full_fetch_at": "2026-12-10T03:10:32+00:00",
-  "data_bytes": 6649399,
-  "data_bytes_added": 4758780,
+  "data_bytes": 6670894,
+  "data_bytes_added": 4775659,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
       "2026-12-10": 3,
+      "2026-12-14": 2,
       "2026-12-15": 1,
       "2026-12-16": 1
     }
   },
   "fact_checks": {
-    "summaries": 96,
+    "summaries": 97,
     "ok": 80,
-    "failed": 13,
+    "failed": 14,
     "weak": 3,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 13,
+    "held_back": 14,
     "entries_not_shown": 32,
     "vote_counts_left_out": 7
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
+    "since": "2026-12-03",
+    "until": "2026-12-09",
     "held": 2,
     "next_day": 2,
     "steps": {
@@ -426,12 +427,12 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-12",
+    "until": "2026-12-09",
     "governing_body": "City Council",
     "all": {
-      "held": 31,
-      "found": 17
+      "held": 35,
+      "found": 19
     },
     "governing": {
       "held": 2,
@@ -445,8 +446,8 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-10",
-    "boards": 37,
+    "since": "2026-09-11",
+    "boards": 36,
     "matched": true,
     "closest": []
   },
@@ -502,10 +503,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 67,
-    "with_agenda": 67,
+    "since": "2026-10-11",
+    "until": "2026-12-09",
+    "held": 71,
+    "with_agenda": 71,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -524,7 +525,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 444,
+      "listed": 448,
       "baseline": 0,
       "rows": []
     }
@@ -569,8 +570,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T04:38:42+00:00",
-  "published_seconds": 140.1,
-  "published_engine": "v1.130.0"
+  "problems_since": {}
 }

@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01ERPQB4mo26eTPD64vXLMTH",
-  "sent_at": "2026-12-10T04:37:15+00:00",
+  "id": "msgbatch_01Pv2SJjdx1iXx2TaryJyCYW",
+  "sent_at": "2026-12-10T23:52:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -10,6 +10,178 @@
     "long_prompt_tokens": 100000
   },
   "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 378
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-10",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5510",
+        "sha256": "bd3b869b0291231da4fcfbc661dea074b8195891f7837b0025ce1bb67b346620",
+        "file": "5510.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5510"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-12-10",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "5524-202612101526",
+        "sha256": "be9d5ffa3af3b690a283a0b1a533fd041146bdc3bf1b295f3a500f20205d9fba",
+        "file": "5524-202612101526.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12102026-5524"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "License Commission Meeting",
+        "date": "2026-12-14",
+        "body": "License Commission"
+      },
+      "doc": {
+        "id": "5523",
+        "sha256": "d1000901f5a2e0e41c500392a0ce79deb8548903ed0203dfb1a3b014fa56822e",
+        "file": "5523.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12142026-5523"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Retirement Board Meeting",
+        "date": "2026-12-14",
+        "body": "Retirement Board"
+      },
+      "doc": {
+        "id": "5521-202612100842",
+        "sha256": "a16785fcfff4ded61f937d26eab1d7b8ef1691dc58fdee092cdeee203ace80e9",
+        "file": "5521-202612100842.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12142026-5521"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-29",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "5522-202612100851",
+        "sha256": "d61ea0b9ae9977ff3d09a8555b82846f5b521bb3658308b9752b32f2e308f47a",
+        "file": "5522-202612100851.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12292026-5522"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-12-09",
+        "body": "Cultural Council",
+        "agendas": [
+          {
+            "sha256": "e8f70ec782ddf9f460d8e23d49d45ce08a9399bc0aa3e9ec1779ba6162ccf250"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1072918",
+        "sha256": "ec3f3292c7ad143d34c1e6f399ba99e45382430a5d38d6b89b7424b776077ded",
+        "file": "telvue-1072918.txt",
+        "source_url": "https://videoplayer.telvue.com/player/yycCAZPb0NN3zj2o5qio-YFMNC43NjCG/media/1072918"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 5585
+      },
+      "meeting": {
+        "title": "Library Trustees Meeting",
+        "date": "2026-11-18",
+        "body": "Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-5480",
+        "sha256": "b9ab7531ea28155b7310a0c8ff9f49c21045bdcb88df666461a53946fc4a57fe",
+        "file": "agendacenter-5480.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_11182026-5480"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3339
+      },
+      "meeting": {
+        "title": "Disability Commission Meeting",
+        "date": "2026-10-14",
+        "body": "Disability Commission"
+      },
+      "doc": {
+        "id": "agendacenter-5428",
+        "sha256": "baa199a54eae923001adc482caff7441e1dba06f19efcea7e246948c1a5d3342",
+        "file": "agendacenter-5428.pdf",
+        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Minutes/_10142026-5428"
+      }
+    },
     {
       "custom_id": "tr-0",
       "type": "translation",
