@@ -1,35 +1,35 @@
 {
   "town": "rockport",
   "folder": "rockport-ma",
-  "run": "20261209T120745.633426Z-026fb6aa",
-  "started_at": "2026-12-09T12:07:45+00:00",
-  "finished_at": "2026-12-09T12:09:22+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T030837.898725Z-11804440",
+  "started_at": "2026-12-10T03:08:37+00:00",
+  "finished_at": "2026-12-10T03:10:34+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 58.6
+      "seconds": 62.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 6.6
+      "seconds": 9.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 27.9
+      "seconds": 35.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.6
+      "seconds": 3.5
     },
     {
       "name": "Check live site",
@@ -41,7 +41,7 @@
   "update": {
     "town": "rockport",
     "sources": "all",
-    "started_at": "2026-12-09T12:07:46+00:00",
+    "started_at": "2026-12-10T03:08:38+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 25.8,
+        "seconds": 26.0,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 3.8,
+        "seconds": 4.0,
         "cadence": "continuous"
       },
       {
@@ -153,7 +153,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.4,
+        "seconds": 17.6,
         "cadence": "continuous"
       },
       {
@@ -171,7 +171,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.0,
+        "seconds": 10.4,
         "cadence": "continuous"
       },
       {
@@ -179,7 +179,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -207,7 +207,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -216,7 +216,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -225,14 +225,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -240,7 +240,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -258,7 +258,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -266,7 +266,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -306,21 +306,21 @@
     {
       "label": "Meetings (town calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:07:46-05:00",
+      "updated_at": "2026-12-09T22:08:38-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Agendas and minutes (Laserfiche)",
       "file": "meetings/laserfiche_status.json",
-      "updated_at": "2026-12-09T07:08:16-05:00",
+      "updated_at": "2026-12-09T22:09:09-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee (district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-09T07:08:12-05:00",
+      "updated_at": "2026-12-09T22:09:05-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -398,15 +398,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 97.0,
-  "last_good_at": "2026-12-09T12:21:34+00:00",
-  "full_fetch_at": "2026-12-09T12:09:22+00:00",
-  "data_bytes": 1512128,
-  "data_bytes_added": 2604,
+  "seconds": 116.8,
+  "last_good_at": "2026-12-10T03:10:34+00:00",
+  "full_fetch_at": "2026-12-10T03:10:34+00:00",
+  "data_bytes": 1512411,
+  "data_bytes_added": 2,
   "activity": {
     "boards": 33,
     "meetings_by_date": {
-      "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-16": 1
     }
@@ -473,13 +472,13 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 83,
-    "boards": 27,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 82,
+    "boards": 28,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 4,
+      "no_minutes": 5,
       "pairs": 0,
       "beside": 0
     },
@@ -487,6 +486,10 @@
     "no_minutes": [
       {
         "board": "Community Preservation Committee",
+        "meetings": 2
+      },
+      {
+        "board": "DPW Commissioners",
         "meetings": 2
       },
       {
@@ -523,7 +526,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:26:25-05:00",
+    "at": "2026-12-09T18:26:31-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-30T08:24:03-05:00"
@@ -573,8 +576,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T12:21:34+00:00",
-  "published_seconds": 45.7,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
