@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QrSxc5bJu3uEu329T5w342",
-  "sent_at": "2026-12-10T03:14:49+00:00",
+  "id": "msgbatch_01WD8Z7SKCYLGyuSkf5gqSPB",
+  "sent_at": "2026-12-10T03:26:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,57 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "source_hash": "5738a378e87304ca055bb5e44035ca19174772270d3d22b14547d124359d3257",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Recreation and Parks Meeting",
-        "date": "2026-12-14",
-        "body": "Recreation & Parks Committee"
-      },
-      "doc": {
-        "id": "498",
-        "sha256": "f141ea6629e10533bd1bddcfd27c5c881712d44c1ca4f37ae7051ffc3c6d968a",
-        "file": "498.pdf",
-        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12142026-498"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 2,
-        "text_chars": 11410
-      },
-      "meeting": {
-        "title": "Development Review Board Meeting",
-        "date": "2026-12-15",
-        "body": "Development Review Board"
-      },
-      "doc": {
-        "id": "497",
-        "sha256": "f8a0e7344ce1d26b954bfb057ed2519c348a11ff5215b85aef666244657ee051",
-        "file": "497.pdf",
-        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12152026-497"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 1,
-        "text_chars": 931
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 5738a378e87304ca055bb5e44035ca19174772270d3d22b14547d124359d3257",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Library Governance and Nominating Committee Meeting",
@@ -70,22 +33,94 @@
       },
       "doc": {
         "id": "499",
-        "sha256": "bbd48bd2af90552bef943dc14caca00af386b9ec3a7ec0bae18c5e157a08c744",
-        "file": "499.pdf",
-        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12162026-499"
+        "sha256": "bbd48bd2af90552bef943dc14caca00af386b9ec3a7ec0bae18c5e157a08c744"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0a8d8f6a61378ae3c75dd5a77d44ce4fcb2fa12808face77b2252b504a7e70e4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 0a8d8f6a61378ae3c75dd5a77d44ce4fcb2fa12808face77b2252b504a7e70e4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Development Review Board Meeting",
+        "date": "2026-12-15",
+        "body": "Development Review Board"
+      },
+      "doc": {
+        "id": "497",
+        "sha256": "f8a0e7344ce1d26b954bfb057ed2519c348a11ff5215b85aef666244657ee051"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "03c7fff0da7fa4215795984f71f799f38e54afab74031d88ff3b9c026a513e33",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 03c7fff0da7fa4215795984f71f799f38e54afab74031d88ff3b9c026a513e33",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Recreation and Parks Meeting",
+        "date": "2026-12-14",
+        "body": "Recreation & Parks Committee"
+      },
+      "doc": {
+        "id": "498",
+        "sha256": "f141ea6629e10533bd1bddcfd27c5c881712d44c1ca4f37ae7051ffc3c6d968a"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "b4024651291c1bf18080f43ce238aa4c980b764cc08420464f2ca0bf0312e624",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 b4024651291c1bf18080f43ce238aa4c980b764cc08420464f2ca0bf0312e624",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "El personal present\u00f3 el borrador de reglas de zonificaci\u00f3n para instalaciones de cuidado a largo plazo y para la mezcla de tipos de vivienda, y se discuti\u00f3.",
+        "summary": "La discusi\u00f3n se centr\u00f3 en si las instalaciones de cuidado a largo plazo deben tener una mezcla de tipos de unidades, y si cuentan como vivienda o como uso comercial o p\u00fablico. El personal dijo que el borrador est\u00e1 alrededor de un 50% completo y plante\u00f3 cuatro preguntas para recibir comentarios. Se recomendaron dos proyectos para el Programa Unificado de Planificaci\u00f3n (Unified Planning Work Program) del a\u00f1o fiscal 2028: Shelburne Road Centers Part Two y una revisi\u00f3n de los l\u00edmites de velocidad en toda la ciudad.",
+        "decisions": [
+          "Se recomendaron dos proyectos para el Programa Unificado de Planificaci\u00f3n (Unified Planning Work Program) del a\u00f1o fiscal 2028, por unanimidad: Shelburne Road Centers Part Two y una revisi\u00f3n de los l\u00edmites de velocidad en toda la ciudad."
+        ],
+        "discussion": [
+          "Zonificaci\u00f3n para cuidado a largo plazo: La discusi\u00f3n se centr\u00f3 en si estas instalaciones necesitan una mezcla de tipos de unidades. Algunos dijeron que una mezcla obligatoria podr\u00eda ser dif\u00edcil de cumplir para un negocio de cuidado a largo plazo, y otros dijeron que reservar terreno para vivienda asequible podr\u00eda ser una carga para estas instalaciones.",
+          "Normas de mezcla de viviendas: El personal propuso exigir al menos tres tipos de vivienda en propiedades residenciales de m\u00e1s de 10 acres, adem\u00e1s de variedad en el estilo de los edificios. Los integrantes debatieron si los l\u00edmites de superficie para vecindarios de escala mediana est\u00e1n fijados demasiado flexibles.",
+          "Zonificaci\u00f3n inclusiva: Durante los comentarios del p\u00fablico, una persona dijo que un art\u00edculo reciente citaba estudios que encontraron que la zonificaci\u00f3n inclusiva sube los costos de vivienda para todos. Otros dijeron que tal vez no encaja con las instalaciones de cuidado a largo plazo.",
+          null,
+          "Cruces en Shelburne Road: El personal resumi\u00f3 un estudio de cruces que termin\u00f3 la primavera pasada. Recomend\u00f3 cruces peatonales completos, menos carriles exclusivos para girar a la derecha, bordillos m\u00e1s cortos y mejor iluminaci\u00f3n. Shelburne Road es una carretera estatal, as\u00ed que la ciudad trabajar\u00eda junto con VTrans como socio en cualquier cambio."
+        ],
+        "short_headline": "Borrador de zonificaci\u00f3n para cuidado a largo plazo",
+        "decision_titles": [
+          "Shelburne Road Centers Part Two y revisi\u00f3n de l\u00edmites de velocidad en toda la ciudad"
+        ]
       },
       "meeting": {
         "title": "Planning Commission Meeting",
