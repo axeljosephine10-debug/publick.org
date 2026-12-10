@@ -1,9 +1,9 @@
 {
   "town": "pawtucket",
   "folder": "pawtucket-ri",
-  "run": "20261210T031429.307338Z-69035f1c",
-  "started_at": "2026-12-10T03:14:29+00:00",
-  "finished_at": "2026-12-10T03:23:04+00:00",
+  "run": "20261210T043433.558223Z-64ba3ff0",
+  "started_at": "2026-12-10T04:34:33+00:00",
+  "finished_at": "2026-12-10T04:42:52+00:00",
   "engine": "v1.130.0",
   "fetched": true,
   "steps": [
@@ -11,37 +11,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 445.0
+      "seconds": 430.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 12.0
+      "seconds": 10.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 52.5
+      "seconds": 49.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.0
+      "seconds": 3.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 1.2
     }
   ],
   "update": {
     "town": "pawtucket",
-    "sources": "all",
-    "started_at": "2026-12-10T03:14:29+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-10T04:34:33+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 0.8,
         "cadence": "continuous"
       },
       {
@@ -115,7 +115,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 413.8,
+        "seconds": 406.0,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.9,
+        "seconds": 19.9,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -233,7 +233,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -241,7 +241,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -267,33 +267,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 7.4,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 0.9,
+        "seconds": 0.3,
         "cadence": "continuous"
       }
     ]
@@ -303,7 +277,7 @@
     {
       "label": "Meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-09T22:14:30-05:00",
+      "updated_at": "2026-12-09T23:34:35-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -394,11 +368,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 515.2,
-  "last_good_at": "2026-12-10T03:30:24+00:00",
+  "seconds": 499.0,
+  "last_good_at": "2026-12-10T04:42:52+00:00",
   "full_fetch_at": "2026-12-10T03:23:04+00:00",
-  "data_bytes": 3450404,
-  "data_bytes_added": 91563,
+  "data_bytes": 3467812,
+  "data_bytes_added": 112375,
   "activity": {
     "boards": 32,
     "meetings_by_date": {
@@ -406,8 +380,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 226,
-    "ok": 209,
+    "summaries": 228,
+    "ok": 211,
     "failed": 15,
     "weak": 2,
     "unchecked": 0,
@@ -424,11 +398,11 @@
     "steps": {
       "summarized": 0,
       "minutes": 0,
-      "transcribed": 0,
+      "transcribed": 1,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
@@ -436,7 +410,8 @@
       {
         "date": "2026-12-02",
         "board": "School Committee",
-        "step": "not_found"
+        "step": "transcribed",
+        "detail": "transcript not summarized yet"
       }
     ]
   },
@@ -446,7 +421,7 @@
     "governing_body": "City Council",
     "all": {
       "held": 22,
-      "found": 2
+      "found": 3
     },
     "governing": {
       "held": 1,
@@ -454,7 +429,7 @@
     },
     "main": {
       "held": 5,
-      "found": 2
+      "found": 3
     }
   },
   "governing_body": {
@@ -508,10 +483,10 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:24:15-05:00",
+    "at": "2026-12-09T23:22:28-05:00",
     "refused": 0,
-    "transcribed": 0,
-    "last_transcribed_at": "2026-11-25T20:02:27-05:00"
+    "transcribed": 1,
+    "last_transcribed_at": "2026-12-09T23:22:28-05:00"
   },
   "officials": {
     "checked_at": "2026-12-07T21:24:10-05:00",
@@ -519,19 +494,19 @@
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 21,
-    "given": 103,
+    "agendas": 22,
+    "given": 115,
     "taken_away": 2,
-    "grouped": 8,
-    "counted": 14,
-    "one_action": 1,
+    "grouped": 9,
+    "counted": 15,
+    "one_action": 2,
     "shown": {
       "vote": 29,
       "hearing": 7,
       "continued": 0,
       "referred": 18,
-      "information": 32,
-      "unstated": 14
+      "information": 44,
+      "unstated": 15
     },
     "mix": {
       "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
@@ -540,26 +515,23 @@
         "hearing": 3,
         "continued": 0,
         "referred": 8,
-        "information": 14,
-        "unstated": 4
+        "information": 26,
+        "unstated": 5
       }
     },
     "baseline": {
-      "made_by": "prompt 9 on claude-haiku-5-5, check 11.2",
+      "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 28,
-        "hearing": 7,
+        "vote": 12,
+        "hearing": 3,
         "continued": 0,
-        "referred": 18,
-        "information": 20,
-        "unstated": 14
+        "referred": 8,
+        "information": 26,
+        "unstated": 5
       }
     }
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T03:30:24+00:00",
-  "published_seconds": 89.9,
-  "published_engine": "v1.130.0"
+  "problems_since": {}
 }
