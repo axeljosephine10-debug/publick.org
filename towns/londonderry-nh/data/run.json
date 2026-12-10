@@ -1,47 +1,47 @@
 {
   "town": "londonderry",
   "folder": "londonderry-nh",
-  "run": "20261209T180112.322994Z-b1e51430",
-  "started_at": "2026-12-09T18:01:12+00:00",
-  "finished_at": "2026-12-09T18:02:50+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T030813.041499Z-082e8c04",
+  "started_at": "2026-12-10T03:08:13+00:00",
+  "finished_at": "2026-12-10T03:10:11+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 57.0
+      "seconds": 60.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 7.2
+      "seconds": 9.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 28.7
+      "seconds": 40.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.8
+      "seconds": 3.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "londonderry",
-    "sources": "meetings",
-    "started_at": "2026-12-09T18:01:12+00:00",
+    "sources": "all",
+    "started_at": "2026-12-10T03:08:13+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 41.4,
+        "seconds": 41.2,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 12.1,
+        "seconds": 15.2,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch budget figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -236,7 +236,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -244,7 +244,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -262,7 +262,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -272,6 +272,36 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -280,7 +310,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T13:01:13-05:00",
+      "updated_at": "2026-12-09T22:08:13-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -369,15 +399,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 98.0,
-  "last_good_at": "2026-12-09T18:05:09+00:00",
-  "full_fetch_at": "2026-12-09T12:13:12+00:00",
-  "data_bytes": 1902175,
-  "data_bytes_added": 1060,
+  "seconds": 118.6,
+  "last_good_at": "2026-12-10T03:10:11+00:00",
+  "full_fetch_at": "2026-12-10T03:10:11+00:00",
+  "data_bytes": 1906560,
+  "data_bytes_added": 2813,
   "activity": {
     "boards": 33,
     "meetings_by_date": {
-      "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-11": 1,
       "2026-12-14": 1,
@@ -388,8 +417,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 106,
-    "ok": 92,
+    "summaries": 107,
+    "ok": 93,
     "failed": 11,
     "weak": 3,
     "unchecked": 0,
@@ -442,8 +471,8 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
+    "since": "2026-09-11",
+    "until": "2026-12-09",
     "held": 61,
     "boards": 24,
     "counts": {
@@ -475,9 +504,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T12:29:57-05:00",
+    "at": "2026-12-09T18:25:28-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-09T12:29:57-05:00"
   },
   "officials": {
@@ -524,8 +553,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T18:05:09+00:00",
-  "published_seconds": 132.8,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
