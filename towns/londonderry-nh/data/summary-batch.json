@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LPW1dHB1tBvJtT6hPjKMVT",
-  "sent_at": "2026-12-10T03:13:43+00:00",
+  "id": "msgbatch_014m4W4SZqhJmBV2Q6Pdy6aq",
+  "sent_at": "2026-12-10T03:18:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,32 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "d0d102edce74fd42cdab2fb214741f6714b888699f285993e5604c33496a8b69",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 a9a7f5f92f46ed4c d0d102edce74fd42cdab2fb214741f6714b888699f285993e5604c33496a8b69",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Los jefes de departamento presentaron presupuestos revisados, incluido un recorte de $5,947 al equipo de cable y $2,500 de la matr\u00edcula de la biblioteca.",
-        "summary": "El personal de cable dijo que el recorte alargar\u00eda la vida \u00fatil de equipos envejecidos y que se recurrir\u00eda al Fondo de Reserva de Capital, que tiene unos 250,000. El personal tambi\u00e9n propuso enviar por correo electr\u00f3nico los avisos de registro de veh\u00edculos de motor para reducir gastos de correo. El grupo dijo que recomendar\u00eda restablecer el dinero de la matr\u00edcula de la biblioteca y la evaluaci\u00f3n de necesidades de recreaci\u00f3n de $7,500.",
-        "decisions": [],
-        "discussion": [
-          "Recorte al equipo de cable: Algunos integrantes cuestionaron si la reducci\u00f3n de $5,947 trasladar\u00eda los costos de reemplazo a a\u00f1os posteriores. El personal dijo que las c\u00e1maras se usan en programas despu\u00e9s de la escuela y en verano, y que el Fondo de Reserva de Capital para cable tiene unos 250,000.",
-          "Reducci\u00f3n de la matr\u00edcula de la biblioteca: Los $2,500 restantes cubrir\u00edan a los cuatro empleados que no est\u00e1n en el sindicato. Un integrante dijo que la cantidad era muy peque\u00f1a para afectar la tasa de impuestos.",
-          "Evaluaci\u00f3n de necesidades de recreaci\u00f3n: El personal dijo que la evaluaci\u00f3n de $7,500 guiar\u00eda los gastos futuros en campos y programas. Los integrantes dijeron que recortarla podr\u00eda costar m\u00e1s en el futuro, y el personal puso en primer lugar restablecer el puesto de subdirecci\u00f3n de recreaci\u00f3n.",
-          "Saldo del fondo para el edificio de la biblioteca: El personal propuso usar $1,066,966 del saldo no asignado del fondo para reparaciones del edificio, la cantidad de la cotizaci\u00f3n actual. El trabajo se sacar\u00e1 a licitaci\u00f3n, y el personal dijo que el objetivo es evitar un bono.",
-          "Recolecci\u00f3n de basura en apartamentos: Una persona del p\u00fablico dijo que la recolecci\u00f3n de basura en edificios de apartamentos podr\u00eda ahorrar unos $180,000, lo que financiar\u00eda los puestos de tiempo parcial sin un aumento de impuestos."
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Budget Committee Meeting - Budget Workshop",
