@@ -1,17 +1,17 @@
 {
   "town": "portland",
   "folder": "portland-me",
-  "run": "20261209T234717.326382Z-3b6c0646",
-  "started_at": "2026-12-09T23:47:17+00:00",
-  "finished_at": "2026-12-09T23:50:49+00:00",
-  "engine": "v1.127.0",
+  "run": "20261210T030811.826820Z-11d627b4",
+  "started_at": "2026-12-10T03:08:11+00:00",
+  "finished_at": "2026-12-10T03:12:18+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 102.5
+      "seconds": 124.5
     },
     {
       "name": "Build site",
@@ -23,25 +23,25 @@
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 85.9
+      "seconds": 89.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.7
+      "seconds": 8.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.8
     }
   ],
   "update": {
     "town": "portland",
-    "sources": "meetings",
-    "started_at": "2026-12-09T23:47:17+00:00",
+    "sources": "all",
+    "started_at": "2026-12-10T03:08:12+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 43.3,
+        "seconds": 37.5,
         "cadence": "continuous"
       },
       {
@@ -95,7 +95,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 42.5,
+        "seconds": 38.6,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.0,
+        "seconds": 26.0,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -256,10 +256,22 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.3,
+        "error": "answered with a browser check: https://www.portlandschools.org/about/board-of-education/board-members",
+        "seconds": 0.4,
+        "browser_check": [
+          "https://www.portlandschools.org/about/board-of-education/board-members"
+        ],
+        "error_kind": "browser_check",
+        "error_status": 403,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.portlandschools.org/about/board-of-education/board-members"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -269,6 +281,32 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 13.4,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 5.1,
+        "cadence": "continuous"
       }
     ]
   },
@@ -277,28 +315,28 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T18:47:17-05:00",
+      "updated_at": "2026-12-09T22:08:12-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Board of Public Education meetings (Diligent Community)",
       "file": "meetings/diligent_status.json",
-      "updated_at": "2026-12-09T18:48:01-05:00",
+      "updated_at": "2026-12-09T22:08:50-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:10:03-05:00",
+      "updated_at": "2026-12-09T22:09:58-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:10:12-05:00",
+      "updated_at": "2026-12-09T22:10:11-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -375,33 +413,33 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 212.6,
-  "last_good_at": "2026-12-09T23:52:58+00:00",
-  "full_fetch_at": "2026-12-09T12:11:21+00:00",
-  "data_bytes": 14168070,
-  "data_bytes_added": 11474918,
+  "seconds": 246.3,
+  "last_good_at": "2026-12-10T03:12:18+00:00",
+  "full_fetch_at": "2026-12-10T03:12:18+00:00",
+  "data_bytes": 14211276,
+  "data_bytes_added": 11489429,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
-      "2026-12-09": 3,
       "2026-12-10": 1,
       "2026-12-14": 3,
       "2026-12-15": 2,
       "2026-12-16": 1,
       "2026-12-17": 2,
-      "2026-12-21": 3
+      "2026-12-21": 3,
+      "2026-12-23": 1
     }
   },
   "fact_checks": {
-    "summaries": 219,
-    "ok": 192,
-    "failed": 26,
+    "summaries": 224,
+    "ok": 196,
+    "failed": 27,
     "weak": 1,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 26,
-    "entries_not_shown": 40,
-    "vote_counts_left_out": 66
+    "held_back": 27,
+    "entries_not_shown": 43,
+    "vote_counts_left_out": 68
   },
   "recordings": {
     "since": "2026-12-02",
@@ -447,9 +485,9 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 120,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 125,
     "boards": 35,
     "counts": {
       "no_documents": 0,
@@ -464,6 +502,10 @@
         "meetings": 4
       },
       {
+        "board": "Board of Public Education Finance, Personnel and Operations Committee",
+        "meetings": 3
+      },
+      {
         "board": "Board of Public Education Public and Legislative Affairs Committee",
         "meetings": 3
       },
@@ -473,10 +515,6 @@
       },
       {
         "board": "Board of Public Education",
-        "meetings": 2
-      },
-      {
-        "board": "Board of Public Education Finance, Personnel and Operations Committee",
         "meetings": 2
       },
       {
@@ -549,16 +587,16 @@
     "last_transcribed_at": "2026-12-09T18:26:26-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-09T01:06:26-05:00",
+    "checked_at": "2026-12-09T22:09:57-05:00",
     "leads": []
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 22,
-    "given": 77,
-    "taken_away": 3,
+    "agendas": 26,
+    "given": 88,
+    "taken_away": 12,
     "grouped": 12,
-    "counted": 15,
+    "counted": 16,
     "one_action": 0,
     "shown": {
       "vote": 28,
@@ -593,8 +631,7 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T23:52:58+00:00",
-  "published_seconds": 122.5,
-  "published_engine": "v1.127.0"
+  "problems_since": {
+    "step:Check officials|browser_check": "2026-12-10T03:12:18+00:00"
+  }
 }

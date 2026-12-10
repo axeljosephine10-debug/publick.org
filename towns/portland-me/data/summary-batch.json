@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011G65PhCvf7wBnL3h4JHEuA",
-  "sent_at": "2026-12-09T23:51:09+00:00",
+  "id": "msgbatch_01AQBrmwU6REVhxd64STP4gn",
+  "sent_at": "2026-12-10T03:09:51+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0af9339f366304e419673efb26b1b6e0f211ccc99b1300848998344c843fba3a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 0af9339f366304e419673efb26b1b6e0f211ccc99b1300848998344c843fba3a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Remote Rent Board Meeting ( from December 23, 2026)",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "4c4c37bab61c581cdd2a1ca9ab2359e57aa875f6543587a1a860e8d96839e14e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 4c4c37bab61c581cdd2a1ca9ab2359e57aa875f6543587a1a860e8d96839e14e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Ethics Commission",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "130d8874df41bf21335452f75d202c6fb56eed2cbefcfab74bf65c934dcaad3c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 130d8874df41bf21335452f75d202c6fb56eed2cbefcfab74bf65c934dcaad3c",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Education Finance, Personnel and Operations Committee Meeting",
@@ -90,19 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8ad8b5cb13b7f0c67d49572ea37db3a05b0fc04eb321df2767cb405760ba8a2d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 8ad8b5cb13b7f0c67d49572ea37db3a05b0fc04eb321df2767cb405760ba8a2d",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Education Policy Committee Meeting",
@@ -116,19 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "e58d655a7544d5364460a6cde9cea84697d990e3c48d40b9e5fdaf0edfbe5224",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 e58d655a7544d5364460a6cde9cea84697d990e3c48d40b9e5fdaf0edfbe5224",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Education Policy Committee Meeting",
