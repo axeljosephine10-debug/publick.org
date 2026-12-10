@@ -1,20 +1,22 @@
 {
-  "errors": [
-    "civicclerk (source 1): https://portlandme.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-11-25%20and%20hasMedia%20eq%20true&$orderby=startDateTime: HTTPSConnectionPool(host='portlandme.api.civicclerk.com', port=443): Read timed out. (read timeout=30.0)"
-  ],
+  "errors": [],
   "gemini_stopped": null,
-  "hours": {},
+  "hours": {
+    "civicclerk": 0.62
+  },
   "not_ready": [],
-  "recordings_listed": 3,
-  "recordings_matched": 0,
-  "recordings_new": 0,
+  "recordings_listed": 12,
+  "recordings_matched": 1,
+  "recordings_new": 1,
   "refused": [],
   "rematched": [],
-  "requests": 6,
-  "since": "2026-11-25",
-  "transcribed": [],
+  "requests": 3,
+  "since": "2026-11-26",
+  "transcribed": [
+    "civicclerk-video-9787"
+  ],
   "unmatched": [],
-  "updated_at": "2026-12-09T23:22:59-05:00",
+  "updated_at": "2026-12-10T00:26:20-05:00",
   "videos_linked": 0,
   "waiting": []
 }
