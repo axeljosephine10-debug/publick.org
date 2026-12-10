@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01NeU4QVGVeNWJmEwdWfiK4u",
-  "sent_at": "2026-12-10T05:36:49+00:00",
+  "id": "msgbatch_01LNJMvZs7UibEZ6HJGR87Eb",
+  "sent_at": "2026-12-10T05:42:16+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,60 +11,61 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "ecfe86b0971873d2b622eb19e3517e0676c8a0d8a4041d5b6d053382cfd7007b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 ecfe86b0971873d2b622eb19e3517e0676c8a0d8a4041d5b6d053382cfd7007b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Capital Projects / Operations Committee Meeting (Live)",
         "date": "2026-12-09",
-        "body": "Capital Projects / Operations Committee",
-        "agendas": [
-          {
-            "sha256": "bb6846aa872aaef80eba43154a1f5d38e39f7e85699b2ed661fc8e7d0632422e"
-          }
-        ]
+        "body": "Capital Projects / Operations Committee"
       },
       "doc": {
         "id": "civicclerk-video-4934",
-        "sha256": "e6a4b7ab2a1675fdb5c0407ecc4deee557658a749fb1bb72e3786002991ef8da",
-        "file": "civicclerk-video-4934.txt",
-        "source_url": "https://biddefordme.portal.civicclerk.com/event/4934/media"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "02c92eb7f5cf3cefa5ee775fa45f9c5838933d6860390b404a13c7094a10d069",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting (Live)",
-        "date": "2026-12-16",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "civicclerk-10170",
-        "sha256": "e1b3378bde2034d708c6ad159a3a0fad0805d400f0970e8169ae57d672d91bf8"
+        "sha256": "e6a4b7ab2a1675fdb5c0407ecc4deee557658a749fb1bb72e3786002991ef8da"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "9a898c18a5157aecfe29af78a1e430a20afdbd2920a099ceba0b06cb1f3de4e4",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 22cce8937292d052 9a898c18a5157aecfe29af78a1e430a20afdbd2920a099ceba0b06cb1f3de4e4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Cronograma del presupuesto, actualizaci\u00f3n de la auditor\u00eda y un acuerdo de adopci\u00f3n 403B, adem\u00e1s de una pol\u00edtica sobre la entrada de agentes del orden y los registros en las escuelas.",
+        "summary": "Los puntos principales incluyen un memorando sobre el cronograma del presupuesto, una actualizaci\u00f3n de la auditor\u00eda y la situaci\u00f3n financiera, y un acuerdo de adopci\u00f3n 403B. Otros puntos son la primera y la segunda lectura de una pol\u00edtica sobre la entrada de agentes del orden y los registros en las escuelas, adem\u00e1s de una sesi\u00f3n ejecutiva sobre las negociaciones del contrato laboral.",
+        "items": [
+          "Presentaci\u00f3n de NWEA por Mandy Cyr",
+          null,
+          "Acuerdo de adopci\u00f3n 403B para Biddeford",
+          null,
+          "Memorando sobre el cronograma del presupuesto",
+          "Actualizaci\u00f3n de la auditor\u00eda y la situaci\u00f3n financiera",
+          "Primera y segunda lectura de la pol\u00edtica sobre las relaciones con agentes del orden: l\u00edmites a la autoridad para dar consentimiento para la entrada o para revisar registros en las escuelas",
+          "Sesi\u00f3n ejecutiva sobre las negociaciones del contrato laboral para la superintendencia de escuelas"
+        ],
+        "short_headline": "Cronograma del presupuesto, auditor\u00eda, acuerdo 403B"
       },
       "meeting": {
         "title": "School Committee Meeting",
