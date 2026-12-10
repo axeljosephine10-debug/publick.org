@@ -1,47 +1,47 @@
 {
   "town": "somerville",
   "folder": "somerville-ma",
-  "run": "20261209T120741.165916Z-ee9783b5",
-  "started_at": "2026-12-09T12:07:41+00:00",
-  "finished_at": "2026-12-09T12:10:00+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031039.782132Z-060f582b",
+  "started_at": "2026-12-10T03:10:39+00:00",
+  "finished_at": "2026-12-10T03:12:37+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 43.2
+      "seconds": 34.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.8
+      "seconds": 10.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 60.5
+      "seconds": 60.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 6.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "somerville",
     "sources": "all",
-    "started_at": "2026-12-09T12:07:41+00:00",
+    "started_at": "2026-12-10T03:10:40+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,19 +49,22 @@
         "ok": false,
         "required": false,
         "error": "refused by a bot manager or network block (HTTP 403): https://webapi.legistar.com/v1/somervillema/events; exited with status 1",
-        "seconds": 4.8,
+        "seconds": 1.8,
         "network_block": [
+          "https://webapi.legistar.com/v1/somervillema/events"
+        ],
+        "network_block_held": [
           "https://webapi.legistar.com/v1/somervillema/events"
         ],
         "answered": [
           "www.somerville.k12.ma.us"
         ],
         "error_kind": "network_block",
-        "error_status": 403,
+        "error_status": null,
         "fetch_errors": [
           {
             "kind": "network_block",
-            "status": 403,
+            "status": null,
             "url": "https://webapi.legistar.com/v1/somervillema/events"
           }
         ],
@@ -70,7 +73,7 @@
             "table": "meetings.legistar",
             "name": "Legistar",
             "kind": "network_block",
-            "status": 403
+            "status": null
           }
         ],
         "cadence": "continuous"
@@ -148,7 +151,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 4.9,
+        "seconds": 0.8,
         "cadence": "continuous"
       },
       {
@@ -196,7 +199,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.8,
+        "seconds": 17.1,
         "cadence": "continuous"
       },
       {
@@ -221,8 +224,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.7,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -290,7 +294,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -308,7 +312,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.4,
+        "seconds": 6.3,
         "cadence": "continuous"
       },
       {
@@ -316,7 +320,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 4.0,
+        "seconds": 3.9,
         "cadence": "continuous"
       }
     ]
@@ -361,9 +365,9 @@
       ]
     },
     {
-      "label": "School Committee documents (city events calendar)",
+      "label": "School Committee and City Council documents (city events calendar)",
       "file": "meetings/meetingdocs_status.json",
-      "updated_at": "2026-12-09T07:07:47-05:00",
+      "updated_at": "2026-12-09T22:10:42-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -377,7 +381,7 @@
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:08:20-05:00",
+      "updated_at": "2026-12-09T22:11:10-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -466,15 +470,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 139.2,
+  "seconds": 117.7,
   "last_good_at": "2026-12-08T20:56:10+00:00",
-  "full_fetch_at": "2026-12-09T12:10:00+00:00",
-  "data_bytes": 43391992,
-  "data_bytes_added": 40914075,
+  "full_fetch_at": "2026-12-10T03:12:37+00:00",
+  "data_bytes": 43380910,
+  "data_bytes_added": 40904383,
   "activity": {
     "boards": 16,
     "meetings_by_date": {
-      "2026-12-09": 1,
       "2026-12-10": 1,
       "2026-12-16": 1,
       "2026-12-17": 1,
@@ -543,8 +546,8 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
+    "since": "2026-09-11",
+    "until": "2026-12-09",
     "held": 61,
     "boards": 16,
     "counts": {
@@ -589,7 +592,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:24:29-05:00",
+    "at": "2026-12-09T18:24:19-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:23:57-05:00"
@@ -641,8 +644,5 @@
   "platforms": {},
   "problems_since": {
     "platform:legistar|network_block": "2026-12-08T20:56:10+00:00"
-  },
-  "published_at": "2026-12-09T12:13:20+00:00",
-  "published_seconds": 89.5,
-  "published_engine": "v1.126.0"
+  }
 }
