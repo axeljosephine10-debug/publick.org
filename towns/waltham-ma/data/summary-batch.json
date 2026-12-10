@@ -1,0 +1,58 @@
+{
+  "id": "msgbatch_01Q1Gcg6534rsXB8pSztwszL",
+  "sent_at": "2026-12-10T17:48:00+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 340
+      },
+      "meeting": {
+        "title": "Traffic Commission Meeting",
+        "date": "2026-12-17",
+        "body": "Traffic Commission"
+      },
+      "doc": {
+        "id": "793",
+        "sha256": "956e0c3f57ef2fda53154138525def93aefa3d7e6e46ce66e9fd8f4a0b0539b4",
+        "file": "793.pdf",
+        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12172026-793"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-09",
+        "body": "School Committee",
+        "agendas": [
+          {
+            "sha256": "a22b11295a8f8e97111626eb9014ca40050c6aaeb23186669397c1a27bf07a78"
+          }
+        ]
+      },
+      "doc": {
+        "id": "telvue-1072708",
+        "sha256": "9416d0b1dce2c363214bbd32266b46567ea12367cdf6178009fd48b1674f8632",
+        "file": "telvue-1072708.txt",
+        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1072708"
+      }
+    }
+  ]
+}
