@@ -4,7 +4,7 @@
   "decisions": [
     "Se aprobaron por unanimidad las actas de la sesión abierta y de la sesión ejecutiva del 24 de noviembre de 2026."
   ],
-  "short_headline": "Facturas 2028 sin tasa de Manchaug Water District",
+  "short_headline": "Impuestos año fiscal 2028 esperan tasa del distrito",
   "decision_titles": [
     "Actas de la sesión abierta y de la sesión ejecutiva del 24 de noviembre de 2026"
   ],
@@ -23,13 +23,13 @@
       "2e38c6dc49d3327e"
     ]
   },
-  "check": "ok",
-  "review": "short_headline: Se omite que son facturas de impuestos y que es el año fiscal 2028: \"Facturas 2028\" es ambiguo y podría entenderse como cualquier factura del año 2028, no como facturas de impuestos del año fiscal. Además, \"sin tasa\" no indica que las facturas esperan la tasa.",
-  "attempts": 1,
+  "check": "short_headline: Manchaug not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T22:25:57-05:00",
+  "generated_at": "2026-12-09T22:28:41-05:00",
   "reviewed": [
     "0f1d35109aa98c4b",
     "bf6ad84bf15a9b65",
