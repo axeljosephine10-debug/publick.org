@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01CUDiMiKd1LsJvWYUhFkeTs",
-  "sent_at": "2026-12-10T03:21:40+00:00",
+  "id": "msgbatch_01KqeUWw85hLt6MNUwZ7vWLS",
+  "sent_at": "2026-12-10T03:29:10+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1981
+      "source_hash": "002791b1f94cbcc1088573411e4d4d8b67ee6fb7e9c12a9221a71d1578325dbb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a 002791b1f94cbcc1088573411e4d4d8b67ee6fb7e9c12a9221a71d1578325dbb",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Purchasing Board Meeting",
@@ -27,20 +33,24 @@
       },
       "doc": {
         "id": "opengov-573541-2b05916b",
-        "sha256": "2b05916ba94af6e0470cde37ede7ef902f6917cea1b6eabb3979a4475bd5c7b6",
-        "file": "opengov-573541-2b05916b.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4019%5C2026%5C573541.pdf"
+        "sha256": "2b05916ba94af6e0470cde37ede7ef902f6917cea1b6eabb3979a4475bd5c7b6"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 4,
-        "text_pages": 4,
-        "text_chars": 7270
+      "source_hash": "4b363d829a80b3ee3982490abfdd548d35d38de1db19d1d3be1a96f49ab07092",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a 4b363d829a80b3ee3982490abfdd548d35d38de1db19d1d3be1a96f49ab07092",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
@@ -49,185 +59,7 @@
       },
       "doc": {
         "id": "opengov-573616-47c986f2",
-        "sha256": "47c986f2271d9f4487a8445fdfacec8de6b7908d5295f3f5d1226680f9d5999e",
-        "file": "opengov-573616-47c986f2.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CMinutes%5C4011%5C2026%5C573616.pdf"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a6b5a77edaae941433a3d1251825f511bf71dad04b6a2e4371954575b3cc09f1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Policy Subcommittee Meeting",
-        "date": "2026-12-10",
-        "body": "School Committee Policy Subcommittee"
-      },
-      "doc": {
-        "id": "opengov-573458-b24abbcb",
-        "sha256": "b24abbcb9c54d0401cdaee7ac6d935265e06303e2aa211836b3b34cfce98b5b3"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "0efcb960090c019b85cee2b1417d330d1e4ef572d9bb665efb4ff3b02a41ab51",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-09",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "opengov-573317-a5bd16c2",
-        "sha256": "a5bd16c2181e26f8381d4c229e47cb975abf81f85d28451e1d78425b75d5dc11"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e4ed71afcc0709268fbc5da546813d7ef28eda34df3e730645ddfb7fa4cb212b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Committee on Claims and Pending Suits Meeting",
-        "date": "2026-12-09",
-        "body": "City Council Committee on Claims and Pending Suits"
-      },
-      "doc": {
-        "id": "opengov-573096-211706e4",
-        "sha256": "211706e4b804b80c3d7cbebf306407bb1429a1b1e47cbb63c3ad7583ee441544"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "25fbbb2f693f45408f6a9205164e0aad08df52e03331851bcd98640620d679c9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Historic District Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Historic District Commission"
-      },
-      "doc": {
-        "id": "opengov-572911-6b4c23a5",
-        "sha256": "6b4c23a5ad6d5aeabbdb426ee16e980bad93f9161ef98140bc661a065cc01ff4"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "a6ad98f03ac79556760a95d7ad784ae7bda2571a5e35f44dc30cf74fa1be7ebd",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-11-30",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "opengov-572747-657cda46",
-        "sha256": "657cda4653e6e90e10bb7c6fb0aea8caaf2b02374575df2a707c1d28b4a05598"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "0c0212d70aa758c214bc8339ccbec57c6df5567814990eddb922acde949afca8",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Committee of the Whole Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Committee of the Whole"
-      },
-      "doc": {
-        "id": "opengov-573101-c67ac08d",
-        "sha256": "c67ac08d14383aa2b01a0f8dda53adf64d62c06e81d4a91898d9294c9c894d99"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "a6db0897db966a05fd18783d369cc69914d6fe0c20960bb72686bed7aa0fb464",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "opengov-573103-3c19ae4b",
-        "sha256": "3c19ae4bdc4ea61961c7e26539de84936a73f7431e52ff2c202c829dba6997c8"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "bf3147740c7198b607ee72a68c290f986d0d44cc218ccdbb6192a9235f91f857",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Finance Committee Meeting",
-        "date": "2026-11-24",
-        "body": "City Council Finance Committee"
-      },
-      "doc": {
-        "id": "opengov-573104-4afb82ad",
-        "sha256": "4afb82ada66e0b17f184d4090f8d968bc001d5301350da62ca16dbd5e0900928"
+        "sha256": "47c986f2271d9f4487a8445fdfacec8de6b7908d5295f3f5d1226680f9d5999e"
       }
     }
   ]
