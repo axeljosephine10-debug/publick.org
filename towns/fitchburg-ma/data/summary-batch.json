@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011mab1peS7gdYuCvwH3FakJ",
-  "sent_at": "2026-12-10T03:08:45+00:00",
+  "id": "msgbatch_01YKvBTtw229b6HUqvYiiKKQ",
+  "sent_at": "2026-12-10T03:13:49+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,13 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "source_hash": "58ea3140482351b803a91aa11ed104ad3ab703fd9737ac5666344660ee6096b8",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 58ea3140482351b803a91aa11ed104ad3ab703fd9737ac5666344660ee6096b8",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Fitchburg Redevelopment Authority Meeting",
@@ -26,9 +33,7 @@
       },
       "doc": {
         "id": "5520-202612091107",
-        "sha256": "fb081ba9896720e4fb288806c170ff4cc1bd74ef969316568a717c377391d200",
-        "file": "5520-202612091107.pdf",
-        "source_url": "https://www.fitchburgma.gov/AgendaCenter/ViewFile/Agenda/_12162026-5520"
+        "sha256": "fb081ba9896720e4fb288806c170ff4cc1bd74ef969316568a717c377391d200"
       }
     }
   ]
