@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01QhhSwsjy7kg1b3PFaHMy92",
-  "sent_at": "2026-12-10T03:16:19+00:00",
+  "id": "msgbatch_0113YG5FJ9hiYYb2JEov4qsC",
+  "sent_at": "2026-12-10T03:28:27+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 1416
+      "source_hash": "f02f437e245d68537e10efb99855fc653a815d8bb82f511b4e2b1c3eaec13292",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 f02f437e245d68537e10efb99855fc653a815d8bb82f511b4e2b1c3eaec13292",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Housing Board of Review Meeting",
@@ -27,20 +33,24 @@
       },
       "doc": {
         "id": "civicclerk-21905",
-        "sha256": "c78453ea6ca87c085d242a4945d0b1a4fbe40e21be823c325a97e11a906514d6",
-        "file": "civicclerk-21905.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21905,plainText=false)"
+        "sha256": "c78453ea6ca87c085d242a4945d0b1a4fbe40e21be823c325a97e11a906514d6"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1216
+      "source_hash": "050d2d125f6de61c245fd15b2a88de991a7aa7f8db952508acb2c74f4bcc9db5",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 050d2d125f6de61c245fd15b2a88de991a7aa7f8db952508acb2c74f4bcc9db5",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Design Advisory Board Meeting",
@@ -49,20 +59,24 @@
       },
       "doc": {
         "id": "civicclerk-21894",
-        "sha256": "6f9a785f13efa3619076b4c33fe18846b9e65566b813abe9385ee4e278c34448",
-        "file": "civicclerk-21894.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21894,plainText=false)"
+        "sha256": "6f9a785f13efa3619076b4c33fe18846b9e65566b813abe9385ee4e278c34448"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 5277
+      "source_hash": "4a20869b798d9ae1295f9dff1b0ef2105be92fd142069eb31cdbac2a9ece8a32",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 4a20869b798d9ae1295f9dff1b0ef2105be92fd142069eb31cdbac2a9ece8a32",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Fire Commission",
@@ -71,20 +85,24 @@
       },
       "doc": {
         "id": "civicclerk-21895",
-        "sha256": "bcd51db60836fda2b4212ee25c1a97d63f8ed95b0ee0a4f947462a1e509e30fe",
-        "file": "civicclerk-21895.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21895,plainText=false)"
+        "sha256": "bcd51db60836fda2b4212ee25c1a97d63f8ed95b0ee0a4f947462a1e509e30fe"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 6,
-        "text_pages": 6,
-        "text_chars": 10568
+      "source_hash": "c7b2b67503d07ee9fc5d0dc4c4704a66a9c94dd6bd6cf6b92fd90942443fde75",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 c7b2b67503d07ee9fc5d0dc4c4704a66a9c94dd6bd6cf6b92fd90942443fde75",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Finance Meeting",
@@ -93,20 +111,24 @@
       },
       "doc": {
         "id": "civicclerk-21898",
-        "sha256": "b0fb3c34c06e0004b2825e2fad76cc70344be74ddcd0ce1cf1ea6c989542644f",
-        "file": "civicclerk-21898.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21898,plainText=false)"
+        "sha256": "b0fb3c34c06e0004b2825e2fad76cc70344be74ddcd0ce1cf1ea6c989542644f"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 14,
-        "text_pages": 14,
-        "text_chars": 23721
+      "source_hash": "e2a3ca22bbd0223a37c589e5d04631224d8a078ac7023867a7991183710ae4a7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 e2a3ca22bbd0223a37c589e5d04631224d8a078ac7023867a7991183710ae4a7",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -115,20 +137,24 @@
       },
       "doc": {
         "id": "civicclerk-21896",
-        "sha256": "b0817f5f21674ae017a39532a4861bf7bde1b2cf221f4cf596d4d1e020717ce3",
-        "file": "civicclerk-21896.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21896,plainText=false)"
+        "sha256": "b0817f5f21674ae017a39532a4861bf7bde1b2cf221f4cf596d4d1e020717ce3"
       }
     },
     {
-      "custom_id": "doc-5",
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2702
+      "source_hash": "cef76a7becb2fb23ecbaf7da7e64726f313165866457ee5e2d52b90f2448fb1d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 cef76a7becb2fb23ecbaf7da7e64726f313165866457ee5e2d52b90f2448fb1d",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Local Control Commission Meeting",
@@ -137,20 +163,24 @@
       },
       "doc": {
         "id": "civicclerk-21897",
-        "sha256": "4e8209bb10e3ef5d0c2c788c5e79e5de3a7026cbaccc5e224865e93712127ce9",
-        "file": "civicclerk-21897.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21897,plainText=false)"
+        "sha256": "4e8209bb10e3ef5d0c2c788c5e79e5de3a7026cbaccc5e224865e93712127ce9"
       }
     },
     {
-      "custom_id": "doc-6",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 10,
-        "text_pages": 10,
-        "text_chars": 20418
+      "source_hash": "f7ffe933767a906003bd83e9ca74ef4057085445892295b80c2917d39a8be17e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 f7ffe933767a906003bd83e9ca74ef4057085445892295b80c2917d39a8be17e",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Burlington Electric Commission",
@@ -159,9 +189,7 @@
       },
       "doc": {
         "id": "civicclerk-21902",
-        "sha256": "0d77a6e01723436ec44da0c799136ca8db2baa5ea57a766037cea14f32f1dbf7",
-        "file": "civicclerk-21902.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21902,plainText=false)"
+        "sha256": "0d77a6e01723436ec44da0c799136ca8db2baa5ea57a766037cea14f32f1dbf7"
       }
     }
   ]
