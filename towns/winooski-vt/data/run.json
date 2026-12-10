@@ -1,47 +1,47 @@
 {
   "town": "winooski",
   "folder": "winooski-vt",
-  "run": "20261209T120734.000211Z-677ca503",
-  "started_at": "2026-12-09T12:07:34+00:00",
-  "finished_at": "2026-12-09T12:08:49+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T030820.483493Z-adbfdebd",
+  "started_at": "2026-12-10T03:08:20+00:00",
+  "finished_at": "2026-12-10T03:10:00+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 40.5
+      "seconds": 58.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 4.2
+      "seconds": 5.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 24.7
+      "seconds": 27.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.1
+      "seconds": 3.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.4
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "winooski",
     "sources": "all",
-    "started_at": "2026-12-09T12:07:34+00:00",
+    "started_at": "2026-12-10T03:08:20+00:00",
     "ok": true,
     "steps": [
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.7,
+        "seconds": 28.5,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.2,
+        "seconds": 19.2,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -218,7 +218,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -227,7 +227,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -308,14 +308,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:07:34-05:00",
+      "updated_at": "2026-12-09T22:08:21-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-09T07:07:41-05:00",
+      "updated_at": "2026-12-09T22:08:28-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -404,15 +404,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 75.2,
-  "last_good_at": "2026-12-09T12:11:43+00:00",
-  "full_fetch_at": "2026-12-09T12:08:49+00:00",
-  "data_bytes": 1544525,
-  "data_bytes_added": -11,
+  "seconds": 99.6,
+  "last_good_at": "2026-12-10T03:10:00+00:00",
+  "full_fetch_at": "2026-12-10T03:10:00+00:00",
+  "data_bytes": 1551152,
+  "data_bytes_added": 8153,
   "activity": {
     "boards": 22,
     "meetings_by_date": {
-      "2026-12-09": 1,
       "2026-12-10": 3,
       "2026-12-11": 1
     }
@@ -478,8 +477,8 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
+    "since": "2026-09-11",
+    "until": "2026-12-09",
     "held": 37,
     "boards": 14,
     "counts": {
@@ -553,8 +552,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T12:11:43+00:00",
-  "published_seconds": 40.6,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
