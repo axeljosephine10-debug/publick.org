@@ -1,35 +1,35 @@
 {
   "town": "south-kingstown",
   "folder": "south-kingstown-ri",
-  "run": "20261209T134749.671802Z-1698c2e3",
-  "started_at": "2026-12-09T13:47:49+00:00",
-  "finished_at": "2026-12-09T13:50:18+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031004.165478Z-a24aee0a",
+  "started_at": "2026-12-10T03:10:04+00:00",
+  "finished_at": "2026-12-10T03:12:32+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 80.3
+      "seconds": 89.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 11.6
+      "seconds": 9.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 49.9
+      "seconds": 40.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.4
+      "seconds": 4.0
     },
     {
       "name": "Check live site",
@@ -40,8 +40,8 @@
   ],
   "update": {
     "town": "south-kingstown",
-    "sources": "meetings",
-    "started_at": "2026-12-09T13:47:49+00:00",
+    "sources": "all",
+    "started_at": "2026-12-10T03:10:04+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 40.6,
+        "seconds": 39.6,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -115,7 +115,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.2,
+        "seconds": 23.4,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.3,
+        "seconds": 13.5,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.6,
         "cadence": "continuous"
       },
       {
@@ -269,6 +269,32 @@
         "error": null,
         "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 8.0,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 1.0,
+        "cadence": "continuous"
       }
     ]
   },
@@ -277,28 +303,28 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T08:47:50-05:00",
+      "updated_at": "2026-12-09T22:10:04-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (Open Meetings portal)",
       "file": "meetings/opengov_status.json",
-      "updated_at": "2026-12-09T08:48:31-05:00",
+      "updated_at": "2026-12-09T22:10:44-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:10:35-05:00",
+      "updated_at": "2026-12-09T22:11:24-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:10:43-05:00",
+      "updated_at": "2026-12-09T22:11:32-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -375,15 +401,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 148.8,
-  "last_good_at": "2026-12-09T13:51:44+00:00",
-  "full_fetch_at": "2026-12-09T12:11:28+00:00",
-  "data_bytes": 2666085,
-  "data_bytes_added": 409117,
+  "seconds": 148.2,
+  "last_good_at": "2026-12-10T03:12:32+00:00",
+  "full_fetch_at": "2026-12-10T03:12:32+00:00",
+  "data_bytes": 2674014,
+  "data_bytes_added": 413063,
   "activity": {
     "boards": 21,
     "meetings_by_date": {
-      "2026-12-09": 1,
       "2026-12-10": 2,
       "2026-12-14": 2,
       "2026-12-16": 3,
@@ -391,8 +416,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 116,
-    "ok": 111,
+    "summaries": 117,
+    "ok": 112,
     "failed": 4,
     "weak": 1,
     "unchecked": 0,
@@ -405,11 +430,11 @@
     "since": "2026-12-02",
     "until": "2026-12-08",
     "held": 3,
-    "next_day": 0,
+    "next_day": 1,
     "steps": {
-      "summarized": 0,
+      "summarized": 1,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -422,12 +447,6 @@
         "date": "2026-12-07",
         "board": "School Committee",
         "step": "not_found"
-      },
-      {
-        "date": "2026-12-08",
-        "board": "Planning Board",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
       },
       {
         "date": "2026-12-08",
@@ -462,9 +481,9 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 73,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 71,
     "boards": 18,
     "counts": {
       "no_documents": 0,
@@ -483,7 +502,7 @@
         "meetings": 2
       },
       {
-        "board": "Bicycle-Pedestrian Advisory Committee",
+        "board": "Canvassing Authority",
         "meetings": 2
       }
     ],
@@ -508,9 +527,9 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T08:28:00-05:00",
+    "at": "2026-12-09T18:24:26-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-09T08:28:00-05:00"
   },
   "officials": {
@@ -548,8 +567,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T13:51:44+00:00",
-  "published_seconds": 80.6,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
