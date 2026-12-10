@@ -1,47 +1,47 @@
 {
   "town": "manchester",
   "folder": "manchester-nh",
-  "run": "20261209T121323.329352Z-04dd23ad",
-  "started_at": "2026-12-09T12:13:23+00:00",
-  "finished_at": "2026-12-09T12:17:47+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T032605.841175Z-b01a7e73",
+  "started_at": "2026-12-10T03:26:05+00:00",
+  "finished_at": "2026-12-10T03:30:41+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 197.7
+      "seconds": 190.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 13.5
+      "seconds": 16.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 47.7
+      "seconds": 57.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.7
+      "seconds": 6.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "manchester",
     "sources": "all",
-    "started_at": "2026-12-09T12:13:23+00:00",
+    "started_at": "2026-12-10T03:26:06+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 48.6,
+        "seconds": 48.8,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 1.3,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 105.8,
+        "seconds": 106.8,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 27.4,
+        "seconds": 18.7,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.5,
         "cadence": "continuous"
       },
       {
@@ -198,8 +198,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -233,7 +234,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -241,7 +242,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -259,7 +260,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -267,7 +268,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.2,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -275,7 +276,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.9,
+        "seconds": 9.3,
         "cadence": "continuous"
       },
       {
@@ -293,7 +294,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 2.9,
+        "seconds": 3.0,
         "cadence": "continuous"
       }
     ]
@@ -303,28 +304,28 @@
     {
       "label": "Meetings (city calendar, CivicClerk, and school district calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:13:23-05:00",
+      "updated_at": "2026-12-09T22:26:06-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Planning and zoning boards' documents (city website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-09T07:14:12-05:00",
+      "updated_at": "2026-12-09T22:26:56-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:16:28-05:00",
+      "updated_at": "2026-12-09T22:29:04-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:16:38-05:00",
+      "updated_at": "2026-12-09T22:29:13-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -413,15 +414,14 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 264.3,
-  "last_good_at": "2026-12-09T12:24:09+00:00",
-  "full_fetch_at": "2026-12-09T12:17:47+00:00",
-  "data_bytes": 24228734,
-  "data_bytes_added": 16052629,
+  "seconds": 275.7,
+  "last_good_at": "2026-12-10T03:30:41+00:00",
+  "full_fetch_at": "2026-12-10T03:30:41+00:00",
+  "data_bytes": 24239324,
+  "data_bytes_added": 16045385,
   "activity": {
     "boards": 38,
     "meetings_by_date": {
-      "2026-12-09": 3,
       "2026-12-10": 2,
       "2026-12-14": 2,
       "2026-12-15": 1,
@@ -486,9 +486,9 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 87,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 88,
     "boards": 34,
     "counts": {
       "no_documents": 3,
@@ -513,7 +513,7 @@
     "no_minutes": [
       {
         "board": "Manchester Development Corporation",
-        "meetings": 3
+        "meetings": 2
       }
     ],
     "pairs": [],
@@ -591,8 +591,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T12:24:09+00:00",
-  "published_seconds": 84.1,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }

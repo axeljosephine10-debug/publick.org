@@ -1,9 +1,9 @@
 {
   "headline": "Se aprobaron $330,000 para Go-North, $111,000 reasignados para proyectos de SNHU Arena y el cierre de todos los proyectos financiados con ARPA el 31 de diciembre.",
-  "summary": "Otros asuntos aprobados cubrieron cuatro partidas de gasto más pequeñas, un cambio de presupuesto para los trabajadores de salud comunitaria de ARPA y prórrogas de plazo para varios proyectos de CIP. El Comité de Mejoras Comunitarias envió sin demora su informe sobre el financiamiento de Go-North y la solicitud para SNHU Arena a la junta completa.",
+  "summary": "Otros asuntos aprobados cubrieron cuatro partidas de gasto más pequeñas, un cambio de presupuesto para los trabajadores de salud comunitaria de ARPA y prórrogas de plazo para varios proyectos de CIP. El comité envió sin demora su informe sobre el financiamiento de Go-North y la solicitud para SNHU Arena a la Junta de Gobierno en pleno.",
   "decisions": [
     "Se aprobó una transferencia de $17,564.35 y su gasto para CIP C300040726 Seabrook Station.",
-    "Se aprobó aceptar y gastar $22,820 para CIP C300040827, año fiscal 2027, Seabrook training fees.",
+    "Se aprobó aceptar y gastar $22,820 para CIP C300040827, año fiscal 2027, cuotas de capacitación de Seabrook.",
     "Se aprobó aceptar y gastar $277,760 para barreras adicionales para vehículos.",
     "Se aprobó aceptar y gastar $70,976 para un proyecto de datos de MPD.",
     "Se aprobó aceptar y gastar $330,000 para Go-North.",
@@ -13,14 +13,14 @@
     "Se aprobó cerrar todos los proyectos financiados con ARPA el 31 de diciembre de 2026.",
     "Se aprobó usar $111,000 en fondos restantes para terminar los proyectos de SNHU Arena."
   ],
-  "short_headline": "Aprobó $330,000 para Go-North; $111,000 SNHU Arena",
+  "short_headline": "$330,000 para Go-North; $111,000 para SNHU Arena",
   "decision_titles": [
     "Transferencia de $17,564.35 para CIP C300040726 Seabrook Station",
-    "$22,820 para CIP C300040827, año fiscal 2027, Seabrook training fees",
+    "$22,820 para CIP C300040827, año fiscal 2027, cuotas de capacitación de Seabrook",
     "$277,760 para barreras adicionales para vehículos",
-    "$70,976 para MPD Leveraging SLM AI to Enhance NIBRS Data",
+    "$70,976 para MPD: aprovechar la IA de SLM para mejorar los datos de NIBRS",
     "$330,000 para CIP C410020427 Go-North",
-    "Ajuste de presupuesto para CIP C20222123 ARPA Community Health Workers",
+    "Ajuste de presupuesto para CIP C20222123, trabajadores de salud comunitaria de ARPA",
     "Extensión de varios proyectos de CIP hasta el 30 de junio de 2027",
     "Prórrogas de fecha límite para varios proyectos de CIP",
     "Cierre de todos los proyectos financiados con ARPA el 31 de diciembre de 2026",
@@ -60,12 +60,12 @@
     ]
   },
   "check": "ok",
-  "review": "summary: The Spanish adds \"Comité de Mejoras Comunitarias\", but the English only says \"the committee\" and never names it. The translation also writes \"la junta completa\" for \"the full Board\". It should use the term for Select Board or leave the name out.; decisions 2: \"Seabrook training fees\" is left in English inside the Spanish sentence. It is not a name, so it should be translated, for example \"cuotas de capacitación de Seabrook\".; decision_titles 2: \"Seabrook training fees\" is left in English inside the Spanish text. It should be translated, for example \"cuotas de capacitación de Seabrook\".; decision_titles 4: The project title \"Leveraging SLM AI to Enhance NIBRS Data\" is left entirely in English instead of being translated. It is not a proper name.; short_headline: The Spanish has \"$111,000 SNHU Arena\" with no \"para\" and shifts to the verb \"Aprobó\" with no subject. It loses the \"for\" meaning of the English.; decision_titles 6: \"ARPA Community Health Workers\" is left in English inside the Spanish text. It should be translated, for example \"trabajadores de salud comunitaria de ARPA\".",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "dfe3e38189624f78",
-  "generated_at": "2026-12-09T07:22:46-05:00",
+  "generated_at": "2026-12-09T22:28:44-05:00",
   "reviewed": [
     "0bb19ce9d74188f9",
     "18133e591622b7a0",
