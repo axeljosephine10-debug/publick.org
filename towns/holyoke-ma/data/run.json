@@ -1,47 +1,47 @@
 {
   "town": "holyoke",
   "folder": "holyoke-ma",
-  "run": "20261209T120737.164447Z-74ce2547",
-  "started_at": "2026-12-09T12:07:37+00:00",
-  "finished_at": "2026-12-09T12:10:52+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031203.457780Z-5ed3f55e",
+  "started_at": "2026-12-10T03:12:03+00:00",
+  "finished_at": "2026-12-10T03:14:34+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 113.6
+      "seconds": 66.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 14.7
+      "seconds": 14.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 59.0
+      "seconds": 61.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 3.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.7
     }
   ],
   "update": {
     "town": "holyoke",
     "sources": "all",
-    "started_at": "2026-12-09T12:07:37+00:00",
+    "started_at": "2026-12-10T03:12:03+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.7,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -135,7 +135,10 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 3.0,
+        "seconds": 19.0,
+        "platforms": {
+          "www.holyoke.org": "ProudCity"
+        },
         "cadence": "continuous"
       },
       {
@@ -173,7 +176,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.5,
+        "seconds": 34.2,
         "cadence": "continuous"
       },
       {
@@ -181,7 +184,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 2.0,
         "cadence": "continuous"
       },
       {
@@ -191,7 +194,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -209,7 +212,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 22 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -225,8 +228,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -259,10 +263,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 56.7,
-        "platforms": {
-          "www.holyoke.org": "ProudCity"
-        },
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -278,7 +279,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.3,
+        "seconds": 7.7,
         "cadence": "continuous"
       },
       {
@@ -296,7 +297,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.1,
         "cadence": "continuous"
       }
     ]
@@ -306,21 +307,21 @@
     {
       "label": "Meetings (city website)",
       "file": "meetings/proudcity_status.json",
-      "updated_at": "2026-12-09T07:07:39-05:00",
+      "updated_at": "2026-12-09T22:12:05-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:09:21-05:00",
+      "updated_at": "2026-12-09T22:13:01-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:09:29-05:00",
+      "updated_at": "2026-12-09T22:13:09-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -409,18 +410,17 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 195.0,
+  "seconds": 150.6,
   "last_good_at": null,
-  "full_fetch_at": "2026-12-09T12:10:52+00:00",
-  "data_bytes": 4843358,
-  "data_bytes_added": 980759,
+  "full_fetch_at": "2026-12-10T03:14:34+00:00",
+  "data_bytes": 4858659,
+  "data_bytes_added": 989558,
   "activity": {
     "boards": 50,
     "meetings_by_date": {
-      "2026-12-09": 2,
       "2026-12-10": 4,
-      "2026-12-14": 1,
-      "2026-12-15": 2,
+      "2026-12-14": 2,
+      "2026-12-15": 3,
       "2026-12-16": 1,
       "2026-12-17": 1,
       "2026-12-21": 1,
@@ -482,9 +482,9 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 107,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 109,
     "boards": 37,
     "counts": {
       "no_documents": 0,
@@ -544,7 +544,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:24:30-05:00",
+    "at": "2026-12-09T18:25:14-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-09T00:27:45-05:00"
@@ -598,8 +598,5 @@
   },
   "problems_since": {
     "figure:finance/budget.json|figure_due": "2026-12-08T19:58:30+00:00"
-  },
-  "published_at": "2026-12-09T12:27:39+00:00",
-  "published_seconds": 94.3,
-  "published_engine": "v1.126.0"
+  }
 }
