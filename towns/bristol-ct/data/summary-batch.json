@@ -1,0 +1,58 @@
+{
+  "id": "msgbatch_01UcEqjG9vkp6fdHRfTP8DAa",
+  "sent_at": "2026-12-10T17:47:45+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Finance and Operations Committee Meeting",
+        "date": "2026-12-09",
+        "body": "Board of Education Finance and Operations Committee",
+        "agendas": [
+          {
+            "sha256": "3956fcf111a331969b095668345c3b15fd261453a04442cd80013d43fccf6044"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-_-SJjNOtfmU",
+        "sha256": "ca3e95caa5c9beb20edebcb8b5b0721084d68354fe152a1f413a33c97ea9fdbf",
+        "file": "youtube-_-SJjNOtfmU.txt",
+        "source_url": "https://www.youtube.com/watch?v=_-SJjNOtfmU"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Board of Education Policy Committee Meeting",
+        "date": "2026-12-09",
+        "body": "Board of Education Policy Committee",
+        "agendas": [
+          {
+            "sha256": "99fe9f410f98fc600c9bd929cc45455c462cb58b440de0addbf5b6909adfa9c1"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-RFWhdyos6sM",
+        "sha256": "e59db462506d234a8e240653296d0f551bad2133c6c71ccd3138d002fda48090",
+        "file": "youtube-RFWhdyos6sM.txt",
+        "source_url": "https://www.youtube.com/watch?v=RFWhdyos6sM"
+      }
+    }
+  ]
+}
