@@ -36,10 +36,22 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decisions 3: \"not a direction\" is rendered as \"no como dirección\", which is unclear in Spanish and could be read as a street direction or address instead of a guidance or instruction to the board. It should say something like \"no como una instrucción\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "f0d471d0fa31d5b9",
-  "generated_at": "2026-12-09T22:15:48-05:00"
+  "generated_at": "2026-12-09T22:24:01-05:00",
+  "reviewed": [
+    "19982082f6732e95",
+    "303ac9ef9d0d8e20",
+    "67d463b2091a1b72",
+    "84259d39657ef6f5",
+    "932ddfc2b01895da",
+    "b2a2f2710d5a20d1",
+    "db0e8cb440b2329a",
+    "e684e0668273592f",
+    "ee862221d50f7dae",
+    "fa3bedd6035b5fb6"
+  ]
 }
