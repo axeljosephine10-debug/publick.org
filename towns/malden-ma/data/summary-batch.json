@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DzJJzfoD63DCszNNKtUUR9",
-  "sent_at": "2026-12-10T03:22:05+00:00",
+  "id": "msgbatch_01Y4Y3YwHn1KJzWCj8jBBLk2",
+  "sent_at": "2026-12-10T03:27:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,77 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3006
+      "source_hash": "c40902028a2c6085a27def4198c30b8152cd85f8e19913b87880ecf7a0a4522a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Transportation Commission Meeting",
-        "date": "2026-12-14",
-        "body": "Transportation Commission"
-      },
-      "doc": {
-        "id": "4564-202612091654",
-        "sha256": "1aa0f723739c0a50aed478955ea20b5b4d012c5128ba9e11c1e37278c450c529",
-        "file": "4564-202612091654.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12142026-4564"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Council on Aging Meeting",
-        "date": "2026-12-15",
-        "body": "Council on Aging"
-      },
-      "doc": {
-        "id": "4352-202612091315",
-        "sha256": "ee19ed41818e71c7ee7589d0ddc546d8469e460957c234eab80cd220e0bb3e28",
-        "file": "4352-202612091315.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4352"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Malden Housing Authority Meeting",
-        "date": "2027-01-12",
-        "body": "Malden Housing Authority"
-      },
-      "doc": {
-        "id": "4563-202612091644",
-        "sha256": "9ae5e808664e9e680349d789eccf860606eb1cf95d395826a63b0a3e092caa5c",
-        "file": "4563-202612091644.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_01122027-4563"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c40902028a2c6085a27def4198c30b8152cd85f8e19913b87880ecf7a0a4522a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Malden Housing Authority Meeting",
@@ -90,70 +33,98 @@
       },
       "doc": {
         "id": "4565-202612091655",
-        "sha256": "c045f96bbde17b869463e2da1fe9890f23452950663ec2f4ede165024fc5fdb0",
-        "file": "4565-202612091655.pdf",
-        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_01262027-4565"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bf3e19a25a13a4df534cbc4ac3a0291d0333fc2a70d465548a57d8c38bba3b11",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Licensing Board",
-        "date": "2026-12-15",
-        "body": "Licensing Board"
-      },
-      "doc": {
-        "id": "4562-202612091145",
-        "sha256": "889cd5178a53ff60be261305b1c5689c954505b2535a49d4fa0037c03ee2154d"
+        "sha256": "c045f96bbde17b869463e2da1fe9890f23452950663ec2f4ede165024fc5fdb0"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "9e5b9dd143c537adec0f9039681b2455c346818fde80d439f1fdab3b8197043b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-08",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "youtube-__usYw4h5zQ",
-        "sha256": "1a1a19b945f44e2d82ceaedfd616053ea2e8eff93ec64d489b67fac26d84af5b"
-      }
-    },
-    {
-      "custom_id": "tr-2",
       "type": "translation",
       "lang": "es",
-      "kind": "minutes",
+      "kind": "agenda",
       "older": false,
-      "source_hash": "23ea7a5c502e1f6e886fd627d3b672754d6c135a1c11c6199758901112fba00c",
+      "source_hash": "6b2accd979d29b4f0e41a8dca810cb10401cdff9e7e24f2463715f92488c436e",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 23ea7a5c502e1f6e886fd627d3b672754d6c135a1c11c6199758901112fba00c",
+        "key": "7 7f8b3bb0bfba9e5c 6b2accd979d29b4f0e41a8dca810cb10401cdff9e7e24f2463715f92488c436e",
         "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Malden Housing Authority Meeting",
+        "date": "2027-01-12",
+        "body": "Malden Housing Authority"
+      },
+      "doc": {
+        "id": "4563-202612091644",
+        "sha256": "9ae5e808664e9e680349d789eccf860606eb1cf95d395826a63b0a3e092caa5c"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "e9eddc199d484a7bca33d4ef728e62dc7ce4497803d19fbcc3ee7803c1d380f1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e9eddc199d484a7bca33d4ef728e62dc7ce4497803d19fbcc3ee7803c1d380f1",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Council on Aging Meeting",
+        "date": "2026-12-15",
+        "body": "Council on Aging"
+      },
+      "doc": {
+        "id": "4352-202612091315",
+        "sha256": "ee19ed41818e71c7ee7589d0ddc546d8469e460957c234eab80cd220e0bb3e28"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "0b470ee9e295edd2edb109f8e68cf020eae56027c0a2a3eaabd5ff013fd78bc7",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0b470ee9e295edd2edb109f8e68cf020eae56027c0a2a3eaabd5ff013fd78bc7",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Transportation Commission Meeting",
+        "date": "2026-12-14",
+        "body": "Transportation Commission"
+      },
+      "doc": {
+        "id": "4564-202612091654",
+        "sha256": "1aa0f723739c0a50aed478955ea20b5b4d012c5128ba9e11c1e37278c450c529"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "review",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "23ea7a5c502e1f6e886fd627d3b672754d6c135a1c11c6199758901112fba00c",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
