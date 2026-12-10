@@ -21,7 +21,7 @@
     "Carta de agradecimiento a Fontana, a cargo de la dirección",
     "Carta de agradecimiento a la Universidad Quinnipiac",
     "Carta de agradecimiento a UNH",
-    "Agradecimiento a la Comisión de Finanzas, Rabbi Skolnick, Thomas Fortuna"
+    "Agradecimiento a la Comisión de Finanzas, Skolnick, líder religioso, Thomas Fortuna"
   ],
   "language": "es",
   "kind": "recording",
@@ -54,12 +54,12 @@
     ]
   },
   "check": "ok",
-  "review": "decision_titles 5: 'Rabbi' was left in English in a Spanish sentence. It is a title, not a name, and should be 'rabino', although that would give a gender. It needs a neutral form such as 'Skolnick, líder religioso'/'Skolnick, de la comunidad religiosa', or at least not left as English.",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T18:50:18-05:00",
+  "generated_at": "2026-12-09T22:10:55-05:00",
   "reviewed": [
     "0aa9a434dbd67293",
     "14627fb8caae26af",
