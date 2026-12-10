@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0188DKWPkExvdkpK9Zfg1Zxs",
-  "sent_at": "2026-12-10T17:47:16+00:00",
+  "id": "msgbatch_01UTfEDfP1Cf9yJQq1ULTNJn",
+  "sent_at": "2026-12-10T17:52:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,36 +11,46 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "273fb6cd9079517ee1c43f6fcdd75c54c188b5ecde328636ec48d81dfdd602c3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 273fb6cd9079517ee1c43f6fcdd75c54c188b5ecde328636ec48d81dfdd602c3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Conservation Commission Meeting",
         "date": "2026-12-09",
-        "body": "Conservation Commission",
-        "agendas": [
-          {
-            "sha256": "e2c796e1cff93dd917850aaf0f1e4b95ca6e6eae33cfad06fc3f4eeace6179cc"
-          }
-        ]
+        "body": "Conservation Commission"
       },
       "doc": {
         "id": "youtube-hJujG4HCfZs",
-        "sha256": "2694bc78b8adad7a028d047656dd7dc9b23aaa6f04ccfc4db86a81effe028013",
-        "file": "youtube-hJujG4HCfZs.txt",
-        "source_url": "https://www.youtube.com/watch?v=hJujG4HCfZs"
+        "sha256": "2694bc78b8adad7a028d047656dd7dc9b23aaa6f04ccfc4db86a81effe028013"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 4940
+      "source_hash": "0fbe603cdee82736013c600e49423cfbedba3d930bd3ebc20d47c66d5f1a4fae",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0fbe603cdee82736013c600e49423cfbedba3d930bd3ebc20d47c66d5f1a4fae",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -49,20 +59,24 @@
       },
       "doc": {
         "id": "agendacenter-4097",
-        "sha256": "ed7107a3e8522b244b50a4512d5c2a147a98a161ee98cb3c2ec5c30df6528ab2",
-        "file": "agendacenter-4097.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11172026-4097"
+        "sha256": "ed7107a3e8522b244b50a4512d5c2a147a98a161ee98cb3c2ec5c30df6528ab2"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3659
+      "source_hash": "1e98a18c7e164e530577c04173866bc8643fc8a24aa7a9ddc59e5b56aef95e18",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 1e98a18c7e164e530577c04173866bc8643fc8a24aa7a9ddc59e5b56aef95e18",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -71,20 +85,24 @@
       },
       "doc": {
         "id": "agendacenter-4076",
-        "sha256": "fe08ac1df711772f931d88cf5e0b891af60614222d120c41c5b5f4ffece9f119",
-        "file": "agendacenter-4076.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10272026-4076"
+        "sha256": "fe08ac1df711772f931d88cf5e0b891af60614222d120c41c5b5f4ffece9f119"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
-      "older": true,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 4760
+      "older": false,
+      "source_hash": "77cf3c4ba426ce4d83b34b0d658cbf46f190d24b7f221dc8701759ab687847eb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 77cf3c4ba426ce4d83b34b0d658cbf46f190d24b7f221dc8701759ab687847eb",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -93,75 +111,7 @@
       },
       "doc": {
         "id": "agendacenter-4040",
-        "sha256": "5984607d2753580cfee89e06f52bc4dbab33ec969606ae4a5d05e3ea1399567b",
-        "file": "agendacenter-4040.pdf",
-        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_09222026-4040"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3c0431912eda7a7a2ca87346ea4c9b33bbeb7867b275e77154c5bb319fa28553",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Meeting",
-        "date": "2026-12-14",
-        "body": "Affordable Housing Trust"
-      },
-      "doc": {
-        "id": "4130-202612091543",
-        "sha256": "5b36a36d728c279381de8f4424e477279cb72fe6d808a06093631ef08ca346d9"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "cafe1a9d0d142c860bcf3494a66ef7074136b43bc92f02b725a7a04e1475cd2f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Council on Aging Board Meeting",
-        "date": "2026-12-14",
-        "body": "Council on Aging Board"
-      },
-      "doc": {
-        "id": "agendacenter-4131",
-        "sha256": "d3f7f1c85d2ab5efd61a46d34f7b4de849164ef5222a73be07ee11cfd5be95d7"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "989e26ce26337d890227bee90f1ee9703c0d25f0c8b7d270ee66c2951fbcef6f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Commission on Disability Meeting",
-        "date": "2026-12-10",
-        "body": "Commission on Disability"
-      },
-      "doc": {
-        "id": "4133-202612091652",
-        "sha256": "dc3c1103033ee477b11f7a04f7e53764014c4dcfe474209c8d2c1d18c4d0f99e"
+        "sha256": "5984607d2753580cfee89e06f52bc4dbab33ec969606ae4a5d05e3ea1399567b"
       }
     }
   ]
