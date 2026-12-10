@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_014XQYhxPetojiGqbnUdRchA",
-  "sent_at": "2026-12-10T03:26:37+00:00",
+  "id": "msgbatch_01YDC1uNTsDU669kG7gtZTnt",
+  "sent_at": "2026-12-10T03:30:24+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,28 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0845dc9f328bcc85a4fd8755b211ca3bd5e065a8741597d33594d2a105c7f02c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0845dc9f328bcc85a4fd8755b211ca3bd5e065a8741597d33594d2a105c7f02c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Permiso especial para venta de veh\u00edculos motorizados y reparaci\u00f3n de carrocer\u00edas en 375 Pasco Road, con cambio de peticionario.",
+        "summary": "El punto principal es un cambio de peticionario para un permiso especial en 375 Pasco Road. La agenda tambi\u00e9n incluye una reuni\u00f3n informal para elegir la presidencia y la vicepresidencia.",
+        "items": [
+          "Permiso especial para 375 Pasco Road, venta de veh\u00edculos motorizados y reparaci\u00f3n de carrocer\u00edas, cambio de peticionario",
+          "Reuni\u00f3n informal para elegir la presidencia y la vicepresidencia"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "City Council Hearings Meeting",
