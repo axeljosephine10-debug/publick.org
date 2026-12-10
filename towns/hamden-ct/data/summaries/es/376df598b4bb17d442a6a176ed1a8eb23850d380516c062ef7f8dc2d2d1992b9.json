@@ -1,6 +1,6 @@
 {
-  "headline": "Se aprobaron transferencias presupuestarias por unanimidad; se habló sobre gastos de Educación Especial y una solicitud de $70k para una revisión de programa.",
-  "summary": "Los integrantes revisaron el presupuesto 26/27 y los gastos hasta la fecha. El municipio todavía no ha confirmado fondos para el techo de HHS, y el Comité de Construcción Escolar ha sido creado, pero no ha avanzado. También se presentó una actualización sobre la auditoría.",
+  "headline": "Se aprobaron transferencias presupuestarias por unanimidad; se habló sobre gastos de Educación Especial y una solicitud de $70,000 para una revisión de programa.",
+  "summary": "Los integrantes revisaron el presupuesto del año fiscal 2027 y los gastos hasta la fecha. El municipio todavía no ha confirmado fondos para el techo de HHS, y el Comité de Construcción Escolar ha sido creado, pero no ha avanzado. También se presentó una actualización sobre la auditoría.",
   "decisions": [
     "Se aprobaron transferencias presupuestarias por votación unánime."
   ],
@@ -23,13 +23,13 @@
       "f1c9e2a4df807834"
     ]
   },
-  "check": "ok",
-  "review": "headline: '$70k' is left in English shorthand. Write it as '$70,000' or '$70 mil', since 'k' is not used in Spanish.; summary: The budget year '26/27' is written in a way that could read as a date (26 of July). The fiscal year should be written out, e.g. 'año fiscal 2027', since the rules say not to use figures like this.",
-  "attempts": 1,
+  "check": "headline: amounts' scale differs (million, billion)",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-09T22:24:19-05:00",
+  "generated_at": "2026-12-09T22:30:47-05:00",
   "reviewed": [
     "204806285bec87c7",
     "a8ac094b91718bad",
