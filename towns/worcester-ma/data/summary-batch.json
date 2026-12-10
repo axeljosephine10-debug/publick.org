@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0189AttwVvvbCt7yUME9i7DX",
-  "sent_at": "2026-12-10T03:15:05+00:00",
+  "id": "msgbatch_01LtvxhkeTEEyQW7nVjEu3Wd",
+  "sent_at": "2026-12-10T03:25:50+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,36 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 4223
+      "source_hash": "a829c5832afb7205e2c821d67469d924617138815cef56043dd5e77366c6e0a2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "BOARD OF HEALTH",
-        "date": "2026-12-14",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "primegov-22906-20261209210940",
-        "sha256": "9feea20251f1dfcfd48473f931402b8b680e6f5fd8edb27f73c7d6c4da92aa59",
-        "file": "primegov-22906-20261209210940.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77898&compileOutputType=1"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 4312
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a829c5832afb7205e2c821d67469d924617138815cef56043dd5e77366c6e0a2",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Affordable Housing Trust Fund Board of Trustees",
@@ -49,22 +33,79 @@
       },
       "doc": {
         "id": "primegov-22903-20261209194501",
-        "sha256": "a65ecb45131fc686c4a83396d32088f671a59e1b339a66a2d741f7a2d3b620f6",
-        "file": "primegov-22903-20261209194501.pdf",
-        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77891&compileOutputType=1"
+        "sha256": "a65ecb45131fc686c4a83396d32088f671a59e1b339a66a2d741f7a2d3b620f6"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "a702fb8e277406d94bfcff46c4176aad23bffd807ea8cfad07d20db6c280a35e",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a702fb8e277406d94bfcff46c4176aad23bffd807ea8cfad07d20db6c280a35e",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "BOARD OF HEALTH",
+        "date": "2026-12-14",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "primegov-22906-20261209210940",
+        "sha256": "9feea20251f1dfcfd48473f931402b8b680e6f5fd8edb27f73c7d6c4da92aa59"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "0e318ce9c0262fa4eacb20fb868d7e34776b961a35c1330b9f5f46f2f6f3321c",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 0e318ce9c0262fa4eacb20fb868d7e34776b961a35c1330b9f5f46f2f6f3321c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se aprob\u00f3 la orden de condiciones (Order of Conditions) para la escuela en 2 New Bond Street, adem\u00e1s de cambios en 301 Barber Avenue y 315 & 317 Southwest Cutoff.",
+        "summary": "Una condici\u00f3n del permiso exigir\u00e1 documentos que demuestren que el c\u00e9sped artificial elegido para el campo de la escuela cumple con las normas aplicables. Se enmend\u00f3 una orden de cumplimiento para agregar un plan de restauraci\u00f3n para un \u00e1rea de amortiguamiento alterada. Integrantes tambi\u00e9n aconsejaron a quien present\u00f3 la solicitud para 215 Lake Avenue que era poco probable que una cerca dentro del \u00e1rea de amortiguamiento de 30 pies, sin estructuras, recibiera apoyo.",
+        "decisions": [
+          "Se continuaron las audiencias p\u00fablicas seg\u00fan se trat\u00f3, incluido posponer 413 Lake Avenue al 7 de diciembre de 2026, por votaci\u00f3n nominal de 4-0.",
+          "Se emiti\u00f3 la orden de condiciones para el proyecto de escuela en 2 New Bond Street, por votaci\u00f3n nominal de 3-0.",
+          "Se emiti\u00f3 una determinaci\u00f3n negativa de aplicabilidad para reemplazar dos postes de servicios p\u00fablicos en Mill Street, 3-0.",
+          "Se emiti\u00f3 una determinaci\u00f3n negativa de aplicabilidad para un \u00e1rea h\u00fameda detr\u00e1s de 321 Greenwood Street, 3-0.",
+          "Se emiti\u00f3 el certificado de cumplimiento para Curtis Apartments Phase 1, 3-0.",
+          "Se aprob\u00f3 una solicitud de cambio de proyecto para AAA Fleet Facility en 315 & 317 Southwest Cutoff, 3-0.",
+          "Se aprob\u00f3 una solicitud de cambio de proyecto para la reparaci\u00f3n de un muro de contenci\u00f3n en 301 Barber Avenue, 3-0.",
+          "Se enmend\u00f3 la orden de cumplimiento para agregar un plan de restauraci\u00f3n para el \u00e1rea de amortiguamiento alterada, 3-0.",
+          "Se ratific\u00f3 la orden de cumplimiento por pavimentaci\u00f3n no autorizada en 416 Belmont Street, 3-0.",
+          "Se aprobaron las actas de la reuni\u00f3n del 26 de octubre de 2026, 3-0."
+        ],
+        "short_headline": "Orden de condiciones: escuela en 2 New Bond Street",
+        "decision_titles": [
+          "Continuaci\u00f3n de audiencias, incluida 413 Lake Avenue",
+          "Orden de condiciones para el proyecto de escuela en 2 New Bond Street",
+          null,
+          "Determinaci\u00f3n de \u00e1rea h\u00fameda en 321 Greenwood Street",
+          "Certificado de cumplimiento para Curtis Apartments Phase 1",
+          "AAA Fleet Facility, 315 & 317 Southwest Cutoff",
+          "Reparaci\u00f3n de muro de contenci\u00f3n en 301 Barber Avenue",
+          "Enmienda a la orden de cumplimiento y plan de restauraci\u00f3n",
+          "Orden de cumplimiento por pavimentaci\u00f3n en 416 Belmont Street",
+          "Actas de la reuni\u00f3n del 26 de octubre de 2026"
+        ]
       },
       "meeting": {
         "title": "Conservation Commission",
@@ -74,28 +115,6 @@
       "doc": {
         "id": "primegov-22902-20261209133106",
         "sha256": "2680763699024182f42d4053ef2e8433b28cb98ee54965c1fc6b7d1978f9ca65"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "3d0004da874a4d18a08c4acf6fa628c123f8cabb8de0b9ca5423eb7f90d61277",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-10-26",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "primegov-22901-20261209133025",
-        "sha256": "2381ae3b6d0d9256442673db8d4c8a649951ab88278af332a7d2b4fdc26daf3e"
       }
     }
   ]
