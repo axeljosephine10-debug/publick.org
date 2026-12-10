@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LeVx6VsYaun7B8zFMcw8Xj",
-  "sent_at": "2026-12-10T03:27:19+00:00",
+  "id": "msgbatch_01GsF1hAntBWq9B2CyNRsdep",
+  "sent_at": "2026-12-10T23:53:47+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,138 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "b20660a51c0034df83c72218163e43e97d0eea23e65a8afd70ccc2220926d85a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
       },
       "meeting": {
-        "title": "Clean Energy Advisory Committee",
-        "date": "2026-12-16",
-        "body": "Clean Energy Advisory Committee"
+        "title": "Human Rights Committee Meeting Agenda",
+        "date": "2026-12-10",
+        "body": "Human Rights Committee"
       },
       "doc": {
-        "id": "3037-202612091212",
-        "sha256": "f0b55d577a7392886bd59513c56483192097cb4e407715ce9fcabbdde2456671"
+        "id": "3033",
+        "sha256": "23e5960e3597b439c4902367350803aee6441f902a36f3caf2649f4de4e25f99",
+        "file": "3033.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3033"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Trustees of the Beverly Public Library",
+        "date": "2026-12-15",
+        "body": "Board of Library Trustees"
+      },
+      "doc": {
+        "id": "3041-202612101234",
+        "sha256": "851dac4f06798f8ce94c092ccb041aa2a68d49dede53cb542d06bfc860206380",
+        "file": "3041-202612101234.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3041"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Planning Board Meeting",
+        "date": "2026-12-15",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "3039-202612100935",
+        "sha256": "ec943b47f3fabdb204f1daff6a24af1779ec742e9afd144847f1afbae6aa04d2",
+        "file": "3039-202612100935.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3039"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Salem and Beverly Water Supply Board Meeting",
+        "date": "2026-12-15",
+        "body": "Salem and Beverly Water Supply Board"
+      },
+      "doc": {
+        "id": "3040-202612101023",
+        "sha256": "90d6a500ece7569d525365c9e6f1e0a4e8eac9341058622eb5c9c90fcf01cd49",
+        "file": "3040-202612101023.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3040"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Commission on Disabilities Meeting",
+        "date": "2026-12-10",
+        "body": "Commission on Disabilities",
+        "agendas": [
+          {
+            "sha256": "d6935c91a098884db1b5bfaa2273cdb9a32fbddabed76f5363189e4859261de4"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-zCMbK9PZpHA",
+        "sha256": "a9366c569ebe3e813c12662b9f67d67e9a03aea9d386da31327c40bb8f67dafd",
+        "file": "youtube-zCMbK9PZpHA.txt",
+        "source_url": "https://www.youtube.com/watch?v=zCMbK9PZpHA"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8841129fa4c7731ca1ad278c809f57bca9be1c0bd7d68c493c34f63f3034da55",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8841129fa4c7731ca1ad278c809f57bca9be1c0bd7d68c493c34f63f3034da55",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Subarrendamiento de espacio del aeropuerto a Yankee Aviation Services, Inc., y elecci\u00f3n de la presidencia.",
+        "summary": "Una solicitud bajo el contrato de arrendamiento principal de FlightLevel Aviation permitir\u00eda subarrendar parte de sus instalaciones a Yankee Aviation Services, Inc. La agenda tambi\u00e9n incluye una elecci\u00f3n para la presidencia y una sesi\u00f3n ejecutiva sobre una posible queja por discriminaci\u00f3n contra la Ciudad de Beverly.",
+        "items": [
+          "Informe de la gerencia del aeropuerto, que incluye el presupuesto, los proyectos de capital y las quejas por ruido",
+          "Solicitud bajo el Art\u00edculo 15(b) del contrato de arrendamiento principal de FlightLevel Aviation para subarrendar parte de las instalaciones a Yankee Aviation Services, Inc.",
+          "Recomendaci\u00f3n para implementar una hoja interna de seguimiento de acciones de la Comisi\u00f3n",
+          "Elecci\u00f3n de la presidencia para un mandato de un a\u00f1o, del 1 de enero de 2027 al 31 de diciembre de 2027",
+          "Sesi\u00f3n ejecutiva sobre una posible queja por discriminaci\u00f3n contra la Ciudad de Beverly y un asunto de personal"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Beverly Regional Airport Commission Meeting",
@@ -55,16 +155,69 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "c4e03bdecb204569f2b89c7d4e5255c3733b870e6d153418e65009980b9523aa",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c4e03bdecb204569f2b89c7d4e5255c3733b870e6d153418e65009980b9523aa",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Aprobada la orden de condiciones (Order of Conditions) para 36 Cliff Street; audiencias aplazadas para 134 McKay, 40 Beaver Pond y 385 & 407 Hale Street",
+        "summary": "Se aprobaron tres talas de \u00e1rboles en 17 Old Rubbly Road, 0 McKay Street y 9 Orchard Street. Se levantaron tres \u00f3rdenes de cumplimiento, y se emiti\u00f3 un certificado de cumplimiento para 31 Foster Street. El solicitante retir\u00f3 su solicitud de enmienda para 12 Greenwood Avenue.",
+        "decisions": [
+          "Se aprob\u00f3 un certificado de cumplimiento completo para 31 Foster Street, 5-0.",
+          "Se aplaz\u00f3 la solicitud de tala de \u00e1rboles para 573 Hale Street hasta el 8 de diciembre de 2026, 5-0.",
+          "Se aprob\u00f3 la solicitud de tala de \u00e1rboles en 17 Old Rubbly Road, con condiciones, 5-0.",
+          "Se aprob\u00f3 la solicitud de tala de \u00e1rboles en 0 McKay Street, con condiciones, 5-0.",
+          "Se aprob\u00f3 la solicitud de tala de \u00e1rboles en 9 Orchard Street, con condiciones, 5-0.",
+          "Retirada: solicitud para enmendar la orden de condiciones para 12 Greenwood Avenue.",
+          "Se aplaz\u00f3 la audiencia para 134 McKay Street hasta el 8 de diciembre de 2026, 5-0.",
+          "Se aplaz\u00f3 la audiencia para 40 Beaver Pond Road hasta el 8 de diciembre de 2026, 5-0.",
+          "Se aplaz\u00f3 la audiencia para 385 & 407 Hale Street hasta el 8 de diciembre de 2026, 5-0.",
+          "Se aplaz\u00f3 la solicitud de determinaci\u00f3n para 58 Middlebury Lane hasta el 8 de diciembre de 2026, 5-0.",
+          "Se emiti\u00f3 una determinaci\u00f3n de aplicabilidad negativa 2 y 3 para 2 Robin Road, con condiciones, 5-0.",
+          "Se emiti\u00f3 una determinaci\u00f3n de aplicabilidad negativa 3 para nueve talas de \u00e1rboles en 332 & 400 Hale Street, con condiciones, 5-0.",
+          "Se levant\u00f3 la orden de cumplimiento para 25 Linden Avenue, 5-0.",
+          "Se levant\u00f3 la orden de cumplimiento para 17 Yankee Way, 5-0.",
+          "Se levant\u00f3 la orden de cumplimiento para 2 Robin Road, 4-1, con voto en contra de Bertoni.",
+          "Se aprob\u00f3 el calendario de reuniones de 2027 tal como se present\u00f3, 5-0.",
+          "Se nomin\u00f3 a Greg Power para el puesto en la Comisi\u00f3n de Espacios Abiertos y Recreaci\u00f3n, 5-0.",
+          null,
+          "Se emiti\u00f3 una orden de condiciones para 36 Cliff Street, con condiciones especiales, 5-0.",
+          "Se aprobaron, con enmiendas, las actas de la reuni\u00f3n del 27 de octubre de 2026, 4-0-1, con la abstenci\u00f3n de Power."
+        ],
+        "short_headline": "Orden de condiciones aprobada para 36 Cliff Street",
+        "decision_titles": [
+          "Certificado de cumplimiento para 31 Foster Street",
+          "Tala de \u00e1rboles en 573 Hale Street",
+          "Tala de \u00e1rboles en 17 Old Rubbly Road",
+          "Tala de \u00e1rboles en 0 McKay Street",
+          "Tala de \u00e1rboles en 9 Orchard Street",
+          "Orden de condiciones enmendada para 12 Greenwood Avenue",
+          "Orden de condiciones enmendada para 134 McKay Street",
+          "Audiencia para 40 Beaver Pond Road",
+          "Audiencia para 385 & 407 Hale Street",
+          "Solicitud de determinaci\u00f3n para 58 Middlebury Lane",
+          "Determinaci\u00f3n de aplicabilidad para 2 Robin Road",
+          "Nueve talas de \u00e1rboles en 332 & 400 Hale Street",
+          "Orden de cumplimiento en 25 Linden Avenue",
+          "Orden de cumplimiento en 17 Yankee Way",
+          "Orden de cumplimiento en 2 Robin Road",
+          "Calendario de reuniones de 2027",
+          "Nominaci\u00f3n de Greg Power para el puesto en la Comisi\u00f3n de Espacios Abiertos y Recreaci\u00f3n",
+          "Millaje de octubre de $19.50 y $48.64",
+          "Orden de condiciones para 36 Cliff Street",
+          "Actas del 27 de octubre de 2026"
+        ]
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
