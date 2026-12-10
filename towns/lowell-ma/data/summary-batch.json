@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EobF44MxPXsRSTt5Mr5qYP",
-  "sent_at": "2026-12-10T03:26:15+00:00",
+  "id": "msgbatch_0188DKWPkExvdkpK9Zfg1Zxs",
+  "sent_at": "2026-12-10T17:47:16+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,30 +11,104 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-09",
+        "body": "Conservation Commission",
+        "agendas": [
+          {
+            "sha256": "e2c796e1cff93dd917850aaf0f1e4b95ca6e6eae33cfad06fc3f4eeace6179cc"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-hJujG4HCfZs",
+        "sha256": "2694bc78b8adad7a028d047656dd7dc9b23aaa6f04ccfc4db86a81effe028013",
+        "file": "youtube-hJujG4HCfZs.txt",
+        "source_url": "https://www.youtube.com/watch?v=hJujG4HCfZs"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 4940
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-11-17",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "agendacenter-4097",
+        "sha256": "ed7107a3e8522b244b50a4512d5c2a147a98a161ee98cb3c2ec5c30df6528ab2",
+        "file": "agendacenter-4097.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_11172026-4097"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3659
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-10-27",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "agendacenter-4076",
+        "sha256": "fe08ac1df711772f931d88cf5e0b891af60614222d120c41c5b5f4ffece9f119",
+        "file": "agendacenter-4076.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_10272026-4076"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 4760
+      },
+      "meeting": {
+        "title": "Cultural Council Meeting",
+        "date": "2026-09-22",
+        "body": "Cultural Council"
+      },
+      "doc": {
+        "id": "agendacenter-4040",
+        "sha256": "5984607d2753580cfee89e06f52bc4dbab33ec969606ae4a5d05e3ea1399567b",
+        "file": "agendacenter-4040.pdf",
+        "source_url": "https://www.lowellma.gov/AgendaCenter/ViewFile/Minutes/_09222026-4040"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3c0431912eda7a7a2ca87346ea4c9b33bbeb7867b275e77154c5bb319fa28553",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 3c0431912eda7a7a2ca87346ea4c9b33bbeb7867b275e77154c5bb319fa28553",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Votaci\u00f3n para otorgar $494,038.52 en fondos de ARPA para cinco viviendas de alquiler asequibles en 20 Favor y 62 Huntington Street.",
-        "summary": "Monte Corporation, 22 Grand LLC y Summer Favor LLC solicitan unos $494,038.52 en fondos de ARPA como un pr\u00e9stamo a 20 a\u00f1os. El dinero crear\u00eda cinco viviendas de alquiler asequibles, con restricciones en la escritura por al menos 20 a\u00f1os. Est\u00e1 en la agenda una votaci\u00f3n sobre el otorgamiento.",
-        "items": [
-          "Preguntas para Diogo Leo Monteiro, de Monte Corporation, sobre el pr\u00e9stamo ARPA de unos $494,038.52 para los proyectos de 20 Favor y 62 Huntington Street",
-          "Votaci\u00f3n para otorgar unos $494,038.52 en fondos de ARPA a Monte Corporation, 22 Grand LLC y Summer Favor LLC para cinco viviendas de alquiler asequibles en 20 Favor y 62 Huntington Street, sujeto a la debida diligencia",
-          null
-        ],
-        "short_headline": "Votaci\u00f3n: $494,038.52 para 20 Favor y 62 Huntington"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Affordable Housing Trust Meeting",
@@ -48,30 +122,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "cafe1a9d0d142c860bcf3494a66ef7074136b43bc92f02b725a7a04e1475cd2f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c cafe1a9d0d142c860bcf3494a66ef7074136b43bc92f02b725a7a04e1475cd2f",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se habl\u00f3 de subvenciones, recaudaci\u00f3n de fondos y estacionamiento para renovar el edificio de Walgreens; se aprobaron las actas de octubre.",
-        "summary": "La discusi\u00f3n se centr\u00f3 en c\u00f3mo pagar la renovaci\u00f3n del edificio de Walgreens, incluidas la redacci\u00f3n de solicitudes de subvenci\u00f3n y la recaudaci\u00f3n de fondos. Las ideas incluyeron una nueva entrada y pedirle a Monarch que comparta sus veinticinco espacios de estacionamiento. La \u00fanica votaci\u00f3n registrada aprob\u00f3 las actas de octubre.",
-        "decisions": [
-          "Se aprobaron las actas de octubre; todos los dem\u00e1s votaron a favor."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Aprobaci\u00f3n de las actas de octubre"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging Board Meeting",
@@ -85,38 +144,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "989e26ce26337d890227bee90f1ee9703c0d25f0c8b7d270ee66c2951fbcef6f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 989e26ce26337d890227bee90f1ee9703c0d25f0c8b7d270ee66c2951fbcef6f",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Accesibilidad en las escuelas de Lowell, edificio de LHS, financiamiento y plan de transici\u00f3n, y letreros para discapacidad.",
-        "summary": "La agenda tambi\u00e9n incluye int\u00e9rpretes para 2027, Project Lifesaver y LRTA. La discusi\u00f3n abierta sobre las necesidades de la comunidad aparece cerca del final.",
-        "items": [
-          "Anuncio de los Amigos de la Comisi\u00f3n",
-          "Letreros para discapacidad",
-          "Int\u00e9rpretes para 2027",
-          "Accesibilidad en las escuelas de Lowell",
-          "Special Olympics y GLTHS",
-          null,
-          "Tarjetas de negocios e identificaci\u00f3n",
-          "Plan de financiamiento y transici\u00f3n",
-          "Project Lifesaver",
-          "LRTA",
-          "Edificio de LHS",
-          "Discusi\u00f3n abierta sobre las necesidades de la comunidad"
-        ],
-        "short_headline": "Accesibilidad en escuelas de Lowell y edificio LHS"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Commission on Disability Meeting",
@@ -126,28 +162,6 @@
       "doc": {
         "id": "4133-202612091652",
         "sha256": "dc3c1103033ee477b11f7a04f7e53764014c4dcfe474209c8d2c1d18c4d0f99e"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "2ff2b18084a1b27fde5f8455d9549c464638885a160530d2cf2cfa74f07e40b5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4102",
-        "sha256": "2789548fa3c629d3ba073484805196819ed47d2eb9ed78c13acd1edf504aa1da"
       }
     }
   ]
