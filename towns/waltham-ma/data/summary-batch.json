@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Q1Gcg6534rsXB8pSztwszL",
-  "sent_at": "2026-12-10T17:48:00+00:00",
+  "id": "msgbatch_01XwotmeQ2y7JeycnBGu6KP7",
+  "sent_at": "2026-12-10T17:49:53+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 1,
-        "text_chars": 340
+      "source_hash": "42e975d16d5f139ba94f539316064ded59c25b23b1ff73379a36cd106d1ab21b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 42e975d16d5f139ba94f539316064ded59c25b23b1ff73379a36cd106d1ab21b",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Traffic Commission Meeting",
@@ -27,31 +33,33 @@
       },
       "doc": {
         "id": "793",
-        "sha256": "956e0c3f57ef2fda53154138525def93aefa3d7e6e46ce66e9fd8f4a0b0539b4",
-        "file": "793.pdf",
-        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12172026-793"
+        "sha256": "956e0c3f57ef2fda53154138525def93aefa3d7e6e46ce66e9fd8f4a0b0539b4"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "2e3da1da5f0f17d81b9527191cc3e8cda3f7cdfeb84f0c5350aacfe48fb9a13a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 2e3da1da5f0f17d81b9527191cc3e8cda3f7cdfeb84f0c5350aacfe48fb9a13a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "School Committee Meeting",
         "date": "2026-12-09",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "a22b11295a8f8e97111626eb9014ca40050c6aaeb23186669397c1a27bf07a78"
-          }
-        ]
+        "body": "School Committee"
       },
       "doc": {
         "id": "telvue-1072708",
-        "sha256": "9416d0b1dce2c363214bbd32266b46567ea12367cdf6178009fd48b1674f8632",
-        "file": "telvue-1072708.txt",
-        "source_url": "https://videoplayer.telvue.com/player/DczpPLv0_DQxyzqdZyE1r1a19QZz7VoL/media/1072708"
+        "sha256": "9416d0b1dce2c363214bbd32266b46567ea12367cdf6178009fd48b1674f8632"
       }
     }
   ]
