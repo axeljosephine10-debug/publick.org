@@ -28,10 +28,18 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: La traducción cambia el significado: 'agentes civiles' sugiere que los agentes son civiles, cuando el inglés habla de la aplicación civil de la ley (civil law enforcement). Se omite también 'law enforcement'/'del orden', por lo que el texto induce a error.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T18:51:04-05:00"
+  "generated_at": "2026-12-09T22:21:24-05:00",
+  "reviewed": [
+    "427c4dc12254e839",
+    "5defde0e5c24573a",
+    "5f0912fd6df0af02",
+    "64741dc68c890dea",
+    "6b4680648c2f7896",
+    "8e4695359c2e679f"
+  ]
 }
