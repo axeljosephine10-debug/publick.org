@@ -1,9 +1,9 @@
 {
   "town": "hamden",
   "folder": "hamden-ct",
-  "run": "20261210T031006.565239Z-e6919263",
-  "started_at": "2026-12-10T03:10:06+00:00",
-  "finished_at": "2026-12-10T03:12:26+00:00",
+  "run": "20261210T043435.530353Z-618507cf",
+  "started_at": "2026-12-10T04:34:35+00:00",
+  "finished_at": "2026-12-10T04:36:41+00:00",
   "engine": "v1.130.0",
   "fetched": true,
   "steps": [
@@ -11,25 +11,25 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 82.4
+      "seconds": 59.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 14.6
+      "seconds": 14.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 42.6
+      "seconds": 47.0
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.0
+      "seconds": 2.1
     },
     {
       "name": "Check live site",
@@ -40,8 +40,8 @@
   ],
   "update": {
     "town": "hamden",
-    "sources": "all",
-    "started_at": "2026-12-10T03:10:06+00:00",
+    "sources": "meetings",
+    "started_at": "2026-12-10T04:34:35+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 40.0,
+        "seconds": 40.2,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.4,
+        "seconds": 6.5,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 24.1,
+        "seconds": 9.5,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.1,
+        "seconds": 1.4,
         "cadence": "continuous"
       },
       {
@@ -270,32 +270,6 @@
         "error": null,
         "seconds": 0.2,
         "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 7.9,
-        "cadence": "continuous"
-      },
-      {
-        "name": "Fetch 311 requests from an open data portal",
-        "ok": true,
-        "required": false,
-        "error": null,
-        "seconds": 0,
-        "cadence": "continuous",
-        "unconfigured": true,
-        "skipped": "no [socrata_311] in the config"
-      },
-      {
-        "name": "Compute 311 scorecard",
-        "ok": true,
-        "required": true,
-        "error": null,
-        "seconds": 1.0,
-        "cadence": "continuous"
       }
     ]
   },
@@ -304,7 +278,7 @@
     {
       "label": "Meetings (CivicClerk)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:10:06-05:00",
+      "updated_at": "2026-12-09T23:34:36-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -407,11 +381,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 140.4,
+  "seconds": 126.0,
   "last_good_at": "2026-12-01T17:22:04+00:00",
   "full_fetch_at": "2026-12-10T03:12:26+00:00",
-  "data_bytes": 6423444,
-  "data_bytes_added": 2582966,
+  "data_bytes": 6439921,
+  "data_bytes_added": 2567258,
   "activity": {
     "boards": 52,
     "meetings_by_date": {
@@ -425,15 +399,15 @@
     }
   },
   "fact_checks": {
-    "summaries": 259,
-    "ok": 243,
+    "summaries": 260,
+    "ok": 244,
     "failed": 14,
     "weak": 2,
     "unchecked": 0,
     "not_yet": 0,
     "held_back": 14,
     "entries_not_shown": 18,
-    "vote_counts_left_out": 28
+    "vote_counts_left_out": 30
   },
   "recordings": {
     "since": "2026-12-02",
@@ -578,8 +552,5 @@
   },
   "problems_since": {
     "figure:finance/budget.json|figure_due": "2026-12-01T17:22:04+00:00"
-  },
-  "published_at": "2026-12-10T03:33:53+00:00",
-  "published_seconds": 96.4,
-  "published_engine": "v1.130.0"
+  }
 }
