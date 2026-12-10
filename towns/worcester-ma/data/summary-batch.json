@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013or7thrb4rTKKZcohiPbSm",
-  "sent_at": "2026-12-10T04:35:06+00:00",
+  "id": "msgbatch_01K62kspm2mf7WkkxojcuZbw",
+  "sent_at": "2026-12-10T04:40:11+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,94 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "340dc54fdf02851165e9bb14e6f120da1fccd33cbf235555fae29c0fdc2eabdb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 340dc54fdf02851165e9bb14e6f120da1fccd33cbf235555fae29c0fdc2eabdb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Conservation Commission",
         "date": "2026-12-07",
-        "body": "Conservation Commission",
-        "agendas": [
-          {
-            "sha256": "18920621f929c67ad704cb00f2d1f132f9f0513d20b87055a32dc4a86ab3564b"
-          },
-          {
-            "sha256": "60a59123311f85c244cd1d56a564637ed7f13a01cfa985d9c75182ffe7593b5e"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-sPePyVwQ3Ss",
-        "sha256": "a57a249547d44c5e12775d5ad28f509f6a8ad2e155b9c221709196c24d5f9fa8",
-        "file": "youtube-sPePyVwQ3Ss.txt",
-        "source_url": "https://www.youtube.com/watch?v=sPePyVwQ3Ss"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a829c5832afb7205e2c821d67469d924617138815cef56043dd5e77366c6e0a2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Affordable Housing Trust Fund Board of Trustees",
-        "date": "2026-12-16",
-        "body": "Affordable Housing Trust Fund Board of Trustees"
-      },
-      "doc": {
-        "id": "primegov-22903-20261209194501",
-        "sha256": "a65ecb45131fc686c4a83396d32088f671a59e1b339a66a2d741f7a2d3b620f6"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "a702fb8e277406d94bfcff46c4176aad23bffd807ea8cfad07d20db6c280a35e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "BOARD OF HEALTH",
-        "date": "2026-12-14",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "primegov-22906-20261209210940",
-        "sha256": "9feea20251f1dfcfd48473f931402b8b680e6f5fd8edb27f73c7d6c4da92aa59"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "0e318ce9c0262fa4eacb20fb868d7e34776b961a35c1330b9f5f46f2f6f3321c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-11-16",
         "body": "Conservation Commission"
       },
       "doc": {
-        "id": "primegov-22902-20261209133106",
-        "sha256": "2680763699024182f42d4053ef2e8433b28cb98ee54965c1fc6b7d1978f9ca65"
+        "id": "youtube-sPePyVwQ3Ss",
+        "sha256": "a57a249547d44c5e12775d5ad28f509f6a8ad2e155b9c221709196c24d5f9fa8"
       }
     }
   ]
