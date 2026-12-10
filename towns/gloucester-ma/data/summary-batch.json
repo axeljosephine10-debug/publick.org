@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LFnzSBCHxqii1yVdki5wzv",
-  "sent_at": "2026-12-10T03:19:29+00:00",
+  "id": "msgbatch_01DyuCiAkTtdkBwbsgTssyeM",
+  "sent_at": "2026-12-10T03:27:52+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,13 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "source_hash": "d12d150bfff3922faa0025ef02f5d59987491291d44de655191f1e56a8de40c1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d12d150bfff3922faa0025ef02f5d59987491291d44de655191f1e56a8de40c1",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "City-Owned Cemeteries Advisory Committee",
@@ -26,20 +33,24 @@
       },
       "doc": {
         "id": "20358",
-        "sha256": "0502238819f9d2832bb4aa7cc478bc3c0cd82851814ea9d7d4d021e7440501ca",
-        "file": "20358.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20358"
+        "sha256": "0502238819f9d2832bb4aa7cc478bc3c0cd82851814ea9d7d4d021e7440501ca"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 11,
-        "text_pages": 6,
-        "text_chars": 19556
+      "source_hash": "d32f079e0d83903264554041a4f7e05c52d42b135195f6ef9ed51e5816b0a0f3",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d32f079e0d83903264554041a4f7e05c52d42b135195f6ef9ed51e5816b0a0f3",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Ordinances & Administration Meeting",
@@ -48,20 +59,24 @@
       },
       "doc": {
         "id": "20357",
-        "sha256": "991df485bee3575acd38141759e9da8908b1d4be157d3809d96e0871bfb6389b",
-        "file": "20357.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20357"
+        "sha256": "991df485bee3575acd38141759e9da8908b1d4be157d3809d96e0871bfb6389b"
       }
     },
     {
-      "custom_id": "doc-2",
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 14,
-        "text_pages": 14,
-        "text_chars": 45019
+      "source_hash": "95ea00059ca36ba39560850dfb8a335afa83ba4a7ec22477ae3e9622eccf82c2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 95ea00059ca36ba39560850dfb8a335afa83ba4a7ec22477ae3e9622eccf82c2",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -70,295 +85,7 @@
       },
       "doc": {
         "id": "20356",
-        "sha256": "157a422535c3a9b43f2bfc8253cab86a880f24dcec29bbaf6c0a471c1db2cd5a",
-        "file": "20356.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20356"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "ef4ea959c9629ddd40305536f398c792cf20b64a6254a99fa3da5fd400a48bd5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Traffic Commission Meeting",
-        "date": "2026-12-17",
-        "body": "Traffic Commission"
-      },
-      "doc": {
-        "id": "20332",
-        "sha256": "4782ac4c4b26817be457c3e1413d0aad082745c5cbfb94fbe415a29d8d771774"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "eefabe199eaf65c6200c1b256b0d85d2c0c2f45f071f80a47a8ea0e360b5b192",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Cape Ann Regional Cable Advisory Committee",
-        "date": "2026-12-14",
-        "body": "Cape Ann Regional Cable Advisory Committee"
-      },
-      "doc": {
-        "id": "20302",
-        "sha256": "ab3d8bbbcdc939530cb52da476a4b2e44f0849198fa255fa1435e1d334a72047"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "3597b0365fa86bf28e1b7c9cc9e35056b11d6cf7fde6432989119ad6012b38e2",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Archives Committee Meeting",
-        "date": "2026-12-11",
-        "body": "Archives Committee"
-      },
-      "doc": {
-        "id": "20349",
-        "sha256": "ec9af001fe03416d61e8518f001dc374f21d62ae5c81bd8129c9d6621b3d4f73"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b699fa13134ae95c0eda2baaaac1024e9be40406aeb00c57a79b4774f7befd9a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Health Meeting",
-        "date": "2026-12-10",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "20345",
-        "sha256": "2e61ab6926245f71121dcd2c69d6d626804161a4d2039df80d1952246a925143"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "68a37ed2bc31ea24ed74fccdb7755a7146215d997c7b14c53deefbd8c34122a4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Gloucester Lyceum Committee",
-        "date": "2026-12-10",
-        "body": "Gloucester Lyceum Committee"
-      },
-      "doc": {
-        "id": "20347",
-        "sha256": "2dec94448502963e9f6b15c4a15dbc926124a16cf4d4f75f69cd5ee0cc5027e6"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "4f0bf053f52402ba59703ddef26026e42faf6f3366129c8d6b460302d89916c4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Subcommittee - REMOTE MEETING",
-        "date": "2026-12-10",
-        "body": "Planning Board Subcommittee"
-      },
-      "doc": {
-        "id": "20353",
-        "sha256": "8cbf2f409cd660a4af93d91d67acd5802c95fc064761f48f0af548aabe7067c9"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "7d1d67dfcb2a18cc029e9e88214c1505f244f1e7bb7ed3c9ef9244c9d78d03eb",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Gloucester Cultural Council",
-        "date": "2026-12-09",
-        "body": "Gloucester Cultural Council"
-      },
-      "doc": {
-        "id": "20350",
-        "sha256": "ddda56df13f80e059d98523b9752cabb28502a5db8d8f4ce7cabf22ea4a148ac"
-      }
-    },
-    {
-      "custom_id": "tr-7",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "d8ada5c8861e85b87307dc71e6e8a6793476fbb113c221bcbb0f29412c15c7b3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Gloucester Housing Authority",
-        "date": "2026-12-09",
-        "body": "Gloucester Housing Authority"
-      },
-      "doc": {
-        "id": "20342",
-        "sha256": "3fe6c5a335113ef3c59710554a3245e7cd11435495e70604e23493c08679d15d"
-      }
-    },
-    {
-      "custom_id": "tr-8",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "27446f713d785e74e2137d58d93b9b259aa77273746de232f14ab3111e950a77",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Building & Finance Subcommittee",
-        "date": "2026-12-09",
-        "body": "School Committee Building & Finance Subcommittee"
-      },
-      "doc": {
-        "id": "1hLI78ZZPhTNHW7BtSRZJfmNGpXFlbOwq",
-        "sha256": "4f48d59ff082a2182f12aa90ff25b45bad45a15b6054db7a05ab781b03e6ea39"
-      }
-    },
-    {
-      "custom_id": "tr-9",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "fc34dd5abfe6e31db99688c5cc479b4dcc9430bb7358abad7bd5946c9c29ffaf",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors",
-        "date": "2026-12-08",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "20326",
-        "sha256": "a5d2478a78612645ad4e710b52868f12983a15c5b82a1451a770ece9480d981f"
-      }
-    },
-    {
-      "custom_id": "tr-10",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e9047c688e9a550354deed221f37e9dec415adb4b78882d495cc03e618d14e3d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "EDIC Board Meeting",
-        "date": "2026-12-08",
-        "body": "EDIC Board"
-      },
-      "doc": {
-        "id": "20327",
-        "sha256": "6d049ba4d3a7960af8b930aff5c8e41846144507b1492dc86ffbefb0d84fa5fb"
-      }
-    },
-    {
-      "custom_id": "tr-11",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "53f73c362108bb8e0a753aa039ab5fc300cbb1dada25af8fd0de46326b9aa06a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Licensing Board Meeting",
-        "date": "2026-12-08",
-        "body": "Licensing Board"
-      },
-      "doc": {
-        "id": "20337",
-        "sha256": "4ae562c3ad95263263516b644d5d171e395cc6e13692f7686625f2f21518af2f"
-      }
-    },
-    {
-      "custom_id": "tr-12",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "23290511ddcbc874bdaccf489124d3d191ad88477a0111fe303899bc939b73ce",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning & Development Meeting",
-        "date": "2026-12-02",
-        "body": "City Council Planning & Development Committee"
-      },
-      "doc": {
-        "id": "20351",
-        "sha256": "89312c439ebdff96c8897606c8f2b03a3cf0e15b94e6fd6e378dd313dc3b9f86"
+        "sha256": "157a422535c3a9b43f2bfc8253cab86a880f24dcec29bbaf6c0a471c1db2cd5a"
       }
     }
   ]
