@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_0113YG5FJ9hiYYb2JEov4qsC",
-  "sent_at": "2026-12-10T03:28:27+00:00",
+  "id": "msgbatch_01EsVbR93ewi53SwZBpyiGRZ",
+  "sent_at": "2026-12-10T03:32:06+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "f02f437e245d68537e10efb99855fc653a815d8bb82f511b4e2b1c3eaec13292",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 f02f437e245d68537e10efb99855fc653a815d8bb82f511b4e2b1c3eaec13292",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Housing Board of Review Meeting",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "050d2d125f6de61c245fd15b2a88de991a7aa7f8db952508acb2c74f4bcc9db5",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 050d2d125f6de61c245fd15b2a88de991a7aa7f8db952508acb2c74f4bcc9db5",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Design Advisory Board Meeting",
@@ -64,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4a20869b798d9ae1295f9dff1b0ef2105be92fd142069eb31cdbac2a9ece8a32",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 4a20869b798d9ae1295f9dff1b0ef2105be92fd142069eb31cdbac2a9ece8a32",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Fire Commission",
@@ -116,19 +104,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "e2a3ca22bbd0223a37c589e5d04631224d8a078ac7023867a7991183710ae4a7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 e2a3ca22bbd0223a37c589e5d04631224d8a078ac7023867a7991183710ae4a7",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -142,19 +126,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "cef76a7becb2fb23ecbaf7da7e64726f313165866457ee5e2d52b90f2448fb1d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 cef76a7becb2fb23ecbaf7da7e64726f313165866457ee5e2d52b90f2448fb1d",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Local Control Commission Meeting",
@@ -168,19 +148,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f7ffe933767a906003bd83e9ca74ef4057085445892295b80c2917d39a8be17e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 2276695ce7030f16 f7ffe933767a906003bd83e9ca74ef4057085445892295b80c2917d39a8be17e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Burlington Electric Commission",
