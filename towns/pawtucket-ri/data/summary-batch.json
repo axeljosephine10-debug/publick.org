@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01M27uBT3tdh2HoK9UksXQXf",
-  "sent_at": "2026-12-10T04:41:38+00:00",
+  "id": "msgbatch_01E4iDe1L8qcjxdTs8zFwGHj",
+  "sent_at": "2026-12-10T04:47:44+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,38 +11,40 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "recording",
-      "version": 7,
-      "older": false,
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-02",
-        "body": "School Committee",
-        "agendas": [
-          {
-            "sha256": "64bb797e7797b761d4e03b2570a5ed0e6a40b6044fc6221cf7e7730fb4115220"
-          }
-        ]
-      },
-      "doc": {
-        "id": "youtube-YWnQcXDmCKA",
-        "sha256": "bef92a4ade6abb2124b4c4b48cd6fcd7392cf88d532d2c7ba4b87c3935bf96f2",
-        "file": "youtube-YWnQcXDmCKA.txt",
-        "source_url": "https://www.youtube.com/watch?v=YWnQcXDmCKA"
-      }
-    },
-    {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "002791b1f94cbcc1088573411e4d4d8b67ee6fb7e9c12a9221a71d1578325dbb",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a 002791b1f94cbcc1088573411e4d4d8b67ee6fb7e9c12a9221a71d1578325dbb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Apertura de ofertas para las estaciones de bombeo de Parkside y Pinecrest, adem\u00e1s de contratos para pavimentaci\u00f3n, c\u00e1maras corporales y el estacionamiento de Freight St.",
+        "summary": "Doce puntos bajo Comunicaciones vienen de DPW, Polic\u00eda y PWSB. Incluyen la enmienda al contrato de dise\u00f1o del Puente Grotto Ave, la adjudicaci\u00f3n para la reubicaci\u00f3n de oficinas de City Hall y la lista de proveedores de remoci\u00f3n de nieve del a\u00f1o fiscal 2027.",
+        "items": [
+          "Apertura de ofertas para las mejoras de las estaciones de bombeo 27-004 Parkside y Pinecrest",
+          "Enmienda al contrato de servicios de dise\u00f1o del Puente Grotto Ave, RFQ 26-001 (Pare)",
+          "Enmienda al contrato de Tidewater Landing, Fase 1B, RFQ 24-031 (Beta)",
+          "Adjudicaci\u00f3n de la Fase 2 de la reubicaci\u00f3n de oficinas administrativas de City Hall, RFP 26-033 (Pariseault)",
+          "Disposici\u00f3n adicional de material contaminado en 1 Moshassuck St (Vinagro)",
+          "Adjudicaci\u00f3n de oferta informal para la revitalizaci\u00f3n del Skate Park (SPA Skate Parks)",
+          "Lista de proveedores de servicios de remoci\u00f3n de nieve y esparcimiento de arena del a\u00f1o fiscal 2027, RFP 27-007",
+          "Mobiliario de la Fase 1 de Freight St, tercera compra por NASPO_MPA (WB Mason)",
+          "Compra de bater\u00edas UPS para 100 Freight St (Pajan Electric)",
+          "Adjudicaci\u00f3n de mejoras de drenaje pluvial del estacionamiento de Freight St, RFQ 27-001 (Fuss & O'Neil)",
+          null,
+          "Compra de 45 c\u00e1maras corporales, proveedor \u00fanico (Utility Associates)",
+          "Tres inspecciones de presas de embalse, compra por MPA (Pare)"
+        ],
+        "short_headline": "Apertura de ofertas: bombeo Parkside y Pinecrest"
       },
       "meeting": {
         "title": "Purchasing Board Meeting",
@@ -56,15 +58,36 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "4b363d829a80b3ee3982490abfdd548d35d38de1db19d1d3be1a96f49ab07092",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a 4b363d829a80b3ee3982490abfdd548d35d38de1db19d1d3be1a96f49ab07092",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Aprobado el proyecto de 214 Beverage Hill Avenue; se aplazaron las solicitudes de 5 Lowden Street y 15 Laurel Street.",
+        "summary": null,
+        "decisions": [
+          "Se aplaz\u00f3 la solicitud para 5 Lowden Street a la siguiente reuni\u00f3n ordinaria y se pidi\u00f3 m\u00e1s informaci\u00f3n, por votaci\u00f3n por voz.",
+          "Se fij\u00f3 una reuni\u00f3n especial para revisar la parte de las ventanas de la solicitud para 5 Lowden Street, a la espera de la informaci\u00f3n de la persona solicitante, por votaci\u00f3n por voz.",
+          "Se aplaz\u00f3 la solicitud de techado para 15 Laurel Street a la siguiente reuni\u00f3n, por votaci\u00f3n por voz.",
+          "Se aprob\u00f3 el proyecto de 214 Beverage Hill Avenue, al determinar que no entraba en conflicto con las pautas de conservaci\u00f3n hist\u00f3rica, por votaci\u00f3n por voz, con la persona solicitante fuera de la votaci\u00f3n."
+        ],
+        "short_headline": "Aprobado proyecto en 214 Beverage Hill Avenue",
+        "decision_titles": [
+          "Certificado de idoneidad para 5 Lowden Street",
+          "Reuni\u00f3n especial sobre las ventanas en 5 Lowden Street",
+          "Certificado de idoneidad para 15 Laurel Street",
+          "Certificado de idoneidad para 214 Beverage Hill Avenue"
+        ]
       },
       "meeting": {
         "title": "Historic District Commission Meeting",
@@ -74,6 +97,32 @@
       "doc": {
         "id": "opengov-573616-47c986f2",
         "sha256": "47c986f2271d9f4487a8445fdfacec8de6b7908d5295f3f5d1226680f9d5999e"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "a8c9db9729057644659caa4102b5dd47c2cf8902d909b4bb6c37adc11ca7d823",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a a8c9db9729057644659caa4102b5dd47c2cf8902d909b4bb6c37adc11ca7d823",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-02",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "youtube-YWnQcXDmCKA",
+        "sha256": "bef92a4ade6abb2124b4c4b48cd6fcd7392cf88d532d2c7ba4b87c3935bf96f2"
       }
     }
   ]
