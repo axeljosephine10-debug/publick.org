@@ -24,10 +24,16 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: Se omite que son facturas de impuestos y que es el año fiscal 2028: \"Facturas 2028\" es ambiguo y podría entenderse como cualquier factura del año 2028, no como facturas de impuestos del año fiscal. Además, \"sin tasa\" no indica que las facturas esperan la tasa.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T22:16:23-05:00"
+  "generated_at": "2026-12-09T22:25:57-05:00",
+  "reviewed": [
+    "0f1d35109aa98c4b",
+    "bf6ad84bf15a9b65",
+    "c340340fba64e6b5",
+    "ffdc7db24fe4fde0"
+  ]
 }

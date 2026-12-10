@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01CNZSm5bCfEeki9ZGZnyw98",
-  "sent_at": "2026-12-10T03:16:30+00:00",
+  "id": "msgbatch_01VAjT6F4JoCXMy6iYGyxj4i",
+  "sent_at": "2026-12-10T03:26:03+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -14,39 +14,13 @@
       "custom_id": "tr-0",
       "type": "review",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "fc211b25af69fc2d1947a8b21cb1fe874c69ac5b572f9f8928e29a0cc8974f58",
+      "source_hash": "846b4396bd4b10772f6f36ccd478976878a31f3e82103326b03ed5edfaa762aa",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Assessors",
-        "date": "2026-12-15",
-        "body": "Board of Assessors"
-      },
-      "doc": {
-        "id": "509",
-        "sha256": "84fdd72599af4413128864d3ae78a2af6ece345b9c1eb083e0d7c2f426a2e89f"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "846b4396bd4b10772f6f36ccd478976878a31f3e82103326b03ed5edfaa762aa",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 846b4396bd4b10772f6f36ccd478976878a31f3e82103326b03ed5edfaa762aa",
-        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Select Board",
@@ -59,16 +33,31 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "89f8f0157050cb99d490b4663880728e387baf04ebc7f2b999fb65784bf36711",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 89f8f0157050cb99d490b4663880728e387baf04ebc7f2b999fb65784bf36711",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Las facturas de impuestos del a\u00f1o fiscal 2028 a\u00fan esperan la tasa de Manchaug Water District; se aprobaron las actas de noviembre.",
+        "summary": "La oficina de tasaci\u00f3n analiz\u00f3 el proceso de facturas del a\u00f1o fiscal 2028, que a\u00fan no ha terminado. Despu\u00e9s, la reuni\u00f3n pas\u00f3 a sesi\u00f3n ejecutiva para revisar solicitudes de reducci\u00f3n de impuestos (abatement) y de exenci\u00f3n. La ley estatal limita qui\u00e9n puede revisar esas solicitudes.",
+        "decisions": [
+          "Se aprobaron por unanimidad las actas de la sesi\u00f3n abierta y de la sesi\u00f3n ejecutiva del 24 de noviembre de 2026."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Actas de la sesi\u00f3n abierta y de la sesi\u00f3n ejecutiva del 24 de noviembre de 2026"
+        ]
       },
       "meeting": {
         "title": "Board of Assessors",
