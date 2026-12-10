@@ -1,0 +1,61 @@
+{
+  "id": "msgbatch_01KU26ULzaZ1xmiB5mYfma4E",
+  "sent_at": "2026-12-10T23:54:37+00:00",
+  "model": "claude-haiku-5-5",
+  "prices": {
+    "input_price": 0.1,
+    "output_price": 0.5,
+    "long_input_price": 0.5,
+    "long_output_price": 2.5,
+    "long_prompt_tokens": 100000
+  },
+  "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1404
+      },
+      "meeting": {
+        "title": "Lawrence Redevelopment Authority",
+        "date": "2026-12-21",
+        "body": "Lawrence Redevelopment Authority"
+      },
+      "doc": {
+        "id": "2035-202612101429",
+        "sha256": "35b4b968b45e519a5bba78f7355397cdcc7edfdad02291455a04d19fbc75b6d0",
+        "file": "2035-202612101429.pdf",
+        "source_url": "https://www.cityoflawrence.com/AgendaCenter/ViewFile/Agenda/_12212026-2035"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "Licensing Board Meeting",
+        "date": "2026-12-09",
+        "body": "Licensing Board",
+        "agendas": [
+          {
+            "sha256": "524738559ff09d32d8b1eb42b012cbcdec6114f8dc31a0d272a8f38553b2c6d3"
+          },
+          {
+            "sha256": "e0852cac1e8a1a07ec3b686650bb46c9b96a8b79927815cd53c0ed45fe176070"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-N_QQSkndULk",
+        "sha256": "b0289b9b901a56cc1669382e54772cb3f40b5b08141528b46ae0d31efb622164",
+        "file": "youtube-N_QQSkndULk.txt",
+        "source_url": "https://www.youtube.com/watch?v=N_QQSkndULk"
+      }
+    }
+  ]
+}
