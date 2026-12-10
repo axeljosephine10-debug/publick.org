@@ -1,47 +1,47 @@
 {
   "town": "gloucester",
   "folder": "gloucester-ma",
-  "run": "20261209T121546.605758Z-4965a4ea",
-  "started_at": "2026-12-09T12:15:46+00:00",
-  "finished_at": "2026-12-09T12:21:01+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031526.632719Z-218351e3",
+  "started_at": "2026-12-10T03:15:26+00:00",
+  "finished_at": "2026-12-10T03:21:19+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 246.3
+      "seconds": 269.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 14.0
+      "seconds": 16.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 50.9
+      "seconds": 57.1
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.2
+      "seconds": 5.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 0.9
     }
   ],
   "update": {
     "town": "gloucester",
     "sources": "all",
-    "started_at": "2026-12-09T12:15:46+00:00",
+    "started_at": "2026-12-10T03:15:26+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 174.9,
+        "seconds": 178.0,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 7.1,
         "cadence": "continuous"
       },
       {
@@ -65,7 +65,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 19.9,
+        "seconds": 20.1,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 35.3,
+        "seconds": 50.4,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -198,8 +198,9 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -241,7 +242,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -249,7 +250,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -273,7 +274,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 8.8,
+        "seconds": 8.9,
         "cadence": "continuous"
       },
       {
@@ -291,7 +292,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.5,
         "cadence": "continuous"
       }
     ]
@@ -301,21 +302,21 @@
     {
       "label": "Meetings calendar",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:15:47-05:00",
+      "updated_at": "2026-12-09T22:15:27-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:19:42-05:00",
+      "updated_at": "2026-12-09T22:19:46-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T07:19:51-05:00",
+      "updated_at": "2026-12-09T22:19:55-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -329,7 +330,7 @@
     {
       "label": "School Committee documents (Google Drive)",
       "file": "meetings/drive_status.json",
-      "updated_at": "2026-12-09T07:18:43-05:00",
+      "updated_at": "2026-12-09T22:18:32-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -418,19 +419,18 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 315.0,
-  "last_good_at": "2026-12-09T12:29:53+00:00",
-  "full_fetch_at": "2026-12-09T12:21:01+00:00",
-  "data_bytes": 12248155,
-  "data_bytes_added": 6762504,
+  "seconds": 353.4,
+  "last_good_at": "2026-12-10T03:21:19+00:00",
+  "full_fetch_at": "2026-12-10T03:21:19+00:00",
+  "data_bytes": 12252321,
+  "data_bytes_added": 6737606,
   "activity": {
     "boards": 57,
     "meetings_by_date": {
-      "2026-12-09": 6,
       "2026-12-10": 6,
       "2026-12-11": 1,
       "2026-12-14": 2,
-      "2026-12-15": 2,
+      "2026-12-15": 3,
       "2026-12-16": 2,
       "2026-12-17": 2
     }
@@ -506,18 +506,22 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 129,
-    "boards": 48,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 133,
+    "boards": 50,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 1,
+      "no_minutes": 2,
       "pairs": 0,
-      "beside": 3
+      "beside": 4
     },
     "no_documents": [],
     "no_minutes": [
+      {
+        "board": "Human Rights Commission",
+        "meetings": 2
+      },
       {
         "board": "Planning Board Subcommittee",
         "meetings": 2
@@ -525,6 +529,11 @@
     ],
     "pairs": [],
     "beside": [
+      {
+        "date": "2026-12-09",
+        "board": "Cape Ann Transportation Authority Advisory Board",
+        "other": "Council on Aging Board"
+      },
       {
         "date": "2026-11-18",
         "board": "Waterways Board Public Facilities Committee",
@@ -565,7 +574,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:24:27-05:00",
+    "at": "2026-12-09T18:25:11-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-20T18:11:01-05:00"
@@ -615,8 +624,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T12:29:53+00:00",
-  "published_seconds": 107.7,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }
