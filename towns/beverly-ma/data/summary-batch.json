@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_012D2Xrsbteg7tqMURadvwwR",
-  "sent_at": "2026-12-10T03:16:21+00:00",
+  "id": "msgbatch_01BgtQpsuqbz1oFBF8RWsC9v",
+  "sent_at": "2026-12-10T03:25:09+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,34 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 0
+      "source_hash": "b20660a51c0034df83c72218163e43e97d0eea23e65a8afd70ccc2220926d85a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Beverly Regional Airport Commission Meeting",
-        "date": "2026-12-14",
-        "body": "Airport Commission"
-      },
-      "doc": {
-        "id": "3038-202612091600",
-        "sha256": "931440d891f19a3fff90d91aa2ddaa8276ef8fbe024f731708a01a13070fe25f",
-        "file": "3038-202612091600.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12142026-3038"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b20660a51c0034df83c72218163e43e97d0eea23e65a8afd70ccc2220926d85a",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Clean Energy Advisory Committee",
@@ -47,20 +33,50 @@
       },
       "doc": {
         "id": "3037-202612091212",
-        "sha256": "f0b55d577a7392886bd59513c56483192097cb4e407715ce9fcabbdde2456671",
-        "file": "3037-202612091212.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3037"
+        "sha256": "f0b55d577a7392886bd59513c56483192097cb4e407715ce9fcabbdde2456671"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "sent": {
-        "pages": 10,
-        "text_pages": 10,
-        "text_chars": 24874
+      "source_hash": "8841129fa4c7731ca1ad278c809f57bca9be1c0bd7d68c493c34f63f3034da55",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8841129fa4c7731ca1ad278c809f57bca9be1c0bd7d68c493c34f63f3034da55",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Beverly Regional Airport Commission Meeting",
+        "date": "2026-12-14",
+        "body": "Airport Commission"
+      },
+      "doc": {
+        "id": "3038-202612091600",
+        "sha256": "931440d891f19a3fff90d91aa2ddaa8276ef8fbe024f731708a01a13070fe25f"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "c4e03bdecb204569f2b89c7d4e5255c3733b870e6d153418e65009980b9523aa",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c4e03bdecb204569f2b89c7d4e5255c3733b870e6d153418e65009980b9523aa",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
@@ -69,31 +85,7 @@
       },
       "doc": {
         "id": "agendacenter-3001",
-        "sha256": "303daca1e3ac61375457243d7432c5e55bf9f5c9b9d0c9b44dca40c060e4e817",
-        "file": "agendacenter-3001.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11172026-3001"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "e04dc36b1a9a05bdfa162954809842afab1c26b9f275ff70d118c2879736eb34",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Regular City Council Meeting",
-        "date": "2026-12-07",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "youtube-rcKzLAdHpzw",
-        "sha256": "3a96a943fbe3f2b1bc47f980a618deb2c11737599241641c45207f8ac407eebd"
+        "sha256": "303daca1e3ac61375457243d7432c5e55bf9f5c9b9d0c9b44dca40c060e4e817"
       }
     }
   ]
