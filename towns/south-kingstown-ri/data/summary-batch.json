@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01RE8tAo5BdBarRpZrNeBTAN",
-  "sent_at": "2026-12-10T03:11:18+00:00",
+  "id": "msgbatch_01R7tjbsKtzTu7Uv4aqwzU3d",
+  "sent_at": "2026-12-10T03:16:55+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,35 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "57741cc94becb458ca92fd28e0315dd487fea158b0a5ab6245f9f2e7381bebe8",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a 57741cc94becb458ca92fd28e0315dd487fea158b0a5ab6245f9f2e7381bebe8",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "El personal present\u00f3 cambios propuestos al C\u00f3digo Basado en la Forma para gasolineras, concesionarios de autos y lotes sobre Main Street y Old Tower Hill Road.",
+        "summary": "Las nuevas gasolineras estar\u00edan limitadas a cuatro bombas y a un toldo de 1,200 pies cuadrados. El cambio dar\u00eda a las dos gasolineras existentes una forma de convertirse en usos permitidos. Se permitir\u00edan nuevos concesionarios de autos con l\u00edmites en las bah\u00edas, el dise\u00f1o y la exhibici\u00f3n de veh\u00edculos, y se plantearon preocupaciones sobre el estacionamiento. El personal tambi\u00e9n revis\u00f3 qu\u00e9 lotes sobre Main Street y Old Tower Hill Road seguir\u00edan en el distrito y cu\u00e1les volver\u00edan a la zonificaci\u00f3n residencial. El personal planea terminar el trabajo en enero.",
+        "decisions": [
+          "Se aprob\u00f3 una segunda extensi\u00f3n del per\u00edodo de vigencia de los derechos para el Plan Maestro de South Village Commons."
+        ],
+        "discussion": [
+          "Reglas para gasolineras: Las reglas propuestas fijan cuatro bombas y un toldo de 1,200 pies cuadrados para las estaciones nuevas. Los integrantes preguntaron si se pod\u00eda limitar la cantidad de estaciones nuevas, y una persona que present\u00f3 dijo que no se conoce una forma de limitar cu\u00e1ntas se pueden construir. Tambi\u00e9n se plante\u00f3 la carga de veh\u00edculos el\u00e9ctricos, y las reglas la tratan como combustible.",
+          "Concesionarios de autos: El personal propuso permitir nuevos concesionarios de autos con l\u00edmites en las bah\u00edas y la exhibici\u00f3n, y mantener fuera las ventas de autos usados. Los integrantes dijeron que no estaban a favor de los concesionarios de autos, aunque los talleres peque\u00f1os de reparaci\u00f3n recibieron m\u00e1s apoyo.",
+          null
+        ],
+        "short_headline": "C\u00f3digo Basado en la Forma: cambios para gasolineras",
+        "decision_titles": [
+          "Segunda extensi\u00f3n del per\u00edodo de vigencia, Plan Maestro de South Village Commons"
+        ]
       },
       "meeting": {
         "title": "Planning Board - Combined Work & Regular Session",
