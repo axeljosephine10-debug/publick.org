@@ -40,10 +40,20 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: \"Body Works\" is the regulation's name, but the translation treats bodywork as car-body repair: \"talleres de carrocería\". Bodywork here means massage and body therapy, since physical therapy and massage therapy are exempt. The same error appears in the summary (\"negocios de carrocería\").; summary: \"negocios de carrocería\" mistranslates bodywork businesses (massage and body therapy), not auto body shops. \"Abogado de la Ciudad\" also gives the solicitor a gender and a title the English does not state; the office should be \"la oficina de asesoría jurídica\" or similar.; discussion 2: \"Abogado de la Ciudad\" states a gender for the solicitor that the English does not give. Also \"Body Works\" exemptions context is fine, but \"excepciones\" is acceptable.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T22:17:21-05:00"
+  "generated_at": "2026-12-09T22:22:50-05:00",
+  "reviewed": [
+    "2deac79b00b5fc9a",
+    "46e086de14b13662",
+    "6a8d5bad1056a43d",
+    "7eb5f85460b50e1b",
+    "8a2addaccc1542b2",
+    "db90d482d0ecee88",
+    "e30532536ef7cf53",
+    "fd687e37843b93ac"
+  ]
 }
