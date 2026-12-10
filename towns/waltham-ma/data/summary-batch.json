@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PZErzf5DWfUoW4bssKAMvg",
-  "sent_at": "2026-12-10T03:09:28+00:00",
+  "id": "msgbatch_01WPCkKwZdU2CEPzKTDJb6gj",
+  "sent_at": "2026-12-10T03:13:38+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,41 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "93538632391280d14f42620c23bce8aa527655eb4d53b0f667be272cc527937f",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-14",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1SIhDqlLU-evuoGNq_XCJUFaOU7zywUZ6-aaaeeaa1",
-        "sha256": "aaaeeaa1f2a0b9fa82d9e0d405d13d8b0f2cd965180619983418d20452209c17"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "45a3ee7e1bdd0bac65bf2df70f8fa8e4b551002d2fcb03aa89877b5d92fdbf43",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 45a3ee7e1bdd0bac65bf2df70f8fa8e4b551002d2fcb03aa89877b5d92fdbf43",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Aprobadas las variaciones de estacionamiento para la casa de dos familias de Montaukia Development en 316 School Street",
+        "summary": "La casa de dos familias ya est\u00e1 construida y necesit\u00f3 cuatro variaciones por los adoquines y la entrada de veh\u00edculos. Una segunda solicitud, para un retiro lateral de 9.8 pies en 517 Main Street donde se requieren 10 pies, tambi\u00e9n fue aprobada.",
+        "decisions": [
+          "Se aprobaron las conclusiones de hecho propuestas para 517 Main Street, 5-0.",
+          "Se aprob\u00f3 la decisi\u00f3n propuesta para 517 Main Street, 5-0.",
+          "Se aprobaron las conclusiones de hecho propuestas para 316 School Street.",
+          "Se aprob\u00f3 la decisi\u00f3n propuesta para 316 School Street, 5-0."
+        ],
+        "discussion": [
+          "Estacionamiento en 316 School Street: Los integrantes preguntaron por qu\u00e9 el plan de estacionamiento no estaba en el plano original del terreno. La persona abogada dijo que la inspecci\u00f3n de edificios no emitir\u00eda un certificado de ocupaci\u00f3n hasta que se concediera la variaci\u00f3n.",
+          "Retiro en 517 Main Street: Los integrantes preguntaron por qu\u00e9 la ampliaci\u00f3n no se pod\u00eda hacer m\u00e1s peque\u00f1a. Quien present\u00f3 la solicitud dijo que el saliente de 0.2 pies es de unas dos pulgadas y media.",
+          "Estacionamiento de la iglesia en 517 Main Street: Quien present\u00f3 la solicitud dijo que el estacionamiento de la iglesia no cambia y que la iglesia no tiene objeci\u00f3n al proyecto."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Conclusiones de hecho del caso 2026-32 en 517 Main Street",
+          "Decisi\u00f3n del caso 2026-32 en 517 Main Street",
+          "Conclusiones de hecho del caso 2026-34 en 316 School Street",
+          "Decisi\u00f3n del caso 2026-34 en 316 School Street"
+        ]
       },
       "meeting": {
         "title": "Zoning Board of Appeals Public Meeting",
