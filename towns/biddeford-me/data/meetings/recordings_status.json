@@ -1,20 +1,22 @@
 {
-  "errors": [],
+  "errors": [
+    "civicclerk (source 1): https://biddefordme.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-11-25%20and%20hasMedia%20eq%20true&$orderby=startDateTime: HTTPSConnectionPool(host='biddefordme.api.civicclerk.com', port=443): Read timed out. (read timeout=30.0)"
+  ],
   "gemini_stopped": null,
   "hours": {},
   "not_ready": [
     "youtube-McVlzs3bBPo"
   ],
-  "recordings_listed": 7,
-  "recordings_matched": 1,
-  "recordings_new": 1,
+  "recordings_listed": 1,
+  "recordings_matched": 0,
+  "recordings_new": 0,
   "refused": [],
   "rematched": [],
-  "requests": 3,
+  "requests": 6,
   "since": "2026-11-25",
   "transcribed": [],
   "unmatched": [],
-  "updated_at": "2026-12-09T18:24:11-05:00",
+  "updated_at": "2026-12-09T23:18:13-05:00",
   "videos_linked": 0,
   "waiting": []
 }
