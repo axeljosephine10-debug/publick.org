@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01YTbHW7dY65D2VxvqEVZbym",
-  "sent_at": "2026-12-10T03:12:45+00:00",
+  "id": "msgbatch_01MeuFSEibsqLiEnptdnkWox",
+  "sent_at": "2026-12-10T03:18:55+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,35 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 5332
+      "source_hash": "6c999747c5efc556a863297dfc73f08dfb7fa9cc816c5768f525a471b57de219",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "School Committee Meeting",
-        "date": "2026-12-14",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "proudcity-51514-3b3655f3",
-        "sha256": "3b3655f329b0bdb2d4e3a115beaf84d17bc2ba03f423ff587cc2ef1decd8deb9",
-        "file": "proudcity-51514-3b3655f3.pdf",
-        "source_url": "https://www.holyoke.org/meetings/school-committee-meeting-december-14-2026/"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6c999747c5efc556a863297dfc73f08dfb7fa9cc816c5768f525a471b57de219",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -48,20 +33,50 @@
       },
       "doc": {
         "id": "proudcity-51499-89948309",
-        "sha256": "8994830988c3592f0bcaee3a7bcc5ece81163f257a629a75c0bbf5f7cd0cbdc1",
-        "file": "proudcity-51499-89948309.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/12/12_15_26-stamped-agenda-ad1fcdb2.pdf"
+        "sha256": "8994830988c3592f0bcaee3a7bcc5ece81163f257a629a75c0bbf5f7cd0cbdc1"
       }
     },
     {
-      "custom_id": "doc-2",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "sent": {
-        "pages": 14,
-        "text_pages": 14,
-        "text_chars": 31827
+      "source_hash": "3e2b2b7a15ff211287a356d1819dca8e7a4fd2df6f22d22ffb0b885748786fb1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 3e2b2b7a15ff211287a356d1819dca8e7a4fd2df6f22d22ffb0b885748786fb1",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Meeting",
+        "date": "2026-12-14",
+        "body": "School Committee"
+      },
+      "doc": {
+        "id": "proudcity-51514-3b3655f3",
+        "sha256": "3b3655f329b0bdb2d4e3a115beaf84d17bc2ba03f423ff587cc2ef1decd8deb9"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "067b4370e6271dace775b2592b63c0962f65b0ed34a1b8c581a4042ca3d105eb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 067b4370e6271dace775b2592b63c0962f65b0ed34a1b8c581a4042ca3d105eb",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -70,20 +85,24 @@
       },
       "doc": {
         "id": "1gYp-3JPiLAvkuR9jfbn7HkHK5zN8vDMB29ciAdldpn8-642c6736",
-        "sha256": "642c6736150eb490ebf5f187b71133b0d88f68b8d79ddceb507a83011f7d2d9b",
-        "file": "1gYp-3JPiLAvkuR9jfbn7HkHK5zN8vDMB29ciAdldpn8-642c6736.pdf",
-        "source_url": "https://docs.google.com/document/d/1gYp-3JPiLAvkuR9jfbn7HkHK5zN8vDMB29ciAdldpn8/edit?usp=sharing"
+        "sha256": "642c6736150eb490ebf5f187b71133b0d88f68b8d79ddceb507a83011f7d2d9b"
       }
     },
     {
-      "custom_id": "doc-3",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 14,
-        "text_pages": 14,
-        "text_chars": 31833
+      "source_hash": "f7aa9c3379803339cff0000ec0853eb3a0b0f52670f309948c94ac9ffdb098b6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c f7aa9c3379803339cff0000ec0853eb3a0b0f52670f309948c94ac9ffdb098b6",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee Meeting",
@@ -92,19 +111,24 @@
       },
       "doc": {
         "id": "1slqWHRCu-AF2bLeHP4j2ukCeaBMSCMnpYlOLIOuVkqc-0408a403",
-        "sha256": "0408a403f30b7e89e20851a612da5468bb10deb71b864de44b26e223aaa11419",
-        "file": "1slqWHRCu-AF2bLeHP4j2ukCeaBMSCMnpYlOLIOuVkqc-0408a403.pdf",
-        "source_url": "https://docs.google.com/document/d/1slqWHRCu-AF2bLeHP4j2ukCeaBMSCMnpYlOLIOuVkqc/edit?usp=sharing"
+        "sha256": "0408a403f30b7e89e20851a612da5468bb10deb71b864de44b26e223aaa11419"
       }
     },
     {
-      "custom_id": "doc-4",
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 6,
-        "text_pages": 0
+      "source_hash": "8d6b3e09f1efba07934013fff51406d73c6bea59038e061fda24aa385be08434",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8d6b3e09f1efba07934013fff51406d73c6bea59038e061fda24aa385be08434",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Historical Commission Meeting",
@@ -113,9 +137,7 @@
       },
       "doc": {
         "id": "proudcity-50963-7541fb15",
-        "sha256": "7541fb15468db9a4c998efa2ed21ea407fa453a44b62f3137dfa37759d7ee515",
-        "file": "proudcity-50963-7541fb15.pdf",
-        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/11/holyoke-historical-commission-meeting-minutes-11.5.26-598974fb.pdf"
+        "sha256": "7541fb15468db9a4c998efa2ed21ea407fa453a44b62f3137dfa37759d7ee515"
       }
     }
   ]
