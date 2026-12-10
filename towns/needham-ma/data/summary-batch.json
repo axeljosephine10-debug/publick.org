@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DwKHcFfDZtGbctHuNJYFVV",
-  "sent_at": "2026-12-10T03:21:40+00:00",
+  "id": "msgbatch_01NY7kkfgNepYDnoLBydpogd",
+  "sent_at": "2026-12-10T03:29:04+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,29 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5613a35aa54dbd4e8b369cf67e05592f55c354788745257934cdf6b8ea158531",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5613a35aa54dbd4e8b369cf67e05592f55c354788745257934cdf6b8ea158531",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Entrevistas con solicitantes, luego una votaci\u00f3n sobre a cu\u00e1les recomendar.",
+        "summary": "Primero se entrevistar\u00e1 a los solicitantes. Despu\u00e9s, el grupo hablar\u00e1 de los solicitantes y votar\u00e1 sobre cu\u00e1les recomendar.",
+        "items": [
+          "Entrevistas a solicitantes",
+          "Discusi\u00f3n de solicitantes",
+          "Votaci\u00f3n sobre solicitantes recomendados para enviar a la Junta de Gobierno (Select Board)"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
@@ -34,15 +48,35 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8e562bf371074789763b89116ae2532366132a341d709ef3cbe454b308fb7ee2",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 8e562bf371074789763b89116ae2532366132a341d709ef3cbe454b308fb7ee2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Discusi\u00f3n sobre el alumbrado del estacionamiento DeFazio, una donaci\u00f3n de NBS, desfibriladores externos autom\u00e1ticos (AED), fuentes de agua y bancas; aprobaciones de eventos especiales.",
+        "summary": "El borrador de la agenda de la 2027 Field Summit, que ser\u00e1 el 25 de enero, tambi\u00e9n est\u00e1 en discusi\u00f3n. Los letreros de las instalaciones tambi\u00e9n est\u00e1n en la lista, y las pol\u00edticas sobre la iluminaci\u00f3n de los campos deportivos est\u00e1n previstas para una reuni\u00f3n futura.",
+        "items": [
+          "Reuni\u00f3n con invitados del Departamento de Conservaci\u00f3n y de la Comisi\u00f3n de Conservaci\u00f3n",
+          "Informe de la direcci\u00f3n",
+          "Donaci\u00f3n de NBS",
+          "Desfibriladores externos autom\u00e1ticos (AED), fuentes de agua y bancas",
+          "Letreros de las instalaciones",
+          "Alumbrado del estacionamiento DeFazio",
+          "Borrador de la agenda de la 2027 Field Summit",
+          "Aprobaciones de eventos especiales",
+          "Temas futuros: pol\u00edticas sobre la iluminaci\u00f3n de los campos deportivos, luces del estacionamiento Claxton y letreros de DeFazio"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Park and Recreation Commission - Hybrid",
@@ -56,19 +90,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "ee2d2ebd9a1721d179278d047d8ba126a9141b8136d8fd4433e6eff229e593ae",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ee2d2ebd9a1721d179278d047d8ba126a9141b8136d8fd4433e6eff229e593ae",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
@@ -78,28 +108,6 @@
       "doc": {
         "id": "telvue-1072550",
         "sha256": "4c878334c27a115d4868f92f821240c59aae176cff1e3c78747b30c60d57b8ae"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "d39c5029fbd3d1c0531f09f174b94a9f6f5dbe6ba869d8c46e73674dcf286788",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Needham School Committee Hybrid Meeting",
-        "date": "2026-11-17",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "sharpschool-202612091543-b5b69a0a",
-        "sha256": "b5b69a0ae2be3b7067dbc9a518ebab631daa5da5d1db771c93888dd74e4a8940"
       }
     }
   ]
