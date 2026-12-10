@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01HgWAhco61Kvk3FMZALyFqP",
-  "sent_at": "2026-12-10T04:34:43+00:00",
+  "id": "msgbatch_01NWvrsaM25YHTpomrVk4UuX",
+  "sent_at": "2026-12-10T04:36:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,25 +11,29 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "recording",
-      "version": 7,
       "older": false,
+      "source_hash": "c831cb14362c3d17d08ac5cec1af704357632ff392cdda2e2372272929483270",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c c831cb14362c3d17d08ac5cec1af704357632ff392cdda2e2372272929483270",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
         "title": "Council Public Health and Community Safety Committee Meeting",
         "date": "2026-12-08",
-        "body": "Council Public Health and Community Safety Committee",
-        "agendas": [
-          {
-            "sha256": "d821c4417d9198122a9ac1b9ad178903b52f2657e5b4c80c781be9150549b9da"
-          }
-        ]
+        "body": "Council Public Health and Community Safety Committee"
       },
       "doc": {
         "id": "castus-6b19e44de67e1d0002fe6e5f",
-        "sha256": "b46abd411bc76067815b3725e388f6372dd10fa49d623a90b7154a5af56f72eb",
-        "file": "castus-6b19e44de67e1d0002fe6e5f.txt",
-        "source_url": "https://cloud.castus.tv/vod/#/medford/video/6b19e44de67e1d0002fe6e5f"
+        "sha256": "b46abd411bc76067815b3725e388f6372dd10fa49d623a90b7154a5af56f72eb"
       }
     }
   ]
