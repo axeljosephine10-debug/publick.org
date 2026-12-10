@@ -1,47 +1,47 @@
 {
   "town": "beverly",
   "folder": "beverly-ma",
-  "run": "20261209T121324.181756Z-14593946",
-  "started_at": "2026-12-09T12:13:24+00:00",
-  "finished_at": "2026-12-09T12:15:41+00:00",
-  "engine": "v1.126.0",
+  "run": "20261210T031506.353095Z-852ed33f",
+  "started_at": "2026-12-10T03:15:06+00:00",
+  "finished_at": "2026-12-10T03:17:51+00:00",
+  "engine": "v1.130.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 82.0
+      "seconds": 82.7
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 14.9
+      "seconds": 18.6
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 39.5
+      "seconds": 52.5
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 5.1
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 1.0
     }
   ],
   "update": {
     "town": "beverly",
     "sources": "all",
-    "started_at": "2026-12-09T12:13:24+00:00",
+    "started_at": "2026-12-10T03:15:06+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 36.9,
+        "seconds": 49.1,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.5,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 19.1,
+        "seconds": 28.3,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.6,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 1 days ago; checked every 7 days"
+        "skipped": "checked 2 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -220,22 +220,23 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 8 days ago; checked every 30 days"
+        "skipped": "checked 9 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 22.5,
-        "cadence": "monthly"
+        "seconds": 0,
+        "cadence": "monthly",
+        "skipped": "checked 0 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -309,7 +310,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:13:24-05:00",
+      "updated_at": "2026-12-09T22:15:07-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -398,18 +399,18 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 137.5,
-  "last_good_at": "2026-12-09T12:28:01+00:00",
-  "full_fetch_at": "2026-12-09T12:15:41+00:00",
-  "data_bytes": 4928423,
-  "data_bytes_added": 479,
+  "seconds": 165.0,
+  "last_good_at": "2026-12-10T03:17:51+00:00",
+  "full_fetch_at": "2026-12-10T03:17:51+00:00",
+  "data_bytes": 4940751,
+  "data_bytes_added": -2375,
   "activity": {
     "boards": 57,
     "meetings_by_date": {
-      "2026-12-09": 2,
       "2026-12-10": 5,
+      "2026-12-14": 1,
       "2026-12-15": 1,
-      "2026-12-16": 2,
+      "2026-12-16": 3,
       "2026-12-17": 1,
       "2026-12-21": 3
     }
@@ -469,13 +470,13 @@
     "closest": []
   },
   "documents": {
-    "since": "2026-09-10",
-    "until": "2026-12-08",
-    "held": 139,
+    "since": "2026-09-11",
+    "until": "2026-12-09",
+    "held": 137,
     "boards": 49,
     "counts": {
       "no_documents": 5,
-      "no_minutes": 11,
+      "no_minutes": 9,
       "pairs": 1,
       "beside": 0
     },
@@ -535,14 +536,6 @@
         "meetings": 2
       },
       {
-        "board": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District",
-        "meetings": 2
-      },
-      {
-        "board": "Salem and Beverly Water Supply Board",
-        "meetings": 2
-      },
-      {
         "board": "Veterans Advisory Committee",
         "meetings": 2
       }
@@ -574,7 +567,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T04:24:53-05:00",
+    "at": "2026-12-09T18:24:18-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T12:26:46-05:00"
@@ -586,7 +579,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 3,
-      "listed": 420,
+      "listed": 422,
       "baseline": 3,
       "rows": [
         "agendacenter-2943 (2026-10-13): Airport Commission Subcommittee -> Beverly Regional Airport Commission Subcommittee on Mission",
@@ -625,8 +618,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-09T12:28:01+00:00",
-  "published_seconds": 291.0,
-  "published_engine": "v1.126.0"
+  "problems_since": {}
 }

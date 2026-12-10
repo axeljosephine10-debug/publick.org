@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_017mZ5uPctxPtdP8stjJdDzn",
-  "sent_at": "2026-12-09T12:26:59+00:00",
+  "id": "msgbatch_012D2Xrsbteg7tqMURadvwwR",
+  "sent_at": "2026-12-10T03:16:21+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,216 +11,80 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Beverly Regional Airport Commission Meeting",
+        "date": "2026-12-14",
+        "body": "Airport Commission"
+      },
+      "doc": {
+        "id": "3038-202612091600",
+        "sha256": "931440d891f19a3fff90d91aa2ddaa8276ef8fbe024f731708a01a13070fe25f",
+        "file": "3038-202612091600.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12142026-3038"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Clean Energy Advisory Committee",
+        "date": "2026-12-16",
+        "body": "Clean Energy Advisory Committee"
+      },
+      "doc": {
+        "id": "3037-202612091212",
+        "sha256": "f0b55d577a7392886bd59513c56483192097cb4e407715ce9fcabbdde2456671",
+        "file": "3037-202612091212.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3037"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 10,
+        "text_pages": 10,
+        "text_chars": 24874
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-11-17",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "agendacenter-3001",
+        "sha256": "303daca1e3ac61375457243d7432c5e55bf9f5c9b9d0c9b44dca40c060e4e817",
+        "file": "agendacenter-3001.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11172026-3001"
+      }
+    },
+    {
       "custom_id": "tr-0",
       "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "8dd6650a64e74702a6593c4752c239652de1065e921c69dc525b47b3a65942a4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Community Preservation Committee Meeting",
-        "date": "2026-12-17",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "3036-202612071307",
-        "sha256": "e32e5171423f84ba1a2287382a32b07af7f2f535a12401525ea63709d3a25463"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "fdc3178577bc127bf297972eef6cd4f574bbdc74fca13b24e875ce28494a2a24",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Financial Forecast Committee Meeting",
-        "date": "2026-12-10",
-        "body": "Financial Forecasting Committee"
-      },
-      "doc": {
-        "id": "2998-202611061229",
-        "sha256": "2273d4714743ea74f224c072881a0d231666abd685b3f6e4a4231b351e97535e"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "b4719dfe5bae4a7ad309dbddb0fc8185a88c0adfb416029578adaf2c761c0770",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Human Rights Committee Meeting Agenda",
-        "date": "2026-12-10",
-        "body": "Human Rights Committee"
-      },
-      "doc": {
-        "id": "3033-202612040859",
-        "sha256": "99e04448398d1678c31594c7518dd0f09448ed7b3c41602cdb403e680252c182"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1e05f8f82771b3f9bac70c044786ccd90711835fe0850d3203bad162490715b6",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Northeast Massachusetts Mosquito Control Meeting",
-        "date": "2026-12-10",
-        "body": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District"
-      },
-      "doc": {
-        "id": "3034-202612070900",
-        "sha256": "5f75cea962c2e83453b697e5b1c967b0b32bf18cc592ebc35f8591c2a138aabc"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "dae39182e51b1cca581d8ae524a4e80f2efff04b3d9a49e1096736039a45650d",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Beverly Airport Subcommission on Governance and Internal Policy Meeting",
-        "date": "2026-12-09",
-        "body": "Airport Commission Subcommittee"
-      },
-      "doc": {
-        "id": "3028-202612031139",
-        "sha256": "a169da03ce0b6f02ea68e273bba994422423b3ac2e053d147458b04625d0c2c3"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "bc27d849c32b24d9a90526a03e9900983a70e24884a698946131953e0f13fb93",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Beverly Golf and Tennis Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Beverly Golf & Tennis Club Commission"
-      },
-      "doc": {
-        "id": "3027-202612021512",
-        "sha256": "cd9cce3164ce8280cd0ebc05c9c85b386146a4c5c8c659f8cf9a72044d58d625"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "e04dc36b1a9a05bdfa162954809842afab1c26b9f275ff70d118c2879736eb34",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e04dc36b1a9a05bdfa162954809842afab1c26b9f275ff70d118c2879736eb34",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se neg\u00f3 la solicitud de $20,000 para trabajos de DEIB por 6-2, y se aprob\u00f3 un factor de cambio de impuestos residenciales de 90.2829.",
-        "summary": null,
-        "decisions": [
-          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 92 Boyles Ave hasta el 4 de enero a las 7:30 p. m., 8-0.",
-          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 76 Colon Street hasta el 4 de enero a las 7:45 p. m., 8-0.",
-          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 2 Balch Street hasta el 4 de enero a las 8:00 p. m., 8-0.",
-          "Se pospuso la audiencia p\u00fablica sobre la petici\u00f3n de fibra de GoNetspeed en 9 Virginia Ave hasta el 4 de enero a las 8:15 p. m., 8-0.",
-          "Se aprob\u00f3 una orden de donaciones del Consejo de Personas Mayores, 8-0.",
-          "Se neg\u00f3 la solicitud de reunir y asignar $20,000 para DEIB y otras iniciativas, 6-2.",
-          "Se aprob\u00f3 el factor de cambio residencial de 90.2829 para el a\u00f1o fiscal 2027, 8-0.",
-          "Una moci\u00f3n para reconsiderar la votaci\u00f3n sobre el factor de cambio residencial no prosper\u00f3, 0-8.",
-          "Se vot\u00f3 no adoptar una exenci\u00f3n de espacio abierto para el a\u00f1o fiscal 2027, 8-0.",
-          "Una moci\u00f3n para reconsiderar la votaci\u00f3n sobre la exenci\u00f3n de espacio abierto no prosper\u00f3, 0-8.",
-          "Se aprob\u00f3 el nombramiento de Wayne Miller al Comit\u00e9 Asesor de Energ\u00eda Limpia, 8-0.",
-          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 7:30 p. m. sobre la petici\u00f3n de Rantoul Street, 8-0.",
-          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 7:40 p. m. sobre la petici\u00f3n de Elliott Street, 8-0.",
-          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 7:50 p. m. sobre cables subterr\u00e1neos en Elliott Street, 8-0.",
-          "Se fij\u00f3 una audiencia p\u00fablica para el 19 de enero de 2027 a las 8:00 p. m. sobre la petici\u00f3n de Lothrop Street, 8-0.",
-          "Una moci\u00f3n para aprobar la licencia de comerciante de art\u00edculos usados de ecoATM en 71 Dodge Street no prosper\u00f3, 0-8.",
-          "Una moci\u00f3n para aprobar la licencia de vendedor ambulante de Alex Miloks en 59 South Street no prosper\u00f3, 0-8.",
-          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de servicio de taxi de 2027 para Megableu Group LLC, 8-0.",
-          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para Beverly Auto Center, 8-0.",
-          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para D-Brothers Auto Services, Inc., 8-0.",
-          "Se aprob\u00f3 la licencia de veh\u00edculos de motor clase 2 de 2027 para J & P Used Auto, 8-0.",
-          "Se aprob\u00f3 la licencia de clase 3 de 2027 para J & P Used Auto, 8-0.",
-          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para BM Best Auto Sales, 8-0.",
-          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 2 de 2027 para Elite Collision Center, 8-0.",
-          "Se aprob\u00f3 la renovaci\u00f3n de la licencia de clase 3 de 2027 para Elite Collision Center, 8-0."
-        ],
-        "discussion": [
-          null,
-          "Recaudaci\u00f3n de impuestos del a\u00f1o fiscal 2027: El evaluador jefe dijo que la parte comercial de la recaudaci\u00f3n subir\u00eda de 11.47% a 20.07% con el cambio. Tambi\u00e9n dijo que el nuevo crecimiento de la propiedad personal probablemente bajar\u00eda de $1 mill\u00f3n en a\u00f1os futuros.",
-          "Audiencias sobre la fibra de GoNetspeed: GoNetspeed no asisti\u00f3 a la reuni\u00f3n, y se program\u00f3 una visita al lugar con el personal de la ciudad para ma\u00f1ana. El concejo pospuso las cuatro audiencias hasta el 4 de enero."
-        ],
-        "short_headline": "Se neg\u00f3 solicitud de $20,000 para DEIB por 6-2",
-        "decision_titles": [
-          "Petici\u00f3n de fibra de GoNetspeed en 92 Boyles Ave",
-          "Petici\u00f3n de fibra de GoNetspeed en 76 Colon Street",
-          "Petici\u00f3n de fibra de GoNetspeed en 2 Balch Street",
-          "Petici\u00f3n de fibra de GoNetspeed en 9 Virginia Ave",
-          "Donaciones del Consejo de Personas Mayores",
-          "$20,000 para DEIB y otras iniciativas, oficina ejecutiva",
-          "Factor de cambio residencial de 90.2829 para el a\u00f1o fiscal 2027",
-          "Reconsiderar la votaci\u00f3n sobre el factor de cambio residencial",
-          "No adoptar una exenci\u00f3n de espacio abierto para el a\u00f1o fiscal 2027",
-          "Reconsiderar la votaci\u00f3n sobre la exenci\u00f3n de espacio abierto",
-          "Nombramiento de Wayne Miller al Comit\u00e9 Asesor de Energ\u00eda Limpia",
-          "Audiencia p\u00fablica sobre instalaciones subterr\u00e1neas, Rantoul Street",
-          "Audiencia p\u00fablica sobre instalaciones subterr\u00e1neas, Elliott Street",
-          "Audiencia p\u00fablica sobre cables subterr\u00e1neos, Elliott Street",
-          "Audiencia p\u00fablica sobre postes e instalaciones subterr\u00e1neas, Lothrop Street",
-          "Licencia de comerciante de art\u00edculos usados de ecoATM, 71 Dodge Street",
-          "Licencia de vendedor ambulante de Alex Miloks, 59 South Street",
-          "Renovaci\u00f3n de licencia de servicio de taxi de Megableu Group LLC, 7 Monroe Street",
-          "Renovaci\u00f3n de licencia de Beverly Auto Center, 129 Brimbal Ave",
-          "Renovaci\u00f3n de licencia de D-Brothers Auto Services, 83 Bridge Street",
-          "Licencia clase 2 de J & P, 25 Creek Street",
-          "Licencia clase 3 de J & P, 25 Creek Street",
-          "Renovaci\u00f3n de licencia de BM Best Auto Sales, 42 Park Street",
-          "Renovaci\u00f3n de licencia de Elite Collision Center, 97 Park Street",
-          "Licencia clase 3 de Elite Collision Center, 97 Park Street"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Regular City Council Meeting",
