@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01EYtHXkEbSCefKVt2E3gLtD",
-  "sent_at": "2026-12-11T09:28:07+00:00",
+  "id": "msgbatch_01EkseF8meNhPeeeh9ZYEEkH",
+  "sent_at": "2026-12-11T09:36:59+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,29 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b6b09efffc708a35affa827dd226b8c62697e5fa2898b0a9a048be9561857ab5",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 b6b09efffc708a35affa827dd226b8c62697e5fa2898b0a9a048be9561857ab5",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Audiencia p\u00fablica sobre la variaci\u00f3n #26-6742 para 4 Prospect Court, solicitada por Paul Kilker, para retrocesos y tama\u00f1o de lote.",
+        "summary": "Paul Kilker pide variaciones para lotes propuestos en 4 Prospect Court. Las solicitudes cubren los retrocesos frontales, laterales y traseros, el ancho del lote y el \u00e1rea del lote.",
+        "items": [
+          "Sesi\u00f3n para comentarios del p\u00fablico",
+          "Audiencia p\u00fablica sobre la variaci\u00f3n #26-6742 para 4 Prospect Court, solicitante Paul Kilker",
+          "Punto de la reuni\u00f3n regular sobre la variaci\u00f3n #26-6742 para 4 Prospect Court, solicitante Paul Kilker"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Zoning Board of Appeals Regular Meeting",
@@ -34,19 +48,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "8072f100a7f911ac05cb49f7bbf3889b812b36f2211b66b8e94eab565d2a3dd3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 8072f100a7f911ac05cb49f7bbf3889b812b36f2211b66b8e94eab565d2a3dd3",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Economic Development Commission Regular Meeting",
@@ -60,37 +70,34 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "e5dc128b9baeaf390e4eadc4317abbf25712ab92b5d073d788daca6b17a9c07c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Ice Rink Working Group Special Meeting",
-        "date": "2026-12-03",
-        "body": "Ice Rink Working Group"
-      },
-      "doc": {
-        "id": "civicclerk-14506",
-        "sha256": "363310a422c18c8ce7f10bbfaac77e963da65c1f43d6b12362e3637d887d76b9"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "519ab9f9bd890a10fb99a55ce83ba2e2e78b740b07da90ce2ef964c255d0ee2a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 519ab9f9bd890a10fb99a55ce83ba2e2e78b740b07da90ce2ef964c255d0ee2a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se eligi\u00f3 a Bruna, integrante de la comisi\u00f3n, para presidirla; se aprobaron las actas del 5 de noviembre con dos correcciones.",
+        "summary": null,
+        "decisions": [
+          "Se aprobaron las actas del 5 de noviembre de 2026 con dos correcciones; todos votaron a favor.",
+          "Se eligi\u00f3 a Bruna, integrante de la comisi\u00f3n, para la presidencia; votaron s\u00ed todos los integrantes activos.",
+          "Se aprob\u00f3 la candidatura de Bravo, integrante de la comisi\u00f3n, para la vicepresidencia; todos votaron a favor."
+        ],
+        "short_headline": "Se eligi\u00f3 a Bruna para presidir la comisi\u00f3n",
+        "decision_titles": [
+          "Actas de la reuni\u00f3n del 5 de noviembre de 2026",
+          "Elecci\u00f3n de Bruna, integrante de la comisi\u00f3n, para la presidencia",
+          "Candidatura de Bravo, integrante de la comisi\u00f3n, para la vicepresidencia"
+        ]
       },
       "meeting": {
         "title": "Technology Commission Regular Meeting",
@@ -100,50 +107,6 @@
       "doc": {
         "id": "civicclerk-14501",
         "sha256": "cd7f5dba2b6b1b2df6cb6c7b7aa567ccc73133b172fa15bb2cb84c79a592ec8a"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "3581fdd20a668dc511d1dad7d9012ad16477ab7d5fd1a494a76eedf18024532c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Curriculum Committee Meeting",
-        "date": "2026-11-18",
-        "body": "Board of Education Curriculum Committee"
-      },
-      "doc": {
-        "id": "560e09b51eaa8a22-ad54f70f",
-        "sha256": "ad54f70fe6622c8ca0c140d085937894a3f2c6e61d4bb4e2d058e8b949a162bf"
-      }
-    },
-    {
-      "custom_id": "tr-5",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "e4fadecf3729c76867fca7f5aebc5f641d4fff9cd7fbd11ae809b463ecc9d5a3",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Education Curriculum Committee Meeting",
-        "date": "2026-10-28",
-        "body": "Board of Education Curriculum Committee"
-      },
-      "doc": {
-        "id": "ddcda93eb735f907-98d5e640",
-        "sha256": "98d5e6408fa06b42e237bdab2ddc855ff3252b3050b2a98774d918e0828ecada"
       }
     }
   ]

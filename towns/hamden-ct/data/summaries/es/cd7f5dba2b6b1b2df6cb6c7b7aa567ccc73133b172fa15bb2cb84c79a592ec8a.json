@@ -32,10 +32,20 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "summary: \"Administrador(a) de TI\" is left in a form that still gives a gender (administrador), and the title is only partly neutral. Per the rules, write the office without a gendered word, e.g. \"administración de TI\". Also, \"Se propuso... por votación unánime\" is fine, but the title rendering should be fixed.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-11T04:27:49-05:00"
+  "generated_at": "2026-12-11T04:36:46-05:00",
+  "reviewed": [
+    "0bc939ac74592d21",
+    "645015a51265e816",
+    "83c2406e77e9c32d",
+    "960c0891e282b591",
+    "975569dcd01ee32b",
+    "a7c9aa3e51e5e992",
+    "b2eaef938561ce0b",
+    "d985d951ea0a0dd2"
+  ]
 }
