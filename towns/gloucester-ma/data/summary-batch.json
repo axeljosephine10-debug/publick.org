@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015yCrVvkRdm3Jvq4rEwpJXH",
-  "sent_at": "2026-12-11T00:02:19+00:00",
+  "id": "msgbatch_01A8iiCnLD9cQScnFssWx2NF",
+  "sent_at": "2026-12-11T00:07:31+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,55 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "source_hash": "884dfc28783139179351dba9ef2a4aa4544e4bdafac04d2caf3e604eb864668d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "SFL Board of Trustees",
-        "date": "2026-12-15",
-        "body": "SFL Board of Trustees"
-      },
-      "doc": {
-        "id": "20368",
-        "sha256": "5b6da3fe7350c263a6f7f4055a2a50e995e468c0ac1c650ef51c16e63191366d",
-        "file": "20368.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20368"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-12-16",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "20369",
-        "sha256": "f97af80378b8d58541b4a3145a28a84e2aa0270ebb24b04a74a7d150d694d2c2",
-        "file": "20369.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20369"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 884dfc28783139179351dba9ef2a4aa4544e4bdafac04d2caf3e604eb864668d",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Board of Commissioners of Trust Funds Meeting",
@@ -68,113 +33,64 @@
       },
       "doc": {
         "id": "20366",
-        "sha256": "84edc737a6b4d54397aec64b30d9876067ac680661a7de76030548eef8f48cda",
-        "file": "20366.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20366"
+        "sha256": "84edc737a6b4d54397aec64b30d9876067ac680661a7de76030548eef8f48cda"
       }
     },
     {
-      "custom_id": "doc-3",
-      "kind": "recording",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
+      "source_hash": "78a25a3e497c386b4db658c6421d22854fa02ee28658fe923d6753d54925815f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 78a25a3e497c386b4db658c6421d22854fa02ee28658fe923d6753d54925815f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
       "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-08",
-        "body": "City Council",
-        "agendas": [
-          {
-            "sha256": "cdb2fde8617b5a574caabfbc9848c8ceba327472a4f5f94c7cc276506a59b3c4"
-          },
-          {
-            "sha256": "8264f134a24136a64d51d5d06e0720992f228ded895171de8e0aa9a8463fc464"
-          }
-        ]
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-16",
+        "body": "Conservation Commission"
       },
       "doc": {
-        "id": "youtube-9jEejP4KjIo",
-        "sha256": "10e8a9ac0bdfa59e3f8e7f60e0c4a10f2451f30f7c07fa169772d1ff557ff7a3",
-        "file": "youtube-9jEejP4KjIo.txt",
-        "source_url": "https://www.youtube.com/watch?v=9jEejP4KjIo"
+        "id": "20369",
+        "sha256": "f97af80378b8d58541b4a3145a28a84e2aa0270ebb24b04a74a7d150d694d2c2"
       }
     },
     {
-      "custom_id": "doc-4",
-      "kind": "minutes",
-      "version": 7,
-      "older": true,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 8153
-      },
-      "meeting": {
-        "title": "Board of Commissioners of Trust Funds",
-        "date": "2026-10-06",
-        "body": "Board of Commissioners of Trust Funds"
-      },
-      "doc": {
-        "id": "20367",
-        "sha256": "3ce5ab4f71dd601f546cf66334bac9cc29fa1d5c1fa155bc0fdd9d30d9ce6110",
-        "file": "20367.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20367"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 7,
-      "older": true,
-      "sent": {
-        "pages": 6,
-        "text_pages": 6,
-        "text_chars": 14364
-      },
-      "meeting": {
-        "title": "Community Preservation Committee",
-        "date": "2026-09-21",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "20364",
-        "sha256": "92592c0061b15c67ebbbdc105ff3aeae170d21dc90f150a090abfb91c6c67e8e",
-        "file": "20364.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20364"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 7,
-      "older": true,
-      "sent": {
-        "pages": 7,
-        "text_pages": 7,
-        "text_chars": 16104
-      },
-      "meeting": {
-        "title": "Community Preservation Committee",
-        "date": "2026-08-17",
-        "body": "Community Preservation Committee"
-      },
-      "doc": {
-        "id": "20361",
-        "sha256": "3b90d0657879ab83f9a419dee7e70feffa9600c11e9ad00a01a24329f987a8b5",
-        "file": "20361.pdf",
-        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20361"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-2",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d12d150bfff3922faa0025ef02f5d59987491291d44de655191f1e56a8de40c1",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d12d150bfff3922faa0025ef02f5d59987491291d44de655191f1e56a8de40c1",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": "Peter Lawrence visitar\u00e1 para hablar sobre el Trees Project, y figura una actualizaci\u00f3n de la base de datos en l\u00ednea de DAM. La agenda tambi\u00e9n incluye aceptar $500 en la ceremonia de premios de DAR (5 de diciembre), Sawyer Free Library.",
+        "items": [
+          "Visita de Peter Lawrence sobre el Trees Project",
+          "Presentaci\u00f3n sobre un columbario independiente por Matt y Melissa",
+          "Actualizaci\u00f3n sobre el letrero de la puerta principal del First Parish Burial Ground",
+          "Informes sobre la condici\u00f3n de los cementerios (res\u00famenes escritos de seguridad)",
+          "Aceptaci\u00f3n de $500 en la ceremonia de premios de DAR (5 de diciembre), Sawyer Free Library",
+          "Actualizaci\u00f3n del proyecto de base de datos en l\u00ednea de DAM",
+          "Nuevos asuntos"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "City-Owned Cemeteries Advisory Committee",
@@ -187,16 +103,89 @@
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "62f81f4aef461c0ac0e6e8eda6a15a6908fe87580d0339d10ce916df131d2369",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 62f81f4aef461c0ac0e6e8eda6a15a6908fe87580d0339d10ce916df131d2369",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "SFL Board of Trustees",
+        "date": "2026-12-15",
+        "body": "SFL Board of Trustees"
+      },
+      "doc": {
+        "id": "20368",
+        "sha256": "5b6da3fe7350c263a6f7f4055a2a50e995e468c0ac1c650ef51c16e63191366d"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "recording",
+      "older": false,
+      "source_hash": "b60f9ae2d5e037cf532d6d60f367427a799435b55c0048b08c8c1cf501df626f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c b60f9ae2d5e037cf532d6d60f367427a799435b55c0048b08c8c1cf501df626f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-08",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "youtube-9jEejP4KjIo",
+        "sha256": "10e8a9ac0bdfa59e3f8e7f60e0c4a10f2451f30f7c07fa169772d1ff557ff7a3"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d32f079e0d83903264554041a4f7e05c52d42b135195f6ef9ed51e5816b0a0f3",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c d32f079e0d83903264554041a4f7e05c52d42b135195f6ef9ed51e5816b0a0f3",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": null,
+        "summary": null,
+        "decisions": [
+          null,
+          null,
+          "Se recomend\u00f3 modificar la ordenanza de selecci\u00f3n de jefes de polic\u00eda, Cap\u00edtulo 17, Secci\u00f3n 17-18, 3-0.",
+          "Se recomend\u00f3 modificar la ordenanza de selecci\u00f3n de jefes de bomberos, Cap\u00edtulo 8, Secci\u00f3n 8-18, 3-0."
+        ],
+        "short_headline": "Reglas para contratar jefes de polic\u00eda y bomberos",
+        "decision_titles": [
+          null,
+          "Puesto de aplicaci\u00f3n de la ley en el comit\u00e9 de selecci\u00f3n de jefes de polic\u00eda",
+          "Reglas de selecci\u00f3n de jefes de polic\u00eda, C\u00f3digo Cap\u00edtulo 17, Sec. 17-18",
+          "Reglas de selecci\u00f3n de jefes de bomberos, C\u00f3digo Cap\u00edtulo 8, Sec. 8-18"
+        ]
       },
       "meeting": {
         "title": "Ordinances & Administration Meeting",
@@ -209,16 +198,59 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "95ea00059ca36ba39560850dfb8a335afa83ba4a7ec22477ae3e9622eccf82c2",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 95ea00059ca36ba39560850dfb8a335afa83ba4a7ec22477ae3e9622eccf82c2",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Se aprob\u00f3 una restricci\u00f3n de conservaci\u00f3n de $759,000 para Magnolia Reserve y una subvenci\u00f3n de reparaci\u00f3n de $383,182.50 para Cressy Beach; se fij\u00f3 una audiencia sobre el cambio de zonificaci\u00f3n para centros de datos.",
+        "summary": "Los concejales aprobaron una subvenci\u00f3n estatal de $425,000 para la Reserva Magnolia, una auditor\u00eda de seguridad vial para Route 127 y un calendario de amortizaci\u00f3n del d\u00e9ficit de nieve y hielo. Las audiencias sobre una v\u00eda p\u00fablica en Deacon Farm Lane y sobre una ordenanza de carritos de compras se continuaron. Los cambios en las reglas preliminares de elecciones se enviaron al Departamento Legal.",
+        "decisions": [
+          "Se envi\u00f3 una propuesta de cambio de zonificaci\u00f3n que agrega centros de datos a los usos prohibidos al comit\u00e9 y a la Junta de Planificaci\u00f3n, 9-0, con una audiencia p\u00fablica fijada para el 26 de enero de 2027.",
+          "Se envi\u00f3 el cambio en el umbral preliminar de elecciones al Departamento Legal, 9-0.",
+          "Se acept\u00f3 una donaci\u00f3n de $100 de Massachusetts Elks Association para la Unidad de Impacto Comunitario, 9-0.",
+          "Se aprob\u00f3 pagar una factura de $210 del a\u00f1o anterior al Registro de Escrituras, 9-0.",
+          "Se aprob\u00f3 pagar una factura de $27,530 a Weston & Sampson por la revisi\u00f3n por pares de la solicitud de Eastern Waste Site, 9-0.",
+          "Se acept\u00f3 una subvenci\u00f3n de FEMA de $383,182.50 para m\u00e1s reparaciones del revestimiento costero de Cressy Beach, 9-0.",
+          "Se acept\u00f3 una subvenci\u00f3n de $11,000 de Clean Vessel Act de la capitan\u00eda de puerto, 9-0.",
+          "Se aprob\u00f3 aceptar una subvenci\u00f3n estatal LAND de $425,000 para el proyecto de conservaci\u00f3n de la Reserva Magnolia, 8-0, con uno presente.",
+          "Se aprob\u00f3 aceptar la restricci\u00f3n de conservaci\u00f3n de $759,000 sobre la propiedad de la Reserva Magnolia, 8-0, con uno presente.",
+          "Se aprob\u00f3 el calendario de amortizaci\u00f3n del d\u00e9ficit de nieve y hielo del a\u00f1o fiscal 2026 para los a\u00f1os fiscales 2027 a 2029, 9-0.",
+          "Se aprob\u00f3 que la oficina de la alcald\u00eda realizara una auditor\u00eda de seguridad vial de Route 127, 9-0.",
+          "Se permiti\u00f3 que National Grid instalara un poste de servicios p\u00fablicos en Madison Avenue con seis condiciones, 9-0.",
+          "Se aprob\u00f3 aceptar la restricci\u00f3n de conservaci\u00f3n de $759,000 sobre la propiedad de la Reserva Magnolia en una segunda moci\u00f3n, 8-0, con uno presente.",
+          "Se continu\u00f3 la audiencia sobre la v\u00eda p\u00fablica Deacon Farm Lane hasta el 8 de diciembre de 2026.",
+          "Se continu\u00f3 la audiencia sobre la ordenanza de reglamentos de carritos de compras hasta el 12 de enero de 2027."
+        ],
+        "short_headline": "Aprob\u00f3 $759,000 para conservar Magnolia Reserve",
+        "decision_titles": [
+          "Cambio de zonificaci\u00f3n que agrega centros de datos a usos prohibidos",
+          "Cambio en el umbral preliminar de elecciones (CC#2026-024)",
+          "Donaci\u00f3n de $100 de Massachusetts Elks Association",
+          "Factura de $210 del a\u00f1o anterior para el Registro de Escrituras",
+          "Factura de $27,530 para revisi\u00f3n por pares de la solicitud de Eastern Waste Site",
+          "Subvenci\u00f3n de FEMA de $383,182.50 para reparaciones en Cressy Beach",
+          "Subvenci\u00f3n de $11,000 de Clean Vessel Act para aguas residuales de embarcaciones",
+          "Subvenci\u00f3n LAND de $425,000 para conservaci\u00f3n de Magnolia Reserve",
+          "Restricci\u00f3n de conservaci\u00f3n de $759,000 para Magnolia Reserve",
+          "Calendario de amortizaci\u00f3n del d\u00e9ficit de nieve y hielo del a\u00f1o fiscal 2026",
+          "Auditor\u00eda de seguridad vial de Route 127",
+          "Poste de servicios p\u00fablicos de National Grid en Madison Avenue",
+          "Restricci\u00f3n de conservaci\u00f3n de $759,000 para Magnolia Reserve",
+          null,
+          "Ordenanza sobre reglamentos de carritos de compras (PH2026-034)"
+        ]
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -228,6 +260,84 @@
       "doc": {
         "id": "20356",
         "sha256": "157a422535c3a9b43f2bfc8253cab86a880f24dcec29bbaf6c0a471c1db2cd5a"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "7b1e93d80682008afdbb1d8fe6e5978ce79767b49386615f02602c224c1f43fb",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 7b1e93d80682008afdbb1d8fe6e5978ce79767b49386615f02602c224c1f43fb",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Commissioners of Trust Funds",
+        "date": "2026-10-06",
+        "body": "Board of Commissioners of Trust Funds"
+      },
+      "doc": {
+        "id": "20367",
+        "sha256": "3ce5ab4f71dd601f546cf66334bac9cc29fa1d5c1fa155bc0fdd9d30d9ce6110"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "86ac8c9df5ed5a8db1feea4f80bfef91a9d9c59da2af42d6be41c35ee3e7ac21",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 86ac8c9df5ed5a8db1feea4f80bfef91a9d9c59da2af42d6be41c35ee3e7ac21",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-09-21",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "20364",
+        "sha256": "92592c0061b15c67ebbbdc105ff3aeae170d21dc90f150a090abfb91c6c67e8e"
+      }
+    },
+    {
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "e58c1293a660c4e9c8ae995f5cb6b17bb42c486480c6d94cd26a97b832c9fc36",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c e58c1293a660c4e9c8ae995f5cb6b17bb42c486480c6d94cd26a97b832c9fc36",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-08-17",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "20361",
+        "sha256": "3b90d0657879ab83f9a419dee7e70feffa9600c11e9ad00a01a24329f987a8b5"
       }
     }
   ]
