@@ -1,47 +1,47 @@
 {
   "town": "somerville",
   "folder": "somerville-ma",
-  "run": "20261210T031039.782132Z-060f582b",
-  "started_at": "2026-12-10T03:10:39+00:00",
-  "finished_at": "2026-12-10T03:12:37+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T091402.169091Z-19e41832",
+  "started_at": "2026-12-11T09:14:02+00:00",
+  "finished_at": "2026-12-11T09:17:14+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 34.2
+      "seconds": 69.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.6
+      "seconds": 8.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 60.7
+      "seconds": 44.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 6.1
+      "seconds": 4.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.9
+      "seconds": 61.2
     }
   ],
   "update": {
     "town": "somerville",
     "sources": "all",
-    "started_at": "2026-12-10T03:10:40+00:00",
+    "started_at": "2026-12-11T09:14:02+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": false,
         "required": false,
         "error": "refused by a bot manager or network block (HTTP 403): https://webapi.legistar.com/v1/somervillema/events; exited with status 1",
-        "seconds": 1.8,
+        "seconds": 4.2,
         "network_block": [
           "https://webapi.legistar.com/v1/somervillema/events"
         ],
@@ -151,7 +151,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.8,
+        "seconds": 17.4,
         "cadence": "continuous"
       },
       {
@@ -199,7 +199,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.1,
+        "seconds": 9.3,
         "cadence": "continuous"
       },
       {
@@ -207,7 +207,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -217,7 +217,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 7 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
@@ -226,7 +226,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -235,7 +235,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "skipped": "checked 14 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -244,23 +244,22 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 12 days ago; checked every 30 days"
+        "skipped": "checked 14 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 24.7,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -268,7 +267,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -286,7 +285,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -294,7 +293,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -312,7 +311,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 6.3,
+        "seconds": 7.3,
         "cadence": "continuous"
       },
       {
@@ -320,7 +319,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 3.9,
+        "seconds": 3.1,
         "cadence": "continuous"
       }
     ]
@@ -333,7 +332,7 @@
       "updated_at": "2026-12-06T04:17:28-05:00",
       "max_days": 2,
       "stale": true,
-      "behind": "Legistar (webapi.legistar.com) has refused automated readers since December 8, 2026, so what it posts for the City Council, Finance Committee, Land Use Committee, Legislative Matters Committee and 7 more boards isn't updated here",
+      "behind": "Legistar (webapi.legistar.com, hosted by Granicus) has blocked automated readers, including Publick, which last read it on December 6, 2026, so what it has posted for the City Council, Finance Committee, Land Use Committee, Legislative Matters Committee and 7 more boards since then may be missing here",
       "network_block": {
         "checked": {
           "webapi.legistar.com": "2026-12-09T12:07:41+00:00"
@@ -367,21 +366,21 @@
     {
       "label": "School Committee and City Council documents (city events calendar)",
       "file": "meetings/meetingdocs_status.json",
-      "updated_at": "2026-12-09T22:10:42-05:00",
+      "updated_at": "2026-12-11T04:14:07-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests (open data portal)",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T07:11:41.163000+00:00",
+      "updated_at": "2026-12-11T07:11:56.766000+00:00",
       "max_days": 3,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T22:11:10-05:00",
+      "updated_at": "2026-12-11T04:15:09-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -436,13 +435,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-12-04T04:11:08-05:00",
+      "updated_at": "2026-12-11T04:14:35-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
-      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
+      "latest": "2025 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
+      "next": "2026 building permits usually by June 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
       "behind": null
     },
     {
@@ -470,17 +469,17 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 117.7,
+  "seconds": 192.0,
   "last_good_at": "2026-12-08T20:56:10+00:00",
-  "full_fetch_at": "2026-12-10T03:12:37+00:00",
-  "data_bytes": 43380910,
-  "data_bytes_added": 40904383,
+  "full_fetch_at": "2026-12-11T09:17:14+00:00",
+  "data_bytes": 43546220,
+  "data_bytes_added": 41068896,
   "activity": {
     "boards": 16,
     "meetings_by_date": {
-      "2026-12-10": 1,
+      "2026-12-15": 1,
       "2026-12-16": 1,
-      "2026-12-17": 1,
+      "2026-12-17": 2,
       "2026-12-21": 1
     }
   },
@@ -496,9 +495,9 @@
     "vote_counts_left_out": 183
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
-    "held": 1,
+    "since": "2026-12-04",
+    "until": "2026-12-10",
+    "held": 3,
     "next_day": 0,
     "steps": {
       "summarized": 0,
@@ -507,7 +506,7 @@
       "waiting": 0,
       "failed": 0,
       "unmatched": 1,
-      "not_found": 0,
+      "not_found": 2,
       "no_source": 0,
       "no_recordings": 0
     },
@@ -517,38 +516,48 @@
         "board": "School Committee",
         "step": "unmatched",
         "detail": "youtube-65Bd-cY_1wI, youtube-r4XftoL2eL4"
+      },
+      {
+        "date": "2026-12-09",
+        "board": "School Committee",
+        "step": "not_found"
+      },
+      {
+        "date": "2026-12-10",
+        "board": "City Council",
+        "step": "not_found"
       }
     ]
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
-      "held": 18,
-      "found": 3
+      "held": 19,
+      "found": 2
     },
     "governing": {
       "held": 2,
-      "found": 2
+      "found": 1
     },
     "main": {
-      "held": 5,
-      "found": 3
+      "held": 6,
+      "found": 2
     }
   },
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-10",
+    "since": "2026-09-12",
     "boards": 16,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 61,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 63,
     "boards": 16,
     "counts": {
       "no_documents": 0,
@@ -577,10 +586,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 39,
-    "with_agenda": 39,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 42,
+    "with_agenda": 42,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -592,7 +601,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:24:19-05:00",
+    "at": "2026-12-11T03:37:42-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-11-25T12:23:57-05:00"
