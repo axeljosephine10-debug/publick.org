@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01R5ZbNq1Wti2jqMeCNU7in8",
-  "sent_at": "2026-12-11T09:38:59+00:00",
+  "id": "msgbatch_01Dve8Hcx6aqrXkAyYRgQiFx",
+  "sent_at": "2026-12-11T09:45:49+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -14,60 +14,13 @@
       "custom_id": "tr-0",
       "type": "review",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "88a944ddecca11870a028302f7aaf84d1cae99342b275318ef8a1e469cfbe9b5",
+      "source_hash": "60e900bc2c5c55bc172f220688d2c97105452d5cbf123a6b23fe7c9903c77fa4",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee",
-        "date": "2026-12-14",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "1px5BrAZzEhZLvRfhpmGIMsNOvob4QybW",
-        "sha256": "d6f1b9be3243983d452d5335dde57001b4e6953860dd84e190915c0b2525e634"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "60e900bc2c5c55bc172f220688d2c97105452d5cbf123a6b23fe7c9903c77fa4",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 ef7932921dbd7e00 60e900bc2c5c55bc172f220688d2c97105452d5cbf123a6b23fe7c9903c77fa4",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Aprob\u00f3 usar fondos para mejoras de capital para evaluar la propiedad \u201cA\u201d, 5-1; tambi\u00e9n aprob\u00f3 siete pol\u00edticas sobre las reglas de las reuniones.",
-        "summary": "El Comit\u00e9 Escolar aprob\u00f3 dos excursiones y la inscripci\u00f3n en un programa de seguridad de la Maine Municipal Association. El personal present\u00f3 un informe sobre Next Step, Educaci\u00f3n de Adultos y otros programas escolares. Tambi\u00e9n se present\u00f3 un plan de mejoras de capital, y el comit\u00e9 se reuni\u00f3 en sesi\u00f3n ejecutiva sobre bienes ra\u00edces.",
-        "decisions": [
-          "Aprob\u00f3 la excursi\u00f3n al Boston Museum of Science en Boston, MA, 6-0.",
-          "Aprob\u00f3 la excursi\u00f3n al Camden Conference en Camden/Rockland, ME, para un programa de AVEC, 6-0.",
-          "Aprob\u00f3 la inscripci\u00f3n en el programa Safety Incentive de la Maine Municipal Association para Risk Management Services, 6-0.",
-          "Aprob\u00f3 la primera lectura de la pol\u00edtica BDE, Comit\u00e9s Permanentes del Comit\u00e9 Escolar, con modificaciones, 6-0.",
-          "Aprob\u00f3 la segunda lectura de siete pol\u00edticas sobre procedimientos de las reuniones, 6-0.",
-          "Aprob\u00f3 instruir a la superintendencia para que use fondos para mejoras de capital para evaluar la propiedad \u201cA\u201d, 5-1."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Excursi\u00f3n al Boston Museum of Science",
-          "Excursi\u00f3n al Camden Conference para el programa AVEC",
-          "Inscripci\u00f3n en el programa Safety Incentive de la Maine Municipal Association",
-          "Primera lectura de la pol\u00edtica BDE, Comit\u00e9s Permanentes del Comit\u00e9 Escolar",
-          "Segunda lectura de siete pol\u00edticas sobre procedimientos de las reuniones",
-          "Fondos para mejoras de capital para evaluar la propiedad \u201cA\u201d"
-        ]
       },
       "meeting": {
         "title": "School Committee",
