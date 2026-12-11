@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_014npEjD8ABPvhJRQ9WdB6as",
-  "sent_at": "2026-12-11T09:46:56+00:00",
+  "id": "msgbatch_01X7tXgPSTTczzUezKfvMV68",
+  "sent_at": "2026-12-11T09:51:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,15 +12,48 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3dd05261b32a7fa4575014df2dcec6ac3aa7e784b12d910d7687c2550723fe80",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f1a0d42b68045571 3dd05261b32a7fa4575014df2dcec6ac3aa7e784b12d910d7687c2550723fe80",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Votaciones sobre la inscripci\u00f3n en prek\u00ednder, el calendario escolar 2027-2028, una semana de cierre en junio de 2027 y pol\u00edticas sobre agentes del orden p\u00fablico y el reporte de abuso.",
+        "summary": "Los integrantes reci\u00e9n elegidos prestar\u00e1n juramento, y la junta votar\u00e1 sobre la presidencia y la vicepresidencia para 2026-2027. Otros asuntos incluyen un programa piloto de prek\u00ednder para el personal, tres informes de oto\u00f1o y una sesi\u00f3n ejecutiva sobre la expulsi\u00f3n de un estudiante.",
+        "items": [
+          "Nominaciones para la presidencia de la junta, 2026-2027",
+          "Nombramiento de la presidencia de la junta, 2026-2027",
+          "Nominaciones para la vicepresidencia de la junta, 2026-2027",
+          "Nombramiento de la vicepresidencia de la junta, 2026-2027",
+          "Revisi\u00f3n de asuntos de personal: renuncias, despidos, cambios de puesto y otras contrataciones",
+          "Actualizaci\u00f3n sobre derechos civiles, segundo trimestre",
+          "Informe de oto\u00f1o sobre participaci\u00f3n familiar y comunitaria",
+          "Informe de oto\u00f1o sobre servicios estudiantiles y educaci\u00f3n especial",
+          "Informe de oto\u00f1o sobre finanzas",
+          "Aprobaci\u00f3n de candidaturas de docentes en periodo probatorio",
+          "Actualizaci\u00f3n de la evaluaci\u00f3n",
+          "Reafirmar el compromiso con el proceso de inscripci\u00f3n en prek\u00ednder, segunda lectura",
+          "Programa piloto de inscripci\u00f3n en prek\u00ednder para el personal que vive en Portland, segunda lectura",
+          "Calendario escolar 2027-2028, segunda lectura",
+          "Semana de cierre en todo el distrito, del 28 de junio al 2 de julio de 2027, segunda lectura",
+          "Pol\u00edtica KLGC, relaciones con agentes del orden p\u00fablico",
+          null,
+          "Pol\u00edtica KDB, derecho del p\u00fablico a saber y libertad de acceso, primera lectura",
+          "Convenio con la Fundaci\u00f3n de las Escuelas P\u00fablicas de Portland y el Maker Space",
+          "Memorando de entendimiento con Maine Community Swimming",
+          "Sesi\u00f3n ejecutiva para tratar la expulsi\u00f3n de un estudiante",
+          "Sesi\u00f3n ejecutiva para tratar un asunto de personal"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Board of Public Education Meeting",
@@ -30,50 +63,6 @@
       "doc": {
         "id": "diligent-24727-984d4f04",
         "sha256": "984d4f04c0f1b0bf1c3ee80636141de13c2d8da27a80716ac0c683bdfefb448f"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "aa0f9a1b18d82c142fe1cc491d6fbe1cc5231d1513389f44a511910f5b4a8e40",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Public Education Finance, Personnel and Operations Committee Meeting",
-        "date": "2026-12-14",
-        "body": "Board of Public Education Finance, Personnel and Operations Committee"
-      },
-      "doc": {
-        "id": "diligent-24691-a2c5078d",
-        "sha256": "a2c5078d8fa15a2ed88595aef323c6d034894b399f3247dc1ee137cc4c8a2403"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "4d75184ed5ca9490a26014f6b16e058a53f6fc646e545e2c04efe7a0444b45b9",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Land Bank Commission",
-        "date": "2026-12-09",
-        "body": "Land Bank Commission"
-      },
-      "doc": {
-        "id": "civicclerk-video-9787",
-        "sha256": "468e275af0fccad02f43ea1edf81daf8d832d68cf846587336296ba46dd117f8"
       }
     }
   ]
