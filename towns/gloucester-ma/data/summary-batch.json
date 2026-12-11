@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DyuCiAkTtdkBwbsgTssyeM",
-  "sent_at": "2026-12-10T03:27:52+00:00",
+  "id": "msgbatch_015yCrVvkRdm3Jvq4rEwpJXH",
+  "sent_at": "2026-12-11T00:02:19+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,170 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "SFL Board of Trustees",
+        "date": "2026-12-15",
+        "body": "SFL Board of Trustees"
+      },
+      "doc": {
+        "id": "20368",
+        "sha256": "5b6da3fe7350c263a6f7f4055a2a50e995e468c0ac1c650ef51c16e63191366d",
+        "file": "20368.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20368"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Conservation Commission Meeting",
+        "date": "2026-12-16",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "20369",
+        "sha256": "f97af80378b8d58541b4a3145a28a84e2aa0270ebb24b04a74a7d150d694d2c2",
+        "file": "20369.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20369"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Board of Commissioners of Trust Funds Meeting",
+        "date": "2026-12-17",
+        "body": "Board of Commissioners of Trust Funds"
+      },
+      "doc": {
+        "id": "20366",
+        "sha256": "84edc737a6b4d54397aec64b30d9876067ac680661a7de76030548eef8f48cda",
+        "file": "20366.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20366"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "recording",
+      "version": 7,
+      "older": false,
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-08",
+        "body": "City Council",
+        "agendas": [
+          {
+            "sha256": "cdb2fde8617b5a574caabfbc9848c8ceba327472a4f5f94c7cc276506a59b3c4"
+          },
+          {
+            "sha256": "8264f134a24136a64d51d5d06e0720992f228ded895171de8e0aa9a8463fc464"
+          }
+        ]
+      },
+      "doc": {
+        "id": "youtube-9jEejP4KjIo",
+        "sha256": "10e8a9ac0bdfa59e3f8e7f60e0c4a10f2451f30f7c07fa169772d1ff557ff7a3",
+        "file": "youtube-9jEejP4KjIo.txt",
+        "source_url": "https://www.youtube.com/watch?v=9jEejP4KjIo"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 8153
+      },
+      "meeting": {
+        "title": "Board of Commissioners of Trust Funds",
+        "date": "2026-10-06",
+        "body": "Board of Commissioners of Trust Funds"
+      },
+      "doc": {
+        "id": "20367",
+        "sha256": "3ce5ab4f71dd601f546cf66334bac9cc29fa1d5c1fa155bc0fdd9d30d9ce6110",
+        "file": "20367.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20367"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "sent": {
+        "pages": 6,
+        "text_pages": 6,
+        "text_chars": 14364
+      },
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-09-21",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "20364",
+        "sha256": "92592c0061b15c67ebbbdc105ff3aeae170d21dc90f150a090abfb91c6c67e8e",
+        "file": "20364.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20364"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "minutes",
+      "version": 7,
+      "older": true,
+      "sent": {
+        "pages": 7,
+        "text_pages": 7,
+        "text_chars": 16104
+      },
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-08-17",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "20361",
+        "sha256": "3b90d0657879ab83f9a419dee7e70feffa9600c11e9ad00a01a24329f987a8b5",
+        "file": "20361.pdf",
+        "source_url": "https://www.gloucester-ma.gov/Archive.aspx?ADID=20361"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d12d150bfff3922faa0025ef02f5d59987491291d44de655191f1e56a8de40c1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d12d150bfff3922faa0025ef02f5d59987491291d44de655191f1e56a8de40c1",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City-Owned Cemeteries Advisory Committee",
@@ -38,19 +188,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "d32f079e0d83903264554041a4f7e05c52d42b135195f6ef9ed51e5816b0a0f3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d32f079e0d83903264554041a4f7e05c52d42b135195f6ef9ed51e5816b0a0f3",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Ordinances & Administration Meeting",
@@ -64,19 +210,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "95ea00059ca36ba39560850dfb8a335afa83ba4a7ec22477ae3e9622eccf82c2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 95ea00059ca36ba39560850dfb8a335afa83ba4a7ec22477ae3e9622eccf82c2",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Meeting",
