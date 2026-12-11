@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_012Lc2sMr5veVGNjw7PXfuno",
-  "sent_at": "2026-12-11T09:17:12+00:00",
+  "id": "msgbatch_011bdRyTgpvBqezWXjih6VTA",
+  "sent_at": "2026-12-11T09:22:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "90f679346b926b3b6bb044d4eaa03e0280221c8550c99f513dc46c0aaa096672",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 22cce8937292d052 90f679346b926b3b6bb044d4eaa03e0280221c8550c99f513dc46c0aaa096672",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
