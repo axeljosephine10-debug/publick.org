@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01UwuB1vvG7C8hL36dnYAEma",
-  "sent_at": "2026-12-10T03:30:55+00:00",
+  "id": "msgbatch_01NoXbKKLXGrX3s315GnCPni",
+  "sent_at": "2026-12-11T09:29:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,60 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1398
+      },
+      "meeting": {
+        "title": "Traffic Operations Committee",
+        "date": "2026-12-15",
+        "body": "Traffic Operations Committee"
+      },
+      "doc": {
+        "id": "9806",
+        "sha256": "f99d13934b56db2d6a53274d7061295389264420b9104dc14df4c63423967aff",
+        "file": "9806.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9806"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 7,
+        "text_pages": 7,
+        "text_chars": 14353
+      },
+      "meeting": {
+        "title": "Heritage Commission",
+        "date": "2026-12-03",
+        "body": "Heritage Commission"
+      },
+      "doc": {
+        "id": "9805",
+        "sha256": "ac1c4aaea04ee9923573dc04ef0c0eaba5c0142000e1cb00fd5dd6cd1177123a",
+        "file": "9805.pdf",
+        "source_url": "https://www.concordnh.gov/Archive.aspx?ADID=9805"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "f1bf8cac53c8a2ffea3ab2a9eff634b8c339b525d0c527aa49000f92fe233cc7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 a9a7f5f92f46ed4c f1bf8cac53c8a2ffea3ab2a9eff634b8c339b525d0c527aa49000f92fe233cc7",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Adjustment",

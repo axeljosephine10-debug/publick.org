@@ -7,13 +7,13 @@
     },
     "city calendar": {
       "listed": 50,
-      "updated_at": "2026-12-09T22:18:01-05:00"
+      "updated_at": "2026-12-11T04:21:49-05:00"
     }
   },
   "errors": [
     "Legistar: https://webapi.legistar.com/v1/concordnh/events: refused by a bot manager or network block (HTTP 403) since 2026-12-08; not asked again before 2026-12-15"
   ],
-  "event_pages_checked": 40,
+  "event_pages_checked": 37,
   "failed_calendars": [
     "Legistar"
   ],
@@ -34,11 +34,12 @@
       "hosts": [
         "webapi.legistar.com"
       ],
-      "kind": "network_block"
+      "kind": "network_block",
+      "table": "meetings.legistar"
     }
   },
   "renamed": 0,
-  "requests": 45,
+  "requests": 42,
   "seen_once_beside_another": [],
   "updated_at": "2026-12-06T04:25:28-05:00"
 }
