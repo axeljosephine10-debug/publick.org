@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01RmrAZW8RnX5jfEvpU4sKF5",
-  "sent_at": "2026-12-11T09:11:46+00:00",
+  "id": "msgbatch_016ReigsysVxnwQ5Uo3g8TsA",
+  "sent_at": "2026-12-11T09:17:44+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 8,
-        "text_pages": 8,
-        "text_chars": 19494
+      "source_hash": "ba1399f4f9704330cccbcf51abde42532cd65caa2398859abfa58b201604720f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 15e785ad511105f0 ba1399f4f9704330cccbcf51abde42532cd65caa2398859abfa58b201604720f",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Inland Wetlands & Watercourses Commission Meeting",
@@ -27,9 +33,7 @@
       },
       "doc": {
         "id": "filelist-12307",
-        "sha256": "244f62797edc6de6fb4b2aef97c5c51dce9f18bc9935f2de3b0fcbe67e24bcb5",
-        "file": "filelist-12307.pdf",
-        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12307"
+        "sha256": "244f62797edc6de6fb4b2aef97c5c51dce9f18bc9935f2de3b0fcbe67e24bcb5"
       }
     }
   ]
