@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01K62kspm2mf7WkkxojcuZbw",
-  "sent_at": "2026-12-10T04:40:11+00:00",
+  "id": "msgbatch_01VE7y5aJGapdEvzffwwAMva",
+  "sent_at": "2026-12-11T09:25:06+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,126 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 2030
+      },
+      "meeting": {
+        "title": "Public Schools Standing Committee on OPERATIONS and GOVERNANCE",
+        "date": "2026-12-14",
+        "body": "School Committee Standing Committee on Operations and Governance"
+      },
+      "doc": {
+        "id": "primegov-22910-20261210152415",
+        "sha256": "828739fbf4977672f4b66270fc086fc830d58fee8997d4232034af51d224df0b",
+        "file": "primegov-22910-20261210152415.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77912&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 4702
+      },
+      "meeting": {
+        "title": "Standing Committee on Municipal and Legislative Operations",
+        "date": "2026-12-14",
+        "body": "Standing Committee on Municipal and Legislative Operations"
+      },
+      "doc": {
+        "id": "primegov-22911-20261210172951",
+        "sha256": "b545d37e9e0165e443f2b153169c07a4447afd010775de6620c0e670ae95eabb",
+        "file": "primegov-22911-20261210172951.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77741&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 4206
+      },
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-12-15",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "primegov-22914-20261210184926",
+        "sha256": "e26bb0b7e1054ab0e22fb28b16b04ffb93a4be6943a1b89a770175d1dada7f65",
+        "file": "primegov-22914-20261210184926.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77919&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 5,
+        "text_pages": 5,
+        "text_chars": 8428
+      },
+      "meeting": {
+        "title": "Standing Committee on Traffic and Parking",
+        "date": "2026-12-23",
+        "body": "Standing Committee on Traffic and Parking"
+      },
+      "doc": {
+        "id": "primegov-22920-20261210211730",
+        "sha256": "de92f5decd8ac78402878fa447a504ac42fd53e364dbb4e42745f659a490d90a",
+        "file": "primegov-22920-20261210211730.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77592&compileOutputType=1"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3254
+      },
+      "meeting": {
+        "title": "Standing Committee on Economic Development",
+        "date": "2026-12-29",
+        "body": "Standing Committee on Economic Development"
+      },
+      "doc": {
+        "id": "primegov-22923-20261210214042",
+        "sha256": "348ce3aa71fede47748d51d201aecf743f333f62c655017119eff27fb6f3b77c",
+        "file": "primegov-22923-20261210214042.pdf",
+        "source_url": "https://worcesterma.primegov.com/Public/CompiledDocument?meetingTemplateId=77933&compileOutputType=1"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "340dc54fdf02851165e9bb14e6f120da1fccd33cbf235555fae29c0fdc2eabdb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 340dc54fdf02851165e9bb14e6f120da1fccd33cbf235555fae29c0fdc2eabdb",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission",
