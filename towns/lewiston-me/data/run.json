@@ -1,23 +1,23 @@
 {
   "town": "lewiston",
   "folder": "lewiston-me",
-  "run": "20261210T031018.365183Z-c8bef539",
-  "started_at": "2026-12-10T03:10:18+00:00",
-  "finished_at": "2026-12-10T03:13:29+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T091059.825254Z-75370de7",
+  "started_at": "2026-12-11T09:10:59+00:00",
+  "finished_at": "2026-12-11T09:17:16+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 139.3
+      "seconds": 256.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 6.6
+      "seconds": 6.7
     },
     {
       "name": "Check site",
@@ -29,19 +29,19 @@
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 4.5
+      "seconds": 2.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 71.2
     }
   ],
   "update": {
     "town": "lewiston",
     "sources": "all",
-    "started_at": "2026-12-10T03:10:18+00:00",
+    "started_at": "2026-12-11T09:11:00+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 85.8,
+        "seconds": 181.8,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.4,
+        "seconds": 11.2,
         "cadence": "continuous"
       },
       {
@@ -65,7 +65,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 36.0,
+        "seconds": 44.0,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 13.1,
+        "seconds": 16.9,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.8,
+        "seconds": 1.7,
         "cadence": "continuous"
       },
       {
@@ -191,7 +191,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -200,7 +200,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -209,7 +209,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 4 days ago; checked every 30 days"
+        "skipped": "checked 5 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -218,7 +218,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -227,7 +227,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -308,7 +308,7 @@
     {
       "label": "Meetings (city calendar)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:10:18-05:00",
+      "updated_at": "2026-12-11T04:11:00-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -397,16 +397,15 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 191.5,
-  "last_good_at": "2026-12-10T03:13:29+00:00",
-  "full_fetch_at": "2026-12-10T03:13:29+00:00",
-  "data_bytes": 1796419,
-  "data_bytes_added": 3306,
+  "seconds": 376.6,
+  "last_good_at": "2026-12-11T09:17:16+00:00",
+  "full_fetch_at": "2026-12-11T09:17:16+00:00",
+  "data_bytes": 1802124,
+  "data_bytes_added": 5375,
   "activity": {
     "boards": 10,
     "meetings_by_date": {
-      "2026-12-10": 1,
-      "2026-12-14": 2
+      "2026-12-14": 3
     }
   },
   "fact_checks": {
@@ -421,35 +420,29 @@
     "vote_counts_left_out": 5
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 1,
     "next_day": 0,
     "steps": {
       "summarized": 0,
-      "minutes": 0,
+      "minutes": 1,
       "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 1,
+      "not_found": 0,
       "no_source": 0,
       "no_recordings": 0
     },
-    "misses": [
-      {
-        "date": "2026-12-07",
-        "board": "School Committee",
-        "step": "not_found"
-      }
-    ]
+    "misses": []
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
-      "held": 7,
+      "held": 8,
       "found": 3
     },
     "governing": {
@@ -464,16 +457,16 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-10",
+    "since": "2026-09-12",
     "boards": 9,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 29,
-    "boards": 8,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 30,
+    "boards": 9,
     "counts": {
       "no_documents": 1,
       "no_minutes": 0,
@@ -493,11 +486,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 16,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 17,
     "with_agenda": 12,
-    "share": 0.75,
+    "share": 0.706,
     "boards_without_agendas": [
       {
         "board": "Public Art Committee",
@@ -517,7 +510,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:25:25-05:00",
+    "at": "2026-12-11T03:37:45-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-02T00:24:10-05:00"
