@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01T73QwYs7vG5vfqxsczvkea",
-  "sent_at": "2026-12-11T09:30:57+00:00",
+  "id": "msgbatch_015bcEDdedQGQ9VQfgkUKhRW",
+  "sent_at": "2026-12-11T09:36:02+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,37 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Propuesta de multas con fotos por estacionamiento ilegal en espacios para personas con discapacidad necesitar\u00eda la aprobaci\u00f3n de la alcald\u00eda y la polic\u00eda.",
-        "summary": null,
-        "decisions": [
-          "Se eligi\u00f3 a Nevaiah para la secretar\u00eda por dos a\u00f1os, a partir de enero.",
-          "Se eligi\u00f3 a Paul Budreau para la presidencia, con el mandato a partir de enero."
-        ],
-        "discussion": [
-          null,
-          "Estacionamiento en las rayas diagonales: Los integrantes dijeron que los carros estacionados en las rayas junto a los espacios accesibles impiden que las camionetas para sillas de ruedas abran sus puertas. Algunos dijeron que muchos conductores tal vez no saben que esas \u00e1reas marcadas no son para estacionarse.",
-          "Elecci\u00f3n de cargos: Los integrantes hicieron la elecci\u00f3n en esta reuni\u00f3n para que los nuevos cargos entraran en funciones en enero."
-        ],
-        "short_headline": "Multas con fotos por estacionamiento ilegal",
-        "decision_titles": [
-          "Elecci\u00f3n de la secretar\u00eda",
-          "Elecci\u00f3n de la presidencia"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
@@ -56,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "ccd1c0400b81fa310e86f286d876bb26b4a76bd73b0e6dc6c66cb7c53f17506c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ccd1c0400b81fa310e86f286d876bb26b4a76bd73b0e6dc6c66cb7c53f17506c",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Deficit Reduction Committee Meeting",
