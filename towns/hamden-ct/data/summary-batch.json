@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01FEgHx25Bm1nHoSJ9pAsJgw",
-  "sent_at": "2026-12-10T04:38:09+00:00",
+  "id": "msgbatch_01GAxGsixf9HBQdgZ9J97zCx",
+  "sent_at": "2026-12-11T09:13:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -10,6 +10,138 @@
     "long_prompt_tokens": 100000
   },
   "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3445
+      },
+      "meeting": {
+        "title": "Zoning Board of Appeals Regular Meeting",
+        "date": "2026-12-17",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "civicclerk-14498",
+        "sha256": "2071315f1bf7c62027ddd555625f57c324d508e832340cdd057fcd5fe4c51c91",
+        "file": "civicclerk-14498.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14498,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 17,
+        "text_pages": 17,
+        "text_chars": 34448
+      },
+      "meeting": {
+        "title": "Economic Development Commission Regular Meeting",
+        "date": "2026-12-08",
+        "body": "Economic Development Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14497",
+        "sha256": "ed00e1c5a41ba077b2be72dc960d0deb898dc54a5404b678095c68ec1ce5dbf5",
+        "file": "civicclerk-14497.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14497,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 4478
+      },
+      "meeting": {
+        "title": "Ice Rink Working Group Special Meeting",
+        "date": "2026-12-03",
+        "body": "Ice Rink Working Group"
+      },
+      "doc": {
+        "id": "civicclerk-14506",
+        "sha256": "363310a422c18c8ce7f10bbfaac77e963da65c1f43d6b12362e3637d887d76b9",
+        "file": "civicclerk-14506.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14506,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 3,
+        "text_chars": 4297
+      },
+      "meeting": {
+        "title": "Technology Commission Regular Meeting",
+        "date": "2026-12-03",
+        "body": "Technology Commission"
+      },
+      "doc": {
+        "id": "civicclerk-14501",
+        "sha256": "cd7f5dba2b6b1b2df6cb6c7b7aa567ccc73133b172fa15bb2cb84c79a592ec8a",
+        "file": "civicclerk-14501.pdf",
+        "source_url": "https://hamdenct.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14501,plainText=false)"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 1394
+      },
+      "meeting": {
+        "title": "Board of Education Curriculum Committee Meeting",
+        "date": "2026-11-18",
+        "body": "Board of Education Curriculum Committee"
+      },
+      "doc": {
+        "id": "560e09b51eaa8a22-ad54f70f",
+        "sha256": "ad54f70fe6622c8ca0c140d085937894a3f2c6e61d4bb4e2d058e8b949a162bf",
+        "file": "560e09b51eaa8a22-ad54f70f.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/curriculum_minutes_11-18-26.pdf"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 919
+      },
+      "meeting": {
+        "title": "Board of Education Curriculum Committee Meeting",
+        "date": "2026-10-28",
+        "body": "Board of Education Curriculum Committee"
+      },
+      "doc": {
+        "id": "ddcda93eb735f907-98d5e640",
+        "sha256": "98d5e6408fa06b42e237bdab2ddc855ff3252b3050b2a98774d918e0828ecada",
+        "file": "ddcda93eb735f907-98d5e640.pdf",
+        "source_url": "https://files.smartsites.parentsquare.com/13638/curriculum_minutes_10-28-26.pdf"
+      }
+    },
     {
       "custom_id": "tr-0",
       "type": "translation",
