@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Kr4Mh7Q7JmQNUznpUW8cdu",
-  "sent_at": "2026-12-11T09:31:44+00:00",
+  "id": "msgbatch_01BJMSMZx3KDSM98dTrRnEnk",
+  "sent_at": "2026-12-11T09:55:17+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,101 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2974
+      "source_hash": "47bf6c145138e1ac16e02af192cfd7178fec58d3a8fff2669559c0b0860a4552",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Ad Hoc Committee on Community Safety",
-        "date": "2026-12-14",
-        "body": "Ad Hoc Committee on Community Safety"
-      },
-      "doc": {
-        "id": "civicclerk-21912",
-        "sha256": "90385097a9f5dc6379dc8d2a1890ac587f87ac0f1d0eb5c3bbaccfb7914760d3",
-        "file": "civicclerk-21912.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21912,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 11,
-        "text_pages": 10,
-        "text_chars": 18684
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-12-14",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "civicclerk-21914",
-        "sha256": "54252981f8cc9236a21f8556c9a58cabbfc4069e25ac986b0cf0d451808cbbcb",
-        "file": "civicclerk-21914.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21914,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2309
-      },
-      "meeting": {
-        "title": "City Council With Mayor Presiding Meeting",
-        "date": "2026-12-14",
-        "body": "City Council With Mayor Presiding"
-      },
-      "doc": {
-        "id": "civicclerk-21918",
-        "sha256": "9fb2e6a409af76de9d0cef960a5551f7b646cea5e260cb4527ce763a701492a2",
-        "file": "civicclerk-21918.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21918,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2024
-      },
-      "meeting": {
-        "title": "Local Control Commission Meeting",
-        "date": "2026-12-14",
-        "body": "Local Control Commission"
-      },
-      "doc": {
-        "id": "civicclerk-21916",
-        "sha256": "6eee8cd48f148acaf588e361d557b1a403da37a84de73afaf0ad1882609ed97c",
-        "file": "civicclerk-21916.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21916,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 2276695ce7030f16 47bf6c145138e1ac16e02af192cfd7178fec58d3a8fff2669559c0b0860a4552",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Development Review Board Meeting",
@@ -114,66 +33,146 @@
       },
       "doc": {
         "id": "civicclerk-21909",
-        "sha256": "2a49551a1a1f1de71c00da8d858c56cc363d528bef396351ce69ed2c5d76e173",
-        "file": "civicclerk-21909.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21909,plainText=false)"
+        "sha256": "2a49551a1a1f1de71c00da8d858c56cc363d528bef396351ce69ed2c5d76e173"
       }
     },
     {
-      "custom_id": "doc-5",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2778
+      "source_hash": "83824ce874f3d46366da74854848fc48e3183df886ccd8112bd2c8df7e9bbb42",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 83824ce874f3d46366da74854848fc48e3183df886ccd8112bd2c8df7e9bbb42",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "City Council - Tax Abatement Committee Meeting",
-        "date": "2026-11-17",
-        "body": "City Council Tax Abatement Committee"
+        "title": "Ad Hoc Committee on Community Safety",
+        "date": "2026-12-14",
+        "body": "Ad Hoc Committee on Community Safety"
       },
       "doc": {
-        "id": "civicclerk-21910",
-        "sha256": "ed685f859dc32165289ff11235f9dd9a20b2c0667de8739145663c5ea1b5edc4",
-        "file": "civicclerk-21910.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21910,plainText=false)"
+        "id": "civicclerk-21912",
+        "sha256": "90385097a9f5dc6379dc8d2a1890ac587f87ac0f1d0eb5c3bbaccfb7914760d3"
       }
     },
     {
-      "custom_id": "doc-6",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "sent": {
-        "pages": 10,
-        "text_pages": 10,
-        "text_chars": 20423
+      "source_hash": "9e4459a141064d5cfb2fa872141cd888538d36afb7789d0f9d61c2a5f4ae06f4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 9e4459a141064d5cfb2fa872141cd888538d36afb7789d0f9d61c2a5f4ae06f4",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Burlington Electric Commission",
-        "date": "2026-11-10",
-        "body": "Burlington Electric Commission"
+        "title": "City Council Meeting",
+        "date": "2026-12-14",
+        "body": "City Council"
       },
       "doc": {
-        "id": "civicclerk-21920",
-        "sha256": "07349bbb453f54bd7758dbc28b7386a65f576fdfd42ec510442a033e236fdf22",
-        "file": "civicclerk-21920.pdf",
-        "source_url": "https://burlingtonvt.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=21920,plainText=false)"
+        "id": "civicclerk-21914",
+        "sha256": "54252981f8cc9236a21f8556c9a58cabbfc4069e25ac986b0cf0d451808cbbcb"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "review",
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "5f51a496f0585125b9914d4d99bc5fd514426968d609452a57cb7483e4ea585d",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 5f51a496f0585125b9914d4d99bc5fd514426968d609452a57cb7483e4ea585d",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "City Council With Mayor Presiding Meeting",
+        "date": "2026-12-14",
+        "body": "City Council With Mayor Presiding"
+      },
+      "doc": {
+        "id": "civicclerk-21918",
+        "sha256": "9fb2e6a409af76de9d0cef960a5551f7b646cea5e260cb4527ce763a701492a2"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "07391fbed79b9679a257cb99d652f1dc69e3ae7745108dcc651863eafdec0b6a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 07391fbed79b9679a257cb99d652f1dc69e3ae7745108dcc651863eafdec0b6a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Local Control Commission Meeting",
+        "date": "2026-12-14",
+        "body": "Local Control Commission"
+      },
+      "doc": {
+        "id": "civicclerk-21916",
+        "sha256": "6eee8cd48f148acaf588e361d557b1a403da37a84de73afaf0ad1882609ed97c"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "1fd26046a9b2c613a1cd9676dda75ee8306de82f4a9dccd558ae223c6b0e9ead",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 1fd26046a9b2c613a1cd9676dda75ee8306de82f4a9dccd558ae223c6b0e9ead",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Presupuesto de McNeil Station para 2027 aprobado por unanimidad: $29,535,190.",
+        "summary": "El presupuesto de gastos de McNeil es de $29,535,190, es decir $854,066 menos que el del a\u00f1o anterior, de $30,389,256. El presupuesto de capital es de $3,895,652, es decir $763,950 menos que los $4,659,602 anteriores. Los copropietarios aprobaron el presupuesto la semana pasada. El personal tambi\u00e9n inform\u00f3 sobre el trabajo para cumplir con una orden de la PUC sobre las recomendaciones del informe ARC.",
+        "decisions": [
+          "Se aprob\u00f3 el presupuesto del a\u00f1o calendario 2027 de McNeil Station por votaci\u00f3n un\u00e1nime."
+        ],
+        "discussion": [
+          "Meta de producci\u00f3n de McNeil: Los integrantes preguntaron qu\u00e9 debe salir bien para alcanzar los megavatios-hora presupuestados y cu\u00e1les son los riesgos. El personal dijo que la confiabilidad depende sobre todo de cu\u00e1ndo produce energ\u00eda la planta, y que con m\u00e1s madera habr\u00eda m\u00e1s horas de operaci\u00f3n.",
+          "M\u00e9trica de desempe\u00f1o en meses de precio alto: Los integrantes pidieron una forma de medir qu\u00e9 tan bien funciona McNeil durante los meses de precio alto. El personal dijo que considerar\u00eda proponer primero una m\u00e9trica internamente.",
+          "Suministro de madera: El personal dijo que el clima es el factor m\u00e1s importante en el suministro de madera. Dio las compras de 273,000 toneladas en 2024 y 356,000 toneladas en 2025.",
+          "Econom\u00eda de McNeil: Los integrantes preguntaron por los resultados financieros de la planta. El personal dijo que tuvo ganancias netas de m\u00e1s de $2 millones en 2025 y proyect\u00f3 resultados positivos para 2026 y 2027.",
+          "Seguimiento del informe ARC: El personal inform\u00f3 sobre el trabajo para cumplir con las recomendaciones de 30, 60 y 90 d\u00edas ordenadas por la PUC. Los indicadores clave de desempe\u00f1o (KPI) empiezan a medirse el 1 de diciembre, y cada seis meses se debe presentar un informe de avance."
+        ],
+        "short_headline": null,
+        "decision_titles": [
+          "Presupuesto del a\u00f1o calendario 2027 de McNeil Station"
+        ]
       },
       "meeting": {
         "title": "Burlington Electric Commission",
@@ -186,47 +185,55 @@
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
       "lang": "es",
       "kind": "minutes",
       "older": false,
-      "source_hash": "d46356a5c991a2e5810b1d0df4ecaec6a2b33b21164e961e2016d9da767b8a24",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "bbb56985702f1fa8247ea3bd8a04bcc2b038383db1b3325e51b8f488bf1e0b03",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 bbb56985702f1fa8247ea3bd8a04bcc2b038383db1b3325e51b8f488bf1e0b03",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Conservation Board",
-        "date": "2026-12-07",
-        "body": "Conservation Board"
+        "title": "City Council - Tax Abatement Committee Meeting",
+        "date": "2026-11-17",
+        "body": "City Council Tax Abatement Committee"
       },
       "doc": {
-        "id": "civicclerk-21908",
-        "sha256": "284dabe47886438ed14bf5464a33e05ff8a09ec9b80a4da73d5f297d6f9c4b34"
+        "id": "civicclerk-21910",
+        "sha256": "ed685f859dc32165289ff11235f9dd9a20b2c0667de8739145663c5ea1b5edc4"
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-7",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "9d8cc47e731c862720390830d30bb0b1bf8cfec5ea77db5cfec2153c6c2340bc",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "dfe51adc38fe3c0b1df71441abe68fc71417e343bebb8a5a6d66d2202c9fd46f",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 2276695ce7030f16 dfe51adc38fe3c0b1df71441abe68fc71417e343bebb8a5a6d66d2202c9fd46f",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Retirement Board Meeting",
-        "date": "2026-10-19",
-        "body": "Retirement Board"
+        "title": "Burlington Electric Commission",
+        "date": "2026-11-10",
+        "body": "Burlington Electric Commission"
       },
       "doc": {
-        "id": "civicclerk-21346",
-        "sha256": "d42d3c25fcc0853c4a39019fe156d383964e408ca323a1d364ccbe9ebbe832ef"
+        "id": "civicclerk-21920",
+        "sha256": "07349bbb453f54bd7758dbc28b7386a65f576fdfd42ec510442a033e236fdf22"
       }
     }
   ]
