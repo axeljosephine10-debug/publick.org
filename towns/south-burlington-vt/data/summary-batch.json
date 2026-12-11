@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_013wKuQ6ab8LmoTXN5BybyUK",
-  "sent_at": "2026-12-11T09:19:24+00:00",
+  "id": "msgbatch_01XEnGLiENcFTzeHLymXmSns",
+  "sent_at": "2026-12-11T09:29:33+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,35 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 1,
-        "text_chars": 1244
+      "source_hash": "4609df140f18907d7982f8ecbe4b56d6062f7b1d92d3cc61e826cc29efcd4750",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Public Art Committee Meeting",
-        "date": "2026-12-15",
-        "body": "Public Art Committee"
-      },
-      "doc": {
-        "id": "340",
-        "sha256": "140cd98cad4f5d76998c459fc58af7bc9c36702c4e4ba8e618a3d3d31824db11",
-        "file": "340.pdf",
-        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12152026-340"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 4609df140f18907d7982f8ecbe4b56d6062f7b1d92d3cc61e826cc29efcd4750",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Energy Committee Meeting",
@@ -48,39 +33,20 @@
       },
       "doc": {
         "id": "375",
-        "sha256": "eb6ed4533d639c6dad482364da72386ed7bb6c90a7ea0889d8a1d5a4fa064fc0",
-        "file": "375.pdf",
-        "source_url": "https://www.southburlingtonvt.gov/AgendaCenter/ViewFile/Agenda/_12162026-375"
+        "sha256": "eb6ed4533d639c6dad482364da72386ed7bb6c90a7ea0889d8a1d5a4fa064fc0"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5738a378e87304ca055bb5e44035ca19174772270d3d22b14547d124359d3257",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 5738a378e87304ca055bb5e44035ca19174772270d3d22b14547d124359d3257",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Materiales generados por IA en la Pol\u00edtica de Desarrollo de la Colecci\u00f3n, pautas para exhibiciones en la pared de arte y el C\u00f3digo de Conducta para Visitantes de South Burlington.",
-        "summary": "La agenda tambi\u00e9n incluye una revisi\u00f3n de las salidas de la biblioteca, comentarios del p\u00fablico sobre temas que no est\u00e1n en la agenda, y el calendario de reuniones de 2027.",
-        "items": [
-          "Revisi\u00f3n de salidas de la biblioteca",
-          "Comentarios del p\u00fablico sobre temas que no est\u00e1n en la agenda",
-          "Materiales generados por IA y la Pol\u00edtica de Desarrollo de la Colecci\u00f3n",
-          "Pautas para la pared de arte y las vitrinas de exhibici\u00f3n",
-          "C\u00f3digo de Conducta para Visitantes de South Burlington",
-          "Calendario de reuniones de 2027"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Governance and Nominating Committee Meeting",
@@ -93,29 +59,42 @@
       }
     },
     {
-      "custom_id": "tr-1",
+      "custom_id": "tr-2",
       "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
-      "source_hash": "03c7fff0da7fa4215795984f71f799f38e54afab74031d88ff3b9c026a513e33",
+      "source_hash": "c013809f198342e04b18c72b5e5259c208b7f66d64e1a8c0a24cdabe576a0054",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 f0d471d0fa31d5b9 03c7fff0da7fa4215795984f71f799f38e54afab74031d88ff3b9c026a513e33",
+        "key": "7 f0d471d0fa31d5b9 c013809f198342e04b18c72b5e5259c208b7f66d64e1a8c0a24cdabe576a0054",
         "how": "claude-haiku-5-5 high 32000"
       },
-      "keep": {
-        "headline": null,
-        "summary": null,
-        "items": [
-          "Actualizaci\u00f3n de la direcci\u00f3n, informe y calendario de pr\u00f3ximas fechas",
-          null
-        ],
-        "short_headline": null
+      "meeting": {
+        "title": "Public Art Committee Meeting",
+        "date": "2026-12-15",
+        "body": "Public Art Committee"
+      },
+      "doc": {
+        "id": "340",
+        "sha256": "140cd98cad4f5d76998c459fc58af7bc9c36702c4e4ba8e618a3d3d31824db11"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "review",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "03c7fff0da7fa4215795984f71f799f38e54afab74031d88ff3b9c026a513e33",
+      "model": "claude-sonnet-5-5",
+      "prices": {
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Recreation and Parks Meeting",
