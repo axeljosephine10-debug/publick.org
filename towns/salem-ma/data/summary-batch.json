@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01SGpq2NnKMas3YonVxvjCUz",
-  "sent_at": "2026-12-11T09:36:36+00:00",
+  "id": "msgbatch_0122doqivmxBCJ8rLZdrLE8K",
+  "sent_at": "2026-12-11T09:42:44+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -38,19 +38,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "68b0f8e830c110b83a0c17c3aec758d910e12809997538e52448b1d9ab3c3662",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 68b0f8e830c110b83a0c17c3aec758d910e12809997538e52448b1d9ab3c3662",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting, December 17, 2026",
@@ -64,19 +60,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "53a2e4de343c638e5b8a3ef7ebcaca533668f110a2ad2bb3bd2a7c583eb0d9c4",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 53a2e4de343c638e5b8a3ef7ebcaca533668f110a2ad2bb3bd2a7c583eb0d9c4",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem School Committee - Finance Subcommittee Meeting",
@@ -90,19 +82,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "a6beaa0a5600b611053b5947f68e99c7815e502b1190d351a1e45b65b976fa1c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c a6beaa0a5600b611053b5947f68e99c7815e502b1190d351a1e45b65b976fa1c",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Design Review Board Meetings",
@@ -116,19 +104,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5aaa8913e390592e7a593bd83065ed6cb4acec0d258964bccf259babaceaf73a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 5aaa8913e390592e7a593bd83065ed6cb4acec0d258964bccf259babaceaf73a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Public Art Commission Meeting",
@@ -142,28 +126,15 @@
     },
     {
       "custom_id": "tr-5",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "942b08ab3628a99c736ba5991578241baf686699f14c4b523eea64a74e267122",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 942b08ab3628a99c736ba5991578241baf686699f14c4b523eea64a74e267122",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Revisi\u00f3n de las pol\u00edticas de gesti\u00f3n financiera de la Secci\u00f3n D, con la Asociaci\u00f3n de Comit\u00e9s Escolares de Massachusetts.",
-        "summary": "La revisi\u00f3n abarca las pol\u00edticas de la Secci\u00f3n D sobre las finanzas escolares, como presupuestos, compras y pagos. Tambi\u00e9n se hablar\u00e1 del calendario de las pr\u00f3ximas reuniones y de la agenda.",
-        "items": [
-          "Revisi\u00f3n de las pol\u00edticas de gesti\u00f3n financiera de la Secci\u00f3n D con la Asociaci\u00f3n de Comit\u00e9s Escolares de Massachusetts (MASC)",
-          null
-        ],
-        "short_headline": "Revisi\u00f3n de pol\u00edticas financieras de la Secci\u00f3n D"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem School Committee - Policy Subcommittee Meeting",
@@ -177,19 +148,15 @@
     },
     {
       "custom_id": "tr-6",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "698ef0e50384a713595b6700771fb9cc8132c16b8a3c83df768626d6ee2c38c1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 698ef0e50384a713595b6700771fb9cc8132c16b8a3c83df768626d6ee2c38c1",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Meeting",
@@ -203,19 +170,15 @@
     },
     {
       "custom_id": "tr-7",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "856e3c74262f32502d11790ed671a5b932e43ea6e07044234f870af8cadfb823",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 856e3c74262f32502d11790ed671a5b932e43ea6e07044234f870af8cadfb823",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Scholarship and Education Committee Meeting - Monday, December 14, 2026",
@@ -229,27 +192,15 @@
     },
     {
       "custom_id": "tr-8",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "80b6d9b9af6867c108023c3834f2323d0449c924fcd040d7d5128a7a4007942a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 80b6d9b9af6867c108023c3834f2323d0449c924fcd040d7d5128a7a4007942a",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Planificaci\u00f3n y debate sobre el gasto de capital del a\u00f1o fiscal 2028 para las instalaciones escolares.",
-        "summary": "La planificaci\u00f3n y el debate sobre el gasto de capital del a\u00f1o fiscal 2028 es el asunto principal. Tambi\u00e9n se someten a aprobaci\u00f3n las actas del 14 de julio y del 21 de octubre de 2026.",
-        "items": [
-          "Planificaci\u00f3n y debate sobre el gasto de capital del a\u00f1o fiscal 2028"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Buildings and Grounds Subcommittee Meeting",
