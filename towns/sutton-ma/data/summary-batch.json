@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01P4sSr64TCLBHE5513dG31t",
-  "sent_at": "2026-12-11T09:23:59+00:00",
+  "id": "msgbatch_01NJguxGdkzvcS3hEhfqRr7P",
+  "sent_at": "2026-12-11T09:49:15+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,34 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "source_hash": "6a105d6ae820d05fdeec57cfa937d6d825ed9012dff4803a6d63b463f364edd4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Board of Health",
-        "date": "2026-12-15",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "511-202612101524",
-        "sha256": "25e9611b21c3721a587d2d0e853785bd4f52b33154338c9f353bea775801c5eb",
-        "file": "511-202612101524.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_12152026-511"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 6a105d6ae820d05fdeec57cfa937d6d825ed9012dff4803a6d63b463f364edd4",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Conservation Commission",
@@ -47,9 +33,33 @@
       },
       "doc": {
         "id": "510-202612101230",
-        "sha256": "3e45c95cfed08bd58d0e3b654c37808cc3ffa8b215c4f19cec91af5dfe60695d",
-        "file": "510-202612101230.pdf",
-        "source_url": "https://www.suttonma.gov/AgendaCenter/ViewFile/Agenda/_12162026-510"
+        "sha256": "3e45c95cfed08bd58d0e3b654c37808cc3ffa8b215c4f19cec91af5dfe60695d"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "a1319fd25f9cf21b230ad34adeb3192ce09f81ac24f4a27ae56641969285ec5b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a1319fd25f9cf21b230ad34adeb3192ce09f81ac24f4a27ae56641969285ec5b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of Health",
+        "date": "2026-12-15",
+        "body": "Board of Health"
+      },
+      "doc": {
+        "id": "511-202612101524",
+        "sha256": "25e9611b21c3721a587d2d0e853785bd4f52b33154338c9f353bea775801c5eb"
       }
     }
   ]
