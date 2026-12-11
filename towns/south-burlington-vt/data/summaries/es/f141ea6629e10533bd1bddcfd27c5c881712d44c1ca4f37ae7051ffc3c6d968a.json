@@ -20,10 +20,13 @@
     "short_headline": "1e352ebf4caf2663"
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "headline: 'Master Plan' is left in English inside a Spanish sentence. It is a plan, not the name of a person, place, business or program, so it needs a Spanish translation such as 'Plan Maestro'. The same applies to 'summary', 'items 2' and 'short_headline'.; summary: 'Master Plan' is left in English inside a Spanish sentence. It should be 'Plan Maestro'.; items 2: 'Master Plan' is left in English. It should be 'Plan Maestro'.; short_headline: 'Master Plan' is left in English. It should be 'Plan Maestro'. The translation also drops 'director': 'actualización' alone loses who is giving the update.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "f0d471d0fa31d5b9",
-  "generated_at": "2026-12-09T22:29:33-05:00"
+  "generated_at": "2026-12-11T04:19:16-05:00",
+  "reviewed": [
+    "5b41633cbb914e26"
+  ]
 }
