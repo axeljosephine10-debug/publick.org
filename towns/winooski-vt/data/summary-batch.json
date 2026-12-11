@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LfykB1NJdQMG6S86dRQkh6",
-  "sent_at": "2026-12-11T09:13:00+00:00",
+  "id": "msgbatch_01YT6dqCYBR8TvEJ4xupdESC",
+  "sent_at": "2026-12-11T09:18:58+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,13 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 7,
-        "text_pages": 0
+      "source_hash": "586c3a6d8aae900a20c1b90f85cd8a95ce7aeb51932a96e5869bafc392bb39b6",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 586c3a6d8aae900a20c1b90f85cd8a95ce7aeb51932a96e5869bafc392bb39b6",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Board Meeting",
@@ -26,20 +33,24 @@
       },
       "doc": {
         "id": "1Ld1mOWMPy25jRQzpxI7KGr7Qu0opyvzmEMzniIMsjZY-cc7228f0",
-        "sha256": "cc7228f04605f325600afac2ceebbcd82c09204230707dc5c8b2793ad1b8f66c",
-        "file": "1Ld1mOWMPy25jRQzpxI7KGr7Qu0opyvzmEMzniIMsjZY-cc7228f0.pdf",
-        "source_url": "https://docs.google.com/document/d/1Ld1mOWMPy25jRQzpxI7KGr7Qu0opyvzmEMzniIMsjZY/preview"
+        "sha256": "cc7228f04605f325600afac2ceebbcd82c09204230707dc5c8b2793ad1b8f66c"
       }
     },
     {
-      "custom_id": "doc-1",
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 7,
-        "text_pages": 6,
-        "text_chars": 22630
+      "source_hash": "899642e857028b4a6f35e1dc65a333417c68fa19f610fad51d661c437859a526",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 f0d471d0fa31d5b9 899642e857028b4a6f35e1dc65a333417c68fa19f610fad51d661c437859a526",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -48,31 +59,7 @@
       },
       "doc": {
         "id": "agendacenter-1737",
-        "sha256": "535ca707bff6508fce6e75b497eb6435ea26e07de613f1e595873bfbebf22643",
-        "file": "agendacenter-1737.pdf",
-        "source_url": "https://www.winooskivt.gov/AgendaCenter/ViewFile/Minutes/_12072026-1737"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "c3bf65df7f5562fe5ff9671d7774ffbbc91c9f73656f82385332f95d6fdd3230",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Finance Commission Meeting",
-        "date": "2026-12-08",
-        "body": "Finance Commission"
-      },
-      "doc": {
-        "id": "agendacenter-1734",
-        "sha256": "84f19720594cfb5564df9587cd22aca296c55a87d2adaa1950ac1bec39bd5296"
+        "sha256": "535ca707bff6508fce6e75b497eb6435ea26e07de613f1e595873bfbebf22643"
       }
     }
   ]
