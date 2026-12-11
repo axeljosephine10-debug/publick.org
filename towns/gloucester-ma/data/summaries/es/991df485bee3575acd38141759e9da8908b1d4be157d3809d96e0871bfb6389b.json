@@ -1,15 +1,15 @@
 {
-  "headline": "Se recomendaron nuevas reglas para contratar jefes de policía y de bomberos, y se mantuvo en revisión la designación de Scott A. Carola como jefe de policía.",
-  "summary": "Los concejales cuestionaron a Scott A. Carola, propuesto por la alcaldía para jefe de policía, sobre su trayectoria y sus planes. El comité también recomendó cambios en las ordenanzas de contratación de jefes de policía y de bomberos, incluido un comité de selección de nueve integrantes.",
+  "headline": "Se recomendaron nuevas reglas para contratar jefes de policía y de bomberos, y se mantuvo en revisión la designación de Scott A. Carola para la jefatura de policía.",
+  "summary": "Los concejales cuestionaron a Scott A. Carola, a quien la alcaldía propuso para la jefatura de policía, sobre su trayectoria y sus planes. El comité también recomendó cambios en las ordenanzas de contratación de jefes de policía y de bomberos, incluido un comité de selección de nueve integrantes.",
   "decisions": [
-    "Se recomendó mantener en comité la designación de Scott A. Carola como jefe de policía para investigarlo de cara a su confirmación, 3-0.",
-    "Se aprobó quitar la palabra “externo” del puesto de aplicación de la ley en el comité de selección de jefes de policía, 3-0.",
+    "Se recomendó mantener en comité la designación de Scott A. Carola para la jefatura de policía para investigarlo de cara a su confirmación, 3-0.",
+    "Se aprobó quitar “Externo” del puesto de representante de las fuerzas del orden en el comité de selección de jefes de policía, 3-0.",
     "Se recomendó modificar la ordenanza de selección de jefes de policía, Capítulo 17, Sección 17-18, 3-0.",
     "Se recomendó modificar la ordenanza de selección de jefes de bomberos, Capítulo 8, Sección 8-18, 3-0."
   ],
   "short_headline": "Reglas para contratar jefes de policía y bomberos",
   "decision_titles": [
-    "Designación de Scott A. Carola como jefe de policía",
+    "Designación de Scott A. Carola para la jefatura de policía",
     "Puesto de aplicación de la ley en el comité de selección de jefes de policía",
     "Reglas de selección de jefes de policía, Código Capítulo 17, Sec. 17-18",
     "Reglas de selección de jefes de bomberos, Código Capítulo 8, Sec. 8-18"
@@ -36,12 +36,12 @@
     ]
   },
   "check": "ok",
-  "review": "headline: Gender: \"como jefe de policía\" gives Carola a male gender that the English does not state. Use the office, e.g. \"para la jefatura de policía\".; summary: Gender: \"propuesto por la alcaldía\" is masculine, and \"jefe de policía\" is also gendered. Carola's gender is not given in the English. Use \"Scott A. Carola, a quien la alcaldía propuso para la jefatura de policía\".; decisions 1: Gender: \"jefe de policía\" gives Carola a male gender that the English does not state. Use \"para la jefatura de policía\".; decision_titles 1: Gender: \"como jefe de policía\" gives Carola a male gender that the English does not state. Use \"para la jefatura de policía\".; decisions 2: The English says \"Outside\" was removed from the seat title, meaning a seat for an outside law enforcement representative. \"externo\" is lowercase and the seat reads as \"puesto de aplicación de la ley\", which is a literal mistranslation of \"law enforcement seat\". Use something like \"puesto de representante de las fuerzas del orden\".",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-10T19:04:53-05:00",
+  "generated_at": "2026-12-11T04:28:14-05:00",
   "reviewed": [
     "648c7da71d2dd6b1",
     "7e1692101a675e3f",
