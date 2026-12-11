@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TgY4GfESgrXvWhu9vJV5RT",
-  "sent_at": "2026-12-11T09:27:14+00:00",
+  "id": "msgbatch_014npEjD8ABPvhJRQ9WdB6as",
+  "sent_at": "2026-12-11T09:46:56+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "3dd05261b32a7fa4575014df2dcec6ac3aa7e784b12d910d7687c2550723fe80",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 3dd05261b32a7fa4575014df2dcec6ac3aa7e784b12d910d7687c2550723fe80",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Education Meeting",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "aa0f9a1b18d82c142fe1cc491d6fbe1cc5231d1513389f44a511910f5b4a8e40",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 aa0f9a1b18d82c142fe1cc491d6fbe1cc5231d1513389f44a511910f5b4a8e40",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Public Education Finance, Personnel and Operations Committee Meeting",
@@ -64,36 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "4d75184ed5ca9490a26014f6b16e058a53f6fc646e545e2c04efe7a0444b45b9",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 f1a0d42b68045571 4d75184ed5ca9490a26014f6b16e058a53f6fc646e545e2c04efe7a0444b45b9",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se planea vender dos lotes en Murray Street por $100,000, por debajo del valor tasado.",
-        "summary": "La persona propietaria, Anna Marley, solo pidi\u00f3 que se instalara una banca en los lotes. La carta de intenci\u00f3n espera su firma y luego pasa a la asesor\u00eda legal de la ciudad. El Concejo Municipal debe aprobar la venta. La persona due\u00f1a del terreno en Davis est\u00e1 dispuesta a vender y acepta una opci\u00f3n de seis meses; tambi\u00e9n se est\u00e1 revisando una de un a\u00f1o. Se aprob\u00f3 el informe anual de 2026, y las actualizaciones de los lotes y los comentarios de edici\u00f3n a\u00fan est\u00e1n pendientes.",
-        "decisions": [
-          "Se aprob\u00f3 el informe anual de 2026 del banco de tierras, con actualizaciones de lotes y ediciones que se har\u00e1n despu\u00e9s."
-        ],
-        "discussion": [
-          "Lista de lotes de alta prioridad: Los integrantes dijeron que la lista no se ha revisado en mucho tiempo y necesita actualizaciones. Acordaron tratarla el pr\u00f3ximo a\u00f1o, cuando se espera actualizar el mapa de lotes.",
-          "Venta de lotes en Murray Street: Los integrantes dijeron que el precio de $100,000 est\u00e1 por debajo del valor tasado combinado. Hablaron sobre una carta acerca de la deducci\u00f3n de impuestos de la persona propietaria, pero se\u00f1alaron que la decisi\u00f3n es de esa persona.",
-          null,
-          "Revisi\u00f3n de dos lotes por parte de la planificaci\u00f3n: Los integrantes pidieron a la planificaci\u00f3n que revisara los lotes de Murray Street y Davis para ver su potencial de desarrollo. Se dio prioridad a Murray Street."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Informe anual de 2026 del banco de tierras"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Land Bank Commission",
