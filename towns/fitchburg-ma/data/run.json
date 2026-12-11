@@ -1,9 +1,9 @@
 {
   "town": "fitchburg",
   "folder": "fitchburg-ma",
-  "run": "20261210T235108.966960Z-e0938a29",
-  "started_at": "2026-12-10T23:51:08+00:00",
-  "finished_at": "2026-12-10T23:55:28+00:00",
+  "run": "20261211T054343.355931Z-b1015f8e",
+  "started_at": "2026-12-11T05:43:43+00:00",
+  "finished_at": "2026-12-11T05:46:34+00:00",
   "engine": "v1.132.1",
   "fetched": true,
   "steps": [
@@ -11,37 +11,37 @@
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 111.6
+      "seconds": 40.1
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 9.4
+      "seconds": 11.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 50.1
+      "seconds": 67.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.4
+      "seconds": 5.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 50.7
+      "seconds": 41.3
     }
   ],
   "update": {
     "town": "fitchburg",
     "sources": "meetings",
-    "started_at": "2026-12-10T23:51:09+00:00",
+    "started_at": "2026-12-11T05:43:43+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.1,
+        "seconds": 12.1,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 31.0,
+        "seconds": 0.5,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.4,
+        "seconds": 23.8,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.8,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -236,7 +236,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -244,7 +244,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -262,7 +262,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -270,7 +270,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       }
     ]
@@ -280,7 +280,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-10T18:51:09-05:00",
+      "updated_at": "2026-12-11T00:43:44-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -383,34 +383,33 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 259.9,
-  "last_good_at": "2026-12-10T23:59:52+00:00",
+  "seconds": 170.9,
+  "last_good_at": "2026-12-11T05:46:34+00:00",
   "full_fetch_at": "2026-12-10T03:10:32+00:00",
-  "data_bytes": 6670894,
-  "data_bytes_added": 4775659,
+  "data_bytes": 6715077,
+  "data_bytes_added": 4770163,
   "activity": {
     "boards": 42,
     "meetings_by_date": {
-      "2026-12-10": 3,
       "2026-12-14": 2,
       "2026-12-15": 1,
       "2026-12-16": 1
     }
   },
   "fact_checks": {
-    "summaries": 97,
-    "ok": 80,
-    "failed": 14,
+    "summaries": 105,
+    "ok": 87,
+    "failed": 15,
     "weak": 3,
     "unchecked": 0,
     "not_yet": 0,
-    "held_back": 14,
-    "entries_not_shown": 32,
+    "held_back": 15,
+    "entries_not_shown": 34,
     "vote_counts_left_out": 7
   },
   "recordings": {
-    "since": "2026-12-03",
-    "until": "2026-12-09",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 2,
     "next_day": 2,
     "steps": {
@@ -427,12 +426,12 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-12",
-    "until": "2026-12-09",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
-      "held": 35,
-      "found": 19
+      "held": 36,
+      "found": 20
     },
     "governing": {
       "held": 2,
@@ -446,19 +445,19 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-11",
+    "since": "2026-09-12",
     "boards": 36,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 108,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 111,
     "boards": 35,
     "counts": {
       "no_documents": 0,
-      "no_minutes": 8,
+      "no_minutes": 10,
       "pairs": 0,
       "beside": 0
     },
@@ -485,6 +484,14 @@
         "meetings": 2
       },
       {
+        "board": "Planning Board",
+        "meetings": 2
+      },
+      {
+        "board": "School Committee Building Needs and Resource Committee",
+        "meetings": 2
+      },
+      {
         "board": "School Committee Policy Subcommittee",
         "meetings": 2
       },
@@ -503,10 +510,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-11",
-    "until": "2026-12-09",
-    "held": 71,
-    "with_agenda": 71,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 74,
+    "with_agenda": 74,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -531,11 +538,11 @@
     }
   },
   "agenda_actions": {
-    "agendas": 26,
-    "given": 83,
+    "agendas": 30,
+    "given": 85,
     "taken_away": 11,
     "grouped": 9,
-    "counted": 20,
+    "counted": 21,
     "one_action": 2,
     "shown": {
       "vote": 35,
@@ -570,8 +577,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T23:59:52+00:00",
-  "published_seconds": 256.4,
-  "published_engine": "v1.132.1"
+  "problems_since": {}
 }
