@@ -1,47 +1,47 @@
 {
   "town": "winooski",
   "folder": "winooski-vt",
-  "run": "20261210T135555.393888Z-c8b7c468",
-  "started_at": "2026-12-10T13:55:55+00:00",
-  "finished_at": "2026-12-10T13:58:25+00:00",
-  "engine": "v1.131.0",
+  "run": "20261211T091108.457002Z-17bf4408",
+  "started_at": "2026-12-11T09:11:08+00:00",
+  "finished_at": "2026-12-11T09:14:36+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 107.0
+      "seconds": 117.9
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 5.1
+      "seconds": 7.3
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 27.7
+      "seconds": 34.6
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.9
+      "seconds": 3.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.8
+      "seconds": 40.9
     }
   ],
   "update": {
     "town": "winooski",
-    "sources": "meetings",
-    "started_at": "2026-12-10T13:55:55+00:00",
+    "sources": "all",
+    "started_at": "2026-12-11T09:11:08+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.2,
+        "seconds": 16.4,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.3,
+        "seconds": 11.5,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 61.5,
+        "seconds": 70.7,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 14.7,
+        "seconds": 15.6,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -200,7 +200,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 4 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -218,7 +218,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 9 days ago; checked every 30 days"
+        "skipped": "checked 10 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -227,14 +227,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -242,7 +242,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -260,7 +260,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -268,8 +268,38 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -278,14 +308,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-10T08:55:56-05:00",
+      "updated_at": "2026-12-11T04:11:09-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Board meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-10T08:56:23-05:00",
+      "updated_at": "2026-12-11T04:11:37-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -374,21 +404,20 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 150.2,
-  "last_good_at": "2026-12-10T14:00:12+00:00",
-  "full_fetch_at": "2026-12-10T03:10:00+00:00",
-  "data_bytes": 1621076,
-  "data_bytes_added": 1484,
+  "seconds": 207.7,
+  "last_good_at": "2026-12-11T09:14:36+00:00",
+  "full_fetch_at": "2026-12-11T09:14:36+00:00",
+  "data_bytes": 1640361,
+  "data_bytes_added": 2979,
   "activity": {
     "boards": 22,
     "meetings_by_date": {
-      "2026-12-10": 3,
       "2026-12-11": 1
     }
   },
   "fact_checks": {
-    "summaries": 86,
-    "ok": 72,
+    "summaries": 88,
+    "ok": 74,
     "failed": 14,
     "weak": 0,
     "unchecked": 0,
@@ -398,60 +427,64 @@
     "vote_counts_left_out": 2
   },
   "recordings": {
-    "since": "2026-12-03",
-    "until": "2026-12-09",
-    "held": 1,
+    "since": "2026-12-04",
+    "until": "2026-12-10",
+    "held": 3,
     "next_day": 0,
     "steps": {
-      "summarized": 0,
+      "summarized": 1,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
-      "not_found": 0,
+      "not_found": 2,
       "no_source": 0,
       "no_recordings": 0
     },
     "misses": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-10",
         "board": "City Council",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
+        "step": "not_found"
+      },
+      {
+        "date": "2026-12-10",
+        "board": "Planning Commission",
+        "step": "not_found"
       }
     ]
   },
   "recording_share": {
-    "since": "2026-11-12",
-    "until": "2026-12-09",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
-      "held": 12,
-      "found": 4
+      "held": 14,
+      "found": 3
     },
     "governing": {
-      "held": 3,
+      "held": 4,
       "found": 3
     },
     "main": {
-      "held": 4,
-      "found": 4
+      "held": 5,
+      "found": 3
     }
   },
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-11",
+    "since": "2026-09-12",
     "boards": 15,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 37,
-    "boards": 14,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 40,
+    "boards": 15,
     "counts": {
       "no_documents": 0,
       "no_minutes": 0,
@@ -466,10 +499,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-11",
-    "until": "2026-12-09",
-    "held": 29,
-    "with_agenda": 29,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 32,
+    "with_agenda": 32,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -523,8 +556,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T14:00:12+00:00",
-  "published_seconds": 101.9,
-  "published_engine": "v1.131.0"
+  "problems_since": {}
 }
