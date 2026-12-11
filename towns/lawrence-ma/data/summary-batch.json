@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Mzf9Txnn66xvEejXNpn3ZM",
-  "sent_at": "2026-12-10T23:57:05+00:00",
+  "id": "msgbatch_017iVcXwpB99yTFoDCc4MpqH",
+  "sent_at": "2026-12-11T09:12:40+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "afa40ce1076b5ce4c84f3a7b2940ae905476f64e850ffd5ed691d56059b1c85d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c afa40ce1076b5ce4c84f3a7b2940ae905476f64e850ffd5ed691d56059b1c85d",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Lawrence Redevelopment Authority",
@@ -38,19 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "ed81b78fe3cc296a969a305580921bf33ba018eff87cff34d858536c3def1566",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ed81b78fe3cc296a969a305580921bf33ba018eff87cff34d858536c3def1566",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Meeting",
