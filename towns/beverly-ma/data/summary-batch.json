@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01AC3qR9GfYfNThHfWTT4KHj",
-  "sent_at": "2026-12-11T00:04:21+00:00",
+  "id": "msgbatch_01CoeE5f5nWWAhj73q6RCSDs",
+  "sent_at": "2026-12-11T09:20:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -10,6 +10,27 @@
     "long_prompt_tokens": 100000
   },
   "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Deficit Reduction Committee Meeting",
+        "date": "2026-11-12",
+        "body": "Deficit Reduction Committee"
+      },
+      "doc": {
+        "id": "agendacenter-2992",
+        "sha256": "ecb966db6354cf528763c1cbd3819dd2d9972359283d874f029eb17f5f6b3f21",
+        "file": "agendacenter-2992.pdf",
+        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11122026-2992"
+      }
+    },
     {
       "custom_id": "tr-0",
       "type": "translation",
@@ -38,19 +59,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e229e89e32e56d4c495403fc2bf85401aaf3142aa9da228e07afd386909dd0b6",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e229e89e32e56d4c495403fc2bf85401aaf3142aa9da228e07afd386909dd0b6",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Planning Board Meeting",
@@ -64,19 +81,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6adcea9261629f57223818c7a8bf6631cda27d7ffa9488405541ef06632e695c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 6adcea9261629f57223818c7a8bf6631cda27d7ffa9488405541ef06632e695c",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem and Beverly Water Supply Board Meeting",
@@ -92,39 +105,13 @@
       "custom_id": "tr-3",
       "type": "review",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "8841129fa4c7731ca1ad278c809f57bca9be1c0bd7d68c493c34f63f3034da55",
+      "source_hash": "d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
       "model": "claude-sonnet-5-5",
       "prices": {
         "input_price": 2.0,
         "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Beverly Regional Airport Commission Meeting",
-        "date": "2026-12-14",
-        "body": "Airport Commission"
-      },
-      "doc": {
-        "id": "3038-202612091600",
-        "sha256": "931440d891f19a3fff90d91aa2ddaa8276ef8fbe024f731708a01a13070fe25f"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "translation",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
-        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
@@ -137,20 +124,16 @@
       }
     },
     {
-      "custom_id": "tr-5",
-      "type": "translation",
+      "custom_id": "tr-4",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "d25b5d8817a0195098b33eb2ef3a2c404613d7a66c23c16556ca69bf7165eb9f",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d25b5d8817a0195098b33eb2ef3a2c404613d7a66c23c16556ca69bf7165eb9f",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Human Rights Committee Meeting Agenda",
@@ -160,28 +143,6 @@
       "doc": {
         "id": "3033",
         "sha256": "23e5960e3597b439c4902367350803aee6441f902a36f3caf2649f4de4e25f99"
-      }
-    },
-    {
-      "custom_id": "tr-6",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "c4e03bdecb204569f2b89c7d4e5255c3733b870e6d153418e65009980b9523aa",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Meeting",
-        "date": "2026-11-17",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "agendacenter-3001",
-        "sha256": "303daca1e3ac61375457243d7432c5e55bf9f5c9b9d0c9b44dca40c060e4e817"
       }
     }
   ]
