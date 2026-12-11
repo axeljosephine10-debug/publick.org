@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PZW4EAJ4qdkJJzQ1iuwhG8",
-  "sent_at": "2026-12-11T09:34:44+00:00",
+  "id": "msgbatch_01Pbp7JBCdfKLYT5KhiYQ24W",
+  "sent_at": "2026-12-11T09:39:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,54 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "6bfbe0ec0b29a26647bbefb1239cc019a6f94a6fa404446b8917028741c3e2ed",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 a9a7f5f92f46ed4c 6bfbe0ec0b29a26647bbefb1239cc019a6f94a6fa404446b8917028741c3e2ed",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprob\u00f3 el estimado de $1,066,966 para el proyecto de construcci\u00f3n y el contrato sindical con Teamsters; se perdonaron $1,869.44 en multas por atraso.",
-        "summary": "Se acept\u00f3 por 4-1 un contrato sindical preliminar con Teamsters Local 633. Los administradores ofrecer\u00e1n al Concejo Municipal un recorte de $2,500 de la l\u00ednea de reembolso de educaci\u00f3n, sin margen adicional en el presupuesto. Se contrat\u00f3 a Haley Van-Gils para la nueva direcci\u00f3n y empieza el 4 de enero.",
-        "decisions": [
-          "Se acept\u00f3 el convenio colectivo (CBA) preliminar con Teamsters Local 633, por votaci\u00f3n nominal de 4-1.",
-          "Se aprob\u00f3 la agenda de consentimiento (consent agenda), que incluye las actas del 4 de noviembre de 2026 y del 18 de noviembre de 2026, por 4-1.",
-          "Se aprob\u00f3 el resumen del estimado revisado sugerido de la Fase 2B, por $1,066,966, para revisarlo con el Concejo Municipal, por 5-0.",
-          "Por consenso, la junta acord\u00f3 ofrecer al Concejo Municipal un recorte de $2,500 de la l\u00ednea de reembolso de educaci\u00f3n.",
-          "Por consenso de la junta, se rechaz\u00f3 la oferta de obras de arte egipcias.",
-          "Se acept\u00f3 el informe financiero interno del primer trimestre del a\u00f1o fiscal 2027, por 4-1.",
-          "Se acept\u00f3 el borrador de la pol\u00edtica sobre donaciones para la venta de libros como pol\u00edtica, por 4-1.",
-          "Se perdonaron $1,869.44 en multas existentes por atraso en las cuentas de usuarios, por 5-0.",
-          "Se aprob\u00f3 el gasto de $375 en tarjetas de regalo de fiestas para el personal, de la cuenta de los administradores, por 5-0.",
-          "Se aprob\u00f3 un regalo de $250 de la cuenta de los administradores para Plante, a cargo de la direcci\u00f3n interina, por 4-0-1.",
-          "Se aprob\u00f3 el gasto de $2,338.00 de la l\u00ednea de presupuesto de mantenimiento para un interruptor de luz del disyuntor principal, por 5-0.",
-          null,
-          "Se aceptaron donaciones y obsequios no previstos seg\u00fan los Estatutos Revisados Anotados (RSA) 202-A:4-c y 202-A:4-d, por 5-0."
-        ],
-        "short_headline": "Se aprob\u00f3 el estimado de $1,066,966 del proyecto",
-        "decision_titles": [
-          "Convenio colectivo (CBA) con Teamsters Local 633",
-          "Agenda de consentimiento (consent agenda), con las actas del 4 de noviembre de 2026 y del 18 de noviembre de 2026",
-          "Estimado revisado de la Fase 2B por $1,066,966",
-          "Recorte de $2,500 de la l\u00ednea de reembolso de educaci\u00f3n",
-          "Oferta de donar arte egipcio",
-          "Informe financiero interno del primer trimestre del a\u00f1o fiscal 2027",
-          "Pol\u00edtica sobre donaciones para la venta de libros",
-          "Perd\u00f3n de $1,869.44 en multas existentes por atraso",
-          "$375 en tarjetas de regalo de fiestas para el personal",
-          "Regalo de $250 para Plante, a cargo de la direcci\u00f3n interina",
-          "$2,338.00 para un interruptor de luz del disyuntor principal",
-          null,
-          "Donaciones y obsequios no previstos seg\u00fan los Estatutos Revisados Anotados (RSA) 202-A:4-c y 202-A:4-d"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Leach Library Trustees Meeting",
