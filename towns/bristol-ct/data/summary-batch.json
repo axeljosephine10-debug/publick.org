@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Cg16scXrBabmFZ31TzbdNP",
-  "sent_at": "2026-12-11T09:38:28+00:00",
+  "id": "msgbatch_01L9fTXScJqheur2uy3cuneg",
+  "sent_at": "2026-12-11T09:44:41+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,36 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "f014407b0a3fab2d9a07737dbf3ca0ef2b71ca702017b110834101b301ecf24c",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 f014407b0a3fab2d9a07737dbf3ca0ef2b71ca702017b110834101b301ecf24c",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprob\u00f3 la orden de cambio de mejoras de iluminaci\u00f3n RLE por $47,957.32 y se envi\u00f3 al Concejo Municipal.",
-        "summary": "La orden de cambio tiene dos partes: una reparaci\u00f3n de $8,963.41 para una caja de conexiones expuesta, y el reemplazo de emergencia de 95 rel\u00e9s. El total sigue por debajo del monto original del contrato de pr\u00e9stamo. La vigilancia con c\u00e1maras en los autobuses empez\u00f3 a funcionar esta semana, y una actualizaci\u00f3n inform\u00f3 unas 900 infracciones en su primer mes.",
-        "decisions": [
-          "Se aprob\u00f3 la orden de cambio de mejoras de iluminaci\u00f3n RLE por $47,957.32 y se envi\u00f3 al Concejo Municipal."
-        ],
-        "discussion": [
-          "Presupuesto de educaci\u00f3n especial: Hasta el 30 de noviembre, el presupuesto general de educaci\u00f3n especial ten\u00eda un d\u00e9ficit de $1,281,741, causado por colocaciones fuera del distrito que costaron algo m\u00e1s de $2.4 millones. En esta misma fecha el a\u00f1o pasado, el presupuesto general ten\u00eda un d\u00e9ficit de $4.3 millones.",
-          "Transporte y combustible: La presentaci\u00f3n dijo que se espera que el combustible supere con creces el presupuesto, y que algunas facturas de Dattco superan el presupuesto. El transporte regular se paga por adelantado, con un segundo pago en enero, y el contrato de combustible est\u00e1 vigente hasta el 31 de diciembre.",
-          "C\u00e1maras en los autobuses: Una actualizaci\u00f3n inform\u00f3 que se registraron unas 900 infracciones del 2 de noviembre al 2 de diciembre, de las cuales unas 650 se confirmaron como v\u00e1lidas, con multas de $250 cada una. En los primeros dos d\u00edas se reportaron unas 90 infracciones, de las cuales unas 70 son v\u00e1lidas, y se esperaba que el cobro tomara cerca de un mes.",
-          "Salario prevaleciente de RLE: Los integrantes preguntaron sobre el salario prevaleciente de $184 por hora y una tasa de 18% de gastos generales y ganancias. Se dijo que la tarifa salarial viene del estado y se aplica a contratos de $1 mill\u00f3n o m\u00e1s."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Orden de Cambio de Mejoras de Iluminaci\u00f3n RLE"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education Finance and Operations Committee Meeting",
@@ -55,58 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "9a0311f56d223968c05dc29c6200bae2044ced6a3f6fdc384784be18e6e06533",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 15e785ad511105f0 9a0311f56d223968c05dc29c6200bae2044ced6a3f6fdc384784be18e6e06533",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se recomiendan una nueva pol\u00edtica de seguridad en internet y reglas revisadas de disciplina estudiantil.",
-        "summary": "La pol\u00edtica 6141.323 cubre el filtrado de internet seg\u00fan la Ley de Protecci\u00f3n de Internet para Ni\u00f1os (Children's Internet Protection Act). Seg\u00fan CABE, es una pol\u00edtica obligatoria a partir del 1 de julio que el distrito todav\u00eda no tiene. El comit\u00e9 tambi\u00e9n recomend\u00f3 reafirmar cinco pol\u00edticas, revisar cuatro y anular una.",
-        "decisions": [
-          "Aprob\u00f3 las fechas de las reuniones de pol\u00edticas de 2027.",
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "discussion": [
-          "Pol\u00edtica de filtrado de internet: Se pregunt\u00f3 por la palabra 'ilegal' en la regla sobre armas, ya que promover armas puede no ser ilegal. La discusi\u00f3n dijo que la pol\u00edtica excluir\u00eda las armas de fuego y las armas modernas, pero permitir\u00eda investigar en la escuela sobre armas hist\u00f3ricas.",
-          "Aviso sobre la fuerza f\u00edsica: Hubo opiniones de que una nota enviada a casa con un estudiante no permite hacer preguntas ni tener una conversaci\u00f3n real. La discusi\u00f3n dijo que los avisos deben tener fecha para que el registro no se pueda cambiar.",
-          "Informes a los padres: Se hicieron preguntas sobre la l\u00ednea de la pol\u00edtica que dice que los padres separados o divorciados tienen igual derecho a ser informados. La discusi\u00f3n dijo que las escuelas no deben retener las calificaciones ni el progreso de un estudiante ante un progenitor hasta que el DCF ponga fin a los derechos de ese progenitor.",
-          "Pol\u00edtica del juramento: Se hicieron preguntas sobre por qu\u00e9 se quit\u00f3 lenguaje de la Pol\u00edtica 6115. La discusi\u00f3n dijo que ese lenguaje marcado en rojo se pas\u00f3 a otra pol\u00edtica, as\u00ed que la Pol\u00edtica 6115 solo cubre el juramento a la bandera."
-        ],
-        "short_headline": "Comit\u00e9 recomienda pol\u00edtica de seguridad en internet",
-        "decision_titles": [
-          "Fechas de las reuniones de pol\u00edticas de 2027",
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Education Policy Committee Meeting",
