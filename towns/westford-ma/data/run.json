@@ -1,83 +1,55 @@
 {
   "town": "westford",
   "folder": "westford-ma",
-  "run": "20261210T031348.707779Z-60925180",
-  "started_at": "2026-12-10T03:13:48+00:00",
-  "finished_at": "2026-12-10T03:23:11+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T092558.621522Z-a7e673ff",
+  "started_at": "2026-12-11T09:25:58+00:00",
+  "finished_at": "2026-12-11T09:30:51+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 520.6
+      "seconds": 181.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 8.7
+      "seconds": 12.0
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 27.1
+      "seconds": 41.4
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.8
+      "seconds": 3.5
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.7
+      "seconds": 51.3
     }
   ],
   "update": {
     "town": "westford",
     "sources": "all",
-    "started_at": "2026-12-10T03:13:48+00:00",
+    "started_at": "2026-12-11T09:25:58+00:00",
     "ok": true,
     "steps": [
       {
         "name": "Fetch meetings",
-        "ok": false,
+        "ok": true,
         "required": false,
-        "error": "exited with status 1",
-        "seconds": 500.8,
-        "error_kind": "timeout",
-        "error_status": null,
-        "fetch_errors": [
-          {
-            "kind": "timeout",
-            "status": null,
-            "url": "https://www.westfordma.gov/Calendar.aspx"
-          },
-          {
-            "kind": "timeout",
-            "status": null,
-            "url": "https://www.westfordma.gov/AgendaCenter/Search/"
-          }
-        ],
-        "failed_sources": [
-          {
-            "table": "meetings.civicplus",
-            "name": "city calendar",
-            "kind": "timeout",
-            "status": null
-          },
-          {
-            "table": "meetings.agenda_center",
-            "name": "Agenda Center",
-            "kind": "timeout",
-            "status": null
-          }
-        ],
+        "error": null,
+        "seconds": 141.0,
         "cadence": "continuous"
       },
       {
@@ -85,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 21.0,
         "cadence": "continuous"
       },
       {
@@ -203,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 16.7,
+        "seconds": 15.4,
         "cadence": "continuous"
       },
       {
@@ -211,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.3,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -221,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -230,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -239,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -248,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 30 days"
+        "skipped": "checked 6 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -257,14 +229,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "skipped": "checked 6 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -272,7 +244,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -290,7 +262,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -298,7 +270,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -338,7 +310,7 @@
     {
       "label": "Meetings (town calendar and Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T07:13:06-05:00",
+      "updated_at": "2026-12-11T04:25:59-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -427,16 +399,17 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 562.9,
-  "last_good_at": "2026-12-10T03:23:11+00:00",
-  "full_fetch_at": "2026-12-10T03:23:11+00:00",
-  "data_bytes": 1542370,
-  "data_bytes_added": -1998,
+  "seconds": 293.3,
+  "last_good_at": "2026-12-11T09:30:51+00:00",
+  "full_fetch_at": "2026-12-11T09:30:51+00:00",
+  "data_bytes": 1563490,
+  "data_bytes_added": 20102,
   "activity": {
     "boards": 63,
     "meetings_by_date": {
-      "2026-12-10": 2,
-      "2026-12-16": 1,
+      "2026-12-14": 2,
+      "2026-12-15": 1,
+      "2026-12-16": 3,
       "2026-12-17": 2,
       "2026-12-21": 1,
       "2026-12-22": 1
@@ -454,8 +427,8 @@
     "vote_counts_left_out": 40
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 0,
     "next_day": 0,
     "steps": {
@@ -472,11 +445,11 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "Select Board",
     "all": {
-      "held": 42,
+      "held": 41,
       "found": 0
     },
     "governing": {
@@ -491,15 +464,15 @@
   "governing_body": {
     "governing_body": "Select Board",
     "configured": true,
-    "since": "2026-09-10",
+    "since": "2026-09-12",
     "boards": 56,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 161,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 163,
     "boards": 54,
     "counts": {
       "no_documents": 0,
@@ -509,6 +482,10 @@
     },
     "no_documents": [],
     "no_minutes": [
+      {
+        "board": "Robinson School Building Committee",
+        "meetings": 3
+      },
       {
         "board": "School Committee Policy Subcommittee",
         "meetings": 3
@@ -546,10 +523,6 @@
         "meetings": 2
       },
       {
-        "board": "Robinson School Building Committee",
-        "meetings": 2
-      },
-      {
         "board": "School Committee Finance Subcommittee",
         "meetings": 2
       },
@@ -564,11 +537,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 100,
-    "with_agenda": 99,
-    "share": 0.99,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 106,
+    "with_agenda": 105,
+    "share": 0.991,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -586,7 +559,7 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 3,
-      "listed": 594,
+      "listed": 593,
       "baseline": 3,
       "rows": [
         "agendacenter-7074 (2026-12-08): Select Board -> Select Board, School Committee and Finance Committee",
@@ -625,7 +598,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {
-    "platform:civicplus|timeout": "2026-12-10T03:23:11+00:00"
-  }
+  "problems_since": {}
 }
