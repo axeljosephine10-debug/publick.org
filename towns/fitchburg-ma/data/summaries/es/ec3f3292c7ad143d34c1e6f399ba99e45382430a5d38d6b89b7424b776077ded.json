@@ -3,7 +3,7 @@
   "summary": "Se aceptó un máximo de $1,500 por subvención, junto con la tabla de asignación. Los fondos sobrantes van a LCC 161260, la siguiente solicitud en la lista. Una solicitud no pasó la votación para declararla elegible y se le dio una puntuación de uno.",
   "decisions": [
     "Se aprobó la puntuación mediana de seis para la solicitud 154802.",
-    "Negada: la moción para declarar elegible la solicitud 142484 no pasó, con 12 votos en contra, por lo que se le dio una puntuación de uno.",
+    "Negada: la moción para declarar elegible la solicitud 142484 no fue aprobada, con 12 votos en contra, por lo que se le dio una puntuación de uno.",
     "Se aprobó el tope de $1,500 por subvención y la tabla de asignación, 6-0, y los fondos sobrantes van a LCC 161260."
   ],
   "discussion": [
@@ -43,9 +43,9 @@
   },
   "check": "decisions 2: a \"not\", denied, or failed in the English isn't in the translation",
   "review": "not reviewed: the check failed",
-  "attempts": 1,
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-11T00:43:58-05:00"
+  "generated_at": "2026-12-11T00:46:43-05:00"
 }

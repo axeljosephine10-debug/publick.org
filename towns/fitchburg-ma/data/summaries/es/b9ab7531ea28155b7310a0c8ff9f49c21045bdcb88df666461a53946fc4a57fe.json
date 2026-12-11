@@ -32,10 +32,19 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decisions 1: The English says \"Trustee Meeting\" without saying the Library. The translation adds \"de la Biblioteca\", which is not in the English.; short_headline: The English says \"Lease extension\". The translation says only \"Arriendo\" (lease) and drops the idea of an extension. It also drops \"at\" (the lease is at the Authority) and turns it into a different relationship.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-11T00:43:58-05:00"
+  "generated_at": "2026-12-11T00:46:43-05:00",
+  "reviewed": [
+    "013521228a7c2ee2",
+    "15e8f5240500517e",
+    "5366df1b87459926",
+    "8a8e75fe9534c8dd",
+    "b12c915175c0676d",
+    "c90207fd4b3bcf02",
+    "d75055777463badb"
+  ]
 }
