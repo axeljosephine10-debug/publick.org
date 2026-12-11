@@ -1,47 +1,47 @@
 {
   "town": "salem",
   "folder": "salem-ma",
-  "run": "20261210T031607.916866Z-8c81308e",
-  "started_at": "2026-12-10T03:16:07+00:00",
-  "finished_at": "2026-12-10T03:20:11+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T091956.170792Z-de922e8e",
+  "started_at": "2026-12-11T09:19:56+00:00",
+  "finished_at": "2026-12-11T09:25:07+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 127.6
+      "seconds": 202.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 20.1
+      "seconds": 13.9
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 78.2
+      "seconds": 46.2
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 5.4
+      "seconds": 4.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 40.7
     }
   ],
   "update": {
     "town": "salem",
     "sources": "all",
-    "started_at": "2026-12-10T03:16:08+00:00",
+    "started_at": "2026-12-11T09:19:56+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 71.1,
+        "seconds": 160.7,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 31.9,
+        "seconds": 20.5,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -202,7 +202,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -211,7 +211,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 23 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -220,7 +220,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 21 days ago; checked every 30 days"
+        "skipped": "checked 23 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -229,14 +229,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -244,7 +244,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -262,7 +262,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -278,7 +278,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 17.2,
+        "seconds": 16.3,
         "cadence": "continuous"
       },
       {
@@ -296,7 +296,7 @@
         "ok": true,
         "required": true,
         "error": null,
-        "seconds": 3.2,
+        "seconds": 2.0,
         "cadence": "continuous"
       }
     ]
@@ -306,21 +306,21 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:16:08-05:00",
+      "updated_at": "2026-12-11T04:19:56-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T22:17:55-05:00",
+      "updated_at": "2026-12-11T04:23:00-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T22:18:12-05:00",
+      "updated_at": "2026-12-11T04:23:16-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -409,25 +409,25 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 243.5,
-  "last_good_at": "2026-12-10T03:25:08+00:00",
-  "full_fetch_at": "2026-12-10T03:20:11+00:00",
-  "data_bytes": 14687920,
-  "data_bytes_added": 9357997,
+  "seconds": 311.6,
+  "last_good_at": "2026-12-11T09:25:07+00:00",
+  "full_fetch_at": "2026-12-11T09:25:07+00:00",
+  "data_bytes": 14895873,
+  "data_bytes_added": 9455231,
   "activity": {
-    "boards": 58,
+    "boards": 60,
     "meetings_by_date": {
       "2026-12-11": 1,
-      "2026-12-14": 1,
-      "2026-12-15": 5,
+      "2026-12-14": 3,
+      "2026-12-15": 4,
       "2026-12-16": 6,
-      "2026-12-17": 1,
+      "2026-12-17": 3,
       "2026-12-21": 1
     }
   },
   "fact_checks": {
-    "summaries": 245,
-    "ok": 221,
+    "summaries": 248,
+    "ok": 224,
     "failed": 22,
     "weak": 2,
     "unchecked": 0,
@@ -437,14 +437,14 @@
     "vote_counts_left_out": 50
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
-    "held": 4,
+    "since": "2026-12-04",
+    "until": "2026-12-10",
+    "held": 2,
     "next_day": 0,
     "steps": {
       "summarized": 0,
-      "minutes": 1,
-      "transcribed": 1,
+      "minutes": 0,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -453,12 +453,6 @@
       "no_recordings": 0
     },
     "misses": [
-      {
-        "date": "2026-12-03",
-        "board": "City Council",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
-      },
       {
         "date": "2026-12-07",
         "board": "School Committee",
@@ -472,34 +466,34 @@
     ]
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
       "held": 55,
-      "found": 8
+      "found": 6
     },
     "governing": {
-      "held": 3,
-      "found": 2
+      "held": 2,
+      "found": 1
     },
     "main": {
-      "held": 9,
-      "found": 2
+      "held": 8,
+      "found": 1
     }
   },
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-10",
-    "boards": 53,
+    "since": "2026-09-12",
+    "boards": 55,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 145,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 146,
     "boards": 49,
     "counts": {
       "no_documents": 0,
@@ -534,11 +528,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 104,
-    "with_agenda": 101,
-    "share": 0.971,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 108,
+    "with_agenda": 105,
+    "share": 0.972,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -549,7 +543,7 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:26:53-05:00",
+    "at": "2026-12-11T03:39:38-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T12:35:22-05:00"
@@ -560,20 +554,21 @@
   },
   "filed_by_title": {
     "Agenda Center": {
-      "count": 1,
-      "listed": 483,
-      "baseline": 1,
+      "count": 2,
+      "listed": 479,
+      "baseline": 2,
       "rows": [
-        "agendacenter-8558 (2026-12-11): Tree Commission -> Tree Commission Site Visit"
+        "agendacenter-8558 (2026-12-11): Tree Commission -> Tree Commission Site Visit",
+        "agendacenter-8567 (2026-12-17): School Committee Subcommittee -> Salem School Committee Finance Subcommittee"
       ]
     }
   },
   "agenda_actions": {
-    "agendas": 39,
-    "given": 86,
-    "taken_away": 24,
+    "agendas": 42,
+    "given": 88,
+    "taken_away": 26,
     "grouped": 5,
-    "counted": 21,
+    "counted": 22,
     "one_action": 0,
     "shown": {
       "vote": 23,
@@ -608,8 +603,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T03:25:08+00:00",
-  "published_seconds": 139.2,
-  "published_engine": "v1.130.0"
+  "problems_since": {}
 }

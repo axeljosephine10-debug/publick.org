@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Nv6Qs8mQTXzM62JpSZq4mH",
-  "sent_at": "2026-12-10T03:23:14+00:00",
+  "id": "msgbatch_01B65B4FfrGppgcX6dPmcrAX",
+  "sent_at": "2026-12-11T09:22:54+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,56 +11,169 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "translation",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "9dfa0e3ae7a41b18debbfa11c6ad0d5b41ac3834801ddbf9070326c0669655d4",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 9dfa0e3ae7a41b18debbfa11c6ad0d5b41ac3834801ddbf9070326c0669655d4",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": "Una votaci\u00f3n por orden de preferencia elegir\u00e1 a la presidencia de 2027. Tambi\u00e9n se invita a Dominick Pangallo, titular de la alcald\u00eda, a hablar.",
-        "items": [
-          "Elecci\u00f3n de la presidencia de 2027",
-          "Adoptar las reglas de 2026 para 2027 y suspenderlas para esta reuni\u00f3n",
-          null
-        ],
-        "short_headline": null
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 2476
       },
       "meeting": {
-        "title": "Salem City Council Special Meeting January 4, 2027",
-        "date": "2027-01-04",
-        "body": "City Council"
+        "title": "Licensing Board Meeting",
+        "date": "2026-12-14",
+        "body": "Licensing Board"
       },
       "doc": {
-        "id": "8563",
-        "sha256": "a251bb44487a410038d5f83abd0fe31e19086449da97b04f6b114a221a423b50"
+        "id": "8571-202612101303",
+        "sha256": "6dfd1bc23063a947aec3e3783c1174ea924d4a3da3514723c66a17b438c5b647",
+        "file": "8571-202612101303.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12142026-8571"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 2490
+      },
+      "meeting": {
+        "title": "Scholarship and Education Committee Meeting - Monday, December 14, 2026",
+        "date": "2026-12-14",
+        "body": "Scholarship & Education Committee"
+      },
+      "doc": {
+        "id": "8568-202612101117",
+        "sha256": "b18fab9780a177bd87155f0b7320d2a235f5066cf6ca7b9a0e232588f430c6d2",
+        "file": "8568-202612101117.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12142026-8568"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 5318
+      },
+      "meeting": {
+        "title": "Public Art Commission Meeting",
+        "date": "2026-12-15",
+        "body": "Public Art Commission"
+      },
+      "doc": {
+        "id": "8573-202612101625",
+        "sha256": "d4a294e07155a20c8e8b7a7934927f211f352c5ef373fa9a74c29d08d72a7552",
+        "file": "8573-202612101625.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12152026-8573"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 3971
+      },
+      "meeting": {
+        "title": "Design Review Board Meetings",
+        "date": "2026-12-16",
+        "body": "Design Review Board"
+      },
+      "doc": {
+        "id": "8570-202612101204",
+        "sha256": "9c4e8f3d805d2bd0cf5a86c68c40be72b65ad7af376b2f6fc8d4ec65a7a42084",
+        "file": "8570-202612101204.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12162026-8570"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 4,
+        "text_chars": 8845
+      },
+      "meeting": {
+        "title": "Planning Board Meeting, December 17, 2026",
+        "date": "2026-12-17",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "8569-202612101145",
+        "sha256": "488f2c9e8a04eec385dc83f7dad280f26cde1b55810867fffc032e2b9abb5cf2",
+        "file": "8569-202612101145.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12172026-8569"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 11,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Salem School Committee - Finance Subcommittee Meeting",
+        "date": "2026-12-17",
+        "body": "Salem School Committee Finance Subcommittee"
+      },
+      "doc": {
+        "id": "8567-202612101045",
+        "sha256": "560b3bc1de7e6bf5af93edb4e3e00bc7fdb822016380dbe7752e34655b7c9253",
+        "file": "8567-202612101045.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12172026-8567"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 3809
+      },
+      "meeting": {
+        "title": "Salem Cultural Council Meeting",
+        "date": "2027-01-04",
+        "body": "Salem Cultural Council"
+      },
+      "doc": {
+        "id": "8572-202612101319",
+        "sha256": "54f4ec94bb159ad31503e3b2e5be2745a3a82bdac99b2a38a7896de4d4d43a4b",
+        "file": "8572-202612101319.pdf",
+        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_01042027-8572"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "29933c6d17eae53022091621a8ba0cd606a16b86c2701e4955d41966e4aae51a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 29933c6d17eae53022091621a8ba0cd606a16b86c2701e4955d41966e4aae51a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Zoning Board of Appeals Meeting",
@@ -73,20 +186,16 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "942b08ab3628a99c736ba5991578241baf686699f14c4b523eea64a74e267122",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 942b08ab3628a99c736ba5991578241baf686699f14c4b523eea64a74e267122",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Salem School Committee - Policy Subcommittee Meeting",
@@ -99,20 +208,16 @@
       }
     },
     {
-      "custom_id": "tr-3",
-      "type": "translation",
+      "custom_id": "tr-2",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "80b6d9b9af6867c108023c3834f2323d0449c924fcd040d7d5128a7a4007942a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 80b6d9b9af6867c108023c3834f2323d0449c924fcd040d7d5128a7a4007942a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Buildings and Grounds Subcommittee Meeting",
@@ -125,39 +230,16 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "translation",
+      "custom_id": "tr-3",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "944dc6b3b90172f5712c39fda07d096830b96e316e1daa8f8da1b2aa759d9272",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 944dc6b3b90172f5712c39fda07d096830b96e316e1daa8f8da1b2aa759d9272",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": null,
-        "summary": null,
-        "decisions": [
-          "Se aprob\u00f3 enviar una carta a la presidencia del concejo municipal sobre la asistencia de los enlaces del concejo.",
-          "Se aprobaron las definiciones y multas de la Regulaci\u00f3n 35 de Body Works."
-        ],
-        "discussion": [
-          "Asistencia de enlaces del concejo: Los integrantes dijeron que los enlaces del concejo no siempre han asistido a las reuniones. Una carta pide al concejo que lleve a la junta asuntos de salud, como la reciente prohibici\u00f3n de sopladoras a gasolina.",
-          null,
-          "Recolecci\u00f3n de basura y reciclaje: Una actualizaci\u00f3n del concejo dijo que la recolecci\u00f3n no ha sido constante este a\u00f1o. Est\u00e1 prevista para principios del pr\u00f3ximo a\u00f1o una reuni\u00f3n de un comit\u00e9 del concejo sobre la gesti\u00f3n de residuos.",
-          "Publicaci\u00f3n de enlaces de la reuni\u00f3n: Una persona del p\u00fablico dijo que el PDF publicado de la reuni\u00f3n ten\u00eda enlaces que no funcionan. El personal dijo que revisar\u00eda el problema de la publicaci\u00f3n."
-        ],
-        "short_headline": "Regulaci\u00f3n 35 de Body Works: audiencia p\u00fablica",
-        "decision_titles": [
-          "Carta a la presidencia del concejo municipal sobre la asistencia de enlaces",
-          "Regulaci\u00f3n 35 de Body Works"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Board of Health Meeting 12/8/2026",

@@ -1,12 +1,12 @@
 {
-  "headline": "Elección de la presidencia de 2027, adopción de reglas de 2026 para 2027 y un poema de M.P. Carver, quien ocupa el cargo de Poeta Laureado.",
+  "headline": "Elección de Presidente para 2027, adopción de reglas de 2026 para 2027 y un poema de M.P. Carver, poeta laureado o laureada.",
   "summary": "Una votación por orden de preferencia elegirá a la presidencia de 2027. También se invita a Dominick Pangallo, titular de la alcaldía, a hablar.",
   "items": [
     "Elección de la presidencia de 2027",
     "Adoptar las reglas de 2026 para 2027 y suspenderlas para esta reunión",
-    "Invitar a Dominick Pangallo, titular de la alcaldía, a hablar en la sesión y a M.P. Carver, quien ocupa el cargo de Poeta Laureado, a recitar un poema"
+    "Invitar a Dominick Pangallo, titular de la alcaldía, a hablar en la sesión y a M.P. Carver, poeta laureado o laureada, a recitar un poema"
   ],
-  "short_headline": "Elección de la presidencia de 2027 y reglas de 2026",
+  "short_headline": "Elección de Presidente y adopción de reglas de 2026",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "a251bb44487a410038d5f83abd0fe31e19086449da97b04f6b114a221a423b50",
@@ -21,13 +21,13 @@
     ],
     "short_headline": "d53fd7c81e2c36ea"
   },
-  "check": "ok",
-  "review": "headline: 'Poeta Laureado' gives the poet a masculine gender, but the English doesn't give M.P. Carver's gender. It should use a form that doesn't specify gender, such as 'poeta laureado o laureada' or 'a cargo de la poesía laureada', or simply 'M.P. Carver, poeta laureada/o' avoided by writing 'quien ocupa el cargo de Poeta Laureate' as the title.; items 3: 'Poeta Laureado' gives the poet a masculine gender, but the English doesn't give M.P. Carver's gender.; short_headline: The translation drops 'adoption of' from the English: it says 'y reglas de 2026' instead of 'y adopción de reglas de 2026'.",
-  "attempts": 1,
+  "check": "short_headline: 2027 not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T22:22:50-05:00",
+  "generated_at": "2026-12-11T04:22:38-05:00",
   "reviewed": [
     "3a096f76d408acef",
     "524828d0ea741cb8",
