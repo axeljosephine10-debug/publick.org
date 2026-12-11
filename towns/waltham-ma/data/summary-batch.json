@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01VK8qYXvdvSDdYatWgEuCpB",
-  "sent_at": "2026-12-11T09:26:14+00:00",
+  "id": "msgbatch_01FXua4Xn53ueCfhvR8KVGnh",
+  "sent_at": "2026-12-11T09:35:35+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -38,32 +38,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2e3da1da5f0f17d81b9527191cc3e8cda3f7cdfeb84f0c5350aacfe48fb9a13a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7361bcc9fbb3f3a4 2e3da1da5f0f17d81b9527191cc3e8cda3f7cdfeb84f0c5350aacfe48fb9a13a",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Un padre o madre de Waltham ofreci\u00f3 ayuda en comunicaciones de crisis para las escuelas, que podr\u00eda ser un contrato de menos de $10,000.",
-        "summary": null,
-        "decisions": [],
-        "discussion": [
-          "Oferta de comunicaciones en crisis: El orador dijo que ha trabajado en comunicaciones en crisis durante gran parte de su carrera y que firmar\u00eda un acuerdo de confidencialidad. Los integrantes preguntaron sobre la privacidad de estudiantes y personal, los l\u00edmites legales y si podr\u00eda aceptar otros trabajos.",
-          "L\u00edmites legales en los mensajes: Los integrantes mencionaron las leyes de privacidad de estudiantes, las reglas del personal y los convenios colectivos (CBA) como l\u00edmites a lo que las escuelas pueden decir. El orador dijo que aun as\u00ed se pueden enviar mensajes claros dentro de esos l\u00edmites.",
-          "Revisi\u00f3n de seguridad y pol\u00edticas: La alcald\u00eda describi\u00f3 un an\u00e1lisis de seguridad de todos los edificios escolares, hecho por oficiales de recursos escolares y supervisores policiales. Despu\u00e9s de eso se revisar\u00edan las pol\u00edticas escolares.",
-          "Mensajes a las familias: Los integrantes preguntaron si los correos electr\u00f3nicos de las escuelas deber\u00edan seguir un solo tono, como una gu\u00eda de marca de una empresa. Los avisos de seguridad normalmente vienen de la direcci\u00f3n de cada escuela.",
-          "Pr\u00f3ximos pasos: Los integrantes pidieron asesor\u00eda legal sobre lo que se puede hablar en p\u00fablico y en privado. El taller termin\u00f3 y cualquier seguimiento ir\u00eda en la agenda de una reuni\u00f3n regular."
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Committee Meeting",
