@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01TkQGCiBvpzQYWwHbENyZWH",
-  "sent_at": "2026-12-11T09:33:07+00:00",
+  "id": "msgbatch_01UV17TFohrgLzjiMf7SDP6G",
+  "sent_at": "2026-12-11T09:39:23+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,19 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "64bd9a256bcc8e00f34714ed0ab4b82a82c9ac95b57ae14b6e63e7d4a0bfee61",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 64bd9a256bcc8e00f34714ed0ab4b82a82c9ac95b57ae14b6e63e7d4a0bfee61",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Public Safety Committee Meeting",
@@ -38,44 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "8dd3cbdb87c50f0ed88e877e09215df2414b93a644719dcbd4b3bf1a1f3375af",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8dd3cbdb87c50f0ed88e877e09215df2414b93a644719dcbd4b3bf1a1f3375af",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se recibieron contratos policiales; se aprob\u00f3 traslado de $3,280,000 del fondo de estabilizaci\u00f3n.",
-        "summary": null,
-        "decisions": [
-          "Se acept\u00f3 el presupuesto del a\u00f1o fiscal 2027 del Comit\u00e9 de Preservaci\u00f3n Comunitaria de Holyoke.",
-          "Se acept\u00f3 la subvenci\u00f3n de $75,000 de Municipal and Tribal Technical Assistance para trabajos de control de inundaciones.",
-          "Se recibieron los contratos del sindicato policial para Local 388 y Local 409 (puntos 4 al 9).",
-          "Se aprob\u00f3 un traslado de $3,280,000 del Fondo General de Estabilizaci\u00f3n para pagar la compra de d\u00edas de enfermedad y el pago retroactivo a la polic\u00eda.",
-          "Se devolvi\u00f3 la orden de bonos para veh\u00edculos a la contralor\u00eda."
-        ],
-        "discussion": [
-          "Subvenci\u00f3n para control de inundaciones: La presentaci\u00f3n dijo que la subvenci\u00f3n de $75,000 pagar\u00eda un an\u00e1lisis de costo-beneficio necesario para una solicitud BRIC para financiar la construcci\u00f3n de estaciones de bombeo. Estim\u00f3 unos $1 mill\u00f3n por estaci\u00f3n de bombeo y dijo que el trabajo se har\u00eda por etapas.",
-          "Pago de contratos policiales: La direcci\u00f3n de Recursos Humanos dio el salario promedio de sargentos antes de los aumentos: $44.60 en Holyoke, frente a $54.08 en Springfield y $50.43 en Chicopee. La direcci\u00f3n dijo que los nuevos contratos colocar\u00edan a Holyoke entre Springfield y Chicopee.",
-          "Fondo de estabilizaci\u00f3n: Los integrantes preguntaron si el traslado de $3,280,000 estaba permitido desde un fondo con $18,586,869.04. El CAFO dijo que es un uso permitido, y funcionarios dijeron que la alcald\u00eda se comprometi\u00f3 a reponer el fondo cuando se certifique el efectivo disponible (free cash).",
-          "T\u00e9rminos de los contratos policiales: La asesor\u00eda laboral dijo que los aumentos son de 4%, 6%, 5% y 6% en cuatro a\u00f1os. La compra de d\u00edas de enfermedad cambi\u00f3 mucho para hacer los salarios m\u00e1s competitivos con los de otras ciudades."
-        ],
-        "short_headline": "Traslado de $3,280,000 aprobado; contratos recibidos",
-        "decision_titles": [
-          "Presupuesto del a\u00f1o fiscal 2027 de Preservaci\u00f3n Comunitaria de Holyoke",
-          "Subvenci\u00f3n de $75,000 de Municipal and Tribal Technical Assistance",
-          "Contratos del sindicato policial, Local 388 y Local 409",
-          "Traslado de $3,280,000 del Fondo General de Estabilizaci\u00f3n para pagos policiales",
-          "Autorizaci\u00f3n de bonos para compra de veh\u00edculos"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
@@ -89,19 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "b356c273ff4c3152772a21b214afd0ca931e24ee844e6107e62a70810a38ad2a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c b356c273ff4c3152772a21b214afd0ca931e24ee844e6107e62a70810a38ad2a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Redevelopment Authority Meeting",
