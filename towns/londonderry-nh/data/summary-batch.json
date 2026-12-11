@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01LjMpXce5rDGYpt6wegpdW7",
-  "sent_at": "2026-12-10T17:49:55+00:00",
+  "id": "msgbatch_01T3oAj3LKPUcn6NK8iK2Rjp",
+  "sent_at": "2026-12-11T09:13:07+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -10,6 +10,28 @@
     "long_prompt_tokens": 100000
   },
   "documents": [
+    {
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 4,
+        "text_chars": 10168
+      },
+      "meeting": {
+        "title": "Leach Library Trustees Meeting",
+        "date": "2026-12-02",
+        "body": "Leach Library Trustees"
+      },
+      "doc": {
+        "id": "agendacenter-1355",
+        "sha256": "bb56a5f419b30fd728bde04ea75067170318e1b2e44e28cb53ed082cd969be64",
+        "file": "agendacenter-1355.pdf",
+        "source_url": "https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_12022026-1355"
+      }
+    },
     {
       "custom_id": "tr-0",
       "type": "translation",
