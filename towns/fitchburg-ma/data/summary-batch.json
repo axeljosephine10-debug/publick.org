@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_015dtCj2QwwUxJvj9qjdwo81",
-  "sent_at": "2026-12-11T05:49:49+00:00",
+  "id": "msgbatch_0145Y3fmHgVGrPb3Wh6ySQY4",
+  "sent_at": "2026-12-11T09:11:27+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,30 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "1193eac76b432a9fb11b6dc7938149f8fc209e0f33d81f42e6888be9c7935c1a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 1193eac76b432a9fb11b6dc7938149f8fc209e0f33d81f42e6888be9c7935c1a",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Votaci\u00f3n sobre la asignaci\u00f3n de fondos de subvenci\u00f3n del a\u00f1o fiscal 2027, tras una revisi\u00f3n de las apelaciones de subvenciones.",
-        "summary": "La reuni\u00f3n comienza con comentarios introductorios y comentarios del p\u00fablico. Las apelaciones de subvenciones se revisan antes de la votaci\u00f3n.",
-        "items": [
-          "Comentarios introductorios, pautas de la reuni\u00f3n y anuncios",
-          "Comentarios del p\u00fablico",
-          "Revisi\u00f3n de las apelaciones de subvenciones del a\u00f1o fiscal 2027",
-          "Asignaci\u00f3n de fondos de subvenci\u00f3n"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -49,27 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e5cf4fe026327c0cedd8efcc0a41aa9a2a22e67797987666b2071997c94c2501",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e5cf4fe026327c0cedd8efcc0a41aa9a2a22e67797987666b2071997c94c2501",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Solicitud de la ciudad para que el personal de retiro ayude con los beneficios del seguro de salud.",
-        "summary": "La ciudad quiere que el personal de retiro ayude a administrar los beneficios del seguro de salud. El puesto de Gerente de Beneficios est\u00e1 vacante, y el puesto de la tesorer\u00eda estar\u00e1 vacante pronto.",
-        "items": [
-          "Discutir la solicitud de la ciudad para que el personal de retiro ayude con la administraci\u00f3n de los beneficios del seguro de salud"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Retirement Board Meeting",
@@ -83,29 +56,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "b78948b34850dc6cc211df2c618df2d174284616a94b15a57378f4a983da7dfd",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c b78948b34850dc6cc211df2c618df2d174284616a94b15a57378f4a983da7dfd",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Cancelada: el proceso de calificaci\u00f3n de subvenciones y los comentarios del p\u00fablico estaban en la agenda.",
-        "summary": "La reuni\u00f3n fue cancelada. La agenda inclu\u00eda comentarios introductorios, comentarios del p\u00fablico y un proceso de calificaci\u00f3n de subvenciones.",
-        "items": [
-          "Comentarios introductorios, bienvenida, misi\u00f3n y pautas de la reuni\u00f3n",
-          "Comentarios del p\u00fablico",
-          "Proceso de calificaci\u00f3n de subvenciones"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Cultural Council Meeting",
@@ -119,19 +78,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "d1f78c1bf504ff0a9b3c6f5cbaca65039a6634d90c3abe6ba7fab04d8ff3655e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c d1f78c1bf504ff0a9b3c6f5cbaca65039a6634d90c3abe6ba7fab04d8ff3655e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Historical Commission Meeting",
@@ -145,34 +100,15 @@
     },
     {
       "custom_id": "tr-4",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "88fbe53c08a52e592b5ad08dcf54f7cd3a1d3644daf76de4ef65f45c4f704d12",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 88fbe53c08a52e592b5ad08dcf54f7cd3a1d3644daf76de4ef65f45c4f704d12",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Extensi\u00f3n del arrendamiento con la Autoridad de Reurbanizaci\u00f3n de Fitchburg aprobada verbalmente; horario de d\u00edas festivos aprobado.",
-        "summary": "El personal present\u00f3 el programa Adopt an Owl, en el que los usuarios pueden adoptar b\u00fahos donados. El programa comenzar\u00e1 a principios de diciembre. Los trabajos de construcci\u00f3n est\u00e1n en curso. La finalizaci\u00f3n sustancial est\u00e1 prevista para el 4 de marzo y la finalizaci\u00f3n total para el 11 de mayo. El borrador revisado de la Pol\u00edtica sobre salas de reuniones se presentar\u00e1 en la pr\u00f3xima reuni\u00f3n, despu\u00e9s de la revisi\u00f3n legal.",
-        "decisions": [
-          null,
-          "Se aprob\u00f3 el horario propuesto para d\u00edas festivos.",
-          "Se aprob\u00f3 verbalmente la extensi\u00f3n del arrendamiento con la Autoridad de Reurbanizaci\u00f3n de Fitchburg; los documentos finales est\u00e1n pendientes."
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Actas de la reuni\u00f3n del 14 de octubre de 2026",
-          "Horario de d\u00edas festivos",
-          "Extensi\u00f3n del arrendamiento con la Autoridad de Reurbanizaci\u00f3n de Fitchburg"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Library Trustees Meeting",
