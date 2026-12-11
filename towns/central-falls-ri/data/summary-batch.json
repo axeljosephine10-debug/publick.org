@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01PERKowQfGt1ud6PWcK3EyA",
-  "sent_at": "2026-12-11T09:25:55+00:00",
+  "id": "msgbatch_01NeNuji16seKLYEQSaXKVs8",
+  "sent_at": "2026-12-11T09:41:25+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3680
+      "source_hash": "83fbb6d66e890866a7a7fe36ab2771ffe0f9f677ff3579d40b302caa4313dbd2",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 0b2a00eb9a8ad93a 83fbb6d66e890866a7a7fe36ab2771ffe0f9f677ff3579d40b302caa4313dbd2",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "City Council Meeting",
@@ -27,43 +33,20 @@
       },
       "doc": {
         "id": "opengov-573820-0db7fd28",
-        "sha256": "0db7fd28ef930e2abe8547c8b8b9b94887db3a00ecb3689b7a40803a7dd9087a",
-        "file": "opengov-573820-0db7fd28.pdf",
-        "source_url": "https://opengov.sos.ri.gov/Common/DownloadMeetingFiles?FilePath=%5CNotices%5C4043%5C2026%5C573820.pdf"
+        "sha256": "0db7fd28ef930e2abe8547c8b8b9b94887db3a00ecb3689b7a40803a7dd9087a"
       }
     },
     {
-      "custom_id": "tr-0",
-      "type": "translation",
+      "custom_id": "tr-1",
+      "type": "review",
       "lang": "es",
       "kind": "minutes",
       "older": false,
       "source_hash": "20e4eb8ddd124b313b2945b19f982ecba18d870d03b3175df44423a5d48435eb",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 0b2a00eb9a8ad93a 20e4eb8ddd124b313b2945b19f982ecba18d870d03b3175df44423a5d48435eb",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se aprobaron $475,776.68 y $200,000 en pagos de construcci\u00f3n escolar; los ba\u00f1os de Ella Risk saldr\u00e1n a licitaci\u00f3n.",
-        "summary": "Las novedades incluyeron el proyecto de pista y campo, la escuela de doble idioma y los presupuestos de los proyectos. Los integrantes hablaron sobre sacar a licitaci\u00f3n las renovaciones de los ba\u00f1os de Ella Risk, y se aprobaron los pagos.",
-        "decisions": [
-          "Se aprobaron las actas de la reuni\u00f3n del 4 de noviembre de 2026, con una abstenci\u00f3n.",
-          "Se sugiri\u00f3 volver a sacar a licitaci\u00f3n las renovaciones de los ba\u00f1os de Ella Risk, y R. Marty redactar\u00e1 una solicitud de propuestas (RFP).",
-          null,
-          "Se aprobaron los pagos de $475,776.68 de la Requisici\u00f3n #7 de la Serie de Bonos 2025 y $200,000 de la Solicitud #1 de LISC, con todos a favor."
-        ],
-        "short_headline": "Se aprobaron $475,776.68 y $200,000 en pagos",
-        "decision_titles": [
-          "Actas de la reuni\u00f3n del 4 de noviembre de 2026",
-          "Renovaciones de los ba\u00f1os de Ella Risk",
-          null,
-          "$475,776.68 de la Serie de Bonos 2025 y $200,000 de LISC"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "School Building Committee Meeting",

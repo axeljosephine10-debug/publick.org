@@ -4,14 +4,14 @@
   "decisions": [
     "Se aprobaron las actas de la reunión del 4 de noviembre de 2026, con una abstención.",
     "Se sugirió volver a sacar a licitación las renovaciones de los baños de Ella Risk, y R. Marty redactará una solicitud de propuestas (RFP).",
-    "Se aprobó la agenda anual de reuniones de 2027, con todos a favor.",
+    "Se aprobó el calendario anual de reuniones de 2027, con todos a favor.",
     "Se aprobaron los pagos de $475,776.68 de la Requisición #7 de la Serie de Bonos 2025 y $200,000 de la Solicitud #1 de LISC, con todos a favor."
   ],
   "short_headline": "Se aprobaron $475,776.68 y $200,000 en pagos",
   "decision_titles": [
     "Actas de la reunión del 4 de noviembre de 2026",
     "Renovaciones de los baños de Ella Risk",
-    "Agenda anual de reuniones de 2027",
+    "Calendario anual de reuniones de 2027",
     "$475,776.68 de la Serie de Bonos 2025 y $200,000 de LISC"
   ],
   "language": "es",
@@ -36,12 +36,12 @@
     ]
   },
   "check": "ok",
-  "review": "decisions 3: \"Meeting schedule\" is translated as \"agenda anual de reuniones\". In this context \"agenda\" means the list of items for a meeting, but a schedule of meeting dates is a calendar. The Spanish misleads readers about what was approved. It should be \"calendario anual de reuniones de 2027\".; decision_titles 3: \"2027 annual meeting schedule\" is translated as \"Agenda anual de reuniones de 2027\". \"Agenda\" means the list of items for a meeting, not a schedule of dates. It should be \"Calendario anual de reuniones de 2027\".",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "0b2a00eb9a8ad93a",
-  "generated_at": "2026-12-11T04:25:52-05:00",
+  "generated_at": "2026-12-11T04:41:20-05:00",
   "reviewed": [
     "1f07202b11c94a1c",
     "4261fb184df1323d",
