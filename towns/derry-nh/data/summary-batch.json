@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01XRkfUGuqAPPWuh6pXnVifZ",
-  "sent_at": "2026-12-11T09:22:29+00:00",
+  "id": "msgbatch_01GFN5Qd3cGmMsfQbRFo61e5",
+  "sent_at": "2026-12-11T09:35:17+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,36 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1815
+      "source_hash": "4b30f38941240261320ad1aeeb11d73df9504b9a522a0bce20ccce84f2ee926f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Conservation Commission",
-        "date": "2026-12-14",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "401",
-        "sha256": "aa0d72ee6ac55724c79e548c56f361085dd5fb3393530d0bb8e67e80bf58ff06",
-        "file": "401.pdf",
-        "source_url": "https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12142026-401"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 1567
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c 4b30f38941240261320ad1aeeb11d73df9504b9a522a0bce20ccce84f2ee926f",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Supervisors of the Checklist Meeting",
@@ -49,9 +33,33 @@
       },
       "doc": {
         "id": "400",
-        "sha256": "0e4051928fe2bde97b4983dfad9dae99a632851b9a43fe490fe4f7fbccd9bbe2",
-        "file": "400.pdf",
-        "source_url": "https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01192027-400"
+        "sha256": "0e4051928fe2bde97b4983dfad9dae99a632851b9a43fe490fe4f7fbccd9bbe2"
+      }
+    },
+    {
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "c70fb87b8bf1701db51487440e15d8b7b861223da8400590deabeb24f709614f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 a9a7f5f92f46ed4c c70fb87b8bf1701db51487440e15d8b7b861223da8400590deabeb24f709614f",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Conservation Commission",
+        "date": "2026-12-14",
+        "body": "Conservation Commission"
+      },
+      "doc": {
+        "id": "401",
+        "sha256": "aa0d72ee6ac55724c79e548c56f361085dd5fb3393530d0bb8e67e80bf58ff06"
       }
     }
   ]
