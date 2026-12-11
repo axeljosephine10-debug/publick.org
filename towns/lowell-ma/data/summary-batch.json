@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011FUDDsDCzksLP4virrtAr1",
-  "sent_at": "2026-12-11T09:24:39+00:00",
+  "id": "msgbatch_01B3FMnJn6V33USdJSiAJMMa",
+  "sent_at": "2026-12-11T09:31:08+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,57 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "273fb6cd9079517ee1c43f6fcdd75c54c188b5ecde328636ec48d81dfdd602c3",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 273fb6cd9079517ee1c43f6fcdd75c54c188b5ecde328636ec48d81dfdd602c3",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "El lavado de autos Scrub-A-Dub en 585 Pawtucket Boulevard tendr\u00e1 una revisi\u00f3n por pares; la audiencia se aplaz\u00f3 hasta el 10 de febrero.",
-        "summary": "El plan reemplazar\u00eda un edificio existente por un lavado de autos dentro de la zona de inundaci\u00f3n del r\u00edo Merrimack. Residentes expresaron preocupaci\u00f3n por las inundaciones en Melrose Avenue, el tr\u00e1fico y los qu\u00edmicos, y algunos pidieron que se rechazara el proyecto. El ingeniero del solicitante dijo que el proyecto no a\u00f1adir\u00eda agua de inundaci\u00f3n, y la ciudad sacar\u00e1 a licitaci\u00f3n la revisi\u00f3n por pares. La audiencia contin\u00faa hasta el 10 de febrero, y tambi\u00e9n se aprobaron \u00f3rdenes de condiciones (Order of Conditions) para 35 Tanner Street y 450 Pawtucket Street.",
-        "decisions": [
-          "Se aplaz\u00f3 la solicitud de determinaci\u00f3n para 10 Old Ferry Road hasta el 13 de enero.",
-          "Se aplaz\u00f3 la solicitud de determinaci\u00f3n de CSX Transportation hasta el 13 de enero.",
-          "Se aprob\u00f3 una orden de condiciones (Order of Conditions) para 35 Tanner Street, con condiciones especiales sobre letreros, \u00e1rboles y el consentimiento de City of Lowell.",
-          "Se aplaz\u00f3 la orden de cumplimiento para 4 Epirus Drive hasta el 13 de enero.",
-          "Se aprob\u00f3 una revisi\u00f3n por pares del proyecto en 585 Pawtucket Boulevard.",
-          "Se aplaz\u00f3 la audiencia sobre 585 Pawtucket Boulevard hasta el 10 de febrero.",
-          "Se aprob\u00f3 una orden de condiciones para un garaje con unidad de vivienda accesoria en 450 Pawtucket Street.",
-          "Se aprob\u00f3 una orden de condiciones para un estacionamiento en 16 y 24 Stedman Street.",
-          "Se emiti\u00f3 una determinaci\u00f3n -3 para ampliar la entrada de autos en 12 Bridget Lane.",
-          "Se aprob\u00f3 una extensi\u00f3n de tres a\u00f1os, de diciembre de 2026 a diciembre de 2029, para el monitoreo cerca de Kyan Street.",
-          "Se eligi\u00f3 a Mary Burns para la vicepresidencia."
-        ],
-        "discussion": [
-          "Riesgo de inundaci\u00f3n por el lavado de autos: Residentes dijeron que la zona de Melrose Avenue se inunda y que el lavado de autos podr\u00eda empeorarlo. El ingeniero del solicitante dijo que el proyecto a\u00f1adir\u00eda almacenamiento de agua de inundaci\u00f3n y no aumentar\u00eda las inundaciones en la zona cercana.",
-          "Qu\u00edmicos del lavado de autos: Personas del p\u00fablico que hablaron tem\u00edan que el jab\u00f3n, la cera y el agua del lavado llegaran al arroyo y a las casas durante una inundaci\u00f3n. El ingeniero del solicitante dijo que el agua del lavado se recicla por tanques y que el sistema cumple con los reglamentos.",
-          "Alcance de la revisi\u00f3n por pares: La discusi\u00f3n abarc\u00f3 el almacenamiento de agua de inundaci\u00f3n, el pavimento poroso, las elevaciones de inundaci\u00f3n y los qu\u00edmicos en la zona de inundaci\u00f3n. La ciudad sacar\u00e1 a licitaci\u00f3n la revisi\u00f3n por pares, y ese proceso toma tiempo.",
-          "Estacionamiento en Stedman Street: El equipo del solicitante dijo que el proyecto quitar\u00eda la grava y el pavimento roto de la franja de 25 pies junto al r\u00edo y la plantar\u00eda con \u00e1rboles y arbustos. El proyecto todav\u00eda necesita la aprobaci\u00f3n del plan del sitio por parte de la Junta de Planificaci\u00f3n.",
-          null
-        ],
-        "short_headline": null,
-        "decision_titles": [
-          "Solicitud de determinaci\u00f3n para 10 Old Ferry Road",
-          "Solicitud de CSX Transportation, Lowell Train Track Right-of-Way",
-          "Orden de condiciones (Order of Conditions) para 35 Tanner Street",
-          "Orden de cumplimiento para 4 Epirus Drive",
-          "Revisi\u00f3n por pares de los planes de 585 Pawtucket Boulevard",
-          "Audiencia sobre el lavado de autos en 585 Pawtucket Boulevard",
-          "Garaje con unidad de vivienda accesoria, 450 Pawtucket Street",
-          "Estacionamiento en 16 y 24 Stedman Street",
-          "Ampliaci\u00f3n de la entrada de autos en 12 Bridget Lane",
-          "Extensi\u00f3n del monitoreo de contenci\u00f3n (cap and boom), Kyan Street",
-          "Elecci\u00f3n de la vicepresidencia"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Conservation Commission Meeting",
