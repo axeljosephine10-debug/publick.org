@@ -1,47 +1,47 @@
 {
   "town": "waltham",
   "folder": "waltham-ma",
-  "run": "20261210T174555.551151Z-6e36ab99",
-  "started_at": "2026-12-10T17:45:55+00:00",
-  "finished_at": "2026-12-10T17:49:07+00:00",
-  "engine": "v1.132.0",
+  "run": "20261211T091448.866811Z-74acbc6d",
+  "started_at": "2026-12-11T09:14:48+00:00",
+  "finished_at": "2026-12-11T09:18:05+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 130.8
+      "seconds": 108.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 10.3
+      "seconds": 7.1
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 41.6
+      "seconds": 26.8
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.5
+      "seconds": 1.8
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.1
+      "seconds": 50.6
     }
   ],
   "update": {
     "town": "waltham",
-    "sources": "meetings",
-    "started_at": "2026-12-10T17:45:55+00:00",
+    "sources": "all",
+    "started_at": "2026-12-11T09:14:49+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 111.4,
+        "seconds": 90.7,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.6,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 5.8,
+        "seconds": 5.6,
         "cadence": "continuous"
       },
       {
@@ -173,7 +173,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 9.3,
+        "seconds": 9.2,
         "cadence": "continuous"
       },
       {
@@ -181,7 +181,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.9,
+        "seconds": 1.2,
         "cadence": "continuous"
       },
       {
@@ -191,7 +191,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -234,7 +234,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -242,7 +242,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -260,7 +260,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
       },
       {
@@ -268,8 +268,38 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.3,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -278,14 +308,14 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-10T12:45:56-05:00",
+      "updated_at": "2026-12-11T04:14:49-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "School Committee meetings (school district website)",
       "file": "meetings/page_status.json",
-      "updated_at": "2026-12-10T12:47:48-05:00",
+      "updated_at": "2026-12-11T04:16:20-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -374,11 +404,11 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 192.3,
-  "last_good_at": "2026-12-10T17:50:54+00:00",
-  "full_fetch_at": "2026-12-10T03:10:37+00:00",
-  "data_bytes": 2400704,
-  "data_bytes_added": 3291,
+  "seconds": 197.1,
+  "last_good_at": "2026-12-11T09:18:05+00:00",
+  "full_fetch_at": "2026-12-11T09:18:05+00:00",
+  "data_bytes": 2414929,
+  "data_bytes_added": 6966,
   "activity": {
     "boards": 25,
     "meetings_by_date": {
@@ -389,8 +419,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 111,
-    "ok": 91,
+    "summaries": 113,
+    "ok": 93,
     "failed": 16,
     "weak": 4,
     "unchecked": 0,
@@ -400,14 +430,14 @@
     "vote_counts_left_out": 54
   },
   "recordings": {
-    "since": "2026-12-03",
-    "until": "2026-12-09",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 3,
-    "next_day": 1,
+    "next_day": 2,
     "steps": {
-      "summarized": 1,
+      "summarized": 2,
       "minutes": 0,
-      "transcribed": 1,
+      "transcribed": 0,
       "waiting": 0,
       "failed": 0,
       "unmatched": 0,
@@ -420,18 +450,12 @@
         "date": "2026-12-07",
         "board": "School Committee",
         "step": "not_found"
-      },
-      {
-        "date": "2026-12-09",
-        "board": "School Committee",
-        "step": "transcribed",
-        "detail": "transcript not summarized yet"
       }
     ]
   },
   "recording_share": {
-    "since": "2026-11-12",
-    "until": "2026-12-09",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
       "held": 24,
@@ -449,14 +473,14 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-11",
+    "since": "2026-09-12",
     "boards": 20,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
+    "since": "2026-09-12",
+    "until": "2026-12-10",
     "held": 68,
     "boards": 20,
     "counts": {
@@ -479,8 +503,8 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-11",
-    "until": "2026-12-09",
+    "since": "2026-10-12",
+    "until": "2026-12-10",
     "held": 44,
     "with_agenda": 38,
     "share": 0.864,
@@ -506,17 +530,17 @@
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 239,
+      "listed": 240,
       "baseline": 0,
       "rows": []
     }
   },
   "agenda_actions": {
-    "agendas": 9,
-    "given": 9,
+    "agendas": 10,
+    "given": 13,
     "taken_away": 2,
     "grouped": 1,
-    "counted": 5,
+    "counted": 6,
     "one_action": 0,
     "shown": {
       "vote": 1,
@@ -541,8 +565,5 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T17:50:54+00:00",
-  "published_seconds": 101.2,
-  "published_engine": "v1.132.0"
+  "problems_since": {}
 }
