@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01NY7kkfgNepYDnoLBydpogd",
-  "sent_at": "2026-12-10T03:29:04+00:00",
+  "id": "msgbatch_01WPRtfrdirPikrdBPsuhrHW",
+  "sent_at": "2026-12-11T09:34:50+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,30 +11,148 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1290
+      },
+      "meeting": {
+        "title": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit -ZOOM",
+        "date": "2026-12-14",
+        "body": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit"
+      },
+      "doc": {
+        "id": "page-27892-d7ed6d6d",
+        "sha256": "d7ed6d6d8872507ddcaa32f050cc4fc33a45000f32c83182579647897fdc8a64",
+        "file": "page-27892-d7ed6d6d.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27892"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 853
+      },
+      "meeting": {
+        "title": "Historical Commission Meeting",
+        "date": "2026-12-14",
+        "body": "Historical Commission"
+      },
+      "doc": {
+        "id": "page-27887-aefae580",
+        "sha256": "aefae5808afc7699631c06ae922dd38e5d9ded2a96105f8fd1dec8ea8f38ed95",
+        "file": "page-27887-aefae580.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27887"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1193
+      },
+      "meeting": {
+        "title": "Charles River Health District Shared Services Arrangement -Hybrid",
+        "date": "2026-12-15",
+        "body": "Charles River Health District Shared Services Arrangement"
+      },
+      "doc": {
+        "id": "page-27889-c951ae2a",
+        "sha256": "c951ae2a543d22785604ce53f0d09eca3cd9c712bccae682192708b93ee601f3",
+        "file": "page-27889-c951ae2a.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27889"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 2756
+      },
+      "meeting": {
+        "title": "Planning Board - LEGAL NOTICE",
+        "date": "2026-12-15",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "15754",
+        "sha256": "7ce0f2e8e88a151ac306bc16a5b854a9c5cea8e65a4ea030ca559839e5fd9640",
+        "file": "15754.pdf",
+        "source_url": "https://www.needhamma.gov/Archive.aspx?ADID=15754"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 983
+      },
+      "meeting": {
+        "title": "Select Board & Zoning Board of Appeals Appointment Subcommittee",
+        "date": "2026-12-15",
+        "body": "Select Board & Zoning Board of Appeals Appointment Subcommittee"
+      },
+      "doc": {
+        "id": "page-27888-38bbab39",
+        "sha256": "38bbab3909c126994071ab48291b233043f6f90a659ae099ff1b75b39a0ebe42",
+        "file": "page-27888-38bbab39.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27888"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1540
+      },
+      "meeting": {
+        "title": "Zoning Board of Appeals",
+        "date": "2026-12-17",
+        "body": "Zoning Board of Appeals"
+      },
+      "doc": {
+        "id": "page-27891-b5a4141d",
+        "sha256": "b5a4141d50a52f10f9dd99103c26be43529e23141903679b08338dfacb241443",
+        "file": "page-27891-b5a4141d.pdf",
+        "source_url": "https://www.needhamma.gov/Calendar.aspx?EID=27891"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "5613a35aa54dbd4e8b369cf67e05592f55c354788745257934cdf6b8ea158531",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 5613a35aa54dbd4e8b369cf67e05592f55c354788745257934cdf6b8ea158531",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Entrevistas con solicitantes, luego una votaci\u00f3n sobre a cu\u00e1les recomendar.",
-        "summary": "Primero se entrevistar\u00e1 a los solicitantes. Despu\u00e9s, el grupo hablar\u00e1 de los solicitantes y votar\u00e1 sobre cu\u00e1les recomendar.",
-        "items": [
-          "Entrevistas a solicitantes",
-          "Discusi\u00f3n de solicitantes",
-          "Votaci\u00f3n sobre solicitantes recomendados para enviar a la Junta de Gobierno (Select Board)"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Select Board Subcommittee Meeting",
@@ -48,35 +166,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "8e562bf371074789763b89116ae2532366132a341d709ef3cbe454b308fb7ee2",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8e562bf371074789763b89116ae2532366132a341d709ef3cbe454b308fb7ee2",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Discusi\u00f3n sobre el alumbrado del estacionamiento DeFazio, una donaci\u00f3n de NBS, desfibriladores externos autom\u00e1ticos (AED), fuentes de agua y bancas; aprobaciones de eventos especiales.",
-        "summary": "El borrador de la agenda de la 2027 Field Summit, que ser\u00e1 el 25 de enero, tambi\u00e9n est\u00e1 en discusi\u00f3n. Los letreros de las instalaciones tambi\u00e9n est\u00e1n en la lista, y las pol\u00edticas sobre la iluminaci\u00f3n de los campos deportivos est\u00e1n previstas para una reuni\u00f3n futura.",
-        "items": [
-          "Reuni\u00f3n con invitados del Departamento de Conservaci\u00f3n y de la Comisi\u00f3n de Conservaci\u00f3n",
-          "Informe de la direcci\u00f3n",
-          "Donaci\u00f3n de NBS",
-          "Desfibriladores externos autom\u00e1ticos (AED), fuentes de agua y bancas",
-          "Letreros de las instalaciones",
-          "Alumbrado del estacionamiento DeFazio",
-          "Borrador de la agenda de la 2027 Field Summit",
-          "Aprobaciones de eventos especiales",
-          "Temas futuros: pol\u00edticas sobre la iluminaci\u00f3n de los campos deportivos, luces del estacionamiento Claxton y letreros de DeFazio"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Park and Recreation Commission - Hybrid",
@@ -86,28 +184,6 @@
       "doc": {
         "id": "page-27886-a1a85a75",
         "sha256": "a1a85a7511b47758364204ac0751605924c3818314f3976da7ed294ffda0ce5c"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "ee2d2ebd9a1721d179278d047d8ba126a9141b8136d8fd4433e6eff229e593ae",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
-        "date": "2026-12-08",
-        "body": "School Committee"
-      },
-      "doc": {
-        "id": "telvue-1072550",
-        "sha256": "4c878334c27a115d4868f92f821240c59aae176cff1e3c78747b30c60d57b8ae"
       }
     }
   ]
