@@ -5,7 +5,7 @@
     "Permiso especial para 375 Pasco Road, venta de vehículos motorizados y reparación de carrocerías, cambio de peticionario",
     "Reunión informal para elegir la presidencia y la vicepresidencia"
   ],
-  "short_headline": "Permiso especial, 375 Pasco Road: venta de autos",
+  "short_headline": "Permiso especial para venta de vehículos motorizados",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "a7257d7f2f19ae142bc10438b6857542b775f6c4b18c0837559bade869513ed4",
@@ -19,13 +19,13 @@
     ],
     "short_headline": "83b83f874e03850d"
   },
-  "check": "ok",
-  "review": "short_headline: The English says \"motor vehicle sales\" (vehículos motorizados); the translation says \"venta de autos\" (cars), which narrows the meaning. Motor vehicles include trucks, motorcycles, and others.",
-  "attempts": 1,
+  "check": "short_headline: Pasco not in the translation",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-09T22:30:14-05:00",
+  "generated_at": "2026-12-11T04:20:39-05:00",
   "reviewed": [
     "61a9c394c1a7d73d",
     "b0167b46ce9ba190",
