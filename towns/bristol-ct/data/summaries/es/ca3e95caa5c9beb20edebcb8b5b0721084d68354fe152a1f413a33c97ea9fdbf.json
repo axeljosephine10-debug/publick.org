@@ -36,10 +36,20 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: \"Cambio de iluminación\" omite que se trata de una orden de cambio (change order) y no de un cambio en la iluminación. Puede confundir al lector, ya que \"cambio de iluminación\" sugiere que se cambió la iluminación y no que se aprobó una orden de cambio.",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-11T04:25:34-05:00"
+  "generated_at": "2026-12-11T04:38:17-05:00",
+  "reviewed": [
+    "0cf2c79072ca5f66",
+    "450435ff4cbf946a",
+    "6499193b21f71222",
+    "728d0c6bcbf47311",
+    "989c33ef5ca51fcb",
+    "bb799129e55bba41",
+    "c89f0136adc3934d",
+    "e17c59f879ae42f9"
+  ]
 }
