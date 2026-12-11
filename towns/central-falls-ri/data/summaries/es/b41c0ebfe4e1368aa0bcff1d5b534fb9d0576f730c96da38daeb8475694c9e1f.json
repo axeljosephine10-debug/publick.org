@@ -36,10 +36,21 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "decisions 3: \"Meeting schedule\" is translated as \"agenda anual de reuniones\". In this context \"agenda\" means the list of items for a meeting, but a schedule of meeting dates is a calendar. The Spanish misleads readers about what was approved. It should be \"calendario anual de reuniones de 2027\".; decision_titles 3: \"2027 annual meeting schedule\" is translated as \"Agenda anual de reuniones de 2027\". \"Agenda\" means the list of items for a meeting, not a schedule of dates. It should be \"Calendario anual de reuniones de 2027\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "0b2a00eb9a8ad93a",
-  "generated_at": "2026-12-09T22:21:21-05:00"
+  "generated_at": "2026-12-11T04:25:52-05:00",
+  "reviewed": [
+    "1f07202b11c94a1c",
+    "4261fb184df1323d",
+    "59cde334c4729b9b",
+    "60d722e057bbf8c0",
+    "70ab4db16dd3f32b",
+    "741ec2b27e9e8ff2",
+    "7d871c612b5639c5",
+    "9a24d097540167bc",
+    "f2d5a3c1e4715b44"
+  ]
 }
