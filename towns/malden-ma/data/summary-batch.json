@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01Y4Y3YwHn1KJzWCj8jBBLk2",
-  "sent_at": "2026-12-10T03:27:33+00:00",
+  "id": "msgbatch_0114YYnNvHdry1HdeiSixakz",
+  "sent_at": "2026-12-11T09:31:29+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,20 +11,258 @@
   },
   "documents": [
     {
+      "custom_id": "doc-0",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 440
+      },
+      "meeting": {
+        "title": "Policy Subcommittee",
+        "date": "2026-12-14",
+        "body": "School Committee Policy Subcommittee"
+      },
+      "doc": {
+        "id": "4569-202612101337",
+        "sha256": "33102287f11de615d051773e20b4fc1ac161a80586eaaa65ab2a371a03e7b02b",
+        "file": "4569-202612101337.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12142026-4569"
+      }
+    },
+    {
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 5,
+        "text_pages": 5,
+        "text_chars": 8614
+      },
+      "meeting": {
+        "title": "City Council Meeting",
+        "date": "2026-12-15",
+        "body": "City Council"
+      },
+      "doc": {
+        "id": "4570-202612101351",
+        "sha256": "7ddf525f9524f7d82101101e9a76814df5dddbd399afddb08bf034e050beb7b6",
+        "file": "4570-202612101351.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4570"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1548
+      },
+      "meeting": {
+        "title": "Code of Conduct Committee Meeting",
+        "date": "2026-12-15",
+        "body": "City Council Code of Conduct Committee"
+      },
+      "doc": {
+        "id": "4568-202612101019",
+        "sha256": "4e66d065b9d51d16ae43cbfb9ec458750c93e34b3f9e83f1895b5ecbfcdd7c21",
+        "file": "4568-202612101019.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4568"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1956
+      },
+      "meeting": {
+        "title": "License Committee Meeting",
+        "date": "2026-12-15",
+        "body": "City Council License Committee"
+      },
+      "doc": {
+        "id": "4571-202612101352",
+        "sha256": "7709642eaa12b98330e86e22e485d15c7117476b7e2415c492be4a2f24e1c82d",
+        "file": "4571-202612101352.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4571"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 1,
+        "text_chars": 1549
+      },
+      "meeting": {
+        "title": "Joint Public Property & Rules and Ordinance Meeting",
+        "date": "2026-12-15",
+        "body": "City Council Public Property Committee"
+      },
+      "doc": {
+        "id": "4567-202612101009",
+        "sha256": "36fa7b5d5256fd4dfec121852e146c5be6112feac72f4ae098a23a90af567c37",
+        "file": "4567-202612101009.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12152026-4567"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 2919
+      },
+      "meeting": {
+        "title": "Affordable Housing Trust Fund Meeting",
+        "date": "2026-12-16",
+        "body": "Affordable Housing Trust Fund"
+      },
+      "doc": {
+        "id": "4566-202612100930",
+        "sha256": "1dfd5168da77df37fe534131e42e24c2f427e96f6d61ac0391cdb842edb15fd4",
+        "file": "4566-202612100930.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12162026-4566"
+      }
+    },
+    {
+      "custom_id": "doc-6",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1456
+      },
+      "meeting": {
+        "title": "Retirement Board Meeting",
+        "date": "2026-12-16",
+        "body": "Retirement Board"
+      },
+      "doc": {
+        "id": "4572-202612101619",
+        "sha256": "5af27eb9bf72c6d8c5d5a7d8b5886a8ad57c5932f7ea362bfcc0b24a1e45347c",
+        "file": "4572-202612101619.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Agenda/_12162026-4572"
+      }
+    },
+    {
+      "custom_id": "doc-7",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 7120
+      },
+      "meeting": {
+        "title": "Rules & Ordinance Committee Meeting (Revised)",
+        "date": "2026-12-01",
+        "body": "City Council Rules and Ordinance Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4546",
+        "sha256": "c79e001774be0301c6ce85d91f31cb9bb15867141eeaf7b0ed3a0f8e5b17cc2f",
+        "file": "agendacenter-4546.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_12012026-4546"
+      }
+    },
+    {
+      "custom_id": "doc-8",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 6152
+      },
+      "meeting": {
+        "title": "Rules & Ordinance Committee Meeting",
+        "date": "2026-11-10",
+        "body": "City Council Rules and Ordinance Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4514",
+        "sha256": "2bde32f27136a9cac1db393265c0c6bae7ce39482396f53c2fe91ad20c3401c1",
+        "file": "agendacenter-4514.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_11102026-4514"
+      }
+    },
+    {
+      "custom_id": "doc-9",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 4,
+        "text_chars": 8177
+      },
+      "meeting": {
+        "title": "Rules & Ordinance Committee Meeting",
+        "date": "2026-10-27",
+        "body": "City Council Rules and Ordinance Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4498",
+        "sha256": "ad74d2ada681fd22331d4219f7764836214f132584493d8171e20312797b9314",
+        "file": "agendacenter-4498.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_10272026-4498"
+      }
+    },
+    {
+      "custom_id": "doc-10",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 4,
+        "text_pages": 4,
+        "text_chars": 9373
+      },
+      "meeting": {
+        "title": "Rules & Ordinance Committee Meeting",
+        "date": "2026-10-20",
+        "body": "City Council Rules and Ordinance Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4487",
+        "sha256": "929c0f9760fb7724eb28c504aae0cd1fbd2679f6eb4558db419ff2449190558a",
+        "file": "agendacenter-4487.pdf",
+        "source_url": "https://www.cityofmalden.org/AgendaCenter/ViewFile/Minutes/_10202026-4487"
+      }
+    },
+    {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "c40902028a2c6085a27def4198c30b8152cd85f8e19913b87880ecf7a0a4522a",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c c40902028a2c6085a27def4198c30b8152cd85f8e19913b87880ecf7a0a4522a",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Malden Housing Authority Meeting",
@@ -38,19 +276,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "6b2accd979d29b4f0e41a8dca810cb10401cdff9e7e24f2463715f92488c436e",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 6b2accd979d29b4f0e41a8dca810cb10401cdff9e7e24f2463715f92488c436e",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Malden Housing Authority Meeting",
@@ -64,19 +298,15 @@
     },
     {
       "custom_id": "tr-2",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "e9eddc199d484a7bca33d4ef728e62dc7ce4497803d19fbcc3ee7803c1d380f1",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c e9eddc199d484a7bca33d4ef728e62dc7ce4497803d19fbcc3ee7803c1d380f1",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Council on Aging Meeting",
@@ -90,19 +320,15 @@
     },
     {
       "custom_id": "tr-3",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "0b470ee9e295edd2edb109f8e68cf020eae56027c0a2a3eaabd5ff013fd78bc7",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 0b470ee9e295edd2edb109f8e68cf020eae56027c0a2a3eaabd5ff013fd78bc7",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Transportation Commission Meeting",
@@ -112,28 +338,6 @@
       "doc": {
         "id": "4564-202612091654",
         "sha256": "1aa0f723739c0a50aed478955ea20b5b4d012c5128ba9e11c1e37278c450c529"
-      }
-    },
-    {
-      "custom_id": "tr-4",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "23ea7a5c502e1f6e886fd627d3b672754d6c135a1c11c6199758901112fba00c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "City Council Meeting",
-        "date": "2026-11-24",
-        "body": "City Council"
-      },
-      "doc": {
-        "id": "agendacenter-4542",
-        "sha256": "d5cf78176e9edd6db6a2b7abcfd341b6e2bd3b96f0707a012de992f8e79273e7"
       }
     }
   ]
