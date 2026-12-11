@@ -4,7 +4,7 @@
   "decisions": [
     "Se aprobaron por unanimidad las actas de la reunión del 6 de octubre de 2026, tal como fueron redactadas."
   ],
-  "short_headline": "Se aprobaron actas anteriores; se habló de viajes",
+  "short_headline": "Se aprobaron actas; se habló de política de viajes",
   "decision_titles": [
     "Actas de la reunión del 6 de octubre de 2026"
   ],
@@ -24,12 +24,12 @@
     ]
   },
   "check": "ok",
-  "review": "short_headline: The English says \"discussed trip policy\", which is about the policy. The Spanish says \"se habló de viajes\" (trips), so the policy is left out and the meaning changes. Should be \"política de viajes\".",
-  "attempts": 1,
+  "review": "not reviewed: waiting for its review in the next batch",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-11T04:39:49-05:00",
+  "generated_at": "2026-12-11T04:45:20-05:00",
   "reviewed": [
     "16956648dcb56540",
     "3185ab9bbccb942a",
