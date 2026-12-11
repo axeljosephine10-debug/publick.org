@@ -24,10 +24,16 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The English says \"discussed trip policy\", which is about the policy. The Spanish says \"se habló de viajes\" (trips), so the policy is left out and the meaning changes. Should be \"política de viajes\".",
   "attempts": 1,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "7f8b3bb0bfba9e5c",
-  "generated_at": "2026-12-11T04:32:08-05:00"
+  "generated_at": "2026-12-11T04:39:49-05:00",
+  "reviewed": [
+    "16956648dcb56540",
+    "3185ab9bbccb942a",
+    "57ad3489a1ecc90e",
+    "d215bd2b2bae5ae7"
+  ]
 }
