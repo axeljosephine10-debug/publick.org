@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01KNofNfnt7fvCCUPPDM2ad3",
-  "sent_at": "2026-12-11T09:16:33+00:00",
+  "id": "msgbatch_01VK8qYXvdvSDdYatWgEuCpB",
+  "sent_at": "2026-12-11T09:26:14+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 4,
-        "text_pages": 4,
-        "text_chars": 8259
+      "source_hash": "a153c13db2072586e550ffe49a03a41a6c6e6351e0a520999d71700afcb4c6b0",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 a153c13db2072586e550ffe49a03a41a6c6e6351e0a520999d71700afcb4c6b0",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Waltham City Council Meeting",
@@ -27,44 +33,37 @@
       },
       "doc": {
         "id": "795",
-        "sha256": "0bbdbc564b3cbbd77606fb91c499b974150bbf6a1493ba40db847a9a1b2ab76b",
-        "file": "795.pdf",
-        "source_url": "https://www.city.waltham.ma.us/AgendaCenter/ViewFile/Agenda/_12142026-795"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "42e975d16d5f139ba94f539316064ded59c25b23b1ff73379a36cd106d1ab21b",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Traffic Commission Meeting",
-        "date": "2026-12-17",
-        "body": "Traffic Commission"
-      },
-      "doc": {
-        "id": "793",
-        "sha256": "956e0c3f57ef2fda53154138525def93aefa3d7e6e46ce66e9fd8f4a0b0539b4"
+        "sha256": "0bbdbc564b3cbbd77606fb91c499b974150bbf6a1493ba40db847a9a1b2ab76b"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "2e3da1da5f0f17d81b9527191cc3e8cda3f7cdfeb84f0c5350aacfe48fb9a13a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7361bcc9fbb3f3a4 2e3da1da5f0f17d81b9527191cc3e8cda3f7cdfeb84f0c5350aacfe48fb9a13a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Un padre o madre de Waltham ofreci\u00f3 ayuda en comunicaciones de crisis para las escuelas, que podr\u00eda ser un contrato de menos de $10,000.",
+        "summary": null,
+        "decisions": [],
+        "discussion": [
+          "Oferta de comunicaciones en crisis: El orador dijo que ha trabajado en comunicaciones en crisis durante gran parte de su carrera y que firmar\u00eda un acuerdo de confidencialidad. Los integrantes preguntaron sobre la privacidad de estudiantes y personal, los l\u00edmites legales y si podr\u00eda aceptar otros trabajos.",
+          "L\u00edmites legales en los mensajes: Los integrantes mencionaron las leyes de privacidad de estudiantes, las reglas del personal y los convenios colectivos (CBA) como l\u00edmites a lo que las escuelas pueden decir. El orador dijo que aun as\u00ed se pueden enviar mensajes claros dentro de esos l\u00edmites.",
+          "Revisi\u00f3n de seguridad y pol\u00edticas: La alcald\u00eda describi\u00f3 un an\u00e1lisis de seguridad de todos los edificios escolares, hecho por oficiales de recursos escolares y supervisores policiales. Despu\u00e9s de eso se revisar\u00edan las pol\u00edticas escolares.",
+          "Mensajes a las familias: Los integrantes preguntaron si los correos electr\u00f3nicos de las escuelas deber\u00edan seguir un solo tono, como una gu\u00eda de marca de una empresa. Los avisos de seguridad normalmente vienen de la direcci\u00f3n de cada escuela.",
+          "Pr\u00f3ximos pasos: Los integrantes pidieron asesor\u00eda legal sobre lo que se puede hablar en p\u00fablico y en privado. El taller termin\u00f3 y cualquier seguimiento ir\u00eda en la agenda de una reuni\u00f3n regular."
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "School Committee Meeting",
