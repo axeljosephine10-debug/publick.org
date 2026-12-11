@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01FSgA9UXq2thbyPaPLgVxx9",
-  "sent_at": "2026-12-10T03:26:10+00:00",
+  "id": "msgbatch_01Ms9tjvxeSuwbemJMGUgirz",
+  "sent_at": "2026-12-11T09:22:03+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,51 +11,135 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "6bf5a86b76929677e4f9944adf4b8e404f2a6576b176b3266de85545c7a2fce4",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 479
       },
       "meeting": {
-        "title": "Chebacco Woods Land Management Committee",
-        "date": "2026-12-11",
-        "body": "Chebacco Woods Land Management Committee"
+        "title": "Planning Board",
+        "date": "2026-12-12",
+        "body": "Planning Board"
       },
       "doc": {
-        "id": "4817-202612090913",
-        "sha256": "95dcaf10e5bd4e3b11676566cd89b4043e945366fc4e6872bca294d04339a5c1"
+        "id": "4818-202612100728",
+        "sha256": "4a8f81adff83b65a31cbc414b53780db0dc6e2ee91b08ccd0d15581fe12b8d19",
+        "file": "4818-202612100728.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12122026-4818"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
-      "lang": "es",
-      "kind": "minutes",
+      "custom_id": "doc-1",
+      "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "dfd620fc84639c27c1258423854f7b645692f9a4fc5dc3258ba3de290441cfad",
-      "model": "claude-haiku-5-5",
-      "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c dfd620fc84639c27c1258423854f7b645692f9a4fc5dc3258ba3de290441cfad",
-        "how": "claude-haiku-5-5 high 32000"
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1615
       },
       "meeting": {
-        "title": "Facilities Planning Committee Meeting",
-        "date": "2026-10-21",
-        "body": "Facilities Planning Committee"
+        "title": "Planning Board",
+        "date": "2026-12-14",
+        "body": "Planning Board"
       },
       "doc": {
-        "id": "agendacenter-4758",
-        "sha256": "ee53245ce73f70196c058cf8b5d0d0e460d64d0b01c381378e2e9c115215da74"
+        "id": "4820-202612101441",
+        "sha256": "2cd6c47fb23e3af17e7c2b559120c860451352499e5f1c9be635c63caed4b4f2",
+        "file": "4820-202612101441.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12142026-4820"
+      }
+    },
+    {
+      "custom_id": "doc-2",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 1764
+      },
+      "meeting": {
+        "title": "Downtown Improvement Committee",
+        "date": "2026-12-16",
+        "body": "Downtown Improvement Committee"
+      },
+      "doc": {
+        "id": "4821-202612101503",
+        "sha256": "781a1e500574e844a7a3830b0e151687c8c350887e0addc4eb55fc10f51c9331",
+        "file": "4821-202612101503.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12162026-4821"
+      }
+    },
+    {
+      "custom_id": "doc-3",
+      "kind": "agenda",
+      "version": 11,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 938
+      },
+      "meeting": {
+        "title": "Community Preservation Committee",
+        "date": "2026-12-17",
+        "body": "Community Preservation Committee"
+      },
+      "doc": {
+        "id": "4819-202612101236",
+        "sha256": "93e500368a633bd1e0d05599af93504edea07ae3d96c6ce8f7f733e8234998e5",
+        "file": "4819-202612101236.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Agenda/_12172026-4819"
+      }
+    },
+    {
+      "custom_id": "doc-4",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 2,
+        "text_pages": 2,
+        "text_chars": 2572
+      },
+      "meeting": {
+        "title": "Council on Aging Executive Board",
+        "date": "2026-11-04",
+        "body": "Council on Aging Executive Board"
+      },
+      "doc": {
+        "id": "agendacenter-4774",
+        "sha256": "7f366da52c6438aaed005fa264f9372ecf1d9ada1d6f77d1490c8b0177915b56",
+        "file": "agendacenter-4774.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_11042026-4774"
+      }
+    },
+    {
+      "custom_id": "doc-5",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 1,
+        "text_pages": 1,
+        "text_chars": 1377
+      },
+      "meeting": {
+        "title": "Harbor Advisory Committee Meeting",
+        "date": "2026-10-14",
+        "body": "Harbor Advisory Committee"
+      },
+      "doc": {
+        "id": "agendacenter-4745",
+        "sha256": "261f0e4b558efa1cd8791708563a8993da3430c3323070c110030069bc07a76d",
+        "file": "agendacenter-4745.pdf",
+        "source_url": "https://www.manchester.ma.us/AgendaCenter/ViewFile/Minutes/_10142026-4745"
       }
     }
   ]

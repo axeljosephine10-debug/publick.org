@@ -1,47 +1,47 @@
 {
   "town": "manchester-by-the-sea",
   "folder": "manchester-ma",
-  "run": "20261210T031338.073386Z-b93da431",
-  "started_at": "2026-12-10T03:13:38+00:00",
-  "finished_at": "2026-12-10T03:15:20+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T091949.114683Z-45cca5a3",
+  "started_at": "2026-12-11T09:19:49+00:00",
+  "finished_at": "2026-12-11T09:24:21+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 46.7
+      "seconds": 151.6
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 9.3
+      "seconds": 9.8
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 37.6
+      "seconds": 41.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.4
+      "seconds": 3.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.6
+      "seconds": 61.3
     }
   ],
   "update": {
     "town": "manchester-by-the-sea",
     "sources": "all",
-    "started_at": "2026-12-10T03:13:38+00:00",
+    "started_at": "2026-12-11T09:19:49+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 21.2,
+        "seconds": 80.9,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.6,
+        "seconds": 40.7,
         "cadence": "continuous"
       },
       {
@@ -85,7 +85,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mersd.org/school-committee/meeting-agendas, https://www.mersd.org/school-committee/meeting-minutes; exited with status 1",
-        "seconds": 0.4,
+        "seconds": 0.5,
         "browser_check": [
           "https://www.mersd.org/school-committee/meeting-agendas",
           "https://www.mersd.org/school-committee/meeting-minutes"
@@ -195,7 +195,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.4,
+        "seconds": 14.9,
         "cadence": "continuous"
       },
       {
@@ -203,7 +203,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 2.0,
         "cadence": "continuous"
       },
       {
@@ -213,7 +213,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -222,7 +222,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -231,7 +231,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 12 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -240,7 +240,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 10 days ago; checked every 30 days"
+        "skipped": "checked 12 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
@@ -249,14 +249,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 3 days ago; checked every 7 days"
+        "skipped": "checked 5 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -264,7 +264,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -282,7 +282,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mersd.org/school-committee/member-directory",
-        "seconds": 1.0,
+        "seconds": 11.2,
         "browser_check": [
           "https://www.mersd.org/school-committee/member-directory"
         ],
@@ -308,7 +308,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -348,7 +348,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:13:38-05:00",
+      "updated_at": "2026-12-11T04:19:49-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -358,7 +358,7 @@
       "updated_at": "2026-12-01T00:39:20-05:00",
       "max_days": 2,
       "stale": true,
-      "behind": "the school district's website (www.mersd.org) has not let automated readers in since December 8, 2026, so new school board documents aren't shown here",
+      "behind": "the school district's website (www.mersd.org, hosted by Finalsite) has blocked automated readers, including Publick, which last read it on December 1, 2026, so what it has posted since then may be missing here",
       "browser_check": {
         "checked": {
           "www.mersd.org": "2026-12-09T12:14:31+00:00"
@@ -463,7 +463,7 @@
       "updated_at": null,
       "max_days": null,
       "stale": true,
-      "behind": "the website (www.mersd.org) has not let automated readers in since December 8, 2026, so what it posts isn't updated here",
+      "behind": "the website (www.mersd.org, hosted by Finalsite) has blocked automated readers, including Publick, since December 8, 2026, so what it posts may be missing here",
       "browser_check": {
         "checked": {
           "www.mersd.org": "2026-12-09T12:14:31+00:00"
@@ -486,25 +486,25 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 102.1,
+  "seconds": 271.9,
   "last_good_at": "2026-12-02T09:35:26+00:00",
-  "full_fetch_at": "2026-12-10T03:15:20+00:00",
-  "data_bytes": 1905703,
-  "data_bytes_added": 5145,
+  "full_fetch_at": "2026-12-11T09:24:21+00:00",
+  "data_bytes": 1931320,
+  "data_bytes_added": 12352,
   "activity": {
     "boards": 41,
     "meetings_by_date": {
-      "2026-12-10": 6,
       "2026-12-11": 1,
-      "2026-12-12": 1,
-      "2026-12-14": 1,
+      "2026-12-12": 2,
+      "2026-12-14": 2,
       "2026-12-15": 3,
-      "2026-12-16": 1
+      "2026-12-16": 2,
+      "2026-12-17": 1
     }
   },
   "fact_checks": {
-    "summaries": 96,
-    "ok": 88,
+    "summaries": 98,
+    "ok": 90,
     "failed": 7,
     "weak": 1,
     "unchecked": 0,
@@ -514,8 +514,8 @@
     "vote_counts_left_out": 58
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -532,12 +532,12 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "Select Board",
     "all": {
-      "held": 28,
-      "found": 8
+      "held": 31,
+      "found": 7
     },
     "governing": {
       "held": 3,
@@ -551,15 +551,15 @@
   "governing_body": {
     "governing_body": "Select Board",
     "configured": true,
-    "since": "2026-09-10",
+    "since": "2026-09-12",
     "boards": 32,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 92,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 98,
     "boards": 30,
     "counts": {
       "no_documents": 0,
@@ -592,11 +592,11 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 63,
-    "with_agenda": 60,
-    "share": 0.952,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 71,
+    "with_agenda": 68,
+    "share": 0.958,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
     "min_share": 0.7,
@@ -607,29 +607,29 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:23:55-05:00",
+    "at": "2026-12-11T03:37:10-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T12:24:14-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-09T22:14:23-05:00",
+    "checked_at": "2026-12-11T04:22:09-05:00",
     "leads": []
   },
   "filed_by_title": {
     "Agenda Center": {
       "count": 0,
-      "listed": 343,
+      "listed": 347,
       "baseline": 0,
       "rows": []
     }
   },
   "agenda_actions": {
-    "agendas": 27,
+    "agendas": 28,
     "given": 32,
     "taken_away": 0,
     "grouped": 3,
-    "counted": 19,
+    "counted": 20,
     "one_action": 0,
     "shown": {
       "vote": 3,
@@ -659,8 +659,5 @@
   "problems_since": {
     "platform:finalsite|browser_check": "2026-12-02T09:35:26+00:00",
     "figure:|figure_due": "2026-12-10T03:15:20+00:00"
-  },
-  "published_at": "2026-12-10T03:27:07+00:00",
-  "published_seconds": 267.1,
-  "published_engine": "v1.130.0"
+  }
 }
