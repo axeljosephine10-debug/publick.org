@@ -3,7 +3,7 @@
   "calendars": {
     "CivicClerk": {
       "listed": 22,
-      "updated_at": "2026-12-09T23:34:30-05:00"
+      "updated_at": "2026-12-11T04:11:01-05:00"
     },
     "Medford Public Schools schedule": {
       "listed": 5,
@@ -13,7 +13,7 @@
   "errors": [
     "Medford Public Schools schedule: https://www.mps02155.org/about/school-committee/meetings: answered with a browser check since 2026-12-08; not asked again before 2026-12-15"
   ],
-  "event_pages_checked": 9,
+  "event_pages_checked": 8,
   "failed_calendars": [
     "Medford Public Schools schedule"
   ],
@@ -32,11 +32,12 @@
       "hosts": [
         "www.mps02155.org"
       ],
-      "kind": "browser_check"
+      "kind": "browser_check",
+      "table": "schedule_meetings"
     }
   },
   "renamed": 0,
-  "requests": 3,
+  "requests": 4,
   "seen_once_beside_another": [],
   "updated_at": "2026-12-01T04:06:53-05:00"
 }

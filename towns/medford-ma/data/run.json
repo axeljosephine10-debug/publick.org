@@ -1,47 +1,47 @@
 {
   "town": "medford",
   "folder": "medford-ma",
-  "run": "20261210T043430.040368Z-3c721eaf",
-  "started_at": "2026-12-10T04:34:30+00:00",
-  "finished_at": "2026-12-10T04:35:48+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T091100.457089Z-61f97000",
+  "started_at": "2026-12-11T09:11:00+00:00",
+  "finished_at": "2026-12-11T09:14:18+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 18.9
+      "seconds": 71.2
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 5.8
+      "seconds": 7.5
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 43.3
+      "seconds": 60.9
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 2.9
+      "seconds": 3.3
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 1.0
+      "seconds": 51.1
     }
   ],
   "update": {
     "town": "medford",
-    "sources": "meetings",
-    "started_at": "2026-12-10T04:34:30+00:00",
+    "sources": "all",
+    "started_at": "2026-12-11T09:11:00+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mps02155.org/about/school-committee/meetings; exited with status 1",
-        "seconds": 7.2,
+        "seconds": 10.1,
         "browser_check": [
           "https://www.mps02155.org/about/school-committee/meetings"
         ],
@@ -83,7 +83,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 0.6,
         "cadence": "continuous"
       },
       {
@@ -111,7 +111,7 @@
         "ok": false,
         "required": false,
         "error": "answered with a browser check: https://www.mps02155.org/about/school-committee/meetings; exited with status 1",
-        "seconds": 0.4,
+        "seconds": 0.5,
         "browser_check": [
           "https://www.mps02155.org/about/school-committee/meetings"
         ],
@@ -214,7 +214,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 7.6,
+        "seconds": 9.7,
         "cadence": "continuous"
       },
       {
@@ -222,7 +222,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.5,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -230,9 +230,8 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch unemployment",
@@ -241,7 +240,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
@@ -250,7 +249,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 13 days ago; checked every 30 days"
+        "skipped": "checked 14 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -259,14 +258,14 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 13 days ago; checked every 30 days"
+        "skipped": "checked 14 days ago; checked every 30 days"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 24.6,
         "cadence": "monthly"
       },
       {
@@ -274,7 +273,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -282,7 +281,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
         "cadence": "continuous"
       },
       {
@@ -297,10 +296,37 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.3,
+        "error": "answered with a browser check: https://www.medfordma.org/citycouncil, https://www.medfordma.org/departments/mayors-office, https://www.mps02155.org/about/school-committee",
+        "seconds": 10.4,
+        "browser_check": [
+          "https://www.medfordma.org/citycouncil",
+          "https://www.medfordma.org/departments/mayors-office",
+          "https://www.mps02155.org/about/school-committee"
+        ],
+        "browser_check_held": [
+          "https://www.mps02155.org/about/school-committee"
+        ],
+        "error_kind": "browser_check",
+        "error_status": null,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.medfordma.org/departments/mayors-office"
+          },
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.medfordma.org/citycouncil"
+          },
+          {
+            "kind": "browser_check",
+            "status": null,
+            "url": "https://www.mps02155.org/about/school-committee"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -308,7 +334,33 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.3,
+        "seconds": 0.4,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 9.0,
+        "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 2.4,
         "cadence": "continuous"
       }
     ]
@@ -321,7 +373,7 @@
       "updated_at": "2026-12-01T04:06:53-05:00",
       "max_days": 2,
       "stale": true,
-      "behind": "Medford Public Schools schedule (www.mps02155.org) has not let automated readers in since December 8, 2026, so what it posts for the School Committee and School Committee Facilities & Capital Planning Subcommittee isn't updated here",
+      "behind": "Medford Public Schools schedule (www.mps02155.org, hosted by Finalsite) has blocked automated readers, including Publick, which last read it on December 1, 2026, so what it has posted for the School Committee and School Committee Facilities & Capital Planning Subcommittee since then may be missing here",
       "browser_check": {
         "checked": {
           "www.mps02155.org": "2026-12-09T12:07:11+00:00"
@@ -349,7 +401,7 @@
       "updated_at": "2026-12-01T04:07:01-05:00",
       "max_days": 2,
       "stale": true,
-      "behind": "the school district's website (www.mps02155.org) has not let automated readers in since December 8, 2026, so new school board documents aren't shown here",
+      "behind": "the school district's website (www.mps02155.org, hosted by Finalsite) has blocked automated readers, including Publick, which last read it on December 1, 2026, so what it has posted since then may be missing here",
       "browser_check": {
         "checked": {
           "www.mps02155.org": "2026-12-09T12:07:11+00:00"
@@ -370,27 +422,27 @@
     {
       "label": "311 requests",
       "file": "311/status.json",
-      "updated_at": "2026-12-09T22:08:33-05:00",
+      "updated_at": "2026-12-11T04:12:00-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "311 scorecard",
       "file": "311/scorecard.json",
-      "updated_at": "2026-12-09T22:08:42-05:00",
+      "updated_at": "2026-12-11T04:12:09-05:00",
       "max_days": 2,
       "stale": false
     },
     {
       "label": "Average tax bill (Mass. DLS)",
       "file": "finance/tax_bill.json",
-      "updated_at": "2026-12-04T04:12:12-05:00",
+      "updated_at": "2026-12-11T04:11:23-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
       "stale": false,
-      "latest": "Fiscal year 2026",
-      "next": "Fiscal year 2027 usually by February 1, 2027",
+      "latest": "Fiscal year 2027",
+      "next": "Fiscal year 2028 usually by February 1, 2028",
       "behind": null
     },
     {
@@ -432,13 +484,13 @@
     {
       "label": "Housing figures",
       "file": "housing/housing.json",
-      "updated_at": "2026-12-03T04:20:30-05:00",
+      "updated_at": "2026-12-11T04:11:24-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
       "stale": false,
-      "latest": "2025 building permits; October 2026 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
-      "next": "2026 building permits usually by June 1, 2027; November 2026 building permits usually by January 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
+      "latest": "2025 building permits; ACS 2024 5-year estimates; Fiscal year 2027 parcel counts",
+      "next": "2026 building permits usually by June 1, 2027; ACS 2025 5-year estimates usually by December 15, 2026; Fiscal year 2028 parcel counts usually by March 1, 2028",
       "behind": null
     },
     {
@@ -460,17 +512,46 @@
       "stale": false,
       "waiting": [],
       "waiting_count": 0
+    },
+    {
+      "label": "What this site reads from www.medfordma.org, www.mps02155.org",
+      "file": "",
+      "updated_at": null,
+      "max_days": null,
+      "stale": true,
+      "behind": "the website (www.medfordma.org, www.mps02155.org) has blocked automated readers, including Publick, since December 8, 2026, so what it posts may be missing here",
+      "browser_check": {
+        "checked": {
+          "www.medfordma.org": "2026-12-11T09:11:00+00:00",
+          "www.mps02155.org": "2026-12-09T12:07:11+00:00"
+        },
+        "checked_at": "2026-12-11T09:11:00+00:00",
+        "hosts": [
+          "www.medfordma.org",
+          "www.mps02155.org"
+        ],
+        "runs": {
+          "www.medfordma.org": 1,
+          "www.mps02155.org": 2
+        },
+        "since": "2026-12-08T23:39:20+00:00",
+        "urls": [
+          "https://www.medfordma.org/citycouncil",
+          "https://www.medfordma.org/departments/mayors-office",
+          "https://www.mps02155.org/about/school-committee"
+        ]
+      }
     }
   ],
   "failing": [],
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 78.7,
+  "seconds": 197.6,
   "last_good_at": "2026-12-03T06:06:41+00:00",
-  "full_fetch_at": "2026-12-10T03:10:00+00:00",
-  "data_bytes": 8055129,
-  "data_bytes_added": 6474680,
+  "full_fetch_at": "2026-12-11T09:14:18+00:00",
+  "data_bytes": 8066736,
+  "data_bytes_added": 6485654,
   "activity": {
     "boards": 11,
     "meetings_by_date": {
@@ -480,8 +561,8 @@
     }
   },
   "fact_checks": {
-    "summaries": 55,
-    "ok": 35,
+    "summaries": 56,
+    "ok": 36,
     "failed": 11,
     "weak": 9,
     "unchecked": 0,
@@ -491,8 +572,8 @@
     "vote_counts_left_out": 197
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -509,11 +590,11 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
-      "held": 9,
+      "held": 10,
       "found": 7
     },
     "governing": {
@@ -528,14 +609,14 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-10",
+    "since": "2026-09-12",
     "boards": 9,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
+    "since": "2026-09-12",
+    "until": "2026-12-10",
     "held": 29,
     "boards": 9,
     "counts": {
@@ -552,10 +633,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 19,
-    "with_agenda": 19,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 20,
+    "with_agenda": 20,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -567,13 +648,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T23:20:11-05:00",
+    "at": "2026-12-11T03:38:20-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-08T12:28:31-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-09T22:08:30-05:00",
+    "checked_at": "2026-12-11T04:11:49-05:00",
     "leads": []
   },
   "filed_by_title": null,
@@ -610,9 +691,7 @@
     "www.mps02155.org": "Finalsite"
   },
   "problems_since": {
-    "platform:finalsite|browser_check": "2026-12-03T06:06:41+00:00"
-  },
-  "published_at": "2026-12-10T04:37:59+00:00",
-  "published_seconds": 127.2,
-  "published_engine": "v1.130.0"
+    "platform:finalsite|browser_check": "2026-12-03T06:06:41+00:00",
+    "figure:|figure_due": "2026-12-11T09:14:18+00:00"
+  }
 }
