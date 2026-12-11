@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01DXmEagV6yHnb1BSKnU9HSA",
-  "sent_at": "2026-12-10T04:39:03+00:00",
+  "id": "msgbatch_01Fmcp6W3Ny9QrrNBhCsfgno",
+  "sent_at": "2026-12-11T09:14:28+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,42 +11,59 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
+      "custom_id": "doc-0",
       "kind": "agenda",
+      "version": 11,
       "older": false,
-      "source_hash": "3e2b2b7a15ff211287a356d1819dca8e7a4fd2df6f22d22ffb0b885748786fb1",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "sent": {
+        "pages": 3,
+        "text_pages": 3,
+        "text_chars": 4850
       },
       "meeting": {
-        "title": "School Committee Meeting",
+        "title": "City Council Public Safety Committee Meeting",
         "date": "2026-12-14",
-        "body": "School Committee"
+        "body": "City Council Public Safety Committee"
       },
       "doc": {
-        "id": "proudcity-51514-3b3655f3",
-        "sha256": "3b3655f329b0bdb2d4e3a115beaf84d17bc2ba03f423ff587cc2ef1decd8deb9"
+        "id": "proudcity-50011-98abf8c3",
+        "sha256": "98abf8c333ba339a5195c6b94b81ab40df645642efc11adaafe70bffd14f15a3",
+        "file": "proudcity-50011-98abf8c3.pdf",
+        "source_url": "https://www.holyoke.org/meetings/public-safety-committee-meeting-december-14-2026/"
       }
     },
     {
-      "custom_id": "tr-1",
-      "type": "translation",
+      "custom_id": "doc-1",
+      "kind": "minutes",
+      "version": 7,
+      "older": false,
+      "sent": {
+        "pages": 5,
+        "text_pages": 0
+      },
+      "meeting": {
+        "title": "Redevelopment Authority Meeting",
+        "date": "2026-10-21",
+        "body": "Redevelopment Authority"
+      },
+      "doc": {
+        "id": "proudcity-50776-6da804fd",
+        "sha256": "6da804fd06bdd1eeb3e109f661e330d0b5aaa4ee92313d249afbf7e453aeee39",
+        "file": "proudcity-50776-6da804fd.pdf",
+        "source_url": "https://storage.googleapis.com/proudcity/holyokema/2026/10/hra-meeting-minutes-10.21.26-signed-92ba4e6b.pdf"
+      }
+    },
+    {
+      "custom_id": "tr-0",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "8dd3cbdb87c50f0ed88e877e09215df2414b93a644719dcbd4b3bf1a1f3375af",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 8dd3cbdb87c50f0ed88e877e09215df2414b93a644719dcbd4b3bf1a1f3375af",
-        "how": "claude-haiku-5-5 high 32000"
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "City Council Finance Committee Meeting",
