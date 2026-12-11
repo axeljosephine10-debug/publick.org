@@ -1,47 +1,47 @@
 {
   "town": "lowell",
   "folder": "lowell-ma",
-  "run": "20261210T174607.549396Z-eb85b131",
-  "started_at": "2026-12-10T17:46:07+00:00",
-  "finished_at": "2026-12-10T17:48:36+00:00",
-  "engine": "v1.132.0",
+  "run": "20261211T091426.966711Z-287647a6",
+  "started_at": "2026-12-11T09:14:26+00:00",
+  "finished_at": "2026-12-11T09:18:12+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 76.4
+      "seconds": 95.5
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 13.0
+      "seconds": 12.4
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 50.3
+      "seconds": 48.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 3.1
+      "seconds": 3.2
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 71.6
+      "seconds": 61.5
     }
   ],
   "update": {
     "town": "lowell",
-    "sources": "meetings",
-    "started_at": "2026-12-10T17:46:07+00:00",
+    "sources": "all",
+    "started_at": "2026-12-11T09:14:27+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 11.7,
+        "seconds": 36.1,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 40.8,
+        "seconds": 14.8,
         "cadence": "continuous"
       },
       {
@@ -175,7 +175,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 19.8,
+        "seconds": 12.5,
         "cadence": "continuous"
       },
       {
@@ -183,7 +183,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 2.0,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -193,7 +193,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch unemployment",
@@ -202,34 +202,31 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 3 days ago; checked every 7 days"
       },
       {
         "name": "Fetch school figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 29 days ago; checked every 30 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch budget figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "yearly",
-        "skipped": "checked 29 days ago; checked every 30 days"
+        "seconds": 0.4,
+        "cadence": "yearly"
       },
       {
         "name": "Fetch housing figures",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 6 days ago; checked every 7 days"
+        "seconds": 0.4,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch place",
@@ -259,10 +256,25 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.4,
+        "error": "answered with a browser check: https://www.lowell.k12.ma.us/departments/school-committee/welcome",
+        "seconds": 27.4,
+        "browser_check": [
+          "https://www.lowell.k12.ma.us/departments/school-committee/welcome"
+        ],
+        "answered": [
+          "www.lowellma.gov"
+        ],
+        "error_kind": "browser_check",
+        "error_status": 403,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": 403,
+            "url": "https://www.lowell.k12.ma.us/departments/school-committee/welcome"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -272,6 +284,36 @@
         "error": null,
         "seconds": 0.4,
         "cadence": "continuous"
+      },
+      {
+        "name": "Fetch 311 requests",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] in the config"
+      },
+      {
+        "name": "Fetch 311 requests from an open data portal",
+        "ok": true,
+        "required": false,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [socrata_311] in the config"
+      },
+      {
+        "name": "Compute 311 scorecard",
+        "ok": true,
+        "required": true,
+        "error": null,
+        "seconds": 0,
+        "cadence": "continuous",
+        "unconfigured": true,
+        "skipped": "no [seeclickfix] or [socrata_311] in the config"
       }
     ]
   },
@@ -280,7 +322,7 @@
     {
       "label": "Meetings (Agenda Center)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-10T12:46:08-05:00",
+      "updated_at": "2026-12-11T04:14:27-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -299,7 +341,7 @@
     {
       "label": "City budget (Mass. DLS)",
       "file": "finance/budget.json",
-      "updated_at": "2026-11-11T07:19:01-05:00",
+      "updated_at": "2026-12-11T04:15:33-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -311,7 +353,7 @@
     {
       "label": "School figures (DESE)",
       "file": "schools/schools.json",
-      "updated_at": "2026-11-11T07:19:01-05:00",
+      "updated_at": "2026-12-11T04:15:33-05:00",
       "max_days": null,
       "cadence": "yearly",
       "failing": 0,
@@ -369,32 +411,31 @@
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 148.9,
-  "last_good_at": "2026-12-10T17:55:01+00:00",
-  "full_fetch_at": "2026-12-10T03:10:38+00:00",
-  "data_bytes": 3886224,
-  "data_bytes_added": 1061,
+  "seconds": 225.1,
+  "last_good_at": "2026-12-11T09:18:12+00:00",
+  "full_fetch_at": "2026-12-11T09:18:12+00:00",
+  "data_bytes": 3929715,
+  "data_bytes_added": 12498,
   "activity": {
     "boards": 40,
     "meetings_by_date": {
-      "2026-12-10": 1,
       "2026-12-14": 4
     }
   },
   "fact_checks": {
-    "summaries": 194,
-    "ok": 163,
-    "failed": 28,
+    "summaries": 198,
+    "ok": 166,
+    "failed": 29,
     "weak": 2,
     "unchecked": 1,
     "not_yet": 0,
-    "held_back": 28,
-    "entries_not_shown": 37,
+    "held_back": 29,
+    "entries_not_shown": 38,
     "vote_counts_left_out": 199
   },
   "recordings": {
-    "since": "2026-12-03",
-    "until": "2026-12-09",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 2,
     "next_day": 1,
     "steps": {
@@ -418,8 +459,8 @@
     ]
   },
   "recording_share": {
-    "since": "2026-11-12",
-    "until": "2026-12-09",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "City Council",
     "all": {
       "held": 29,
@@ -437,15 +478,15 @@
   "governing_body": {
     "governing_body": "City Council",
     "configured": false,
-    "since": "2026-09-11",
+    "since": "2026-09-12",
     "boards": 28,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 93,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 94,
     "boards": 28,
     "counts": {
       "no_documents": 0,
@@ -461,10 +502,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-11",
-    "until": "2026-12-09",
-    "held": 67,
-    "with_agenda": 67,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 68,
+    "with_agenda": 68,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -476,13 +517,13 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-10T12:25:36-05:00",
+    "at": "2026-12-11T03:38:14-05:00",
     "refused": 0,
-    "transcribed": 1,
+    "transcribed": 0,
     "last_transcribed_at": "2026-12-10T12:25:36-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-09T22:09:14-05:00",
+    "checked_at": "2026-12-11T04:15:34-05:00",
     "leads": []
   },
   "filed_by_title": {
@@ -533,8 +574,7 @@
   },
   "count_errors": null,
   "platforms": {},
-  "problems_since": {},
-  "published_at": "2026-12-10T17:55:01+00:00",
-  "published_seconds": 378.6,
-  "published_engine": "v1.132.0"
+  "problems_since": {
+    "step:Check officials|browser_check": "2026-12-11T09:18:12+00:00"
+  }
 }

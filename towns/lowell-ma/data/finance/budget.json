@@ -13,10 +13,6 @@
   ],
   "free_cash": [
     {
-      "amount": 1333385,
-      "fiscal_year": 2017
-    },
-    {
       "amount": 4873124,
       "fiscal_year": 2018
     },
@@ -51,17 +47,13 @@
     {
       "amount": 8949041,
       "fiscal_year": 2026
+    },
+    {
+      "amount": 6230768,
+      "fiscal_year": 2027
     }
   ],
   "levy": [
-    {
-      "assessed_value": 7090285250,
-      "excess_capacity": 16674500,
-      "fiscal_year": 2017,
-      "levy": 124134134,
-      "levy_ceiling": 177257131,
-      "max_levy": 140808634
-    },
     {
       "assessed_value": 7664201191,
       "excess_capacity": 18239594,
@@ -133,6 +125,14 @@
       "levy": 188283701,
       "levy_ceiling": 373719545,
       "max_levy": 200656917
+    },
+    {
+      "assessed_value": 15719458231,
+      "excess_capacity": 4529886,
+      "fiscal_year": 2027,
+      "levy": 205142462,
+      "levy_ceiling": 392986456,
+      "max_levy": 209672348
     }
   ],
   "per_resident": {
@@ -143,16 +143,6 @@
     "town": 4635
   },
   "revenue": [
-    {
-      "fiscal_year": 2017,
-      "sources": {
-        "Local receipts": 24553559,
-        "Other": 5151795,
-        "Property tax": 124134134,
-        "State aid": 170344408
-      },
-      "total": 324183896
-    },
     {
       "fiscal_year": 2018,
       "sources": {
@@ -242,6 +232,16 @@
         "State aid": 302748501
       },
       "total": 568497716
+    },
+    {
+      "fiscal_year": 2027,
+      "sources": {
+        "Local receipts": 31061579,
+        "Other": 15573994,
+        "Property tax": 205142462,
+        "State aid": 318553558
+      },
+      "total": 570331593
     }
   ],
   "source": "Massachusetts Department of Revenue, Division of Local Services, Municipal Databank",
@@ -458,5 +458,5 @@
       "fiscal_year": 2025
     }
   ],
-  "updated_at": "2026-11-11T07:19:01-05:00"
+  "updated_at": "2026-12-11T04:15:33-05:00"
 }
