@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01ULqiT5D6nckAdYqxuAELYX",
-  "sent_at": "2026-12-11T09:35:15+00:00",
+  "id": "msgbatch_01MkXeZemCD3gWRsEq8S2RHX",
+  "sent_at": "2026-12-11T09:50:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,185 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 118,
-        "text_pages": 60,
-        "text_chars": 96572
+      "source_hash": "0bc6e0458b3efd6a99aa9a2836926b7ca21beef5e0822272a899b39eeb52494f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Board of School Committee Meeting",
-        "date": "2026-12-14",
-        "body": "Board of School Committee"
-      },
-      "doc": {
-        "id": "e3f2861bff6ee96a-151322d1",
-        "sha256": "151322d13548ee60334721a2d5aef909d23db2ef1091f6246b3858be9bdaad99",
-        "file": "e3f2861bff6ee96a-151322d1.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/ab9805c7-025d-4c60-92c8-6fd28ba8f24b/2026-12-14-BOSC-Agenda.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 8,
-        "text_pages": 7,
-        "text_chars": 11657
-      },
-      "meeting": {
-        "title": "Board of Mayor and Aldermen",
-        "date": "2026-12-15",
-        "body": "Board of Mayor and Aldermen"
-      },
-      "doc": {
-        "id": "civicclerk-5486",
-        "sha256": "5d4f35a2d902d5ad8a49fb71cf6d928ec3f887d373e024f1184acf5f833db09f",
-        "file": "civicclerk-5486.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5486,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Committee on Accounts, Enrollment & Revenue Administration",
-        "date": "2026-12-15",
-        "body": "Committee on Accounts, Enrollment & Revenue Administration"
-      },
-      "doc": {
-        "id": "civicclerk-5457",
-        "sha256": "c353cb18c0668435b912d4a57f69796cf1739aec685b9e2154c48dadca5aa55d",
-        "file": "civicclerk-5457.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5457,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Committee on Administration/Information Systems",
-        "date": "2026-12-15",
-        "body": "Committee on Administration/Information Systems"
-      },
-      "doc": {
-        "id": "civicclerk-5460",
-        "sha256": "63700f26e9942dab352531465f35685a76d6eb392d6a3a720a1857df8661849d",
-        "file": "civicclerk-5460.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5460,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 2,
-        "text_chars": 2710
-      },
-      "meeting": {
-        "title": "Committee on Finance",
-        "date": "2026-12-15",
-        "body": "Committee on Finance"
-      },
-      "doc": {
-        "id": "civicclerk-5469",
-        "sha256": "db0934a7a002143be0b441cc32da2eb7ce701f95edba426898a66e29e2a11a5c",
-        "file": "civicclerk-5469.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5469,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Committee on Public Safety, Health & Traffic",
-        "date": "2026-12-15",
-        "body": "Committee on Public Safety, Health & Traffic"
-      },
-      "doc": {
-        "id": "civicclerk-5464",
-        "sha256": "efd7209bee2ddef01f827e9f111c85098dce3b466c4efb89f3fced6d39d553c9",
-        "file": "civicclerk-5464.pdf",
-        "source_url": "https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5464,plainText=false)"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 47,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "School Committee Policy Committee Meeting",
-        "date": "2026-12-16",
-        "body": "School Committee Policy Committee"
-      },
-      "doc": {
-        "id": "4e8913f76fd16e19-6f48b736",
-        "sha256": "6f48b736e1fe2457276de689e8c8ff1cfa82f21a223cfbed4402bb70d21bbc80",
-        "file": "4e8913f76fd16e19-6f48b736.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/8ca5e719-eb75-4322-9a90-35d8570dc566/2026-12-16-Policy-Agenda.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-7",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 20,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "School Committee Student Conduct Committee Meeting",
-        "date": "2026-12-16",
-        "body": "School Committee Student Conduct Committee"
-      },
-      "doc": {
-        "id": "62ae2bef05cd1796-29bb9cbc",
-        "sha256": "29bb9cbcb13f61ae0eb7064b5fa5a94d7ef984fc69fd70b5f11839c2db4ec41c",
-        "file": "62ae2bef05cd1796-29bb9cbc.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/744940b2-f557-4ca3-b76a-e3a5d05f8c15/2026-12-16-Student-Conduct-Agenda.pdf?disposition=inline"
-      }
-    },
-    {
-      "custom_id": "doc-8",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3242
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 0bc6e0458b3efd6a99aa9a2836926b7ca21beef5e0822272a899b39eeb52494f",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Planning Board Business Meeting",
@@ -198,20 +33,206 @@
       },
       "doc": {
         "id": "dnn-ec3d09f2b50df55f",
-        "sha256": "f0f77a88bc7349a5d81a55bac32515ee0f974bb4ca94dc2523920ec54b577053",
-        "file": "dnn-ec3d09f2b50df55f.pdf",
-        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/pcd/BoardsCommissions/PlanningBoard/Agendas2/2026-12-17_PB_AGENDA.PDF?ver=2026-12-04-113543-000"
+        "sha256": "f0f77a88bc7349a5d81a55bac32515ee0f974bb4ca94dc2523920ec54b577053"
       }
     },
     {
-      "custom_id": "doc-9",
-      "kind": "minutes",
-      "version": 7,
+      "custom_id": "tr-1",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
       "older": false,
-      "sent": {
-        "pages": 21,
-        "text_pages": 21,
-        "text_chars": 42022
+      "source_hash": "fc35b592ee4fe57f409f44f8b4d00a2203c13dba8530e773e58b43a150fa8b10",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 fc35b592ee4fe57f409f44f8b4d00a2203c13dba8530e773e58b43a150fa8b10",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Policy Committee Meeting",
+        "date": "2026-12-16",
+        "body": "School Committee Policy Committee"
+      },
+      "doc": {
+        "id": "4e8913f76fd16e19-6f48b736",
+        "sha256": "6f48b736e1fe2457276de689e8c8ff1cfa82f21a223cfbed4402bb70d21bbc80"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "176a0631f06729256021b5ddd434d4eb28896b1307e6783bba32e37a4df8d86a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 176a0631f06729256021b5ddd434d4eb28896b1307e6783bba32e37a4df8d86a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "School Committee Student Conduct Committee Meeting",
+        "date": "2026-12-16",
+        "body": "School Committee Student Conduct Committee"
+      },
+      "doc": {
+        "id": "62ae2bef05cd1796-29bb9cbc",
+        "sha256": "29bb9cbcb13f61ae0eb7064b5fa5a94d7ef984fc69fd70b5f11839c2db4ec41c"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "30b8b0b3f9d7ea1642c5d52bcf8facf1ebce1e076cf82a44436279925748fa1b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 30b8b0b3f9d7ea1642c5d52bcf8facf1ebce1e076cf82a44436279925748fa1b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Committee on Accounts, Enrollment & Revenue Administration",
+        "date": "2026-12-15",
+        "body": "Committee on Accounts, Enrollment & Revenue Administration"
+      },
+      "doc": {
+        "id": "civicclerk-5457",
+        "sha256": "c353cb18c0668435b912d4a57f69796cf1739aec685b9e2154c48dadca5aa55d"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "1941ff9840666fa43413d8af4080c8a4ad1717e114c366929461f5846a1ff307",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 1941ff9840666fa43413d8af4080c8a4ad1717e114c366929461f5846a1ff307",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Committee on Administration/Information Systems",
+        "date": "2026-12-15",
+        "body": "Committee on Administration/Information Systems"
+      },
+      "doc": {
+        "id": "civicclerk-5460",
+        "sha256": "63700f26e9942dab352531465f35685a76d6eb392d6a3a720a1857df8661849d"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "8470594802ad62d1b6d3680db5cef987a5abe3d96cb489e56474525b882fd629",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 8470594802ad62d1b6d3680db5cef987a5abe3d96cb489e56474525b882fd629",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Committee on Finance",
+        "date": "2026-12-15",
+        "body": "Committee on Finance"
+      },
+      "doc": {
+        "id": "civicclerk-5469",
+        "sha256": "db0934a7a002143be0b441cc32da2eb7ce701f95edba426898a66e29e2a11a5c"
+      }
+    },
+    {
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "548fb0457d6fcb4edc50819c3342adc5a76d6b25aabff3df4b89e25c134e1a11",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 548fb0457d6fcb4edc50819c3342adc5a76d6b25aabff3df4b89e25c134e1a11",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Committee on Public Safety, Health & Traffic",
+        "date": "2026-12-15",
+        "body": "Committee on Public Safety, Health & Traffic"
+      },
+      "doc": {
+        "id": "civicclerk-5464",
+        "sha256": "efd7209bee2ddef01f827e9f111c85098dce3b466c4efb89f3fced6d39d553c9"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "d2e386c52c4f4030391c7df6fa405e9a461cc01812534bdbc12b5c7447ab0e8b",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 d2e386c52c4f4030391c7df6fa405e9a461cc01812534bdbc12b5c7447ab0e8b",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Board of School Committee Meeting",
+        "date": "2026-12-14",
+        "body": "Board of School Committee"
+      },
+      "doc": {
+        "id": "e3f2861bff6ee96a-151322d1",
+        "sha256": "151322d13548ee60334721a2d5aef909d23db2ef1091f6246b3858be9bdaad99"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
+      "lang": "es",
+      "kind": "minutes",
+      "older": false,
+      "source_hash": "7162b0332d96085c90f0368049cc63b9644cd347f1a24cf502a451dbd70ca9fa",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 7162b0332d96085c90f0368049cc63b9644cd347f1a24cf502a451dbd70ca9fa",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee Policy Committee Meeting",
@@ -220,20 +241,24 @@
       },
       "doc": {
         "id": "215ff033306817cc-0266f6b2",
-        "sha256": "0266f6b2423a04cbf323b71b2b14b5b08e7061b4184122f7d7d2b4e95b0381e7",
-        "file": "215ff033306817cc-0266f6b2.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/d3873ded-917b-4f7a-8410-296ec3c4a7c8/2026-11-18-Policy-Minutes.pdf?disposition=inline"
+        "sha256": "0266f6b2423a04cbf323b71b2b14b5b08e7061b4184122f7d7d2b4e95b0381e7"
       }
     },
     {
-      "custom_id": "doc-10",
+      "custom_id": "tr-9",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 23,
-        "text_pages": 23,
-        "text_chars": 50146
+      "source_hash": "4c22ca0cdfc46a7c1503b3834676a64d398cf9f11352cdda1b330fd4f191d401",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 4c22ca0cdfc46a7c1503b3834676a64d398cf9f11352cdda1b330fd4f191d401",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "School Committee Student Conduct Committee Meeting",
@@ -242,20 +267,24 @@
       },
       "doc": {
         "id": "ab4747ee669f1195-bf880170",
-        "sha256": "bf88017078d445a941a96152a492c5567a3d2fc487b80a8e82c5a4dfcab159b7",
-        "file": "ab4747ee669f1195-bf880170.pdf",
-        "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3235/Msd/c0df29a6-1d8d-4fb5-9b9f-fea3e4df91f3/2026-11-18-Student-Conduct-Minutes.pdf?disposition=inline"
+        "sha256": "bf88017078d445a941a96152a492c5567a3d2fc487b80a8e82c5a4dfcab159b7"
       }
     },
     {
-      "custom_id": "doc-11",
+      "custom_id": "tr-10",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 44,
-        "text_pages": 43,
-        "text_chars": 154805
+      "source_hash": "847841f32906c9343a642d8f539604b89b9c7bfdfe5a1999e8e85c132766048c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 dfe3e38189624f78 847841f32906c9343a642d8f539604b89b9c7bfdfe5a1999e8e85c132766048c",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Planning Board Public Hearings",
@@ -264,31 +293,7 @@
       },
       "doc": {
         "id": "f90d39c3512211bb-99b6186d",
-        "sha256": "99b6186d4a415b4dfa1fb567f7e1690d5a15b0bf4a646443bc0305486d7c8a1d",
-        "file": "f90d39c3512211bb-99b6186d.pdf",
-        "source_url": "https://www.manchesternh.gov/Portals/2/Departments/pcd/BoardsCommissions/PlanningBoard/Minutes/2026-11-05_PB_MINUTES-APPROVED.PDF"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "minutes",
-      "older": false,
-      "source_hash": "d2918ee39ba59d939e5d96857f830bf46984899b74da066765ca9ccc406e7871",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Committee on Bills on Second Reading",
-        "date": "2026-12-01",
-        "body": "Committee on Bills on Second Reading"
-      },
-      "doc": {
-        "id": "civicclerk-5482",
-        "sha256": "011c6db8b091756c2f390f83b44b5c73e758977edfd5f169b0f62b5f7c22b69b"
+        "sha256": "99b6186d4a415b4dfa1fb567f7e1690d5a15b0bf4a646443bc0305486d7c8a1d"
       }
     }
   ]
