@@ -44,10 +44,26 @@
     ]
   },
   "check": "ok",
-  "review": "not reviewed: waiting for its review in the next batch",
+  "review": "short_headline: The translation drops 'moved' (the deadline was changed) and 'public'. 'Plazo de comentarios escritos: 3:00 p. m. del día' also leaves out 'de la reunión', so 'del día' is ambiguous and could mislead readers about which day.",
   "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-11T04:36:46-05:00"
+  "generated_at": "2026-12-11T04:39:43-05:00",
+  "reviewed": [
+    "01c55aca0359aa1a",
+    "0925c33670042896",
+    "2a5023bd2d74fd27",
+    "37bb9ab507756521",
+    "52ab52b12f728af8",
+    "53acf5c78236a416",
+    "6193f33722bcb8f8",
+    "7d389a2640ec379e",
+    "80207ce6539e6e00",
+    "86def72d67118573",
+    "cb31ebfc2d8abac8",
+    "d8288449c4fbc857",
+    "dd9b6e1e655f5581",
+    "eacf44fc209e5e0f"
+  ]
 }

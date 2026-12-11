@@ -6,7 +6,7 @@
     "Audiencia pública sobre la variación #26-6742 para 4 Prospect Court, solicitante Paul Kilker",
     "Punto de la reunión regular sobre la variación #26-6742 para 4 Prospect Court, solicitante Paul Kilker"
   ],
-  "short_headline": "Audiencia sobre variación #26-6742, 4 Prospect Court",
+  "short_headline": "Audiencia pública, var. #26-6742, 4 Prospect Court",
   "language": "es",
   "kind": "agenda",
   "source_sha256": "2071315f1bf7c62027ddd555625f57c324d508e832340cdd057fcd5fe4c51c91",
@@ -21,13 +21,13 @@
     ],
     "short_headline": "50c71e524806d8d4"
   },
-  "check": "ok",
-  "review": "short_headline: Se omite la palabra 'pública' de 'audiencia pública'; el título pierde que es una audiencia pública.",
-  "attempts": 1,
+  "check": "short_headline: \"variance\" isn't written \"variación\"",
+  "review": "not reviewed: the check failed",
+  "attempts": 2,
   "model": "claude-haiku-5-5",
   "prompt_version": 8,
   "glossary": "15e785ad511105f0",
-  "generated_at": "2026-12-11T04:36:46-05:00",
+  "generated_at": "2026-12-11T04:39:43-05:00",
   "reviewed": [
     "01eb2f527db7b241",
     "4468a6142f6a3f51",
