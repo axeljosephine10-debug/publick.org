@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01CoeE5f5nWWAhj73q6RCSDs",
-  "sent_at": "2026-12-11T09:20:54+00:00",
+  "id": "msgbatch_01T73QwYs7vG5vfqxsczvkea",
+  "sent_at": "2026-12-11T09:30:57+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,107 +11,38 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
-      "kind": "minutes",
-      "version": 7,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Deficit Reduction Committee Meeting",
-        "date": "2026-11-12",
-        "body": "Deficit Reduction Committee"
-      },
-      "doc": {
-        "id": "agendacenter-2992",
-        "sha256": "ecb966db6354cf528763c1cbd3819dd2d9972359283d874f029eb17f5f6b3f21",
-        "file": "agendacenter-2992.pdf",
-        "source_url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11122026-2992"
-      }
-    },
-    {
       "custom_id": "tr-0",
       "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "recording",
       "older": false,
-      "source_hash": "28eb24154a81888ab2fe2b055d0fd24eb03164b00c44cae15277a83ea2f225c1",
+      "source_hash": "d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
       "model": "claude-haiku-5-5",
       "prices": {
         "input_price": 0.1,
         "output_price": 0.5
       },
       "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c 28eb24154a81888ab2fe2b055d0fd24eb03164b00c44cae15277a83ea2f225c1",
+        "key": "7 7f8b3bb0bfba9e5c d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
         "how": "claude-haiku-5-5 high 32000"
       },
-      "meeting": {
-        "title": "Trustees of the Beverly Public Library",
-        "date": "2026-12-15",
-        "body": "Board of Library Trustees"
-      },
-      "doc": {
-        "id": "3041-202612101234",
-        "sha256": "851dac4f06798f8ce94c092ccb041aa2a68d49dede53cb542d06bfc860206380"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "e229e89e32e56d4c495403fc2bf85401aaf3142aa9da228e07afd386909dd0b6",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Planning Board Meeting",
-        "date": "2026-12-15",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "3039-202612100935",
-        "sha256": "ec943b47f3fabdb204f1daff6a24af1779ec742e9afd144847f1afbae6aa04d2"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "6adcea9261629f57223818c7a8bf6631cda27d7ffa9488405541ef06632e695c",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Salem and Beverly Water Supply Board Meeting",
-        "date": "2026-12-15",
-        "body": "Salem and Beverly Water Supply Board"
-      },
-      "doc": {
-        "id": "3040-202612101023",
-        "sha256": "90d6a500ece7569d525365c9e6f1e0a4e8eac9341058622eb5c9c90fcf01cd49"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "d1b94936fc997aa214b9a2f3710dc8d92f5524f549a3b7580909eca058bc6054",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "keep": {
+        "headline": "Propuesta de multas con fotos por estacionamiento ilegal en espacios para personas con discapacidad necesitar\u00eda la aprobaci\u00f3n de la alcald\u00eda y la polic\u00eda.",
+        "summary": null,
+        "decisions": [
+          "Se eligi\u00f3 a Nevaiah para la secretar\u00eda por dos a\u00f1os, a partir de enero.",
+          "Se eligi\u00f3 a Paul Budreau para la presidencia, con el mandato a partir de enero."
+        ],
+        "discussion": [
+          null,
+          "Estacionamiento en las rayas diagonales: Los integrantes dijeron que los carros estacionados en las rayas junto a los espacios accesibles impiden que las camionetas para sillas de ruedas abran sus puertas. Algunos dijeron que muchos conductores tal vez no saben que esas \u00e1reas marcadas no son para estacionarse.",
+          "Elecci\u00f3n de cargos: Los integrantes hicieron la elecci\u00f3n en esta reuni\u00f3n para que los nuevos cargos entraran en funciones en enero."
+        ],
+        "short_headline": "Multas con fotos por estacionamiento ilegal",
+        "decision_titles": [
+          "Elecci\u00f3n de la secretar\u00eda",
+          "Elecci\u00f3n de la presidencia"
+        ]
       },
       "meeting": {
         "title": "Commission on Disabilities Meeting",
@@ -124,25 +55,29 @@
       }
     },
     {
-      "custom_id": "tr-4",
-      "type": "review",
+      "custom_id": "tr-1",
+      "type": "translation",
       "lang": "es",
-      "kind": "agenda",
+      "kind": "minutes",
       "older": false,
-      "source_hash": "d25b5d8817a0195098b33eb2ef3a2c404613d7a66c23c16556ca69bf7165eb9f",
-      "model": "claude-sonnet-5-5",
+      "source_hash": "ccd1c0400b81fa310e86f286d876bb26b4a76bd73b0e6dc6c66cb7c53f17506c",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c ccd1c0400b81fa310e86f286d876bb26b4a76bd73b0e6dc6c66cb7c53f17506c",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
-        "title": "Human Rights Committee Meeting Agenda",
-        "date": "2026-12-10",
-        "body": "Human Rights Committee"
+        "title": "Deficit Reduction Committee Meeting",
+        "date": "2026-11-12",
+        "body": "Deficit Reduction Committee"
       },
       "doc": {
-        "id": "3033",
-        "sha256": "23e5960e3597b439c4902367350803aee6441f902a36f3caf2649f4de4e25f99"
+        "id": "agendacenter-2992",
+        "sha256": "ecb966db6354cf528763c1cbd3819dd2d9972359283d874f029eb17f5f6b3f21"
       }
     }
   ]
