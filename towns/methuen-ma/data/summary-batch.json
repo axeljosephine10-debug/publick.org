@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01D9GzmEAzbtEeQz5ZuXX8mM",
-  "sent_at": "2026-12-11T09:17:31+00:00",
+  "id": "msgbatch_01VzRkvqaEPwMnPznkzcqfrt",
+  "sent_at": "2026-12-11T09:33:30+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "minutes",
-      "version": 7,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 4467
+      "source_hash": "331ca2b3965476fa1c517bf915ec7be0d9e006b1639102da279285ebb5f2abe4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 331ca2b3965476fa1c517bf915ec7be0d9e006b1639102da279285ebb5f2abe4",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Licensing Board Meeting",
@@ -27,9 +33,7 @@
       },
       "doc": {
         "id": "agendacenter-1180",
-        "sha256": "f9c17fffca371323b08b1985c3d6d5212d8d6f2242764902948821f4e0fa9fd9",
-        "file": "agendacenter-1180.pdf",
-        "source_url": "https://www.methuen.gov/AgendaCenter/ViewFile/Minutes/_11102026-1180"
+        "sha256": "f9c17fffca371323b08b1985c3d6d5212d8d6f2242764902948821f4e0fa9fd9"
       }
     }
   ]
