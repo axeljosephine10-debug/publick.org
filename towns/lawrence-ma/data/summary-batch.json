@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01BstEG1vEAejjWobsraKvir",
-  "sent_at": "2026-12-11T09:20:14+00:00",
+  "id": "msgbatch_014DGChUbHHABayt75GUSYXq",
+  "sent_at": "2026-12-11T09:26:00+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -12,36 +12,15 @@
   "documents": [
     {
       "custom_id": "tr-0",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "afa40ce1076b5ce4c84f3a7b2940ae905476f64e850ffd5ed691d56059b1c85d",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c afa40ce1076b5ce4c84f3a7b2940ae905476f64e850ffd5ed691d56059b1c85d",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Servidumbre y venta en Chestnut Street, ofertas de corredores de bienes ra\u00edces para 300 Canal Street (Hydro-Unit) y terreno del Industrial Park.",
-        "summary": "Otros asuntos incluyen dos integrantes propuestos para la junta, Robert Blackwell y Rolando DeCastro, y actualizaciones sobre el programa de micropr\u00e9stamos, una auditor\u00eda y una incubadora CDFI.",
-        "items": [
-          "Informe de la direcci\u00f3n ejecutiva",
-          "Informe de la asesor\u00eda jur\u00eddica general",
-          "Discusi\u00f3n de integrantes propuestos de la junta, Robert Blackwell y Rolando DeCastro, presentados al Concejo Municipal de Lawrence",
-          "Servidumbre y venta en Chestnut Street",
-          "Apertura de ofertas para servicios de corredor de bienes ra\u00edces para 300 Canal Street (Hydro-Unit)",
-          "Discusi\u00f3n sobre el terreno del Industrial Park, actualizaci\u00f3n",
-          "Actualizaci\u00f3n sobre el programa propuesto de micropr\u00e9stamos de la Autoridad de Reurbanizaci\u00f3n de Lawrence, presentada por James Carras",
-          "Actualizaci\u00f3n sobre la auditor\u00eda",
-          "Actualizaci\u00f3n de James Carras sobre la incubadora CDFI",
-          "Sesi\u00f3n ejecutiva, si es necesaria"
-        ],
-        "short_headline": null
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Lawrence Redevelopment Authority",
@@ -55,57 +34,15 @@
     },
     {
       "custom_id": "tr-1",
-      "type": "translation",
+      "type": "review",
       "lang": "es",
       "kind": "recording",
       "older": false,
       "source_hash": "ed81b78fe3cc296a969a305580921bf33ba018eff87cff34d858536c3def1566",
-      "model": "claude-haiku-5-5",
+      "model": "claude-sonnet-5-5",
       "prices": {
-        "input_price": 0.1,
-        "output_price": 0.5
-      },
-      "tries_as": {
-        "key": "7 7f8b3bb0bfba9e5c ed81b78fe3cc296a969a305580921bf33ba018eff87cff34d858536c3def1566",
-        "how": "claude-haiku-5-5 high 32000"
-      },
-      "keep": {
-        "headline": "Se revisaron los aumentos propuestos por la ciudad en tarifas de licencias de licor, incluido $2,500 para licencias de tiendas de licor.",
-        "summary": "Se revisaron las tarifas de muchos tipos de licencia, una por una, y algunos montos acordados quedaron por encima o por debajo de la propuesta de la ciudad. Por ejemplo, $150 por licencias de alcohol de un d\u00eda y $1,900 por licencias de vino y malta para restaurantes. Las tarifas acordadas deben firmarse y llevarse al Concejo Municipal, que no puede cambiarlas. Gold Lounge, en 271 Broadway, recibi\u00f3 una suspensi\u00f3n de siete d\u00edas a partir del 16 de diciembre.",
-        "decisions": [
-          "Se aprob\u00f3 una licencia de un d\u00eda para todo tipo de bebidas alcoh\u00f3licas para St. Anthony Church en 70 Lawrence Street, 3-0.",
-          "Se aprob\u00f3 una licencia de un d\u00eda para todo tipo de bebidas alcoh\u00f3licas para M\u00e1s Vida Foundation en 57 Mill Street, 3-0.",
-          "Se aprob\u00f3 una licencia de un d\u00eda de alcohol para St. Joseph Church en 241 Hampshire Street.",
-          "Se aprob\u00f3 una licencia de comerciante de alimentos para Don Pan La Cibae\u00f1a Bakery and Caf\u00e9 en 112 Cross Street.",
-          "Se aprob\u00f3 una licencia de un d\u00eda para vino y malta para Elevated Thought en Union Street, para un evento del 12 de febrero.",
-          null,
-          "Se pospuso el caso de Eros Lounge en 21 Newbury Street hasta el 21 de diciembre a las 5:30.",
-          "Se aprob\u00f3 una advertencia verbal para Passion Steak Tacos, 2-1.",
-          "Se aprob\u00f3 una suspensi\u00f3n de siete d\u00edas para Gold Lounge en 271 Broadway, a partir del 16 de diciembre, 2-1.",
-          "Se aprob\u00f3 una advertencia por escrito para La Bamba Restaurant, Cafe, and Lounge en 279 South Broadway, 3-0.",
-          "Se aprob\u00f3 enviar 105 renovaciones de licencias a la ABCC."
-        ],
-        "discussion": [
-          "Tarifas de licencias de licor: Se revis\u00f3 cada tarifa de la lista de la ciudad. Algunos montos, como los de las licencias de comerciante de alimentos, est\u00e1n limitados por una ordenanza de la ciudad y no pueden cambiarse.",
-          "Gold Lounge: Los informes de la polic\u00eda mencionaron menores bebiendo alcohol y peleas, y el club dijo que no ha tenido llamadas desde que se le restableci\u00f3 el horario. Los integrantes debatieron suspensiones m\u00e1s largas y reducir el horario antes de que se aprobara una suspensi\u00f3n de siete d\u00edas.",
-          "Eros Lounge: La polic\u00eda dijo que un video mostraba una pu\u00f1alada el 25 de noviembre dentro del club, pero el club dijo que ocurri\u00f3 afuera. Una revisi\u00f3n posterior con la persona detective dijo que la pu\u00f1alada ocurri\u00f3 afuera, y el asunto fue pospuesto hasta el 21 de diciembre.",
-          "Passion Steak Tacos: La polic\u00eda report\u00f3 una pelea el 15 de noviembre en 203 South Union, con una pu\u00f1alada y un ataque con palo de billar, y se presentaron cargos contra cuatro personas. La persona due\u00f1a dijo que la seguridad se cambi\u00f3 por medio de una agencia, y se aprob\u00f3 una advertencia verbal, 2-1.",
-          "Restaurante La Bamba: La polic\u00eda dijo que los clientes parec\u00edan muy intoxicados despu\u00e9s de una pelea el 29 de noviembre. La persona due\u00f1a dijo que ahora solo sirve bebidas sin alcohol antes de las 10 a. m. los domingos. Se aprob\u00f3 una advertencia por escrito."
-        ],
-        "short_headline": "Aumentos propuestos: $2,500 para tiendas de licor",
-        "decision_titles": [
-          "Licencia de un d\u00eda para todo tipo de bebidas alcoh\u00f3licas para St. Anthony Church en 70 Lawrence Street",
-          "Licencia de un d\u00eda para todo tipo de bebidas alcoh\u00f3licas para M\u00e1s Vida Foundation en 57 Mill Street",
-          "Licencia de un d\u00eda de alcohol para St. George St. Joseph Church en 241 Hampshire Street",
-          "Licencia de comerciante de alimentos para Don Pan La Cibae\u00f1a Bakery and Caf\u00e9 en 112 Cross Street",
-          "Licencia de un d\u00eda para vino y malta para Elevated Thought en Union Street",
-          "Belmonte Auto en 185 South Broadway",
-          "Eros Lounge en 21 Newbury Street",
-          "Advertencia verbal para Passion Steak Tacos",
-          "Suspensi\u00f3n de siete d\u00edas para Gold Lounge en 271 Broadway",
-          "Advertencia por escrito para La Bamba en 279 South Broadway",
-          "Renovaci\u00f3n de 105 licencias enviada a la ABCC"
-        ]
+        "input_price": 2.0,
+        "output_price": 10.0
       },
       "meeting": {
         "title": "Licensing Board Meeting",
