@@ -1,47 +1,47 @@
 {
   "town": "wallingford",
   "folder": "wallingford-ct",
-  "run": "20261210T031104.714907Z-dbe8a2ac",
-  "started_at": "2026-12-10T03:11:04+00:00",
-  "finished_at": "2026-12-10T03:12:23+00:00",
-  "engine": "v1.130.0",
+  "run": "20261211T091111.075466Z-61ed91b1",
+  "started_at": "2026-12-11T09:11:11+00:00",
+  "finished_at": "2026-12-11T09:13:39+00:00",
+  "engine": "v1.133.0",
   "fetched": true,
   "steps": [
     {
       "name": "Fetch new data",
       "ok": true,
       "error": null,
-      "seconds": 24.3
+      "seconds": 45.4
     },
     {
       "name": "Build site",
       "ok": true,
       "error": null,
-      "seconds": 9.3
+      "seconds": 10.7
     },
     {
       "name": "Check site",
       "ok": true,
       "error": null,
-      "seconds": 41.2
+      "seconds": 41.7
     },
     {
       "name": "Publish site",
       "ok": true,
       "error": null,
-      "seconds": 1.7
+      "seconds": 5.0
     },
     {
       "name": "Check live site",
       "ok": true,
       "error": null,
-      "seconds": 0.4
+      "seconds": 41.6
     }
   ],
   "update": {
     "town": "wallingford",
     "sources": "all",
-    "started_at": "2026-12-10T03:11:04+00:00",
+    "started_at": "2026-12-11T09:11:11+00:00",
     "ok": true,
     "steps": [
       {
@@ -49,7 +49,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.0,
+        "seconds": 12.9,
         "cadence": "continuous"
       },
       {
@@ -57,7 +57,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0.4,
+        "seconds": 5.1,
         "cadence": "continuous"
       },
       {
@@ -188,7 +188,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 10.5,
+        "seconds": 19.0,
         "cadence": "continuous"
       },
       {
@@ -196,7 +196,7 @@
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 1.7,
+        "seconds": 1.9,
         "cadence": "continuous"
       },
       {
@@ -206,16 +206,15 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 6 days ago; checked every 30 days"
+        "skipped": "checked 8 days ago; checked every 30 days"
       },
       {
         "name": "Fetch unemployment",
         "ok": true,
         "required": false,
         "error": null,
-        "seconds": 0,
-        "cadence": "monthly",
-        "skipped": "checked 5 days ago; checked every 7 days"
+        "seconds": 0.6,
+        "cadence": "monthly"
       },
       {
         "name": "Fetch school figures",
@@ -224,7 +223,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 9 days ago; checked every 30 days"
+        "skipped": "checked 10 days ago; checked every 30 days"
       },
       {
         "name": "Fetch budget figures",
@@ -233,7 +232,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "yearly",
-        "skipped": "checked 2 days ago; checked every 7 days"
+        "skipped": "checked 4 days ago; checked every 7 days"
       },
       {
         "name": "Fetch housing figures",
@@ -242,7 +241,7 @@
         "error": null,
         "seconds": 0,
         "cadence": "monthly",
-        "skipped": "checked 0 days ago; checked every 7 days"
+        "skipped": "checked 1 days ago; checked every 7 days"
       },
       {
         "name": "Fetch place",
@@ -272,10 +271,28 @@
       },
       {
         "name": "Check officials",
-        "ok": true,
+        "ok": false,
         "required": false,
-        "error": null,
-        "seconds": 0.3,
+        "error": "answered with a browser check: https://www.wallingford.k12.ct.us/board-of-education",
+        "seconds": 4.4,
+        "browser_check": [
+          "https://www.wallingford.k12.ct.us/board-of-education"
+        ],
+        "browser_check_held": [
+          "https://www.wallingford.k12.ct.us/board-of-education"
+        ],
+        "answered": [
+          "www.wallingfordct.gov"
+        ],
+        "error_kind": "browser_check",
+        "error_status": null,
+        "fetch_errors": [
+          {
+            "kind": "browser_check",
+            "status": null,
+            "url": "https://www.wallingford.k12.ct.us/board-of-education"
+          }
+        ],
         "cadence": "continuous"
       },
       {
@@ -323,7 +340,7 @@
     {
       "label": "Meetings (town website)",
       "file": "meetings/status.json",
-      "updated_at": "2026-12-09T22:11:05-05:00",
+      "updated_at": "2026-12-11T04:11:11-05:00",
       "max_days": 2,
       "stale": false
     },
@@ -333,7 +350,7 @@
       "updated_at": "2026-11-30T21:21:10-05:00",
       "max_days": 2,
       "stale": true,
-      "behind": "the school district's website (www.wallingford.k12.ct.us) has not let automated readers in since December 8, 2026, so new school board documents aren't shown here",
+      "behind": "the school district's website (www.wallingford.k12.ct.us, hosted by Finalsite) has blocked automated readers, including Publick, which last read it on November 30, 2026, so what it has posted since then may be missing here",
       "browser_check": {
         "checked": {
           "www.wallingford.k12.ct.us": "2026-12-08T23:39:01+00:00"
@@ -390,7 +407,7 @@
     {
       "label": "Unemployment rate (BLS)",
       "file": "labor/unemployment.json",
-      "updated_at": "2026-12-04T04:11:31-05:00",
+      "updated_at": "2026-12-11T04:11:50-05:00",
       "max_days": null,
       "cadence": "monthly",
       "failing": 0,
@@ -430,31 +447,53 @@
       "stale": false,
       "waiting": [],
       "waiting_count": 0
+    },
+    {
+      "label": "What this site reads from www.wallingford.k12.ct.us",
+      "file": "",
+      "updated_at": null,
+      "max_days": null,
+      "stale": true,
+      "behind": "the website (www.wallingford.k12.ct.us) has blocked automated readers, including Publick, since December 8, 2026, so what it posts may be missing here",
+      "browser_check": {
+        "checked": {
+          "www.wallingford.k12.ct.us": "2026-12-08T23:39:01+00:00"
+        },
+        "checked_at": "2026-12-08T23:39:01+00:00",
+        "hosts": [
+          "www.wallingford.k12.ct.us"
+        ],
+        "runs": {
+          "www.wallingford.k12.ct.us": 2
+        },
+        "since": "2026-12-08T20:53:56+00:00",
+        "urls": [
+          "https://www.wallingford.k12.ct.us/board-of-education"
+        ]
+      }
     }
   ],
   "failing": [],
   "deployed": true,
   "corrections": [],
   "ok": true,
-  "seconds": 79.0,
+  "seconds": 148.8,
   "last_good_at": "2026-12-01T17:31:47+00:00",
-  "full_fetch_at": "2026-12-10T03:12:23+00:00",
-  "data_bytes": 3295207,
-  "data_bytes_added": 5543,
+  "full_fetch_at": "2026-12-11T09:13:39+00:00",
+  "data_bytes": 3302613,
+  "data_bytes_added": 1789,
   "activity": {
     "boards": 26,
     "meetings_by_date": {
-      "2026-12-10": 1,
       "2026-12-14": 3,
       "2026-12-15": 1,
-      "2026-12-16": 1,
       "2026-12-18": 1,
       "2026-12-21": 1
     }
   },
   "fact_checks": {
-    "summaries": 204,
-    "ok": 185,
+    "summaries": 205,
+    "ok": 186,
     "failed": 16,
     "weak": 3,
     "unchecked": 0,
@@ -464,8 +503,8 @@
     "vote_counts_left_out": 148
   },
   "recordings": {
-    "since": "2026-12-02",
-    "until": "2026-12-08",
+    "since": "2026-12-04",
+    "until": "2026-12-10",
     "held": 1,
     "next_day": 1,
     "steps": {
@@ -482,11 +521,11 @@
     "misses": []
   },
   "recording_share": {
-    "since": "2026-11-11",
-    "until": "2026-12-08",
+    "since": "2026-11-13",
+    "until": "2026-12-10",
     "governing_body": "Town Council",
     "all": {
-      "held": 20,
+      "held": 21,
       "found": 7
     },
     "governing": {
@@ -501,15 +540,15 @@
   "governing_body": {
     "governing_body": "Town Council",
     "configured": true,
-    "since": "2026-09-10",
-    "boards": 25,
+    "since": "2026-09-12",
+    "boards": 24,
     "matched": true,
     "closest": []
   },
   "documents": {
-    "since": "2026-09-11",
-    "until": "2026-12-09",
-    "held": 70,
+    "since": "2026-09-12",
+    "until": "2026-12-10",
+    "held": 71,
     "boards": 22,
     "counts": {
       "no_documents": 0,
@@ -525,10 +564,10 @@
     "backlog": {}
   },
   "agendas": {
-    "since": "2026-10-10",
-    "until": "2026-12-08",
-    "held": 45,
-    "with_agenda": 45,
+    "since": "2026-10-12",
+    "until": "2026-12-10",
+    "held": 47,
+    "with_agenda": 47,
     "share": 1.0,
     "boards_without_agendas": [],
     "boards_without_agendas_count": 0,
@@ -540,51 +579,51 @@
     "problems": []
   },
   "gemini": {
-    "at": "2026-12-09T18:24:45-05:00",
+    "at": "2026-12-11T03:38:19-05:00",
     "refused": 0,
     "transcribed": 0,
     "last_transcribed_at": "2026-12-09T12:45:01-05:00"
   },
   "officials": {
-    "checked_at": "2026-12-09T13:01:17-05:00",
+    "checked_at": "2026-12-11T04:11:51-05:00",
     "leads": []
   },
   "filed_by_title": null,
   "agenda_actions": {
-    "agendas": 28,
-    "given": 107,
+    "agendas": 29,
+    "given": 115,
     "taken_away": 4,
-    "grouped": 14,
-    "counted": 22,
+    "grouped": 15,
+    "counted": 23,
     "one_action": 2,
     "shown": {
-      "vote": 70,
+      "vote": 71,
       "hearing": 2,
       "continued": 4,
       "referred": 0,
-      "information": 12,
-      "unstated": 36
+      "information": 19,
+      "unstated": 42
     },
     "mix": {
       "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 57,
+        "vote": 58,
         "hearing": 2,
         "continued": 4,
         "referred": 0,
-        "information": 12,
-        "unstated": 32
+        "information": 19,
+        "unstated": 38
       }
     },
     "baseline": {
       "made_by": "prompt 11 on claude-haiku-5-5, check 11.2",
       "shown": {
-        "vote": 57,
+        "vote": 58,
         "hearing": 2,
         "continued": 4,
         "referred": 0,
-        "information": 12,
-        "unstated": 32
+        "information": 19,
+        "unstated": 38
       }
     }
   },
@@ -592,9 +631,7 @@
   "platforms": {},
   "problems_since": {
     "platform:finalsite|browser_check": "2026-12-01T17:31:47+00:00",
-    "figure:finance/budget.json|figure_due": "2026-12-01T17:31:47+00:00"
-  },
-  "published_at": "2026-12-10T03:28:36+00:00",
-  "published_seconds": 66.5,
-  "published_engine": "v1.130.0"
+    "figure:finance/budget.json|figure_due": "2026-12-01T17:31:47+00:00",
+    "figure:|figure_due": "2026-12-11T09:13:39+00:00"
+  }
 }

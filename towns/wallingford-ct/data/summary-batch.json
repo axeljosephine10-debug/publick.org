@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_011ydanWEEPEbCAY1fPGKvsf",
-  "sent_at": "2026-12-10T03:27:38+00:00",
+  "id": "msgbatch_01RmrAZW8RnX5jfEvpU4sKF5",
+  "sent_at": "2026-12-11T09:11:46+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,69 +11,25 @@
   },
   "documents": [
     {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
+      "custom_id": "doc-0",
+      "kind": "minutes",
+      "version": 7,
       "older": false,
-      "source_hash": "9bd967eac9f61c9f00f582d1b3932b190f3dea8c204fc515cf768260c32370bd",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+      "sent": {
+        "pages": 8,
+        "text_pages": 8,
+        "text_chars": 19494
       },
       "meeting": {
-        "title": "Public Utilities Commission Meeting",
-        "date": "2026-12-15",
-        "body": "Public Utilities Commission"
+        "title": "Inland Wetlands & Watercourses Commission Meeting",
+        "date": "2026-12-02",
+        "body": "Inland Wetlands & Watercourses Commission"
       },
       "doc": {
-        "id": "filelist-12304",
-        "sha256": "c5bef767cd434825c42a0f654402ea55fc7a9ac32e2e62c5fc1c22a78be4f1d9"
-      }
-    },
-    {
-      "custom_id": "tr-1",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "1d6fd94c29ac3760d14d8af2ad56defba82b1318a1aedc7c51df4860223c97a5",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Conservation Commission Special Meeting",
-        "date": "2026-12-10",
-        "body": "Conservation Commission"
-      },
-      "doc": {
-        "id": "filelist-12305",
-        "sha256": "f76bfcbf2be43a303e3a8cc9406dc9c65e12002643593a15f1d94b3acc461fb3"
-      }
-    },
-    {
-      "custom_id": "tr-2",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "c41b827140bf0b37dfd50510ba1caf214b0f3195a8dd4ae961f647d064b9fe2e",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Town Council Meeting",
-        "date": "2026-12-08",
-        "body": "Town Council"
-      },
-      "doc": {
-        "id": "youtube-m-S56EAUS8M",
-        "sha256": "e8c3d6a0c4c27dfb0e6df1346471c814a1bda81d1590ee125804496425880664"
+        "id": "filelist-12307",
+        "sha256": "244f62797edc6de6fb4b2aef97c5c51dce9f18bc9935f2de3b0fcbe67e24bcb5",
+        "file": "filelist-12307.pdf",
+        "source_url": "https://www.wallingfordct.gov/minutes-and-agendas/DownloadFile.aspx?FileID=12307"
       }
     }
   ]
