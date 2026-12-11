@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_01B65B4FfrGppgcX6dPmcrAX",
-  "sent_at": "2026-12-11T09:22:54+00:00",
+  "id": "msgbatch_01SGpq2NnKMas3YonVxvjCUz",
+  "sent_at": "2026-12-11T09:36:36+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,145 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2476
+      "source_hash": "44914c9e8d12ee1ebbc957d5e7d3cc8a0ad7ccecf64b66833635df612690943f",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
       },
-      "meeting": {
-        "title": "Licensing Board Meeting",
-        "date": "2026-12-14",
-        "body": "Licensing Board"
-      },
-      "doc": {
-        "id": "8571-202612101303",
-        "sha256": "6dfd1bc23063a947aec3e3783c1174ea924d4a3da3514723c66a17b438c5b647",
-        "file": "8571-202612101303.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12142026-8571"
-      }
-    },
-    {
-      "custom_id": "doc-1",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 2490
-      },
-      "meeting": {
-        "title": "Scholarship and Education Committee Meeting - Monday, December 14, 2026",
-        "date": "2026-12-14",
-        "body": "Scholarship & Education Committee"
-      },
-      "doc": {
-        "id": "8568-202612101117",
-        "sha256": "b18fab9780a177bd87155f0b7320d2a235f5066cf6ca7b9a0e232588f430c6d2",
-        "file": "8568-202612101117.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12142026-8568"
-      }
-    },
-    {
-      "custom_id": "doc-2",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 5318
-      },
-      "meeting": {
-        "title": "Public Art Commission Meeting",
-        "date": "2026-12-15",
-        "body": "Public Art Commission"
-      },
-      "doc": {
-        "id": "8573-202612101625",
-        "sha256": "d4a294e07155a20c8e8b7a7934927f211f352c5ef373fa9a74c29d08d72a7552",
-        "file": "8573-202612101625.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12152026-8573"
-      }
-    },
-    {
-      "custom_id": "doc-3",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 2,
-        "text_pages": 2,
-        "text_chars": 3971
-      },
-      "meeting": {
-        "title": "Design Review Board Meetings",
-        "date": "2026-12-16",
-        "body": "Design Review Board"
-      },
-      "doc": {
-        "id": "8570-202612101204",
-        "sha256": "9c4e8f3d805d2bd0cf5a86c68c40be72b65ad7af376b2f6fc8d4ec65a7a42084",
-        "file": "8570-202612101204.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12162026-8570"
-      }
-    },
-    {
-      "custom_id": "doc-4",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 4,
-        "text_pages": 4,
-        "text_chars": 8845
-      },
-      "meeting": {
-        "title": "Planning Board Meeting, December 17, 2026",
-        "date": "2026-12-17",
-        "body": "Planning Board"
-      },
-      "doc": {
-        "id": "8569-202612101145",
-        "sha256": "488f2c9e8a04eec385dc83f7dad280f26cde1b55810867fffc032e2b9abb5cf2",
-        "file": "8569-202612101145.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12172026-8569"
-      }
-    },
-    {
-      "custom_id": "doc-5",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 11,
-        "text_pages": 0
-      },
-      "meeting": {
-        "title": "Salem School Committee - Finance Subcommittee Meeting",
-        "date": "2026-12-17",
-        "body": "Salem School Committee Finance Subcommittee"
-      },
-      "doc": {
-        "id": "8567-202612101045",
-        "sha256": "560b3bc1de7e6bf5af93edb4e3e00bc7fdb822016380dbe7752e34655b7c9253",
-        "file": "8567-202612101045.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_12172026-8567"
-      }
-    },
-    {
-      "custom_id": "doc-6",
-      "kind": "agenda",
-      "version": 11,
-      "older": false,
-      "sent": {
-        "pages": 3,
-        "text_pages": 3,
-        "text_chars": 3809
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 44914c9e8d12ee1ebbc957d5e7d3cc8a0ad7ccecf64b66833635df612690943f",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Salem Cultural Council Meeting",
@@ -158,44 +33,137 @@
       },
       "doc": {
         "id": "8572-202612101319",
-        "sha256": "54f4ec94bb159ad31503e3b2e5be2745a3a82bdac99b2a38a7896de4d4d43a4b",
-        "file": "8572-202612101319.pdf",
-        "source_url": "https://www.salemma.gov/AgendaCenter/ViewFile/Agenda/_01042027-8572"
-      }
-    },
-    {
-      "custom_id": "tr-0",
-      "type": "review",
-      "lang": "es",
-      "kind": "agenda",
-      "older": false,
-      "source_hash": "29933c6d17eae53022091621a8ba0cd606a16b86c2701e4955d41966e4aae51a",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Zoning Board of Appeals Meeting",
-        "date": "2026-12-16",
-        "body": "Zoning Board of Appeals"
-      },
-      "doc": {
-        "id": "8564-202612091515",
-        "sha256": "ad2f9352a99655def8d4349c20bb7a3b7d14739b3047622c517c97a42340424c"
+        "sha256": "54f4ec94bb159ad31503e3b2e5be2745a3a82bdac99b2a38a7896de4d4d43a4b"
       }
     },
     {
       "custom_id": "tr-1",
-      "type": "review",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "68b0f8e830c110b83a0c17c3aec758d910e12809997538e52448b1d9ab3c3662",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 68b0f8e830c110b83a0c17c3aec758d910e12809997538e52448b1d9ab3c3662",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Planning Board Meeting, December 17, 2026",
+        "date": "2026-12-17",
+        "body": "Planning Board"
+      },
+      "doc": {
+        "id": "8569-202612101145",
+        "sha256": "488f2c9e8a04eec385dc83f7dad280f26cde1b55810867fffc032e2b9abb5cf2"
+      }
+    },
+    {
+      "custom_id": "tr-2",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "53a2e4de343c638e5b8a3ef7ebcaca533668f110a2ad2bb3bd2a7c583eb0d9c4",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 53a2e4de343c638e5b8a3ef7ebcaca533668f110a2ad2bb3bd2a7c583eb0d9c4",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Salem School Committee - Finance Subcommittee Meeting",
+        "date": "2026-12-17",
+        "body": "Salem School Committee Finance Subcommittee"
+      },
+      "doc": {
+        "id": "8567-202612101045",
+        "sha256": "560b3bc1de7e6bf5af93edb4e3e00bc7fdb822016380dbe7752e34655b7c9253"
+      }
+    },
+    {
+      "custom_id": "tr-3",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "a6beaa0a5600b611053b5947f68e99c7815e502b1190d351a1e45b65b976fa1c",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c a6beaa0a5600b611053b5947f68e99c7815e502b1190d351a1e45b65b976fa1c",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Design Review Board Meetings",
+        "date": "2026-12-16",
+        "body": "Design Review Board"
+      },
+      "doc": {
+        "id": "8570-202612101204",
+        "sha256": "9c4e8f3d805d2bd0cf5a86c68c40be72b65ad7af376b2f6fc8d4ec65a7a42084"
+      }
+    },
+    {
+      "custom_id": "tr-4",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "5aaa8913e390592e7a593bd83065ed6cb4acec0d258964bccf259babaceaf73a",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 5aaa8913e390592e7a593bd83065ed6cb4acec0d258964bccf259babaceaf73a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Public Art Commission Meeting",
+        "date": "2026-12-15",
+        "body": "Public Art Commission"
+      },
+      "doc": {
+        "id": "8573-202612101625",
+        "sha256": "d4a294e07155a20c8e8b7a7934927f211f352c5ef373fa9a74c29d08d72a7552"
+      }
+    },
+    {
+      "custom_id": "tr-5",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "942b08ab3628a99c736ba5991578241baf686699f14c4b523eea64a74e267122",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 942b08ab3628a99c736ba5991578241baf686699f14c4b523eea64a74e267122",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Revisi\u00f3n de las pol\u00edticas de gesti\u00f3n financiera de la Secci\u00f3n D, con la Asociaci\u00f3n de Comit\u00e9s Escolares de Massachusetts.",
+        "summary": "La revisi\u00f3n abarca las pol\u00edticas de la Secci\u00f3n D sobre las finanzas escolares, como presupuestos, compras y pagos. Tambi\u00e9n se hablar\u00e1 del calendario de las pr\u00f3ximas reuniones y de la agenda.",
+        "items": [
+          "Revisi\u00f3n de las pol\u00edticas de gesti\u00f3n financiera de la Secci\u00f3n D con la Asociaci\u00f3n de Comit\u00e9s Escolares de Massachusetts (MASC)",
+          null
+        ],
+        "short_headline": "Revisi\u00f3n de pol\u00edticas financieras de la Secci\u00f3n D"
       },
       "meeting": {
         "title": "Salem School Committee - Policy Subcommittee Meeting",
@@ -208,16 +176,80 @@
       }
     },
     {
-      "custom_id": "tr-2",
-      "type": "review",
+      "custom_id": "tr-6",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "698ef0e50384a713595b6700771fb9cc8132c16b8a3c83df768626d6ee2c38c1",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 698ef0e50384a713595b6700771fb9cc8132c16b8a3c83df768626d6ee2c38c1",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Licensing Board Meeting",
+        "date": "2026-12-14",
+        "body": "Licensing Board"
+      },
+      "doc": {
+        "id": "8571-202612101303",
+        "sha256": "6dfd1bc23063a947aec3e3783c1174ea924d4a3da3514723c66a17b438c5b647"
+      }
+    },
+    {
+      "custom_id": "tr-7",
+      "type": "translation",
+      "lang": "es",
+      "kind": "agenda",
+      "older": false,
+      "source_hash": "856e3c74262f32502d11790ed671a5b932e43ea6e07044234f870af8cadfb823",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 856e3c74262f32502d11790ed671a5b932e43ea6e07044234f870af8cadfb823",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "meeting": {
+        "title": "Scholarship and Education Committee Meeting - Monday, December 14, 2026",
+        "date": "2026-12-14",
+        "body": "Scholarship & Education Committee"
+      },
+      "doc": {
+        "id": "8568-202612101117",
+        "sha256": "b18fab9780a177bd87155f0b7320d2a235f5066cf6ca7b9a0e232588f430c6d2"
+      }
+    },
+    {
+      "custom_id": "tr-8",
+      "type": "translation",
       "lang": "es",
       "kind": "agenda",
       "older": false,
       "source_hash": "80b6d9b9af6867c108023c3834f2323d0449c924fcd040d7d5128a7a4007942a",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-haiku-5-5",
       "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 80b6d9b9af6867c108023c3834f2323d0449c924fcd040d7d5128a7a4007942a",
+        "how": "claude-haiku-5-5 high 32000"
+      },
+      "keep": {
+        "headline": "Planificaci\u00f3n y debate sobre el gasto de capital del a\u00f1o fiscal 2028 para las instalaciones escolares.",
+        "summary": "La planificaci\u00f3n y el debate sobre el gasto de capital del a\u00f1o fiscal 2028 es el asunto principal. Tambi\u00e9n se someten a aprobaci\u00f3n las actas del 14 de julio y del 21 de octubre de 2026.",
+        "items": [
+          "Planificaci\u00f3n y debate sobre el gasto de capital del a\u00f1o fiscal 2028"
+        ],
+        "short_headline": null
       },
       "meeting": {
         "title": "Buildings and Grounds Subcommittee Meeting",
@@ -227,28 +259,6 @@
       "doc": {
         "id": "8565-202612091527",
         "sha256": "49a2a2462aa62be645e2d1b4fde848b1ad2c2a5014171330dabc595b8c76a0bf"
-      }
-    },
-    {
-      "custom_id": "tr-3",
-      "type": "review",
-      "lang": "es",
-      "kind": "recording",
-      "older": false,
-      "source_hash": "944dc6b3b90172f5712c39fda07d096830b96e316e1daa8f8da1b2aa759d9272",
-      "model": "claude-sonnet-5-5",
-      "prices": {
-        "input_price": 2.0,
-        "output_price": 10.0
-      },
-      "meeting": {
-        "title": "Board of Health Meeting 12/8/2026",
-        "date": "2026-12-08",
-        "body": "Board of Health"
-      },
-      "doc": {
-        "id": "cablecast-47373",
-        "sha256": "fded5d6ff4a499b6e7141c3112a1c7c7d11d7ecf22887841ad401ff159d78461"
       }
     }
   ]
