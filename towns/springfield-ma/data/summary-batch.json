@@ -1,6 +1,6 @@
 {
-  "id": "msgbatch_019zTBMbsNbko2GbQoyhMteS",
-  "sent_at": "2026-12-11T09:20:51+00:00",
+  "id": "msgbatch_01PGdkcezdCMNKHYCvx8jDkK",
+  "sent_at": "2026-12-11T09:37:06+00:00",
   "model": "claude-haiku-5-5",
   "prices": {
     "input_price": 0.1,
@@ -11,14 +11,20 @@
   },
   "documents": [
     {
-      "custom_id": "doc-0",
+      "custom_id": "tr-0",
+      "type": "translation",
+      "lang": "es",
       "kind": "agenda",
-      "version": 11,
       "older": false,
-      "sent": {
-        "pages": 1,
-        "text_pages": 1,
-        "text_chars": 649
+      "source_hash": "973b2e4397b011185e3129a18d351db780c09837495e93af86f443f1ef3d36da",
+      "model": "claude-haiku-5-5",
+      "prices": {
+        "input_price": 0.1,
+        "output_price": 0.5
+      },
+      "tries_as": {
+        "key": "7 7f8b3bb0bfba9e5c 973b2e4397b011185e3129a18d351db780c09837495e93af86f443f1ef3d36da",
+        "how": "claude-haiku-5-5 high 32000"
       },
       "meeting": {
         "title": "Inter-Governmental/State & Federal Relations Committee",
@@ -27,9 +33,7 @@
       },
       "doc": {
         "id": "civicclerk-25858",
-        "sha256": "ae8d78eaefb555b225db0e8a004884cd0f1687b2f6b7ff9f77ac6d5c69b83aa2",
-        "file": "civicclerk-25858.pdf",
-        "source_url": "https://springfieldma.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=25858,plainText=false)"
+        "sha256": "ae8d78eaefb555b225db0e8a004884cd0f1687b2f6b7ff9f77ac6d5c69b83aa2"
       }
     }
   ]
